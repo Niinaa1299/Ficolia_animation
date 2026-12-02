@@ -1,0 +1,65 @@
+[
+ {
+  "goto": "E5-Verdict-Reevalue-N3.dc.html"
+ },
+ {
+  "click": "J'ai déjà utilisé ce produit"
+ },
+ {
+  "click": "Signaler une réaction"
+ },
+ {
+  "clicksel": "[aria-label^=Retour]"
+ },
+ {
+  "eval": "location.pathname"
+ },
+ {
+  "clicksel": "a[aria-label^=Retour]"
+ },
+ {
+  "eval": "location.pathname"
+ },
+ {
+  "eval": "sessionStorage.clear()"
+ },
+ {
+  "goto": "E2-Recherche.dc.html"
+ },
+ {
+  "fill": [
+   "#e2-q",
+   "lait corps"
+  ]
+ },
+ {
+  "clicksel": "button.e2-row"
+ },
+ {
+  "click": "Grossesse"
+ },
+ {
+  "clicksel": "a[aria-label^=Retour]"
+ },
+ {
+  "eval": "document.querySelector('h1').innerText"
+ },
+ {
+  "eval": "sessionStorage.clear()"
+ },
+ {
+  "goto": "E2-Recherche.dc.html"
+ },
+ {
+  "fill": [
+   "#e2-q",
+   "colo"
+  ]
+ },
+ {
+  "click": "Coloration crème"
+ },
+ {
+  "eval": "document.querySelector('h1').innerText"
+ }
+]
