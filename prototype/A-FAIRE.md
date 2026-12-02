@@ -4,6 +4,8 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 
 ## 0. Reprendre ici (note de passation, fin de la séance du 04-05/11)
 
+**Mise à jour du 02/12** (décision 295) : R1 et R3 passés (canevas identique à la version 144, seul le moteur du canevas a changé). Les phrases validées de CT-1.2 v2 sont posées sous le verdict, d'après la table produit → chemin validée (52 planches). Note CT-1.3 remise (`propositions/2026-12-02-ct-1-3-parfum/note-ct-1-3.md`) : A, B ou la troisième voie, à trancher. Étape 8 : questions 2, 3 et 11 répondues. Reste en attente : la recherche sans connexion (encadré bleu, captures du 25/11).
+
 **Mise à jour du 25/11, suite** (décisions 290 à 294) : la phrase sous le badge reste (290) ; table produit → chemin proposée, à valider (`propositions/2026-11-25-phrases-par-chemin/table-produit-chemin.md`) ; « bébé » partout (291) ; recherche sans connexion refaite avec l'encadré bleu d'information, nouvelles captures, non publiée (292) ; écran caméra Android intégré (293) ; réponses aux questions de l'étape 8 appliquées : la France seulement dans « À propos et méthode » et dans les conditions, le panneau du parfum en attente de son texte « ce qui est en cause » (294). Restent à réexpliquer : les questions 2, 3 et 11 de l'étape 8, et le sujet de CT-1.3. **Publié le 25/11, version 144** (`1795615411-2bed`, 38 fichiers, relus en ligne et identiques octet par octet ; canevas encore à la version 143 juste avant) : « bébé », écran Android, la France, panneau du parfum. Non publiés : la recherche sans connexion (captures refaites) et les phrases par chemin (table à valider).
 
 **Mise à jour du 25/11** (décisions 287 à 289 ; ses mots : journal `propositions/2026-11-02-voie-savon/journal-01-02-11.md`, section du 25/11)

@@ -606,6 +606,9 @@ class Component extends DCLogic {
     var N = ['1 · Composition sans signal identifié', '2 · Composition à signal modéré', '3 · Composition préoccupante', '4 · Composition incompatible', 'Évaluation incomplète'];
     var ci = CAS.indexOf(this.props.cas);
     if (ci < 0) ci = 0;
+    // Phrases sous le verdict (CT-1.2 v2, 20/11), chemin choisi par produit d'exemple : lait corps, spray solaire, gel douche, baume
+    // (table du 25/11, porteuse : « ok » ; décision 295). A1c renvoie à la phrase d'A1a. Gel douche rincé : aucun chemin aux niveaux 2 et 3.
+    var PHR = [[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2a-2', t: 'Au moins un ingrédient de ce produit est peu étudié pour l\'allaitement. De plus, ce type de produit augmente l\'exposition aux ingrédients.'},{c: 'A3a', t: 'Au moins un ingrédient de ce produit est signalé par précaution. De plus, leurs effets sont accentués par ce type de produit.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2c', t: 'Un ingrédient pour ce type de produit est signalé par précaution.'},{c: 'A3b', t: 'Un ingrédient dans ce type de produit a montré des effets nocifs durant l\'allaitement.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1b', t: 'Au moins un ingrédient de ce produit est signalé. Cependant, leurs effets sont atténués car ce produit se rince.'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: 'A4a', t: 'Un ingrédient de ce produit est interdit dans les cosmétiques.'}],[{c: 'A1c', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2d', t: 'Un ingrédient de ce produit est signalé par précaution si un bébé l\'avale en tétant.'},{c: 'A3c', t: 'Un ingrédient de ce produit a montré des effets nocifs si un bébé l\'avale en tétant.'},{c: 'A4c', t: 'Un ingrédient de ce produit est officiellement déconseillé chez les bébés.'}]];
     var key = KEYS[ci], d = D[key];
     var lvl = N.indexOf(this.props.niveau);
     if (lvl < 0) lvl = 1;
@@ -784,9 +787,9 @@ class Component extends DCLogic {
     var vals = {
       isLevel: !incomplet, isIncomplet: incomplet,
       label: incomplet ? '' : LABELS[lvl],
-      phrase: incomplet ? '' : '[Phrase du niveau ' + (lvl + 1) + ' de la ligne allaitement — à rédiger par la porteuse (D-105)]',
+      phrase: incomplet ? '' : PHR[ci][lvl].t,
       raison: zoneInc ? '[Raison propre à la zone de tétée — à rédiger (G5.1)]' : '[Raison — à rédiger]',
-      statusText: lvl === 3 ? 'Libellé provisoire · phrase à rédiger' : 'Phrase à rédiger (D-105)',
+      statusText: incomplet ? '' : PHR[ci][lvl] && PHR[ci][lvl].c ? (lvl === 3 ? 'Libellé provisoire · phrase validée (CT-1.2, ' : 'Phrase validée (CT-1.2, ') + PHR[ci][lvl].c + (PHR[ci][lvl].c === 'A1c' ? ' → A1a' : '') + ')' : 'Aucun chemin pour un produit rincé',
       bg: c.bg, fg: c.fg, rule: c.fg === '#FFFFFF' ? 'rgba(255,255,255,0.45)' : 'rgba(0,0,0,0.22)',
       rangLabel: incomplet ? 'Niveau non établi' : 'Niveau ' + (lvl + 1) + ' sur 4',
       s: s, fs: fs, nom: d.nom, marque: d.marque,

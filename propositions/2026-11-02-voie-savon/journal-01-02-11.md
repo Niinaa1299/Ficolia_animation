@@ -239,3 +239,10 @@ Une modification de même longueur, par exemple un mot remplacé par un autre de
 - > La recherche sans connexion — « ce n'est pas en accord avec la DA de l'app : le message est dans un encadré bleu normalement car c'est une information »
 - > 5. L'écran caméra Android… — « ok »
 - Aux onze questions de l'étape 8 : « 1. on les laisses retirées. dans tous les cas un travail sera fait à part entière sur ces textes 2. pas compris 3. rappelle moi les intitulés 4. oui 5. non c'est bon 6. oui 7. b et c 8. oui 9. non 10. non 11. décision 46 ? c'est quoi l-47 ? »
+
+**02/12, sa réponse, mot pour mot** (décision 295) :
+- > La table produit → chemin … Mes choix à valider — « ok »
+- > Je te prépare une note courte avec les deux options, leurs arguments et ce que chacune change à l'écran ? — « ok »
+- > (b) on garde cette place et on la teste quand même ? — « oui »
+- > ton accord du 25/11 sur l'écran à plusieurs éléments vaut-il confirmation, — « oui »
+- > La question : la décision 46 est-elle la réponse du prototype à L-47, en attendant que les avocats répondent sur la phrase de refus ? — « oui »

@@ -130,7 +130,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <button type="button" sc-camel-on-click="{{openInfo}}" aria-label="Information sur ce niveau" aria-haspopup="dialog" style="flex-shrink: 0; width: 44px; height: 44px; margin: -10px -14px -10px 0; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{fg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
 </sc-if>
 </div>
-<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Aucun ingrédient évalué n'appelle d'attention particulière durant la grossesse, dans ce type de produit.</p>
+<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Les ingrédients de ce produit sont sans effet nocif connu pour la grossesse.</p>
 </div>
 </sc-if>
 <sc-if value="{{is2}}" hint-placeholder-val="{{ false }}">
@@ -141,7 +141,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <button type="button" sc-camel-on-click="{{openInfo}}" aria-label="Information sur ce niveau" aria-haspopup="dialog" style="flex-shrink: 0; width: 44px; height: 44px; margin: -10px -14px -10px 0; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{fg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
 </sc-if>
 </div>
-<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Au moins un ingrédient évalué fait l'objet de données nuancées, sans position formelle pour la grossesse.</p>
+<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Au moins un ingrédient de ce produit est peu étudié pour la grossesse. De plus, ce type de produit augmente l'exposition aux ingrédients.</p>
 </div>
 </sc-if>
 <sc-if value="{{is3}}" hint-placeholder-val="{{ false }}">
@@ -152,7 +152,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <button type="button" sc-camel-on-click="{{openInfo}}" aria-label="Information sur ce niveau" aria-haspopup="dialog" style="flex-shrink: 0; width: 44px; height: 44px; margin: -10px -14px -10px 0; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{fg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
 </sc-if>
 </div>
-<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Au moins un ingrédient évalué présente, dans ce type de produit, un signal sérieux pour la grossesse.</p>
+<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Au moins un ingrédient de ce produit est signalé par précaution. De plus, leurs effets sont accentués par ce type de produit.</p>
 </div>
 </sc-if>
 <sc-if value="{{is4}}" hint-placeholder-val="{{ false }}">
@@ -163,7 +163,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <button type="button" sc-camel-on-click="{{openInfo}}" aria-label="Information sur ce niveau" aria-haspopup="dialog" style="flex-shrink: 0; width: 44px; height: 44px; margin: -10px -14px -10px 0; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{fg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
 </sc-if>
 </div>
-<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Au moins un ingrédient évalué présente, dans ce type de produit, un signal majeur pour la grossesse.</p>
+<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Un ingrédient de ce produit est officiellement déconseillé pendant la grossesse.</p>
 </div>
 </sc-if>
 <sc-if value="{{rangeeBas}}" hint-placeholder-val="{{ true }}">
@@ -461,7 +461,8 @@ class Component extends DCLogic {
         : { flex: '0 0 auto', minH: '0px', maxH: 'none', photo: 'none', sep: 'none' },
       vTop: photo ? '12px' : 'auto',
       showStatus: this.props.statuts !== false,
-      statusText: i === 3 ? 'Libellé et texte provisoires' : 'Texte provisoire',
+      // Phrases sous le verdict (CT-1.2 v2, 20/11), chemin choisi par produit d'exemple (table du 25/11, porteuse : « ok » ; décision 295).
+      statusText: (function (ch) { return ch ? (i === 3 ? 'Libellé provisoire · phrase validée (CT-1.2, ' : 'Phrase validée (CT-1.2, ') + ch + ')' : 'Aucun chemin pour un produit rincé'; })(['G1a','G2a-2','G3a','G4b'][i]),
       showProtect: false,
       showAlert: level && (!!st.info || (infoOn && !!this.props.voletOuvert && !st.closed)),
       closeAlert: function () { self.setState({ closed: true, info: false }); },
