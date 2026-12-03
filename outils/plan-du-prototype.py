@@ -52,7 +52,7 @@ RUBRIQUES = [
     ("Huile essentielle pure", "Au plancher et hors plancher (étape 7).",
      "E7-NonEvalue E7-Produit E7-Verdict E7-Allaitement E7-Fiche"),
     ("Rechercher", "Par nom, puis le produit trouvé ; les deux produits du parcours principal.",
-     "E2-Recherche E2-Recherche-Resultats E2-Recherche-Aucun E2-Recherche-HorsLigne E5-Recherche-HorsLigne "
+     "E2-Recherche E2-Recherche-Resultats E2-Recherche-Aucun E2-Recherche-HorsLigne E2-Recherche-HorsLigneCatalogue E5-Recherche-HorsLigne "
      "E2-Produit E2-Verdict E2-Ingredients E2-Allaitement E2-Ingredients-Allaitement E2-Produit-Gel "
      "E2-Verdict-Gel E2-Ingredients-Gel E2-Allaitement-Gel E2-Ingredients-Allaitement-Gel "
      "E3-Question-Recherche E3-QuestionSuggeree-Recherche"),

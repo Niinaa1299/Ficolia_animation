@@ -246,3 +246,24 @@ Une modification de même longueur, par exemple un mot remplacé par un autre de
 - > (b) on garde cette place et on la teste quand même ? — « oui »
 - > ton accord du 25/11 sur l'écran à plusieurs éléments vaut-il confirmation, — « oui »
 - > La question : la décision 46 est-elle la réponse du prototype à L-47, en attendant que les avocats répondent sur la phrase de refus ? — « oui »
+
+**03/12, sa réponse, mot pour mot** (décisions 296 à 300) :
+- > 1. La recherche sans connexion : valides-tu l'encadré bleu ? Remplace-t-il l'écran « sans connexion » actuel, ou s'ajoute-t-il à côté ? — « il s'ajoute à côté »
+- > 2. Le parfum : option A, option B ou la troisième voie ? — « voie 3 »
+- > 3. Le lexique (`E6-Methode-Lexique`) définit encore les niveaux avec les anciennes phrases : faut-il les remplacer ? — « oui »
+- > 4. L'écran caméra Android : aucun lien n'y mène depuis « Accepter ». Je propose un réglage « Téléphone : iPhone / Android » sur l'accueil. — « ok »
+- > « Les données » du verdict à actualiser — « je réfléchis »
+- > Les écarts du dossier v4 : il me faut ta liste du 11/11, ou ton accord pour lire le dossier v4 dans l'archive. — « je te donne l'accord pour le dossier v4 à l'archive »
+- > Deux actions de l'audit du 18/10 — « détaille, pas compris »
+- > « Sources » dans « À propos et méthode » — « je réfléchis »
+
+**Ce qui en est fait le 03/12, dans le dépôt seulement (rien n'est publié).**
+- **296.** `propositions/2026-11-25-hors-ligne-et-camera/appliquer-recherche-hors-ligne.py` appliqué aux neuf copies du gabarit de la recherche ; planche nouvelle `E2-Recherche-HorsLigneCatalogue` (copie de `E2-Recherche-HorsLigne` : titre, libellé, ses trois noms propres du retour de la décision 288, réglage allumé par défaut) ; entrée dans `canvas.json` (page « Étape 2 », x 470, y 1928, interactive, juste après `E2-Recherche-HorsLigne` dans l'ordre) ; ligne du plan (`outils/plan-du-prototype.py`, rubrique de la recherche) et plan régénéré (211 écrans, 19 rubriques). Vérifié : l'image par défaut des neuf copies est identique au pixel près à celle d'avant ; la planche nouvelle rendue champ vide, avec « lait » (quatre résultats, l'encadré bleu en tête) et avec « zzz » (« Aucun produit enregistré dans l'application ne correspond à cette recherche. », « Réessayez une fois le téléphone connecté. »), sans erreur ; `outils/verifier-liens.py` : aucun lien cassé, aucune planche hors de `canvas.json`.
+- **299.** Réglage `telephone` (« iPhone », par défaut, ou « Android ») sur les quatre copies du gabarit de l'accueil (`E1-Accueil-Bienvenue`, `E1-Accueil-Conditions`, `E1-Ouverture-Arbre`, `E1-Ouverture-Arbre-Reduit`) ; le lien d'« Accepter » devient `{{lienAccepter}}`. Vérifié : image par défaut identique au pixel près sur les quatre ; sur l'écran des conditions de chaque copie, « Accepter » mène à `E3-Scan-Demande` avec iPhone et à `E3-Scan-InfoAndroid` avec Android.
+- **297 et 298.** Propositions de textes remises dans la conversation du 03/12 (amorces de la phrase du parfum ; deux jeux de définitions des niveaux), rien d'appliqué.
+- **300.** Lecture du dossier v4 à l'archive par un agent de la session, en lecture seule : la liste du 11/11 n'a été gardée que par ses six titres (notes du PI-4 de 11 h 50 et 12 h 29, §9.12, point 2 ; passation juridique du 13/11, §8 et §13). Non lue : la sauvegarde `2026-11-16_10h26_dossier-juriste-v4-passation_sauvegarde.zip` (39,6 Mo, au-delà des 10 Mo que le connecteur accepte).
+
+**Limites.**
+- Le canevas lui-même n'a pas été essayé : les rendus sont ceux du moteur local.
+- Dans la planche nouvelle, l'encadré bleu (« Sans connexion : la recherche porte sur les produits enregistrés dans l'application. ») ne porte pas d'étiquette de statut, alors que c'est un texte nouveau (Proposition) ; l'étiquette « Texte provisoire » sous le champ vaut pour l'exemple du champ. Tel que montré le 25/11 ; signalé à la porteuse, non corrigé.
+- Les rendus de l'accueil ont été faits sur l'écran des conditions seulement (réglage « Écran de départ : Accueil 2/2 ») ; l'enchaînement complet ouverture → accueil → « Accepter » n'a pas été joué.

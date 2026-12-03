@@ -137,7 +137,7 @@ a,button{touch-action:manipulation;-webkit-user-select:none;user-select:none}
 </div>
 <div class="fxo-actions">
 <div class="fxo-points" role="img" aria-label="Écran 2 sur 2"><span></span><span class="fxo-on"></span></div>
-<a href="E3-Scan-Demande.dc.html" class="fxo-plein">Accepter</a>
+<a href="{{lienAccepter}}" class="fxo-plein">Accepter</a>
 </div>
 <button type="button" class="fxo-retour" sc-camel-on-click="{{retour}}" aria-label="Retour">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
@@ -145,7 +145,7 @@ a,button{touch-action:manipulation;-webkit-user-select:none;user-select:none}
 </section>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;depart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Ouverture (premier lancement)&quot;,&quot;Accueil 1/2&quot;,&quot;Accueil 2/2&quot;],&quot;default&quot;:&quot;Accueil 1/2&quot;,&quot;section&quot;:&quot;Écran de départ (changer de réglage rejoue)&quot;},&quot;mouvement&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Selon le téléphone&quot;,&quot;Normal&quot;,&quot;Réduit&quot;],&quot;default&quot;:&quot;Normal&quot;,&quot;section&quot;:&quot;Animations&quot;},&quot;lecture&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;En boucle sur le canevas, jusqu'à « Continuer »&quot;,&quot;Une seule fois, comme dans l'application&quot;],&quot;default&quot;:&quot;En boucle sur le canevas, jusqu'à « Continuer »&quot;,&quot;section&quot;:&quot;Lecture de l'ouverture (29/10)&quot;},&quot;tenue&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;3 s (proposition, 29/10)&quot;,&quot;2 s&quot;,&quot;4 s&quot;,&quot;Aucune, comme l'export&quot;],&quot;default&quot;:&quot;2 s&quot;,&quot;section&quot;:&quot;Tenue du slogan (29/10 au soir)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;depart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Ouverture (premier lancement)&quot;,&quot;Accueil 1/2&quot;,&quot;Accueil 2/2&quot;],&quot;default&quot;:&quot;Accueil 1/2&quot;,&quot;section&quot;:&quot;Écran de départ (changer de réglage rejoue)&quot;},&quot;mouvement&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Selon le téléphone&quot;,&quot;Normal&quot;,&quot;Réduit&quot;],&quot;default&quot;:&quot;Normal&quot;,&quot;section&quot;:&quot;Animations&quot;},&quot;lecture&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;En boucle sur le canevas, jusqu'à « Continuer »&quot;,&quot;Une seule fois, comme dans l'application&quot;],&quot;default&quot;:&quot;En boucle sur le canevas, jusqu'à « Continuer »&quot;,&quot;section&quot;:&quot;Lecture de l'ouverture (29/10)&quot;},&quot;tenue&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;3 s (proposition, 29/10)&quot;,&quot;2 s&quot;,&quot;4 s&quot;,&quot;Aucune, comme l'export&quot;],&quot;default&quot;:&quot;2 s&quot;,&quot;section&quot;:&quot;Tenue du slogan (29/10 au soir)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;telephone&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;iPhone&quot;,&quot;Android&quot;],&quot;default&quot;:&quot;iPhone&quot;,&quot;section&quot;:&quot;Téléphone : où mène « Accepter » (décision 299)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   // L'enchaînement : l'ouverture (vidéo 1) ; « Continuer » : le 2/2 (vidéo 2) ; « Retour » : l'image fixe du 1/2.
   // Les textes suivent la vidéo : leurs animations CSS attendent qu'elle joue, et se recalent sur son horloge.
@@ -329,6 +329,9 @@ class Component extends DCLogic {
       cls: 'fxo-e-' + etat + (red ? ' fxo-reduit' : '') + (st.attente ? ' fxo-attente' : '') + ' fxo-t' + this.tenueMs(),
       preload1: this.depart() === 'ouverture' ? 'auto' : 'none',
       showStatus: this.props.statuts !== false,
+      // Décision 299 (porteuse, 03/12, « ok ») : sur Android, « Accepter » mène à l'écran d'information caméra propre à
+      // Android (O-71, option A ; décision 293), puis à la fenêtre du téléphone ; sur iPhone, directement à la demande.
+      lienAccepter: this.props.telephone === 'Android' ? 'E3-Scan-InfoAndroid.dc.html' : 'E3-Scan-Demande.dc.html',
       secours: !!st.secours,
       continuer: function () { var r = self.reduit(); self.setState({ etat: 'deux', attente: !r, jouer: 'v2', secours: false }); },
       retour: function () { self.arreter(); self.setState({ etat: 'un', attente: false, jouer: null, focusContinuer: true, secours: false }); }

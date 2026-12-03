@@ -1890,6 +1890,15 @@
       "w": 390,
       "x": 1410,
       "y": 964
+    },
+    "E2-Recherche-HorsLigneCatalogue.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-2",
+      "title": "Rechercher · sans connexion, dans les produits enregistrés (décision 296)",
+      "w": 390,
+      "x": 470,
+      "y": 1928
     }
   },
   "createdOnFiles": {
@@ -2094,6 +2103,7 @@
     "E1-Accueil-Bienvenue.dc.html",
     "E1-Accueil-Conditions.dc.html",
     "E2-Recherche-HorsLigne.dc.html",
+    "E2-Recherche-HorsLigneCatalogue.dc.html",
     "E3-Verdict-TypeNonPrisEnCharge.dc.html",
     "E2-Recherche-ListeA.dc.html",
     "E2-Recherche-ListeC.dc.html",

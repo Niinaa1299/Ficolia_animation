@@ -1,6 +1,6 @@
 # Deux propositions du 25/11, en attente de l'accord de la porteuse
 
-Ficolia · prototype · rien de ce dossier n'est publié sur le canevas.
+Ficolia · prototype · rien de ce dossier n'est publié sur le canevas (au 03/12 : l'écran Android est publié depuis le 25/11, version 144 ; la recherche sans connexion est appliquée au dépôt, non publiée).
 
 La porteuse a demandé, le 25/11 : « 4. La recherche sans connexion avec le catalogue embarqué : captures d'abord. 5. L'écran d'information caméra propre à Android (ton « ok » au point 13), avec captures d'abord. » puis « tu fais ca maintenant ». Les deux sont construites et rangées ici. Elles entrent dans les planches seulement après son accord (règle R6 de `CLAUDE.md`).
 
@@ -17,6 +17,8 @@ La porteuse a demandé, le 25/11 : « 4. La recherche sans connexion avec le cat
 - un résultat ouvre l'écran du produit comme en ligne.
 
 **Comment l'appliquer**, une fois l'accord donné : `python3 -I propositions/2026-11-25-hors-ligne-et-camera/appliquer-recherche-hors-ligne.py`, depuis la racine du dépôt. Il ajoute aux neuf copies du gabarit de la recherche un réglage « Sans connexion : recherche », éteint par défaut (l'image des neuf copies ne change pas). Reste à choisir où il s'allume : sur `E2-Recherche-HorsLigne` à la place de l'état actuel, ou sur une planche nouvelle à côté. Essayé le 25/11 sur une copie des neuf sources : appliqué, syntaxe vérifiée.
+
+**Appliqué le 03/12** (porteuse : « il s'ajoute à côté », décision 296) : le script a été lancé sur les neuf sources ; le réglage s'allume sur une planche nouvelle, `prototype/sources/project/E2-Recherche-HorsLigneCatalogue.dc.html`, à droite de `E2-Recherche-HorsLigne`, qui reste tel quel. Non publiée avant son accord sur les captures (R6). Détail et vérifications : journal `propositions/2026-11-02-voie-savon/journal-01-02-11.md`, section du 03/12.
 
 **Limites.**
 - Ce que montre l'écran du verdict ouvert sans connexion n'est pas modélisé ici. `D-437` (TE28-D2, point 1) prévoit que, si la dernière vérification réussie a plus de 15 minutes, le téléphone vérifie sa version avant d'afficher un verdict, « avec une attente bornée ». Ce qui s'affiche quand cette attente échoue n'est pas tranché dans le prototype ; l'écran « Verdict à actualiser · sans connexion » existe déjà pour les données trop anciennes.
@@ -41,4 +43,4 @@ La porteuse a demandé, le 25/11 : « 4. La recherche sans connexion avec le cat
 - Les libellés de la fenêtre d'Android sont indicatifs : ils dépendent de la version d'Android et du fabricant. Ils n'ont pas été vérifiés sur un téléphone.
 - Le texte exact de l'obligation de Google n'est pas dans le dépôt : il est dans le document des stores, que cette session n'a pas lu.
 - La planche n'a pas encore le mécanisme du retour « là d'où l'on vient » (décision 288), posé sur les autres planches après sa construction : à ajouter en l'intégrant.
-- Aucun lien n'y mène encore : sur le canevas, « Accepter » mène à la demande telle qu'elle est sur iPhone. Où l'intégrer (un réglage « Téléphone » sur l'accueil, ou la planche seule à côté de la demande) reste à décider.
+- Aucun lien n'y mène encore : sur le canevas, « Accepter » mène à la demande telle qu'elle est sur iPhone. Où l'intégrer (un réglage « Téléphone » sur l'accueil, ou la planche seule à côté de la demande) reste à décider. **Tranché le 03/12** (« ok », décision 299) : un réglage « Téléphone » sur les quatre copies de l'accueil ; avec « Android », « Accepter » mène à cette planche.
