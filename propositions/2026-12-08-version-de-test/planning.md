@@ -20,7 +20,7 @@ Chaque étape se termine par un enregistrement poussé sur la branche `claude/ma
 | 7 | **Le formulaire relié**, version reconstruite et revérifiée | Claude | vérification de l'étape 3 sans erreur ; poussé | |
 | 8 | **GitHub Pages** : réglages du dépôt › Pages › « Deploy from a branch » › branche `claude/magical-mendel-cwpmji`, dossier `/docs` › Save | toi | l'adresse donnée par GitHub | |
 | 9 | **L'essai sur ton téléphone** : ouvrir l'adresse, jouer un parcours, envoyer un commentaire d'essai | toi | le commentaire d'essai reçu dans les réponses du formulaire | |
-| 10 | **Le canevas** (R2) : publier les décisions 307 et 308, les corrections des étapes 3 et 4, et la décision 313 (17 planches), après le contrôle R3 | Claude | empreintes en ligne identiques au dépôt | |
+| 10 | **Le canevas** (R2) : publier les décisions 307 et 308, les corrections des étapes 3 et 4, et la décision 313 (17 planches), après le contrôle R3 | Claude | empreintes en ligne identiques au dépôt | **fait le 08/12, version 153** (`1796765720-4931`) : 101 planches (dont 30 par leur copie préparée, à ressources) ; avant : canevas toujours en 152, ses 250 fichiers identiques au dépôt d'avant la soirée (aucune retouche) ; après : les 250 empreintes en ligne sont celles du dépôt, moteur inchangé |
 | 11 | **Les traces** : journal, `A-FAIRE.md`, note de reprise (décisions), plan du 03/12 | Claude | poussé | |
 
 Les étapes 1 à 4 ne demandent rien à la porteuse ; elle peut répondre aux questions ci-dessous pendant ce temps. L'étape 10 peut se faire pendant les étapes 6, 8 et 9.

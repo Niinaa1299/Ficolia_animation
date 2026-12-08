@@ -390,3 +390,20 @@ Ses mots : « 1. tally 2. ok 3. ok 4. non pas d'avertissement, oui on laisse ».
   - page d'accueil : 15 liens, aucun cassé, mémoire vidée au lancement.
 - **Captures** : les planches 5 et 9 sont refaites, la 11 est nouvelle (`propositions/2026-12-08-version-de-test/parcours/`). Les huit autres sont gardées telles quelles : refaites ce soir, elles ne diffèrent que par le bruit du rendu (écart maximal de 24 à 33 sur 255), et, pour le parcours 1, par l'instant capturé de l'animation de lecture.
 - **Le formulaire** : `formulaire.md` réécrit pour Tally. Le nom de l'écran passe par un champ caché « ecran » ; le testeur ne le voit pas. Les étapes de l'interface de Tally ne sont pas vérifiées (pages inaccessibles depuis la session) ; c'est dit en tête du fichier et dans ses limites.
+
+## 08/12, suite : l'étape 10, le canevas publié (version 153)
+
+- **R1** : canevas lisible, toujours en version 152 (`1796311159-2ab5`). La liste donne l'empreinte de chaque fichier.
+- **R3** : les 250 fichiers `project/` en ligne comparés, par leur empreinte, au dépôt d'avant la soirée (`17cb076^`). Pour les planches à ressources, la comparaison se fait avec leur copie préparée. 0 différence : aucune retouche de ta part à rapatrier.
+- **Ce qui part** : les 101 planches que le dépôt a changées ce soir. La liste calculée par les empreintes coïncide exactement avec celle de git. Le lot :
+  - décision 307 : les mots ;
+  - décision 308 : le parfum ;
+  - les corrections de l'étape 3 : « Texte provisoire » de la recherche ;
+  - la correction de l'étape 4 : « Retour » de l'ouverture ;
+  - décision 313 : « ce que ça change ».
+
+  Aucune planche nouvelle, `canvas.json` inchangé. 30 planches à ressources sont parties par leur copie préparée (`outils/preparer-publication.py`, dans `prototype/publication/2026-12-08-soir/`, ignoré par git).
+- **Avant d'écrire** : `SKILL.md` du canevas lu (même empreinte que le 03/12), et moteur inchangé (`index.html` `9861c6b412d6`, `app.js` `74fb6c762c6b`, `dc-runtime.js` `8d8b98c65d69`, `app.css` `96a29e7ce1dc`).
+- **Publié** : un seul envoi, en mode « patch », version 153 (`1796765720-4931`).
+- **Après** : liste relue. Les 250 fichiers `project/` en ligne sont identiques au dépôt (ou à leur copie préparée), et les 101 envoyés s'y retrouvent à leur empreinte.
+- **Limite** : la vérification porte sur les octets, pas sur l'affichage dans la page du canevas. Les rendus des planches ont été regardés dans le dépôt (étapes 0, 1 et CT-1.4) ; je n'ai pas ouvert le canevas lui-même.
