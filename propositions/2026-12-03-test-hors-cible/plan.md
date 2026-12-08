@@ -56,6 +56,7 @@ Plus tôt ? Les tests peuvent commencer dès le mercredi 09/12 si tout est valid
 ## 5. Les tâches, en première approche (le guide les détaillera le 04/12)
 
 Chaque tâche a un critère fixé d'avance ; la séance ne demande rien sur la santé de la personne.
+- **Avant chaque séance, sur le téléphone qui sert au test** (ajouté le 08/12) : la version de test ajoutée à l'écran d'accueil et ouverte depuis son icône, « Ficolia test », pour qu'elle s'affiche sans les barres du navigateur (décision 317 ; la consigne est sur la page d'accueil du test) ; le mode économie d'énergie désactivé, sans quoi l'iPhone ne lance pas l'animation de l'ouverture (décision 318).
 - **Comprendre un verdict** : sur le lait corps, ligne grossesse, « Dites avec vos mots ce que vous comprenez. » ; « Qu'est-ce que vous feriez ? ». Critère : la reformulation garde le sens de la phrase (niveau, raison, type de produit), sans y ajouter de danger ni de sécurité.
 - **Classer les niveaux** : les quatre libellés sur des cartes, à ranger du moins au plus préoccupant. Critère : le même ordre chez les cinq. À faire **avant** le parcours 11, « Les quatre niveaux » (ajouté le 08/12, décision 312) : sa jauge montre l'ordre. Le parcours 11 sert ensuite à « Qu'est-ce que vous feriez ? » aux niveaux 2 et 3 ; c'est le même produit aux quatre niveaux, à présenter comme « imaginez quatre produits ».
 - **La ligne allaitement** : lire une mention et son explication. Critère : reformulation juste.
