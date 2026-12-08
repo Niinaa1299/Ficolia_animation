@@ -82,10 +82,11 @@ CADRE_VARIABLE = '<div style="position: relative; width: 390px; height: var(--vt
 HAUTEUR_FIXE = set()
 
 # Planches à hauteur fixe dont le haut compte au début : la page y part du haut, puis descend avec la caméra, calée sur
-# l'horloge de la vidéo (sélecteur, début et fin de la descente, en secondes de vidéo), et se pose en bas avant le texte.
+# l'horloge de la vidéo (sélecteur, début et fin de la descente, en secondes de vidéo), et se pose en bas avant le texte ;
+# dès que la planche montre un autre état (sélecteur « hors » : 1/2, 2/2, 2/2 rouvert par « Retour »), elle est calée en bas.
 # L'ouverture : la révélation se fait vers y = 300 sur 844 ; calée sur le bas, un iPhone en coupait le haut de la figue.
 # La caméra descend dans le feuillage de 6 à 7,75 s ; le texte commence à paraître à 7,95 s (exports/ouverture/LISEZMOI.md).
-SUIVI = {'E1-Ouverture-Arbre': ('video.fxo-v1', 6.0, 7.75)}
+SUIVI = {'E1-Ouverture-Arbre': ('video.fxo-v1', 6.0, 7.75, '.fxo-ecran.fxo-e-un, .fxo-ecran.fxo-e-deux, .fxo-ecran.fxo-e-deuxfixe')}
 
 LIGNE_MOTEUR = '<script src="./support.js"></script>'
 
@@ -146,6 +147,7 @@ body { margin: 0 auto !important; width: 390px; background: #FFFFFF; }
 #vt-barre a { color: #FFFFFF; font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; min-height: 44px;
   box-sizing: border-box; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 999px; border: 1.5px solid #FFFFFF; }
 #vt-barre a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
+[data-vt-masque] { display: none !important; }
 """
 
 VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'écran et barre d'outils, hors de l'application.
@@ -169,8 +171,8 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
   var ancre = false, touche = false, suivi = null;
   var ms = document.querySelector('meta[name="vt-suivi"]');
   if (ms && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
-    var q = ms.getAttribute('content').split(' ');
-    suivi = { sel: q[0], t0: +q[1], t1: +q[2], debut: Date.now() };
+    var q = ms.getAttribute('content').split('|');
+    suivi = { sel: q[0], t0: +q[1], t1: +q[2], hors: q[3], debut: Date.now() };
   }
   function ajuster() {
     var vw = window.innerWidth, vh = window.innerHeight - BARRE;
@@ -190,7 +192,7 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
   function suivre() {
     if (!suivi) return;
     var v = document.querySelector(suivi.sel);
-    if ((v && (v.error || v.ended || v.currentTime >= suivi.t1)) || ((!v || v.currentTime === 0) && Date.now() - suivi.debut > 8500)) {
+    if (document.querySelector(suivi.hors) || (v && (v.error || v.ended || v.currentTime >= suivi.t1)) || ((!v || v.currentTime === 0) && Date.now() - suivi.debut > 8500)) {
       suivi = null; caler(); return;
     }
     if (v && ancre && !touche) {
@@ -231,7 +233,28 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
     b.appendChild(c);
     document.documentElement.appendChild(b);
   }
-  function demarrer() { ajuster(); barre(); }
+  // Le conseil du petit rond sur la photo (« Touchez ce rond pour lire la fiche … ») vaut « à la première utilisation ;
+  // « Compris » ou le rond le ferment » (porteuse, 30/10). La planche ne le retient que le temps de la page : au retour de
+  // la fiche, il revenait. Ici, une fois fermé, il ne revient plus jusqu'au parcours suivant (la page d'accueil du test
+  // vide la mémoire). Les planches ne changent pas : sur le canevas, il reste visible pour la relecture.
+  var CONSEIL = 'ficolia-conseil-rond';
+  function rond(n) { return /^Touchez ce rond pour lire la fiche/.test((n.textContent || '').replace(/\s+/g, ' ').trim()); }
+  function masquerConseil() {
+    try { if (!sessionStorage.getItem(CONSEIL)) return; } catch (e) { return; }
+    var ns = document.querySelectorAll('[role="note"][aria-label="Conseil"]:not([data-vt-masque])');
+    for (var i = 0; i < ns.length; i++) if (rond(ns[i])) ns[i].setAttribute('data-vt-masque', '');
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target : null; if (!t) return;
+    var n = t.closest('[role="note"][aria-label="Conseil"]');
+    if ((n && rond(n) && t.closest('button')) || t.closest('button[aria-label$=" : fiche de bonnes pratiques"]')) {
+      try { sessionStorage.setItem(CONSEIL, '1'); } catch (x) {}
+    }
+  }, true);
+  function demarrer() {
+    ajuster(); barre(); masquerConseil();
+    if (window.MutationObserver) new MutationObserver(masquerConseil).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-vt-masque'] });
+  }
   window.addEventListener('resize', ajuster);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer); else demarrer();
   window.setInterval(function () { if (!document.getElementById('vt-barre')) barre(); }, 1000);
@@ -327,8 +350,8 @@ def main():
     for n in HAUTEUR_FIXE:
         if n not in textes:
             sys.exit(f'HAUTEUR_FIXE : planche inconnue {n}')
-    for n, (sel, _, _) in SUIVI.items():
-        if n not in gardees or sel.split('.')[-1] not in textes[n]:
+    for n, (sel, _, _, hors) in SUIVI.items():
+        if n not in gardees or sel.split('.')[-1] not in textes[n] or '|' in sel + hors:
             sys.exit(f'SUIVI : planche absente ou vidéo introuvable : {n}')
 
     compte, variables, fixes = {}, [], []
@@ -347,7 +370,7 @@ def main():
                 '<meta name="robots" content="noindex, nofollow">\n'
                 f'<meta name="vt-ecran" content="{html.escape(ecran, quote=True)}">\n'
                 + ('' if variable else '<meta name="vt-hauteur-fixe" content="1">\n')
-                + (f'<meta name="vt-suivi" content="{html.escape(" ".join(map(str, SUIVI[n])), quote=True)}">\n' if n in SUIVI else '')
+                + (f'<meta name="vt-suivi" content="{html.escape("|".join(map(str, SUIVI[n])), quote=True)}">\n' if n in SUIVI else '')
                 + ''.join(f'<script src="./{f}"></script>\n' for f in MOTEUR)
                 + '<link rel="stylesheet" href="./vt.css">\n<script src="./vt.js" defer></script>')
         t = t.replace(LIGNE_MOTEUR, tete)

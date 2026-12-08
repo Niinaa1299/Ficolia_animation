@@ -7,3 +7,4 @@ body { margin: 0 auto !important; width: 390px; background: #FFFFFF; }
 #vt-barre a { color: #FFFFFF; font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; min-height: 44px;
   box-sizing: border-box; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 999px; border: 1.5px solid #FFFFFF; }
 #vt-barre a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
+[data-vt-masque] { display: none !important; }

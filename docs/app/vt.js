@@ -19,8 +19,8 @@
   var ancre = false, touche = false, suivi = null;
   var ms = document.querySelector('meta[name="vt-suivi"]');
   if (ms && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
-    var q = ms.getAttribute('content').split(' ');
-    suivi = { sel: q[0], t0: +q[1], t1: +q[2], debut: Date.now() };
+    var q = ms.getAttribute('content').split('|');
+    suivi = { sel: q[0], t0: +q[1], t1: +q[2], hors: q[3], debut: Date.now() };
   }
   function ajuster() {
     var vw = window.innerWidth, vh = window.innerHeight - BARRE;
@@ -40,7 +40,7 @@
   function suivre() {
     if (!suivi) return;
     var v = document.querySelector(suivi.sel);
-    if ((v && (v.error || v.ended || v.currentTime >= suivi.t1)) || ((!v || v.currentTime === 0) && Date.now() - suivi.debut > 8500)) {
+    if (document.querySelector(suivi.hors) || (v && (v.error || v.ended || v.currentTime >= suivi.t1)) || ((!v || v.currentTime === 0) && Date.now() - suivi.debut > 8500)) {
       suivi = null; caler(); return;
     }
     if (v && ancre && !touche) {
@@ -81,7 +81,28 @@
     b.appendChild(c);
     document.documentElement.appendChild(b);
   }
-  function demarrer() { ajuster(); barre(); }
+  // Le conseil du petit rond sur la photo (« Touchez ce rond pour lire la fiche … ») vaut « à la première utilisation ;
+  // « Compris » ou le rond le ferment » (porteuse, 30/10). La planche ne le retient que le temps de la page : au retour de
+  // la fiche, il revenait. Ici, une fois fermé, il ne revient plus jusqu'au parcours suivant (la page d'accueil du test
+  // vide la mémoire). Les planches ne changent pas : sur le canevas, il reste visible pour la relecture.
+  var CONSEIL = 'ficolia-conseil-rond';
+  function rond(n) { return /^Touchez ce rond pour lire la fiche/.test((n.textContent || '').replace(/\s+/g, ' ').trim()); }
+  function masquerConseil() {
+    try { if (!sessionStorage.getItem(CONSEIL)) return; } catch (e) { return; }
+    var ns = document.querySelectorAll('[role="note"][aria-label="Conseil"]:not([data-vt-masque])');
+    for (var i = 0; i < ns.length; i++) if (rond(ns[i])) ns[i].setAttribute('data-vt-masque', '');
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target : null; if (!t) return;
+    var n = t.closest('[role="note"][aria-label="Conseil"]');
+    if ((n && rond(n) && t.closest('button')) || t.closest('button[aria-label$=" : fiche de bonnes pratiques"]')) {
+      try { sessionStorage.setItem(CONSEIL, '1'); } catch (x) {}
+    }
+  }, true);
+  function demarrer() {
+    ajuster(); barre(); masquerConseil();
+    if (window.MutationObserver) new MutationObserver(masquerConseil).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-vt-masque'] });
+  }
   window.addEventListener('resize', ajuster);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer); else demarrer();
   window.setInterval(function () { if (!document.getElementById('vt-barre')) barre(); }, 1000);

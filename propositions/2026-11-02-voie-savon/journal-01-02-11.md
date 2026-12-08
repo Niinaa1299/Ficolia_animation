@@ -344,3 +344,19 @@ Lu ainsi : les recommandations de Claude valent pour toutes les lignes du tablea
 - La vérification regarde chaque écran 2,5 s après son ouverture. « Continuer » de l'ouverture n'a pas encore paru à ce moment-là : il est contrôlé par les parcours joués (étape 4).
 - Les polices viennent de Google Fonts : l'adresse IP de chaque testeuse est transmise à Google. Il en va de même pour le formulaire.
 - C'est un navigateur, pas l'application : en haut de l'ouverture et de l'accueil, une part du ciel n'entre pas dans l'écran d'un téléphone ; elle se retrouve en faisant défiler la page.
+
+## 08/12, suite : la version de test, étape 4 (les dix parcours joués)
+
+**Joués** par `outils/jouer-parcours-test.mjs`, comme une testeuse : depuis la page d'accueil du test, en touchant les éléments visibles par leur nom, sur un iPhone (390 × 664). Les dix parcours vont au bout, sans incident. Une planche de captures par parcours : `propositions/2026-12-08-version-de-test/parcours/`.
+
+**Deux défauts trouvés, corrigés** :
+- **« Retour » depuis les conditions relançait toute l'ouverture** (la révélation, le figuier, puis le 1/2), au lieu de revenir au 2/2 d'où l'on était parti. C'est contraire à la décision 288 (« quand tu retournes, on doit atterir d'où l'on vient […] valable pour tout »). Le défaut était dans la planche, donc aussi sur le canevas. `E1-Ouverture-Arbre` note désormais le 2/2 dans la pile de retour, avec la même mémoire que les planches produit (`ficolia-ouvrir`, moins de 15 s, une seule fois), et se rouvre sur l'image fixe du 2/2. Le rendu par défaut est identique avant et après, au pixel près. Publication sur le canevas : avec 307 et 308 (étape 10).
+- **La bulle « Touchez ce rond pour lire la fiche »** revenait au retour de la fiche. Ta règle du 30/10 est « à la première utilisation ; « Compris » ou le rond le ferment ». Or chaque planche ne retient que le temps de la page. Corrigé dans la version de test seulement : une fois fermée, la bulle ne revient plus jusqu'au parcours suivant. Les 16 planches qui la portent ne changent pas : sur le canevas, elle doit rester visible pour la relecture (réglage « Conseil du petit rond sur la photo »).
+
+**Vu en jouant, sans le changer** :
+- Les volets (« i », cases « À savoir ») ne se ferment pas avec la touche Échap d'un clavier. Sur un téléphone, cela ne se voit pas ; sur un ordinateur, on les ferme avec « Fermer ». Pour l'application, ce sera le bouton retour du téléphone (Flutter).
+- Les textes entre crochets restent visibles, comme décidé jusqu'ici : par exemple « [Ce que la fiche apporte, en une phrase — à rédiger] » dans le volet des fiches, « [Introduction — à rédiger] » dans la fiche « Crevasses », « [durée à fixer avec la juriste] » sous « Ajouter ce produit », et les conditions d'utilisation, toutes entre crochets. C'est une question qui t'est posée (planning, « Ce qu'il te faut trancher »).
+
+**Limites.**
+- Les parcours sont joués sur un seul format (iPhone, 390 × 664) ; la vérification de l'étape 3 couvre aussi l'Android.
+- Le joueur touche les éléments par leur nom : il ne dit pas si une testeuse les trouverait. C'est l'objet du test.

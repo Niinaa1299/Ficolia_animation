@@ -34,22 +34,24 @@ const PARCOURS = [
     { clic: /^Continuer$/, note: 'Conditions', attente: 4000 },
     { clic: /^Lire les conditions d'utilisation$/, note: 'Les conditions', attente: 2000 },
     { clic: /^Retour/, note: 'Retour aux conditions', attente: 3000 },
-    { clic: /^Accepter$/, note: 'Après « Accepter »', attente: 2000 } ] },
+    { clic: /^Accepter$/, note: 'Après « Accepter » : le scanner', attente: 2000 } ] },
   { n: 2, titre: 'Scanner le lait corps', gestes: [
     { note: 'Le scanner' }, { clic: /Simuler un scan/, note: 'Le produit' }, { clic: /^Grossesse$/, note: 'Le verdict grossesse' },
-    { clic: /^Information sur ce niveau$/, note: 'Le volet « i »' }, { touche: 'Escape', note: 'Volet fermé' },
+    { clic: /^Information sur ce niveau$/, note: 'Le volet « i »' }, { clic: /^Fermer$/, note: 'Volet fermé' },
     { clic: /^Ingrédients et rôle de chacun$/, note: 'Les ingrédients' }, { clic: /^Retour/, note: 'Retour' } ] },
   { n: 3, titre: 'La ligne allaitement', gestes: [
     { note: 'Le produit' }, { clic: /^Allaitement$/, note: 'Le verdict allaitement' },
-    { clic: /^Application du produit sur le mamelon/, note: 'Une case « À savoir »' }, { touche: 'Escape', note: 'Volet fermé' },
+    { clic: /^Application du produit sur le mamelon/, note: 'Une case « À savoir »' }, { clic: /^Fermer$/, note: 'Volet fermé' },
     { clic: /^Produit parfumé/, note: 'La case du parfum' } ] },
   { n: 4, titre: 'Un soin des mamelons', gestes: [
     { note: 'Le produit' }, { clic: /^Allaitement$/, note: 'Le verdict allaitement' },
-    { clic: /^Crevasses : fiche de bonnes pratiques$/, note: 'La fiche « Crevasses »' }, { clic: /^Retour/, note: 'Retour' } ] },
+    { clic: /^Crevasses : fiche de bonnes pratiques$/, note: 'Le volet de la fiche' },
+    { clic: /^Lire la fiche/, note: 'La fiche « Crevasses »' }, { clic: /^Retour/, note: 'Retour' } ] },
   { n: 5, titre: 'Un gel douche', gestes: [
     { note: 'Le produit' }, { clic: /^Grossesse$/, note: 'Le verdict grossesse' }, { clic: /^Retour/, note: 'Retour au produit' },
     { clic: /^Allaitement$/, note: 'Le verdict allaitement' },
-    { clic: /^Toilette des seins : fiche de bonnes pratiques$/, note: 'La fiche « Toilette des seins »' }, { clic: /^Retour/, note: 'Retour' } ] },
+    { clic: /^Toilette des seins : fiche de bonnes pratiques$/, note: 'Le volet de la fiche' },
+    { clic: /^Lire la fiche/, note: 'La fiche « Toilette des seins »' }, { clic: /^Retour/, note: 'Retour' } ] },
   { n: 6, titre: 'Rechercher', gestes: [
     { note: 'La recherche' }, { saisir: ['#e2-q', 'lait'], note: '« lait »' }, { clic: /Lait corps nourrissant/, note: 'Un résultat touché' },
     { clic: /^Retour/, note: 'Retour' }, { saisir: ['#e2-q', 'zzz'], note: 'Aucun résultat' } ] },
@@ -104,8 +106,16 @@ for (const P of PARCOURS) {
           const els = [...document.querySelectorAll('a[href], button, [role="button"]')].filter(e => {
             const b = e.getBoundingClientRect(); return b.width > 0 && b.height > 0 && !e.closest('#vt-barre');
           });
-          const el = els.find(e => re.test((e.getAttribute('aria-label') || e.innerText || '').replace(/\s+/g, ' ').trim()));
-          if (!el) return false;
+          const cands = els.filter(e => re.test((e.getAttribute('aria-label') || e.innerText || '').replace(/\s+/g, ' ').trim()));
+          if (!cands.length) return false;
+          // Comme une testeuse : l'élément qu'on voit au-dessus (pas celui qu'un volet recouvre) ; sinon le premier, et le
+          // toucher échoue (incident).
+          const visible = cands.find(e => {
+            e.scrollIntoView({ block: 'center' });
+            const b = e.getBoundingClientRect(), h = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2);
+            return h && (h === e || e.contains(h));
+          });
+          const el = visible || cands[0];
           el.setAttribute('data-vt-cible', '1'); el.scrollIntoView({ block: 'center' }); return true;
         }, { source: g.clic.source, flags: g.clic.flags });
         if (!trouve) throw new Error('élément introuvable');

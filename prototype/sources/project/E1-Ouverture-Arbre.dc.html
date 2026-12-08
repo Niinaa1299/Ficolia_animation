@@ -203,9 +203,17 @@ class Component extends DCLogic {
       self.raf = requestAnimationFrame(pas);
     };
     this.raf = requestAnimationFrame(pas);
-    this.lancer();
+    // Retour depuis les conditions ou la politique de confidentialité (décision 288 : « on doit atterir d'où l'on vient ») : la
+    // planche se rouvre sur l'image fixe du 2/2, d'où l'on était parti, et non sur l'ouverture (08/12, trouvé en jouant les
+    // parcours de la version de test). Même mémoire que les planches produit (ficolia-ouvrir, moins de 15 s) ; une note ne sert
+    // qu'une fois.
+    var retour = function () { try { var o = JSON.parse(sessionStorage.getItem('ficolia-ouvrir') || 'null');
+      if (o && o.board === 'E1-Ouverture-Arbre.dc.html' && o.sel === 'accueil-2' && Date.now() - o.t < 15000 && o.t !== self.fxoVu) { self.fxoVu = o.t; return true; } } catch (e) {} return false; };
+    if (retour()) this.setState({ etat: 'deuxfixe', attente: false, jouer: null }); else this.lancer();
+    this.fxoRetour = function () { var st = self.state || {}; if (st.etat !== 'deux' && st.etat !== 'deuxfixe' && retour()) { self.arreter(); self.setState({ etat: 'deuxfixe', attente: false, jouer: null, secours: false }); } };
+    window.addEventListener('focus', this.fxoRetour); window.addEventListener('storage', this.fxoRetour);
   }
-  componentWillUnmount() { this.fini = true; if (this.raf) cancelAnimationFrame(this.raf); clearTimeout(this.minuteur); clearTimeout(this.garde); clearTimeout(this.minuteTenue); }
+  componentWillUnmount() { this.fini = true; if (this.raf) cancelAnimationFrame(this.raf); window.removeEventListener('focus', this.fxoRetour); window.removeEventListener('storage', this.fxoRetour); clearTimeout(this.minuteur); clearTimeout(this.garde); clearTimeout(this.minuteTenue); }
   componentDidUpdate(prev) {
     if (prev && (prev.depart !== this.props.depart || prev.mouvement !== this.props.mouvement || prev.lecture !== this.props.lecture || prev.tenue !== this.props.tenue)) {
       // Un réglage changé rejoue depuis l'écran de départ.
@@ -279,6 +287,8 @@ class Component extends DCLogic {
     if (p && p.catch) p.catch(function (e) { if (!e || e.name !== 'AbortError') self.secours(v); });
   }
   renderVals() {
+    // L'écran 2/2 se note comme sélection dans la pile de retour : depuis les conditions, « Retour » y ramène (08/12).
+    var fxoSt = this.state || {}; window.__fxpSel = (fxoSt.etat === 'deux' || fxoSt.etat === 'deuxfixe') ? 'accueil-2' : null;
     // Décision 288 (porteuse, 25/11) : « quand tu retournes, on doit atterir d'où l'on vient […] valable pour tout ». Chaque lien vers
     // une autre planche se note au moment du geste dans la mémoire de session (ficolia-pile : planche de départ, planche d'arrivée,
     // produit et recherche affichés) ; la flèche « Retour » mène à la planche d'où l'on est venu, rouverte sur le même produit et la
