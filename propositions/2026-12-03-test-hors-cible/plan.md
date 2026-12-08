@@ -58,6 +58,7 @@ Chaque tâche a un critère fixé d'avance ; la séance ne demande rien sur la s
 - **Classer les niveaux** : les quatre libellés sur des cartes, à ranger du moins au plus préoccupant. Critère : le même ordre chez les cinq.
 - **La ligne allaitement** : lire une mention et son explication. Critère : reformulation juste.
 - **Le gel douche** : trouver d'où vient le lien « Toilette des seins », dire ce qu'on en attend, l'ouvrir. Critère : la personne comprend qu'il mène à des conseils généraux, non au verdict du produit.
+- **Ce que ça change** (`CT-1.4`, ajoutée le 08/12, décision 313 ; **Proposition**) : sur le gel douche, ligne grossesse, ouvrir les ingrédients, toucher « [Ingrédient signalé — exemple] », lire le panneau ; « Dites avec vos mots ce que vous comprenez. » Critère : la personne dit que l'ingrédient est signalé mais pèse peu sur le verdict parce que le produit se rince, sans conclure que l'application se trompe ni que l'ingrédient est sans effet. Détail : `propositions/2026-12-08-ct-1-4-ce-que-ca-change/specification.md`, §6.
 - **Les mots de l'audit** : « Qu'est-ce que veut dire… ? » sur les mots gardés (tableau des mots, §3).
 - **Navigation libre** (10 min) : commentaires au fil de l'eau.
 

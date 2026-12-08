@@ -360,3 +360,21 @@ Lu ainsi : les recommandations de Claude valent pour toutes les lignes du tablea
 **Limites.**
 - Les parcours sont joués sur un seul format (iPhone, 390 × 664) ; la vérification de l'étape 3 couvre aussi l'Android.
 - Le joueur touche les éléments par leur nom : il ne dit pas si une testeuse les trouverait. C'est l'objet du test.
+
+## 08/12, suite : tes réponses (décisions 311 à 314) et « ce que ça change » (CT-1.4)
+
+Ses mots : « 1. tally 2. ok 3. ok 4. non pas d'avertissement, oui on laisse ».
+
+- **311, Tally** pour les commentaires. Le nom de l'écran passe par un champ caché « ecran ». Elle crée le formulaire et envoie son lien de partage ; je le relie ensuite (étape 7). La page d'accueil du test dit désormais « ouvre un formulaire, hébergé par Tally ». Limite : les pages de Tally n'ont pas pu être lues depuis la session (réseau fermé).
+- **312, les parcours** : un parcours 11, « Les quatre niveaux » ; le parcours 9 part de l'alerte d'ouverture. À faire juste après cet enregistrement, puis à rejouer.
+- **313, CT-1.4**, fait :
+  - (a) La fin de phrase « … car ce produit se rince. » sur les 12 planches grossesse qui portaient la mention. `E0-Trace-5`, la planche « à plat » du 01/11 et le registre gardent l'ancienne phrase : une trace, une archive, et le registre, qui est à toi.
+  - (b) La mention sur la ligne allaitement : 5 planches. La liste du gel y gagne « [Ingrédient signalé — exemple] », comme sur la ligne grossesse, pour qu'on puisse la voir. Déclencheur repris de la ligne grossesse ; pas de mention quand l'évaluation est incomplète (proposition de Claude, absente de `D-112`).
+  - (c) Une tâche ajoutée au plan du test (`propositions/2026-12-03-test-hors-cible/plan.md`, §5), marquée Proposition.
+  - Spécification : `propositions/2026-12-08-ct-1-4-ce-que-ca-change/specification.md`.
+  - **Vérifié** : 17 planches rendues avant et après (15 identiques au pixel près, les 2 listes allaitement du gel gagnent leur ligne). Dans la version de test, la mention paraît en touchant l'ingrédient signalé du gel (grossesse, allaitement `E1` et `E2`), pas sur le tensioactif, pas sur le lait corps. Les 13 planches concernées de la version de test, sur les deux écrans : 0 erreur. Vérification des liens : sortie identique.
+  - **Relevé en vérifiant** :
+    - Au niveau 1, le gel affiche « Composition sans signal identifié » et, dans sa liste, un « Ingrédient signalé ». C'est le cas exact de `T-528` : le test dira si la mention suffit.
+    - Aux niveaux 2 et 3, la mention paraît aussi sous « Détermine ce niveau ». C'est conforme à la lettre de `D-112`, et déjà le cas côté grossesse avant ce soir, mais peut se lire comme une contradiction. Question posée dans la spécification, §7.
+- **314, les crochets** : visibles, sans avertissement. La phrase « certains textes ne sont pas encore écrits, et certains boutons simulent une situation. Les uns et les autres apparaissent entre crochets [ ]. » est retirée de la page d'accueil du test. Elle garde : « Ce n'est pas l'application elle-même. »
+- **Au passage** : une séquence `\s` non échappée dans le script de construction (étape 4) faisait afficher un avertissement à Python. Corrigée ; le JavaScript produit est identique.

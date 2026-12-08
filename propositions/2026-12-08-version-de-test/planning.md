@@ -2,7 +2,7 @@
 
 Ficolia · prototype · tâche 2.8 de `prototype/A-FAIRE.md`. Demande de la porteuse, 08/12, mot pour mot : « programme de cette soirée : finir la version test ! planning minutieux afin de ne rien laisser au hasard. on fonctionne étape par étape, tout est poussé pour ne rien perdre. »
 
-Forme choisie le 02/11 (décision 245) : un lien hors de claude.ai, qui ouvre le prototype comme une application téléchargée ; navigation libre ; un menu des parcours visible des testeurs ; les commentaires par un formulaire Google. Plan du test entier : `propositions/2026-12-03-test-hors-cible/plan.md`.
+Forme choisie le 02/11 (décision 245) : un lien hors de claude.ai, qui ouvre le prototype comme une application téléchargée ; navigation libre ; un menu des parcours visible des testeurs ; les commentaires par un formulaire Google, remplacé le 08/12 par Tally (décision 311). Plan du test entier : `propositions/2026-12-03-test-hors-cible/plan.md`.
 
 Chaque étape se termine par un enregistrement poussé sur la branche `claude/magical-mendel-cwpmji` ; la case est cochée ici au même moment.
 
@@ -15,12 +15,12 @@ Chaque étape se termine par un enregistrement poussé sur la branche `claude/ma
 | 2 | **Le script de construction** `outils/construire-version-test.py` : il copie les planches de l'application dans `docs/`, les règle pour le test, ajoute la barre « Parcours du test » et « Commenter cet écran », et écrit la page d'accueil du test | Claude | `docs/` construit ; poussé | fait : 180 planches sur 212 (fondations, traces « CADUC », variantes hors parcours laissées de côté ; aucun lien n'y mène) ; 176 à hauteur adaptée au téléphone, 4 à hauteur fixe (ouverture, accueil) ; réglages de test sur 161 planches |
 | 3 | **La vérification automatique**, dans un navigateur, gardée dans le dépôt pour chaque reconstruction : chaque écran s'ouvre sans erreur ; chaque lien mène à un écran qui existe ; les étiquettes de statut sont masquées ; la barre est là ; l'écran tient sur un iPhone et sur un petit Android | Claude | rapport sans erreur ; poussé | fait : `outils/verifier-version-test.mjs` ; 180 planches × 2 téléphones (iPhone 390 × 664, Android 360 × 640), 0 erreur ; 68 « à voir », tous des volets, bulles ou alertes ouverts exprès par-dessus l'écran. Deux défauts trouvés et corrigés : « Texte provisoire » restait affiché sous « Aucun résultat » de la recherche, quel que soit le réglage des statuts (10 planches, corrigées dans les sources) ; sur iPhone, l'ouverture coupait le haut de la grande figue de la révélation (corrigé : la page part du haut et descend avec la caméra) |
 | 4 | **Les dix parcours joués** de bout en bout, en cliquant comme une testeuse ; captures | Claude | une planche de captures par parcours, envoyée ; poussé | fait : `outils/jouer-parcours-test.mjs` ; les dix parcours joués de bout en bout sur iPhone (390 × 664), 0 incident ; captures dans `propositions/2026-12-08-version-de-test/parcours/`. Deux défauts trouvés et corrigés : « Retour » depuis les conditions relançait toute l'ouverture au lieu de revenir au 2/2 (planche `E1-Ouverture-Arbre`, décision 288) ; la bulle « Touchez ce rond pour lire la fiche » revenait au retour de la fiche (version de test seulement : elle ne revient plus) |
-| 5 | **Tes choix sur les captures** (R6) : les parcours, la page d'accueil du test, les textes entre crochets | toi | ta réponse | |
-| 6 | **Le formulaire Google** : je te donne les questions ; tu le crées, puis tu m'envoies son lien prérempli (champ « Écran ») | Claude, puis toi | le lien reçu | |
+| 5 | **Tes choix sur les captures** (R6) : les parcours, la page d'accueil du test, les textes entre crochets | toi | ta réponse | répondu le 08/12 : Tally (311) ; parcours 11 « Les quatre niveaux » et parcours 9 depuis l'alerte (312) ; CT-1.4 dans ce test (313, fait) ; crochets visibles, sans avertissement (314, fait) |
+| 6 | **Le formulaire Tally** (décision 311) : je te donne les questions ; tu le crées, puis tu m'envoies son lien de partage (champ caché « ecran ») | Claude, puis toi | le lien reçu | |
 | 7 | **Le formulaire relié**, version reconstruite et revérifiée | Claude | vérification de l'étape 3 sans erreur ; poussé | |
 | 8 | **GitHub Pages** : réglages du dépôt › Pages › « Deploy from a branch » › branche `claude/magical-mendel-cwpmji`, dossier `/docs` › Save | toi | l'adresse donnée par GitHub | |
 | 9 | **L'essai sur ton téléphone** : ouvrir l'adresse, jouer un parcours, envoyer un commentaire d'essai | toi | le commentaire d'essai reçu dans les réponses du formulaire | |
-| 10 | **Le canevas** (R2) : publier les décisions 307 et 308, après le contrôle R3 | Claude | empreintes en ligne identiques au dépôt | |
+| 10 | **Le canevas** (R2) : publier les décisions 307 et 308, les corrections des étapes 3 et 4, et la décision 313 (17 planches), après le contrôle R3 | Claude | empreintes en ligne identiques au dépôt | |
 | 11 | **Les traces** : journal, `A-FAIRE.md`, note de reprise (décisions), plan du 03/12 | Claude | poussé | |
 
 Les étapes 1 à 4 ne demandent rien à la porteuse ; elle peut répondre aux questions ci-dessous pendant ce temps. L'étape 10 peut se faire pendant les étapes 6, 8 et 9.
@@ -32,7 +32,7 @@ Sa consigne, 08/12, mot pour mot : « idéalement ct 1 et ct 2 (cf. taches du pl
 | Tâche du planning | Ce qu'il reste | Qui | Quand (proposé) |
 | --- | --- | --- | --- |
 | CT-1.3, le parfum | fait le 08/12 (décision 308), étape 1 ci-dessus | Claude | 08/12 |
-| CT-1.4, « ce que ça change » (`T-528`) | proposé hors de ce test (le registre, `T-540`, le destine au test avec la cible) : ta réponse | toi | — |
+| CT-1.4, « ce que ça change » (`T-528`) | fait le 08/12 (décision 313) : dans ce test, sur les deux lignes ; spécification et points ouverts : `propositions/2026-12-08-ct-1-4-ce-que-ca-change/specification.md` | Claude | 08/12 |
 | CT-1.5, relire et figer | relire les phrases des deux lignes, sur la version de test | toi (2 h) | 09/12 |
 | CT-1.7, reporter | reporter ce que le figement change ; reconstruire la version de test | Claude | 09-10/12 |
 | CT-2.1 et CT-2.2, le bloc G | rédiger, en « Proposition », les fiches « Toilette des seins » et « Crevasses » (que les parcours 4 et 5 ouvrent), la condition parfum, le « signal poitrine » ; vérifier chaque source (Afssaps 2011, EMA, ANAES 2002, Cochrane 2014) | Claude (4 h) | 09-10/12 |
@@ -54,8 +54,8 @@ Limite : les textes du bloc G sont des textes de santé ; la planche les attribu
    8. Sans connexion : un verdict gardé, puis un verdict à actualiser.
    9. Un produit réévalué, depuis l'historique.
    10. Signaler une erreur.
-2. **Les textes entre crochets** (« [Texte à rédiger…] ») : les laisser visibles et prévenir les testeurs sur la page d'accueil du test (proposé), ou autre chose.
-3. **« Ce que ça change »** (`CT-1.4`) : hors de ce test (proposé ; le registre, `T-540`, le destine au test avec la cible).
+2. **Les textes entre crochets** (« [Texte à rédiger…] ») : les laisser visibles et prévenir les testeurs sur la page d'accueil du test (proposé), ou autre chose. **Tranché le 08/12** (314) : visibles, sans avertissement.
+3. **« Ce que ça change »** (`CT-1.4`) : hors de ce test (proposé ; le registre, `T-540`, le destine au test avec la cible). **Tranché le 08/12** (313) : dans ce test, sur les deux lignes, avec une nouvelle fin de phrase.
 
 ## Ce qu'il faut savoir avant de mettre en ligne
 

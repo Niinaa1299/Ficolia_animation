@@ -11,7 +11,7 @@ Ce que fait le script, à partir des sources qui font foi (prototype/sources/pro
 - règle chaque planche pour le test : « Statuts des textes » éteint ; animations lues une fois (celles qui sont
   en image fixe le restent) ; ouverture lue une seule fois ; mouvement selon le téléphone (notes du 02/11) ;
 - ajoute à chaque écran une barre d'outils du test, sous l'écran : « Parcours du test » et « Commenter cet
-  écran » (formulaire Google prérempli avec le nom de l'écran) ;
+  écran » (formulaire Tally, le nom de l'écran dans un champ caché ; décision 311) ;
 - adapte l'écran au téléphone : la planche prend la largeur de l'écran et, si son cadre le permet, la hauteur
   disponible (son contenu défile comme dans l'application) ; sinon (ouverture, accueil, HAUTEUR_FIXE), elle garde
   ses 844 px, à taille réelle, calée sur le bas de l'écran (le haut se retrouve en faisant défiler la page) ;
@@ -238,7 +238,7 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
   // la fiche, il revenait. Ici, une fois fermé, il ne revient plus jusqu'au parcours suivant (la page d'accueil du test
   // vide la mémoire). Les planches ne changent pas : sur le canevas, il reste visible pour la relecture.
   var CONSEIL = 'ficolia-conseil-rond';
-  function rond(n) { return /^Touchez ce rond pour lire la fiche/.test((n.textContent || '').replace(/\s+/g, ' ').trim()); }
+  function rond(n) { return /^Touchez ce rond pour lire la fiche/.test((n.textContent || '').replace(/\\s+/g, ' ').trim()); }
   function masquerConseil() {
     try { if (!sessionStorage.getItem(CONSEIL)) return; } catch (e) { return; }
     var ns = document.querySelectorAll('[role="note"][aria-label="Conseil"]:not([data-vt-masque])');
@@ -289,8 +289,8 @@ a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 <body>
 <main>
 <h1>Ficolia · version de test</h1>
-<p>Ce lien ouvre le prototype de Ficolia, une application en cours de conception. Ce n'est pas l'application elle-même : certains textes ne sont pas encore écrits, et certains boutons simulent une situation. Les uns et les autres apparaissent entre crochets [ ].</p>
-<p>Sous chaque écran, « Commenter cet écran » ouvre un formulaire Google. Merci de ne donner, dans vos commentaires, aucune information sur votre santé.</p>
+<p>Ce lien ouvre le prototype de Ficolia, une application en cours de conception. Ce n'est pas l'application elle-même.</p>
+<p>Sous chaque écran, « Commenter cet écran » ouvre un formulaire, hébergé par Tally. Merci de ne donner, dans vos commentaires, aucune information sur votre santé.</p>
 <a class="ouvrir" href="app/__DEPART__.dc.html">Ouvrir l'application</a>
 <h2 id="parcours">Parcours</h2>
 <ol>

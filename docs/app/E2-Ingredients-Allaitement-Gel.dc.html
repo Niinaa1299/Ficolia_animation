@@ -199,6 +199,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <p style="margin: 4px 0 0 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; font-weight: {{ r.fw }}; color: {{ r.color }}">{{ r.texte }}</p>
 </div>
 </sc-for>
+<sc-if value="{{sel.showRince}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 12px 14px; border: 1px solid #E7E1DA; border-radius: 14px; background: #FAF8F4; font-size: 16px; line-height: 1.45">L'incidence de cet ingrédient sur le verdict reste limitée, car ce produit se rince.</p>
+</sc-if>
 </div>
 <div style="display: flex; flex-direction: column; gap: 4px">
 <h3 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Source de l'évaluation</h3>
@@ -379,7 +382,7 @@ class Component extends DCLogic {
       ],
       Gel: [
         { key: 'aqua', inci: 'Aqua', fonctions: 'Solvant', courant: 'Eau', type: 'reel' },
-        ex('t', '[Tensioactif — exemple]', 'a'), ex('det', '[Ingrédient déterminant — exemple]', 'det'),
+        ex('t', '[Tensioactif — exemple]', 'a'), ex('sig', '[Ingrédient signalé — exemple]', 'sig'), ex('det', '[Ingrédient déterminant — exemple]', 'det'),
         ex('a', '[Ingrédient — exemple A]', 'a'), ex('b', '[Ingrédient — exemple B]', 'a')
       ],
       Baume: [
@@ -431,10 +434,13 @@ class Component extends DCLogic {
     var want = (st.closed || mention) ? null : (st.sel || MAP[this.props.panneau] || null);
     var it = null;
     L[key].forEach(function (x) { if (x.key === want && (x.type !== 'det' || hasDet)) it = x; });
-    var sel = { inci: '', fonctions: '', courant: '', isDet: false, bg: c.bg, fg: c.fg, fnColor: INK, ncColor: INK, routes: [] };
+    var sel = { inci: '', fonctions: '', courant: '', isDet: false, bg: c.bg, fg: c.fg, fnColor: INK, ncColor: INK, routes: [], showRince: false };
     if (it) {
       sel = { inci: it.inci, fonctions: it.fonctions, courant: it.courant, isDet: it.type === 'det', bg: c.bg, fg: c.fg,
-        fnColor: it.fonctions.charAt(0) === '[' ? MUTED : INK, ncColor: it.courant.charAt(0) === '[' ? MUTED : INK, routes: routes(it) };
+        fnColor: it.fonctions.charAt(0) === '[' ? MUTED : INK, ncColor: it.courant.charAt(0) === '[' ? MUTED : INK, routes: routes(it),
+        // Mention « produit rincé » (D-112, A2 ; CT-1.4), étendue à la ligne allaitement (porteuse, 08/12, décision 313) :
+        // ingrédient signalé d'un produit rincé (le gel douche), hors signal majeur ; même déclencheur que la ligne grossesse.
+        showRince: key === 'Gel' && !incomplet && (it.type === 'sig' || (it.type === 'det' && (lvl === 1 || lvl === 2))) };
     }
     // L'explication d'une mention de portée est la même à toutes les couleurs : elle dit ce que l'évaluation ne couvre pas.
     var heads = over.map(function (e, k) {
