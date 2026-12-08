@@ -378,3 +378,15 @@ Ses mots : « 1. tally 2. ok 3. ok 4. non pas d'avertissement, oui on laisse ».
     - Aux niveaux 2 et 3, la mention paraît aussi sous « Détermine ce niveau ». C'est conforme à la lettre de `D-112`, et déjà le cas côté grossesse avant ce soir, mais peut se lire comme une contradiction. Question posée dans la spécification, §7.
 - **314, les crochets** : visibles, sans avertissement. La phrase « certains textes ne sont pas encore écrits, et certains boutons simulent une situation. Les uns et les autres apparaissent entre crochets [ ]. » est retirée de la page d'accueil du test. Elle garde : « Ce n'est pas l'application elle-même. »
 - **Au passage** : une séquence `\s` non échappée dans le script de construction (étape 4) faisait afficher un avertissement à Python. Corrigée ; le JavaScript produit est identique.
+
+## 08/12, suite : les parcours 9 et 11 (décision 312) et le formulaire Tally (311)
+
+- **Parcours 11, « Les quatre niveaux de verdict, sur le même produit pour l'exemple »** : une ligne de la page d'accueil du test, avec quatre liens, « Niveau 1 » à « Niveau 4 » (`E2-Verdict-N1` à `N4`, le lait corps). Chaque lien a sa cible tactile de 44 px ; le titre du parcours lui est rattaché pour les lecteurs d'écran (`aria-describedby`). Il vient en dernier, pour que les numéros 1 à 10 des captures et du plan ne bougent pas. Au plan du test : le tri des libellés sur cartes se fait **avant** ce parcours, la jauge montrant l'ordre.
+- **Parcours 9** : il part de l'alerte d'ouverture (`E5-Scan-Alerte`, « Un produit de votre historique a été réévalué »), puis « Voir l'historique », le lait corps « Réévalué », son verdict.
+- **Parcours 5** : il passe désormais par les ingrédients du gel et la mention « ce que ça change » (313) avant la ligne allaitement.
+- **Vérifié** :
+  - les onze parcours joués de bout en bout (iPhone 390 × 664), 0 incident ;
+  - vérification complète, 180 planches × 2 écrans, 0 erreur ; les 68 « à voir » sont les mêmes qu'à l'étape 3 ;
+  - page d'accueil : 15 liens, aucun cassé, mémoire vidée au lancement.
+- **Captures** : les planches 5 et 9 sont refaites, la 11 est nouvelle (`propositions/2026-12-08-version-de-test/parcours/`). Les huit autres sont gardées telles quelles : refaites ce soir, elles ne diffèrent que par le bruit du rendu (écart maximal de 24 à 33 sur 255), et, pour le parcours 1, par l'instant capturé de l'animation de lecture.
+- **Le formulaire** : `formulaire.md` réécrit pour Tally. Le nom de l'écran passe par un champ caché « ecran » ; le testeur ne le voit pas. Les étapes de l'interface de Tally ne sont pas vérifiées (pages inaccessibles depuis la session) ; c'est dit en tête du fichier et dans ses limites.

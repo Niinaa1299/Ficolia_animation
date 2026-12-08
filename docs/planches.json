@@ -400,12 +400,33 @@
    "E3-Produit-ActualiserHorsLigne"
   ],
   [
-   "Un produit réévalué, depuis l'historique",
-   "E5-Historique-Reevalue"
+   "Un produit réévalué : l'alerte à l'ouverture, puis l'historique",
+   "E5-Scan-Alerte"
   ],
   [
    "Signaler une erreur",
    "E4-Signalement"
+  ],
+  [
+   "Les quatre niveaux de verdict, sur le même produit pour l'exemple",
+   [
+    [
+     "Niveau 1",
+     "E2-Verdict-N1"
+    ],
+    [
+     "Niveau 2",
+     "E2-Verdict-N2"
+    ],
+    [
+     "Niveau 3",
+     "E2-Verdict-N3"
+    ],
+    [
+     "Niveau 4",
+     "E2-Verdict-N4"
+    ]
+   ]
   ]
  ],
  "depart": "E1-Ouverture-Arbre"

@@ -60,7 +60,7 @@ La mention était déjà posée dans les panneaux d'ingrédient de la ligne gros
 - **Critère** : la personne dit que l'ingrédient est signalé, mais qu'il pèse peu sur le verdict parce que le produit se rince. Elle ne conclut ni que l'application se trompe, ni que l'ingrédient est sans effet.
 - Elle suit l'ordre de `T-540` : la reformulation « avec vos mots » d'abord.
 
-**À observer** : le gel est au niveau 1, « Composition sans signal identifié », alors que sa liste montre un « Ingrédient signalé ». La contradiction y est plus nette qu'au niveau 2. Le test dira si la mention suffit à la lever.
+**À observer** : le gel est au niveau 1, « Composition sans signal identifié », alors que sa liste montre un « Ingrédient signalé ». La contradiction y est plus nette qu'au niveau 2. La phrase sous le verdict du gel (G1b) la prend déjà en charge : « Au moins un ingrédient de ce produit appelle l'attention. Cependant, leurs effets sont atténués car ce produit se rince. » La nouvelle fin de la mention reprend ses mots (« car ce produit se rince »). Le test éprouve donc les deux ensemble : il dira s'ils suffisent à lever la contradiction, pas lequel des deux y parvient.
 
 ## 7. Ce qui reste ouvert
 

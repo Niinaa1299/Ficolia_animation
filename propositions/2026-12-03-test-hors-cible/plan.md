@@ -55,7 +55,7 @@ Plus tôt ? Les tests peuvent commencer dès le mercredi 09/12 si tout est valid
 
 Chaque tâche a un critère fixé d'avance ; la séance ne demande rien sur la santé de la personne.
 - **Comprendre un verdict** : sur le lait corps, ligne grossesse, « Dites avec vos mots ce que vous comprenez. » ; « Qu'est-ce que vous feriez ? ». Critère : la reformulation garde le sens de la phrase (niveau, raison, type de produit), sans y ajouter de danger ni de sécurité.
-- **Classer les niveaux** : les quatre libellés sur des cartes, à ranger du moins au plus préoccupant. Critère : le même ordre chez les cinq.
+- **Classer les niveaux** : les quatre libellés sur des cartes, à ranger du moins au plus préoccupant. Critère : le même ordre chez les cinq. À faire **avant** le parcours 11, « Les quatre niveaux » (ajouté le 08/12, décision 312) : sa jauge montre l'ordre. Le parcours 11 sert ensuite à « Qu'est-ce que vous feriez ? » aux niveaux 2 et 3 ; c'est le même produit aux quatre niveaux, à présenter comme « imaginez quatre produits ».
 - **La ligne allaitement** : lire une mention et son explication. Critère : reformulation juste.
 - **Le gel douche** : trouver d'où vient le lien « Toilette des seins », dire ce qu'on en attend, l'ouvrir. Critère : la personne comprend qu'il mène à des conseils généraux, non au verdict du produit.
 - **Ce que ça change** (`CT-1.4`, ajoutée le 08/12, décision 313 ; **Proposition**) : sur le gel douche, ligne grossesse, ouvrir les ingrédients, toucher « [Ingrédient signalé — exemple] », lire le panneau ; « Dites avec vos mots ce que vous comprenez. » Critère : la personne dit que l'ingrédient est signalé mais pèse peu sur le verdict parce que le produit se rince, sans conclure que l'application se trompe ni que l'ingrédient est sans effet. Détail : `propositions/2026-12-08-ct-1-4-ce-que-ca-change/specification.md`, §6.
@@ -67,4 +67,4 @@ Chaque tâche a un critère fixé d'avance ; la séance ne demande rien sur la s
 - Les durées sont des estimations ; le planning comptait 10 à 26 h pour tout le test (20/10).
 - La version de test reproduit les planches, pas l'application : chaque écran garde son propre état, un vrai scan est impossible, le menu choisit le produit « scanné ».
 - Les vidéos de l'ouverture alourdissent le premier chargement sur un réseau mobile : à vérifier sur ton téléphone pendant l'essai à blanc.
-- Je n'ai pas vérifié qu'un formulaire Google s'ouvre sans compte Google chez les testeurs (c'est le comportement habituel quand le formulaire ne demande pas de connexion : à régler dans ses paramètres).
+- Le formulaire des commentaires est sur Tally depuis le 08/12 (décision 311). Ses pages n'ont pas pu être lues depuis la session : hébergement des réponses, sous-traitants et cookies non vérifiés (`propositions/2026-12-08-version-de-test/formulaire.md`, §5). L'essai sur ton téléphone (étape 9 du planning du 08/12) dira s'il s'ouvre sans compte.

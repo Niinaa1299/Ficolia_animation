@@ -19,6 +19,9 @@ p { font-size: 1.0625rem; line-height: 1.5; margin: 0 0 .9rem; }
 ol { padding-left: 1.4rem; margin: 0; }
 li { margin: 0 0 .4rem; font-size: 1.0625rem; line-height: 1.4; }
 li a { color: #4C2944; font-weight: 700; display: block; min-height: 44px; padding: .6rem 0; box-sizing: border-box; }
+li > span:first-child { display: block; padding: .6rem 0 0; }
+.liens { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+.liens a { display: inline-flex; align-items: center; }
 a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 .note { color: #6E5A6B; font-size: .95rem; }
 </style>
@@ -39,8 +42,9 @@ a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 <li><a href="app/E2-Recherche.dc.html">Rechercher un produit par son nom</a></li>
 <li><a href="app/E3-SansVerdict-Inconnu.dc.html">Un produit inconnu</a></li>
 <li><a href="app/E3-Produit-ActualiserHorsLigne.dc.html">Sans connexion : un verdict à actualiser</a></li>
-<li><a href="app/E5-Historique-Reevalue.dc.html">Un produit réévalué, depuis l&#x27;historique</a></li>
+<li><a href="app/E5-Scan-Alerte.dc.html">Un produit réévalué : l&#x27;alerte à l&#x27;ouverture, puis l&#x27;historique</a></li>
 <li><a href="app/E4-Signalement.dc.html">Signaler une erreur</a></li>
+<li><span id="parcours-11">Les quatre niveaux de verdict, sur le même produit pour l&#x27;exemple</span><span class="liens"><a href="app/E2-Verdict-N1.dc.html" aria-describedby="parcours-11">Niveau 1</a> <a href="app/E2-Verdict-N2.dc.html" aria-describedby="parcours-11">Niveau 2</a> <a href="app/E2-Verdict-N3.dc.html" aria-describedby="parcours-11">Niveau 3</a> <a href="app/E2-Verdict-N4.dc.html" aria-describedby="parcours-11">Niveau 4</a></span></li>
 </ol>
 <p class="note">Version construite le 08/12/2026 à partir du prototype.</p>
 </main>

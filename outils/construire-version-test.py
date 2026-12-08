@@ -59,9 +59,17 @@ PARCOURS = [
     ("Rechercher un produit par son nom", 'E2-Recherche'),
     ("Un produit inconnu", 'E3-SansVerdict-Inconnu'),
     ("Sans connexion : un verdict à actualiser", 'E3-Produit-ActualiserHorsLigne'),
-    ("Un produit réévalué, depuis l'historique", 'E5-Historique-Reevalue'),
+    ("Un produit réévalué : l'alerte à l'ouverture, puis l'historique", 'E5-Scan-Alerte'),
     ("Signaler une erreur", 'E4-Signalement'),
+    # Plusieurs départs : une ligne, un lien par départ (décision 312, 08/12 : un lien par niveau).
+    ("Les quatre niveaux de verdict, sur le même produit pour l'exemple",
+     [('Niveau 1', 'E2-Verdict-N1'), ('Niveau 2', 'E2-Verdict-N2'), ('Niveau 3', 'E2-Verdict-N3'), ('Niveau 4', 'E2-Verdict-N4')]),
 ]
+
+
+def departs(depart):
+    """Les planches de départ d'un parcours : une seule (un nom), ou plusieurs ([(libellé, nom), ...])."""
+    return [depart] if isinstance(depart, str) else [d for _, d in depart]
 
 # Réglages mis en mode test : clé -> (valeur par défaut à remplacer, ou None pour toute valeur ; valeur de test).
 REGLAGES = {
@@ -282,6 +290,9 @@ p { font-size: 1.0625rem; line-height: 1.5; margin: 0 0 .9rem; }
 ol { padding-left: 1.4rem; margin: 0; }
 li { margin: 0 0 .4rem; font-size: 1.0625rem; line-height: 1.4; }
 li a { color: #4C2944; font-weight: 700; display: block; min-height: 44px; padding: .6rem 0; box-sizing: border-box; }
+li > span:first-child { display: block; padding: .6rem 0 0; }
+.liens { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+.liens a { display: inline-flex; align-items: center; }
 a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 .note { color: #6E5A6B; font-size: .95rem; }
 </style>
@@ -342,7 +353,7 @@ def main():
                 reprises.add(cible)
                 a_voir.append(cible)
     gardees = sorted(gardees | reprises)
-    for _, planche in PARCOURS + [('départ', DEPART)]:
+    for planche in [d for _, p in PARCOURS for d in departs(p)] + [DEPART]:
         if planche not in gardees:
             sys.exit(f'parcours vers une planche absente ou exclue : {planche}')
     if FORMULAIRE is not None and (FORMULAIRE.count('ECRAN') != 1 or not FORMULAIRE.startswith(('https://docs.google.com/forms/', 'https://tally.so/r/'))):
@@ -386,7 +397,12 @@ def main():
     ecrire(os.path.join(app, 'vt.css'), VT_CSS)
     ecrire(os.path.join(app, 'vt.js'), VT_JS.replace('__FORMULAIRE__', json.dumps(FORMULAIRE, ensure_ascii=False)))
 
-    lignes = '\n'.join(f'<li><a href="app/{p}.dc.html">{html.escape(t)}</a></li>' for t, p in PARCOURS)
+    def ligne(k, t, p):
+        if isinstance(p, str):
+            return f'<li><a href="app/{p}.dc.html">{html.escape(t)}</a></li>'
+        liens = ' '.join(f'<a href="app/{d}.dc.html" aria-describedby="parcours-{k}">{html.escape(l)}</a>' for l, d in p)
+        return f'<li><span id="parcours-{k}">{html.escape(t)}</span><span class="liens">{liens}</span></li>'
+    lignes = '\n'.join(ligne(k, t, p) for k, (t, p) in enumerate(PARCOURS, 1))
     ecrire(os.path.join(sortie, 'index.html'), ACCUEIL.replace('__DEPART__', DEPART).replace('__PARCOURS__', lignes)
            .replace('__DATE__', datetime.date.today().strftime('%d/%m/%Y')))
     ecrire(os.path.join(sortie, '.nojekyll'), '')

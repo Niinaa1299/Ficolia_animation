@@ -27,7 +27,8 @@ const sortie = path.resolve(args.shift() || 'captures-parcours');
 const choisis = args.map(Number);
 fs.mkdirSync(sortie, { recursive: true });
 
-// Les gestes de chaque parcours. clic : expression du nom de l'élément ; saisir : [sélecteur, texte] ; attente en ms.
+// Les gestes de chaque parcours. clic : expression du nom de l'élément ; saisir : [sélecteur, texte] ; attente en ms ;
+// accueil : k, retour à la page d'accueil du test et k-ième lien du parcours (parcours à plusieurs départs).
 const PARCOURS = [
   { n: 1, titre: 'Le premier lancement', gestes: [
     { note: 'Ouverture', attente: 1500 }, { note: 'Bienvenue', attente: 9000 },
@@ -48,7 +49,11 @@ const PARCOURS = [
     { clic: /^Crevasses : fiche de bonnes pratiques$/, note: 'Le volet de la fiche' },
     { clic: /^Lire la fiche/, note: 'La fiche « Crevasses »' }, { clic: /^Retour/, note: 'Retour' } ] },
   { n: 5, titre: 'Un gel douche', gestes: [
-    { note: 'Le produit' }, { clic: /^Grossesse$/, note: 'Le verdict grossesse' }, { clic: /^Retour/, note: 'Retour au produit' },
+    { note: 'Le produit' }, { clic: /^Grossesse$/, note: 'Le verdict grossesse' },
+    // « Ce que ça change » (CT-1.4, décision 313) : l'ingrédient signalé d'un produit qui se rince.
+    { clic: /^Ingrédients et rôle de chacun$/, note: 'Les ingrédients' },
+    { clic: /^\[Ingrédient signalé — exemple\]/, note: 'Ce que ça change' },
+    { clic: /^Fermer$/, note: 'Volet fermé' }, { clic: /^Retour/, note: 'Retour au verdict' }, { clic: /^Retour/, note: 'Retour au produit' },
     { clic: /^Allaitement$/, note: 'Le verdict allaitement' },
     { clic: /^Toilette des seins : fiche de bonnes pratiques$/, note: 'Le volet de la fiche' },
     { clic: /^Lire la fiche/, note: 'La fiche « Toilette des seins »' }, { clic: /^Retour/, note: 'Retour' } ] },
@@ -60,9 +65,12 @@ const PARCOURS = [
   { n: 8, titre: 'Sans connexion', gestes: [
     { note: 'Le produit' }, { clic: /^Grossesse$/, note: 'Le verdict à actualiser' } ] },
   { n: 9, titre: 'Un produit réévalué', gestes: [
-    { note: "L'historique" }, { clic: /Lait corps nourrissant.*Réévalué/, note: 'Le produit réévalué' } ] },
+    { note: "L'alerte à l'ouverture" }, { clic: /^Voir l'historique$/, note: "L'historique" },
+    { clic: /Lait corps nourrissant.*Réévalué/, note: 'Le produit réévalué' }, { clic: /^Grossesse$/, note: 'Le verdict' } ] },
   { n: 10, titre: 'Signaler une erreur', gestes: [
     { note: 'Le signalement' }, { clic: /^Un ingrédient est mal évalué$/, note: 'Un ingrédient' } ] },
+  { n: 11, titre: 'Les quatre niveaux', gestes: [
+    { note: 'Niveau 1' }, { accueil: 2, note: 'Niveau 2' }, { accueil: 3, note: 'Niveau 3' }, { accueil: 4, note: 'Niveau 4' } ] },
 ];
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
@@ -124,6 +132,10 @@ for (const P of PARCOURS) {
         geste = `saisir « ${g.saisir[1]} »`;
         await page.fill(g.saisir[0], '');
         await page.type(g.saisir[0], g.saisir[1], { delay: 60 });
+      } else if (g.accueil) {
+        geste = `page d'accueil, lien ${g.accueil} du parcours`;
+        await page.goto(base + 'index.html');
+        await page.click(`main ol li:nth-child(${P.n}) a >> nth=${g.accueil - 1}`);
       } else if (g.touche) {
         geste = 'touche ' + g.touche;
         await page.keyboard.press(g.touche);
