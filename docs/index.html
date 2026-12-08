@@ -18,7 +18,7 @@ p { font-size: 1.0625rem; line-height: 1.5; margin: 0 0 .9rem; }
   color: #FFFFFF; font-weight: 700; font-size: 1.0625rem; text-decoration: none; margin: .5rem 0 0; }
 ol { padding-left: 1.4rem; margin: 0; }
 li { margin: 0 0 .4rem; font-size: 1.0625rem; line-height: 1.4; }
-li a { color: #4C2944; font-weight: 700; display: inline-block; min-height: 44px; padding: .6rem 0; box-sizing: border-box; }
+li a { color: #4C2944; font-weight: 700; display: block; min-height: 44px; padding: .6rem 0; box-sizing: border-box; }
 a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 .note { color: #6E5A6B; font-size: .95rem; }
 </style>
@@ -44,5 +44,14 @@ a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 </ol>
 <p class="note">Version construite le 08/12/2026 à partir du prototype.</p>
 </main>
+<script>
+// Chaque parcours repart de zéro, comme une planche ouverte sur le canevas : la mémoire de session de l'application
+// (clés « ficolia… » : chemin du « Retour », produit affiché, prise en main) est vidée au lancement d'un parcours.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[href^="app/"]') : null;
+  if (!a) return;
+  try { Object.keys(sessionStorage).forEach(function (k) { if (k.indexOf('ficolia') === 0) sessionStorage.removeItem(k); }); } catch (x) {}
+});
+</script>
 </body>
 </html>

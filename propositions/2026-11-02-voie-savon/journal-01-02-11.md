@@ -329,3 +329,18 @@ Lu ainsi : les recommandations de Claude valent pour toutes les lignes du tablea
 **Limites.** La phrase du niveau 1 n'est posée nulle part (aucun produit du prototype ne prend ce chemin). Le code « G2a-2 » reste cité dans des commentaires des planches et dans la table du 25/11 : ce sont des traces, la table n'a pas été réécrite.
 
 **310** : planning de la soirée, `propositions/2026-12-08-version-de-test/planning.md`. CT-1 et CT-2 lus dans la page « Planning Ficolia » (lecture seule, version `1795776571-316f`).
+
+## 08/12, suite : la version de test, étapes 2 et 3 (construction et vérification)
+
+**Construite** par `outils/construire-version-test.py`, dans `docs/` : 180 planches sur 212, réglées pour le test (statuts éteints, animations lues une fois, ouverture lue une seule fois, mouvement selon le téléphone), avec la barre « Parcours du test » et « Commenter cet écran ». Le formulaire n'est pas encore relié.
+
+**Vérifiée** par `outils/verifier-version-test.mjs`, sur un iPhone (390 × 664) et un petit Android (360 × 640) : 0 erreur. Pour chaque écran : erreurs de page, liens vers des écrans qui existent, étiquettes de statut masquées, barre présente, chaque bouton atteignable sans passer sous la barre. Les 68 « à voir » sont tous des volets, bulles d'aide ou alertes ouverts exprès par-dessus l'écran.
+
+**Deux défauts trouvés, corrigés** :
+- **« Texte provisoire » sous « Aucun résultat »** (recherche) restait affiché même avec « Statuts des textes » éteint. C'était une erreur de planche, pas un choix : l'étiquette est désormais soumise au réglage, comme toutes les autres. Dix planches sont concernées (`E2-Produit-Gel`, `E2-Produit`, `E2-Recherche-Aucun`, `E2-Recherche-HorsLigne`, `E2-Recherche-HorsLigneCatalogue`, `E2-Recherche-ListeA`, `E2-Recherche-ListeC`, `E2-Recherche-Resultats`, `E2-Recherche`, `E5-Recherche-HorsLigne`). Leurs images par défaut sont identiques avant et après ; statuts éteints, l'étiquette disparaît. Publication sur le canevas : avec 307 et 308 (étape 10 du planning).
+- **L'ouverture sur un téléphone.** L'ouverture et l'accueil gardent leurs 844 px, à taille réelle, calés sur le bas : le texte et « Continuer » se voient d'emblée. Mais la révélation se fait vers le haut du cadre, et un iPhone coupait le haut de la grande figue. Désormais, la page part du haut, puis descend avec la caméra, calée sur l'horloge de la vidéo : de 6 à 7,75 s, pendant la descente dans le feuillage. Elle est en bas avant que le texte paraisse (7,95 s) : rien ne bouge pendant qu'on lit. En mouvement réduit (pas de vidéo, des fondus), elle est calée en bas d'emblée, sans déplacement ; le logo y est haut dans l'écran, mais entier. Vérifié par des captures à douze instants, sur les deux téléphones et en mouvement réduit.
+
+**Limites.**
+- La vérification regarde chaque écran 2,5 s après son ouverture. « Continuer » de l'ouverture n'a pas encore paru à ce moment-là : il est contrôlé par les parcours joués (étape 4).
+- Les polices viennent de Google Fonts : l'adresse IP de chaque testeuse est transmise à Google. Il en va de même pour le formulaire.
+- C'est un navigateur, pas l'application : en haut de l'ouverture et de l'accueil, une part du ciel n'entre pas dans l'écran d'un téléphone ; elle se retrouve en faisant défiler la page.

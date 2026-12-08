@@ -13,7 +13,10 @@ Ce que fait le script, à partir des sources qui font foi (prototype/sources/pro
 - ajoute à chaque écran une barre d'outils du test, sous l'écran : « Parcours du test » et « Commenter cet
   écran » (formulaire Google prérempli avec le nom de l'écran) ;
 - adapte l'écran au téléphone : la planche prend la largeur de l'écran et, si son cadre le permet, la hauteur
-  disponible (son contenu défile comme dans l'application) ; sinon (HAUTEUR_FIXE), elle est réduite pour tenir ;
+  disponible (son contenu défile comme dans l'application) ; sinon (ouverture, accueil, HAUTEUR_FIXE), elle garde
+  ses 844 px, à taille réelle, calée sur le bas de l'écran (le haut se retrouve en faisant défiler la page) ;
+  l'ouverture part du haut, pour la révélation, et descend avec la caméra de la vidéo (SUIVI) ;
+  sur un grand écran (ordinateur, tablette), la planche entière s'affiche, réduite ou agrandie pour tenir ;
 - écrit <sortie>/index.html : la page d'accueil du test, avec le bouton d'ouverture et les parcours ;
 - demande aux moteurs de recherche de ne pas indexer les pages (sans garantie).
 
@@ -39,8 +42,9 @@ RUNTIME = os.path.join(RACINE, 'outils', 'runtime')
 MOTEUR = ['react.production.min.js', 'react-dom.production.min.js', 'support.js']
 TEMOIN = '.version-de-test'  # le script n'efface qu'un dossier qu'il a lui-même écrit
 
-# Le lien prérempli du formulaire Google des commentaires (Google Forms › « Obtenir le lien prérempli »),
-# où {ecran} prend la place de la réponse préremplie de la question « Écran ». None tant qu'il n'existe pas.
+# Le lien prérempli du formulaire Google des commentaires (Google Forms › « Obtenir le lien prérempli »), tel que Google
+# le donne, la question « Écran » remplie avec le mot ECRAN, que chaque écran remplace par son nom
+# (propositions/2026-12-08-version-de-test/formulaire.md). None tant qu'il n'existe pas.
 FORMULAIRE = None
 
 # L'écran d'ouverture de l'application, et les parcours du menu (provisoires : proposition du 02/11,
@@ -77,6 +81,12 @@ CADRE_VARIABLE = '<div style="position: relative; width: 390px; height: var(--vt
 # (outils/verifier-version-test.mjs) trouve un élément qui ne s'atteint plus quand la hauteur diminue.
 HAUTEUR_FIXE = set()
 
+# Planches à hauteur fixe dont le haut compte au début : la page y part du haut, puis descend avec la caméra, calée sur
+# l'horloge de la vidéo (sélecteur, début et fin de la descente, en secondes de vidéo), et se pose en bas avant le texte.
+# L'ouverture : la révélation se fait vers y = 300 sur 844 ; calée sur le bas, un iPhone en coupait le haut de la figue.
+# La caméra descend dans le feuillage de 6 à 7,75 s ; le texte commence à paraître à 7,95 s (exports/ouverture/LISEZMOI.md).
+SUIVI = {'E1-Ouverture-Arbre': ('video.fxo-v1', 6.0, 7.75)}
+
 LIGNE_MOTEUR = '<script src="./support.js"></script>'
 
 
@@ -90,7 +100,7 @@ def rubriques():
 
 def encoder(valeur):
     """Écrit une valeur JSON comme les sources l'écrivent dans data-props="…" (guillemets en &quot;)."""
-    return json.dumps(valeur, ensure_ascii=False).replace('&', '&amp;').replace('"', '&quot;')
+    return json.dumps(valeur, ensure_ascii=False, separators=(',', ':')).replace('&', '&amp;').replace('"', '&quot;')
 
 
 def regler(texte, nom, compte):
@@ -148,18 +158,54 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
     var m = document.querySelector('meta[name="vt-ecran"]');
     return m ? m.getAttribute('content') : document.title;
   }
-  // Grand écran (ordinateur, tablette) ou planche à hauteur fixe : la planche entière, réduite ou agrandie pour tenir.
+  // Grand écran (ordinateur, tablette) : la planche entière, réduite ou agrandie pour tenir.
   // Téléphone : la planche prend la largeur de l'écran et la hauteur disponible ; son contenu défile.
+  // Téléphone et planche à hauteur fixe (ouverture, accueil) : pleine largeur, taille réelle, calée sur le bas (le texte et
+  // le bouton se voient d'emblée ; le haut du ciel sort de l'écran et se retrouve en faisant défiler la page).
+  // L'ouverture (meta vt-suivi) part du haut, pour la révélation, puis descend avec la caméra, calée sur l'horloge de la
+  // vidéo ; elle est en bas avant que le texte paraisse. Mouvement réduit : pas de vidéo, des fondus ; calée sur le bas
+  // d'emblée, sans aucun déplacement. Vidéo absente, en erreur ou pas partie après 8,5 s : calée sur le bas.
+  // Dès que la personne fait elle-même défiler la page, plus rien ne la déplace.
+  var ancre = false, touche = false, suivi = null;
+  var ms = document.querySelector('meta[name="vt-suivi"]');
+  if (ms && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    var q = ms.getAttribute('content').split(' ');
+    suivi = { sel: q[0], t0: +q[1], t1: +q[2], debut: Date.now() };
+  }
   function ajuster() {
     var vw = window.innerWidth, vh = window.innerHeight - BARRE;
     var entiere = Math.min(vw / L, vh / H);
     var z, h;
-    if (fixe || entiere >= 0.9) { z = entiere; h = H; }
+    ancre = false;
+    if (entiere >= 0.9) { z = entiere; h = H; }
+    else if (fixe) { z = vw / L; h = H; ancre = true; }
     else { z = vw / L; h = Math.max(HMIN, Math.min(H, vh / z)); }
-    if (!(z > 0)) { z = 1; h = H; }
+    if (!(z > 0)) { z = 1; h = H; ancre = false; }
     document.documentElement.style.setProperty('--vt-h', h + 'px');
     document.body.style.zoom = String(z);
+    document.body.style.paddingBottom = ancre ? (BARRE / z) + 'px' : '';
+    caler();
   }
+  function caler() { if (ancre && !touche && !suivi) window.scrollTo(0, document.documentElement.scrollHeight); }
+  function suivre() {
+    if (!suivi) return;
+    var v = document.querySelector(suivi.sel);
+    if ((v && (v.error || v.ended || v.currentTime >= suivi.t1)) || ((!v || v.currentTime === 0) && Date.now() - suivi.debut > 8500)) {
+      suivi = null; caler(); return;
+    }
+    if (v && ancre && !touche) {
+      var p = Math.max(0, Math.min(1, (v.currentTime - suivi.t0) / (suivi.t1 - suivi.t0)));
+      window.scrollTo(0, p * p * (3 - 2 * p) * (document.documentElement.scrollHeight - window.innerHeight));
+    }
+    window.requestAnimationFrame(suivre);
+  }
+  if (suivi) window.requestAnimationFrame(suivre);
+  // Un toucher (« Continuer ») n'est pas un défilement : seuls le glissé, la molette et les touches de défilement comptent.
+  ['touchmove', 'wheel'].forEach(function (t) { window.addEventListener(t, function () { touche = true; }, { passive: true }); });
+  window.addEventListener('keydown', function (e) {
+    if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' '].indexOf(e.key) >= 0) touche = true;
+  });
+  [300, 1000, 2000].forEach(function (d) { window.setTimeout(caler, d); });
   function barre() {
     if (document.getElementById('vt-barre')) return;
     var b = document.createElement('nav');
@@ -171,7 +217,7 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
     var c = document.createElement('a');
     c.textContent = 'Commenter cet écran';
     if (FORMULAIRE) {
-      c.href = FORMULAIRE.replace('{ecran}', encodeURIComponent(ecran()));
+      c.href = FORMULAIRE.replace('ECRAN', encodeURIComponent(ecran()));
       c.target = '_blank';
       c.rel = 'noopener';
     } else {
@@ -212,7 +258,7 @@ p { font-size: 1.0625rem; line-height: 1.5; margin: 0 0 .9rem; }
   color: #FFFFFF; font-weight: 700; font-size: 1.0625rem; text-decoration: none; margin: .5rem 0 0; }
 ol { padding-left: 1.4rem; margin: 0; }
 li { margin: 0 0 .4rem; font-size: 1.0625rem; line-height: 1.4; }
-li a { color: #4C2944; font-weight: 700; display: inline-block; min-height: 44px; padding: .6rem 0; box-sizing: border-box; }
+li a { color: #4C2944; font-weight: 700; display: block; min-height: 44px; padding: .6rem 0; box-sizing: border-box; }
 a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 .note { color: #6E5A6B; font-size: .95rem; }
 </style>
@@ -229,6 +275,15 @@ __PARCOURS__
 </ol>
 <p class="note">Version construite le __DATE__ à partir du prototype.</p>
 </main>
+<script>
+// Chaque parcours repart de zéro, comme une planche ouverte sur le canevas : la mémoire de session de l'application
+// (clés « ficolia… » : chemin du « Retour », produit affiché, prise en main) est vidée au lancement d'un parcours.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[href^="app/"]') : null;
+  if (!a) return;
+  try { Object.keys(sessionStorage).forEach(function (k) { if (k.indexOf('ficolia') === 0) sessionStorage.removeItem(k); }); } catch (x) {}
+});
+</script>
 </body>
 </html>
 """
@@ -267,9 +322,14 @@ def main():
     for _, planche in PARCOURS + [('départ', DEPART)]:
         if planche not in gardees:
             sys.exit(f'parcours vers une planche absente ou exclue : {planche}')
+    if FORMULAIRE is not None and (FORMULAIRE.count('ECRAN') != 1 or not FORMULAIRE.startswith('https://docs.google.com/forms/')):
+        sys.exit('FORMULAIRE : un lien prérempli de Google Forms, avec le mot ECRAN une seule fois, est attendu')
     for n in HAUTEUR_FIXE:
         if n not in textes:
             sys.exit(f'HAUTEUR_FIXE : planche inconnue {n}')
+    for n, (sel, _, _) in SUIVI.items():
+        if n not in gardees or sel.split('.')[-1] not in textes[n]:
+            sys.exit(f'SUIVI : planche absente ou vidéo introuvable : {n}')
 
     compte, variables, fixes = {}, [], []
     for n in gardees:
@@ -287,12 +347,16 @@ def main():
                 '<meta name="robots" content="noindex, nofollow">\n'
                 f'<meta name="vt-ecran" content="{html.escape(ecran, quote=True)}">\n'
                 + ('' if variable else '<meta name="vt-hauteur-fixe" content="1">\n')
+                + (f'<meta name="vt-suivi" content="{html.escape(" ".join(map(str, SUIVI[n])), quote=True)}">\n' if n in SUIVI else '')
                 + ''.join(f'<script src="./{f}"></script>\n' for f in MOTEUR)
                 + '<link rel="stylesheet" href="./vt.css">\n<script src="./vt.js" defer></script>')
         t = t.replace(LIGNE_MOTEUR, tete)
         t = regler(t, n, compte)
         ecrire(os.path.join(app, n + '.dc.html'), t)
 
+    for n in SUIVI:
+        if n not in fixes:
+            sys.exit(f'SUIVI : {n} n\'est pas une planche à hauteur fixe')
     for f in MOTEUR:
         shutil.copy2(os.path.join(RUNTIME, f), os.path.join(app, f))
     shutil.copytree(os.path.join(SOURCES, 'assets'), os.path.join(app, 'assets'))
