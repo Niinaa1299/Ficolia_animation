@@ -314,3 +314,18 @@ Lu ainsi : les recommandations de Claude valent pour toutes les lignes du tablea
 **Limites.**
 - Dans les 65 autres planches, le texte changé n'est visible que dans un autre état : volet fermé, autre niveau, autre étape. Il a été vérifié par le texte et par les comptes, pas par l'image.
 - Le rendu est celui du moteur local, pas le canevas.
+
+## 08/12, suite : le parfum (décisions 308 et 309) et la soirée de la version de test (310)
+
+**Ses réponses, mot pour mot** :
+- > Un autre ingrédient noté 1 avec le parfum : quelle phrase s'affiche ? Ça ne touche pas le test, le lait corps n'a que le parfum. — « je ne sais pas encore. à inscrire comme tâche à régler »
+- > Ton « ok » veut-il dire que tu prends mes amorces telles quelles ? — « oui »
+- > les dix provisoires, — « lesquels ? » (la liste lui est redonnée dans le planning de la soirée)
+- « programme de cette soirée : finir la version test ! planning minutieux afin de ne rien laisser au hasard. on fonctionne étape par étape, tout est poussé pour ne rien perdre. »
+- « idéalement ct 1 et ct 2 (cf. taches du planning) doivent être faites mais toujours priorité à la version test hors cible/ tu as compris ce que j'ai en tete ? »
+
+**Ce qui en est fait (308)** : la phrase du niveau 2 du chemin « le seul parfum » remplace G2a-2 sous le verdict grossesse du lait corps (28 planches : la phrase dans la page, et l'étiquette de statut de ce niveau) et A2a-2 dans la liste des phrases allaitement (22 planches : l'entrée du lait corps, niveau 2, avec une étiquette propre ; la ligne de l'étiquette lit cette étiquette quand elle existe). Les comptes attendus (28, 28, 22, 22) sont tombés juste. Rendus des 50 planches avant et après (0 erreur) : 27 identiques ; 23 différentes, dont 21 au lait corps niveau 2, où la phrase et l'étiquette nouvelles s'affichent (la phrase prend une ligne de plus) ; `E5-Info-Bas-N1` et `EA-Verdict-Spray` diffèrent par l'instabilité du rendu (un second rendu de la version d'avant, ou d'après, efface l'écart).
+
+**Limites.** La phrase du niveau 1 n'est posée nulle part (aucun produit du prototype ne prend ce chemin). Le code « G2a-2 » reste cité dans des commentaires des planches et dans la table du 25/11 : ce sont des traces, la table n'a pas été réécrite.
+
+**310** : planning de la soirée, `propositions/2026-12-08-version-de-test/planning.md`. CT-1 et CT-2 lus dans la page « Planning Ficolia » (lecture seule, version `1795776571-316f`).

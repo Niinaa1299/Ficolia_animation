@@ -11,7 +11,7 @@ Chaque étape se termine par un enregistrement poussé sur la branche `claude/ma
 | # | Étape | Qui | Ce qui prouve qu'elle est finie | État |
 | --- | --- | --- | --- | --- |
 | 0 | Les mots courants (décision 307) dans le dépôt | Claude | rendus avant et après comparés ; poussé | fait (`17cb076`) |
-| 1 | **Le parfum** (décision 308) : ton amorce du niveau 2 sous le verdict du lait corps, en grossesse et en allaitement, avec son étiquette de statut | Claude | rendus avant et après ; seules les images du lait corps au niveau 2 changent ; poussé | |
+| 1 | **Le parfum** (décision 308) : ton amorce du niveau 2 sous le verdict du lait corps, en grossesse et en allaitement, avec son étiquette de statut | Claude | rendus avant et après ; seules les images du lait corps au niveau 2 changent ; poussé || fait (21 images du lait corps niveau 2 changent ; 2 écarts d'instabilité du rendu, prouvés par un second rendu) |
 | 2 | **Le script de construction** `outils/construire-version-test.py` : il copie les planches de l'application dans `docs/`, les règle pour le test, ajoute la barre « Parcours du test » et « Commenter cet écran », et écrit la page d'accueil du test | Claude | `docs/` construit ; poussé | |
 | 3 | **La vérification automatique**, dans un navigateur, gardée dans le dépôt pour chaque reconstruction : chaque écran s'ouvre sans erreur ; chaque lien mène à un écran qui existe ; les étiquettes de statut sont masquées ; la barre est là ; l'écran tient sur un iPhone et sur un petit Android | Claude | rapport sans erreur ; poussé | |
 | 4 | **Les dix parcours joués** de bout en bout, en cliquant comme une testeuse ; captures | Claude | une planche de captures par parcours, envoyée ; poussé | |
@@ -24,6 +24,22 @@ Chaque étape se termine par un enregistrement poussé sur la branche `claude/ma
 | 11 | **Les traces** : journal, `A-FAIRE.md`, note de reprise (décisions), plan du 03/12 | Claude | poussé | |
 
 Les étapes 1 à 4 ne demandent rien à la porteuse ; elle peut répondre aux questions ci-dessous pendant ce temps. L'étape 10 peut se faire pendant les étapes 6, 8 et 9.
+
+## Après la version de test : CT-1 et CT-2, avant les tests si possible
+
+Sa consigne, 08/12, mot pour mot : « idéalement ct 1 et ct 2 (cf. taches du planning) doivent être faites mais toujours priorité à la version test hors cible ». La version de test se reconstruit d'une commande depuis les planches : ce qui entre ensuite dans les planches (dépôt, puis canevas) y passe en quelques minutes, vérification comprise.
+
+| Tâche du planning | Ce qu'il reste | Qui | Quand (proposé) |
+| --- | --- | --- | --- |
+| CT-1.3, le parfum | fait le 08/12 (décision 308), étape 1 ci-dessus | Claude | 08/12 |
+| CT-1.4, « ce que ça change » (`T-528`) | proposé hors de ce test (le registre, `T-540`, le destine au test avec la cible) : ta réponse | toi | — |
+| CT-1.5, relire et figer | relire les phrases des deux lignes, sur la version de test | toi (2 h) | 09/12 |
+| CT-1.7, reporter | reporter ce que le figement change ; reconstruire la version de test | Claude | 09-10/12 |
+| CT-2.1 et CT-2.2, le bloc G | rédiger, en « Proposition », les fiches « Toilette des seins » et « Crevasses » (que les parcours 4 et 5 ouvrent), la condition parfum, le « signal poitrine » ; vérifier chaque source (Afssaps 2011, EMA, ANAES 2002, Cochrane 2014) | Claude (4 h) | 09-10/12 |
+| CT-2.4, relire et valider | relire les textes du bloc G | toi | 10/12 |
+| CT-2.3, resourcer les faits allaitement (`T-581`) | rien ne s'en voit à l'écran : après les tests | Claude (3 h) | après le 13/12 |
+
+Limite : les textes du bloc G sont des textes de santé ; la planche les attribue à la toxicologue et à toi. Ceux que Claude rédigera pour le test resteront marqués « Proposition », avec leurs sources, jusqu'à la toxicologue.
 
 ## Ce qu'il te faut trancher ce soir
 

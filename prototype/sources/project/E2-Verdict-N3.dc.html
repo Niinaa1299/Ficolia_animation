@@ -87,7 +87,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <button type="button" sc-camel-on-click="{{openInfo}}" aria-label="Information sur ce niveau" aria-haspopup="dialog" style="flex-shrink: 0; width: 44px; height: 44px; margin: -10px -14px -10px 0; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{fg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
 </sc-if>
 </div>
-<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Au moins un ingrédient de ce produit est peu étudié pour la grossesse. De plus, ce type de produit augmente l'exposition aux ingrédients.</p>
+<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Ce produit contient du parfum, dont la composition exacte n'est pas déclarée. De plus, ce type de produit augmente l'exposition aux ingrédients.</p>
 </div>
 </sc-if>
 <sc-if value="{{is3}}" hint-placeholder-val="{{ false }}">
@@ -325,7 +325,7 @@ class Component extends DCLogic {
       vTop: photo ? '12px' : 'auto',
       showStatus: this.props.statuts !== false,
       // Phrases sous le verdict (CT-1.2 v2, 20/11), chemin choisi par produit d'exemple (table du 25/11, porteuse : « ok » ; décision 295).
-      statusText: (function (ch) { return ch ? (i === 3 ? 'Libellé provisoire · phrase validée (CT-1.2, ' : 'Phrase validée (CT-1.2, ') + ch + ')' : 'Aucun chemin pour un produit rincé'; })(['G1a','G2a-2','G3a','G4b'][i]),
+      statusText: i === 1 ? 'Phrase validée (CT-1.3, le seul parfum)' : (function (ch) { return ch ? (i === 3 ? 'Libellé provisoire · phrase validée (CT-1.2, ' : 'Phrase validée (CT-1.2, ') + ch + ')' : 'Aucun chemin pour un produit rincé'; })(['G1a',null,'G3a','G4b'][i]),
       showProtect: i >= 2 && !!this.props.protectrice,
       showAlert: (i >= 2 && this.props.alerte !== false && !st.closed) || !!st.info || (infoOn && !!this.props.voletOuvert && !st.closed),
       closeAlert: function () { self.setState({ closed: true, info: false }); },
