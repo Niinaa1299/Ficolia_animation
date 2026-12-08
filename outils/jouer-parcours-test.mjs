@@ -4,6 +4,8 @@
 //
 // Usage : node outils/jouer-parcours-test.mjs [dossier] <dossier-des-captures> [numéro du parcours ...]
 //         (par défaut : docs/ ; tous les parcours)
+//         BASE=https://niinaa1299.github.io/Ficolia_animation/ node outils/jouer-parcours-test.mjs docs <captures>
+//         joue les parcours sur le site en ligne au lieu du serveur local (ajouté le 08/12).
 //
 // Écran : iPhone dans Safari (390 × 664), à l'échelle 2. Chaque parcours part de la page d'accueil du test, comme une
 // testeuse (la mémoire de session de l'application est vidée), puis touche les éléments par leur nom accessible
@@ -84,7 +86,7 @@ const serveur = http.createServer((req, res) => {
   res.end(fs.readFileSync(f));
 });
 await new Promise(r => serveur.listen(0, '127.0.0.1', r));
-const base = `http://127.0.0.1:${serveur.address().port}/`;
+const base = process.env.BASE || `http://127.0.0.1:${serveur.address().port}/`;
 
 const browser = await chromium.launch();
 const bilan = [];

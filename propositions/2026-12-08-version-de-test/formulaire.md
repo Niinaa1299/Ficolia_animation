@@ -43,6 +43,12 @@ Pour l'essayer toi-même avant : ouvre ton lien suivi de `?ecran=essai`, envoie 
 
 **Reçu le 08/12** : `https://tally.so/r/4a8E9o`. Relié le même soir : sur chaque écran de la version de test, « Commenter cet écran » ouvre, dans un nouvel onglet, `https://tally.so/r/4a8E9o?ecran=` suivi du nom de l'écran (par exemple « E1-Scan · Scanner »), vérifié dans un navigateur sur cinq écrans. **Reste à toi** : l'essai `?ecran=essai`. Lui seul prouve que le champ caché de ton formulaire s'appelle bien `ecran` (sans accent, en minuscules) ; s'il porte un autre nom, Tally ignore le nom de l'écran sans rien signaler. Je n'ai pas pu ouvrir le formulaire : le réseau de la session n'atteint pas Tally.
 
+**Lu le 08/12, plus tard** (la session atteint désormais `tally.so` ; lecture seule, rien n'a été envoyé au formulaire) :
+- **Le champ caché s'appelle bien `ecran`** : le nom de l'écran arrivera dans les réponses.
+- **Conformes** : le titre ; « Votre commentaire » (obligatoire) ; « De quoi s'agit-il ? » et ses cinq cases (facultatives, « Plusieurs réponses possibles. ») ; le bouton « Envoyer » ; la page de remerciement ; aucune question sur l'adresse e-mail ni sur l'identité ; aucune limite du nombre de réponses ; formulaire ouvert, sans mot de passe.
+- **Différent, sans conséquence** : la réponse courte s'intitule « Votre identifiant » (prévu : « Votre code de testeur ») ; son texte d'aide, obligatoire, est celui prévu. Un bloc de texte vide précède la page de remerciement.
+- **Manque** : la description ne garde que « Ce formulaire recueille vos remarques sur l'écran que vous venez de quitter. » Les trois autres phrases prévues au §1 n'y sont pas : « Merci de tester Ficolia. », « Ne donnez aucune information sur votre santé ni sur celle d'un proche. », « Vos réponses sont enregistrées par Tally. » La consigne sur la santé n'est donc, pour l'instant, que sur la page d'accueil du test, pas dans le formulaire ; la phrase du §5 qui dit le contraire vaudra une fois la description complétée. **À toi** : les ajouter dans l'éditeur de Tally, puis republier.
+
 ## 5. Limites
 
 - **Non vérifié par Claude** (pages de Tally inaccessibles depuis la session) : où Tally héberge les réponses, ses sous-traitants, les cookies posés chez le testeur, les limites de l'offre gratuite. À lire dans la politique de confidentialité de Tally avant le test, ou à demander à la juriste si c'est utile.

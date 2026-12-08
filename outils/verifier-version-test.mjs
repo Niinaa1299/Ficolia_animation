@@ -3,6 +3,9 @@
 //
 // Usage : node outils/verifier-version-test.mjs [dossier] [--captures <dossier>] [--seulement <planche,...>]
 //         (par défaut : docs/ ; le rapport complet s'écrit dans <captures>/rapport.json si --captures est donné)
+//         BASE=https://niinaa1299.github.io/Ficolia_animation/ node outils/verifier-version-test.mjs docs
+//         vérifie le site en ligne au lieu du serveur local ([dossier] fournit toujours la liste des planches ;
+//         ajouté le 08/12 : le site servait, à l'octet près, les 233 fichiers de docs/).
 //
 // Pour chaque planche gardée, sur deux écrans de téléphone (iPhone dans Safari, 390 × 664 ; petit Android, 360 × 640),
 // la page est servie comme sur GitHub Pages (un serveur local), puis :
@@ -55,7 +58,7 @@ const serveur = http.createServer((req, res) => {
   fs.createReadStream(f).pipe(res);
 });
 await new Promise(r => serveur.listen(0, '127.0.0.1', r));
-const base = `http://127.0.0.1:${serveur.address().port}/`;
+const base = process.env.BASE || `http://127.0.0.1:${serveur.address().port}/`;
 
 const ECRANS = [{ nom: 'iphone', w: 390, h: 664 }, { nom: 'android', w: 360, h: 640 }];
 const STATUTS = ['Phrase validée (CT-', 'Texte provisoire', 'Textes provisoires', 'Libellé provisoire', 'Titres provisoires', 'Statut :'];
