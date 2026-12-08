@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ficolia test">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
 <title>Ficolia · version de test</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,6 +30,13 @@ li > span:first-child { display: block; padding: .6rem 0 0; }
 .liens a { display: inline-flex; align-items: center; }
 a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 .note { color: #6E5A6B; font-size: .95rem; }
+.plein-ecran { display: none; margin: 1.5rem 0 1.75rem; padding: 1rem 1.1rem; border: 1.5px solid #E7E1DA; border-radius: 16px;
+  background: #FAF8F4; }
+.plein-ecran h2 { margin: 0 0 .6rem; }
+.plein-ecran ul { padding-left: 1.2rem; margin: 0; }
+.plein-ecran li { margin: 0 0 .5rem; }
+@media (hover: none) and (pointer: coarse) { .plein-ecran { display: block; } }
+@media (display-mode: standalone) { .plein-ecran { display: none; } }
 </style>
 </head>
 <body>
@@ -31,6 +44,14 @@ a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 <h1>Ficolia · version de test</h1>
 <p>Ce lien ouvre le prototype de Ficolia, une application en cours de conception. Ce n'est pas l'application elle-même.</p>
 <p>Sous chaque écran, « Commenter cet écran » ouvre un formulaire, hébergé par Tally. Merci de ne donner, dans vos commentaires, aucune information sur votre santé.</p>
+<section class="plein-ecran" aria-labelledby="plein-ecran">
+<h2 id="plein-ecran">Sur téléphone, en plein écran</h2>
+<p>Pour que les écrans aient plus de place, ajoutez cette page à l'écran d'accueil de votre téléphone, puis ouvrez-la depuis l'icône « Ficolia test » : elle s'affiche alors sans les barres du navigateur.</p>
+<ul>
+<li><strong>iPhone</strong>, dans Safari : touchez le bouton Partager (un carré d'où sort une flèche ; s'il n'apparaît pas, touchez d'abord « ••• »), puis « Sur l'écran d'accueil » (ou « Ajouter à l'écran d'accueil »), puis « Ajouter ».</li>
+<li><strong>Android</strong>, dans Chrome : touchez ⋮, puis « Ajouter à l'écran d'accueil » ou « Installer l'application » ; si l'on vous propose « Installer », choisissez-le.</li>
+</ul>
+</section>
 <a class="ouvrir" href="app/E1-Ouverture-Arbre.dc.html">Ouvrir l'application</a>
 <h2 id="parcours">Parcours</h2>
 <ol>
@@ -51,6 +72,8 @@ a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 <script>
 // Chaque parcours repart de zéro, comme une planche ouverte sur le canevas : la mémoire de session de l'application
 // (clés « ficolia… » : chemin du « Retour », produit affiché, prise en main) est vidée au lancement d'un parcours.
+// Ouverte depuis l'écran d'accueil d'un iPhone, la page est déjà en plein écran : la consigne n'a plus lieu d'être.
+if (window.navigator.standalone === true) { var pe = document.querySelector('.plein-ecran'); if (pe) pe.style.display = 'none'; }
 document.addEventListener('click', function (e) {
   var a = e.target.closest ? e.target.closest('a[href^="app/"]') : null;
   if (!a) return;

@@ -88,7 +88,7 @@ async function verifier(nom, ecran) {
     o.vth = getComputedStyle(document.documentElement).getPropertyValue('--vt-h').trim();
     o.liens = [...document.querySelectorAll('a[href]')].map(a => a.href);
     o.videos = [...document.querySelectorAll('video')].map(x => ({ src: (x.currentSrc || x.getAttribute('src') || '').replace(location.origin, ''), etat: x.readyState, erreur: x.error ? x.error.code : null, preload: x.getAttribute('preload'), visible: x.getBoundingClientRect().width > 0 && getComputedStyle(x).visibility !== 'hidden' && getComputedStyle(x).display !== 'none' }));
-    const H = innerHeight - 52, inat = [], couv = [];
+    const vtb = document.getElementById('vt-barre'), H = innerHeight - (vtb ? vtb.getBoundingClientRect().height : 52), inat = [], couv = [];
     const cibles = [...document.body.querySelectorAll('a[href], button, [role="button"], input, select, textarea, summary')];
     for (const el of cibles) {
       const r0 = el.getBoundingClientRect(), st = getComputedStyle(el);

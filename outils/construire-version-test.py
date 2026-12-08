@@ -18,13 +18,17 @@ Ce que fait le script, à partir des sources qui font foi (prototype/sources/pro
   l'ouverture part du haut, pour la révélation, et descend avec la caméra de la vidéo (SUIVI) ;
   sur un grand écran (ordinateur, tablette), la planche entière s'affiche, réduite ou agrandie pour tenir ;
 - écrit <sortie>/index.html : la page d'accueil du test, avec le bouton d'ouverture et les parcours ;
+- permet le plein écran sur téléphone (décision 317, 08/12) : ajoutée à l'écran d'accueil, la version de test
+  s'ouvre sans les barres du navigateur (manifeste, balises Apple, icônes d'outils/sources/version-test/) ; la
+  barre du test s'écarte de la barre d'accueil d'iOS ; la page d'accueil du test dit comment faire, sur téléphone ;
 - demande aux moteurs de recherche de ne pas indexer les pages (sans garantie).
 
 Le canevas n'est pas touché. Relancer le script, puis la vérification, après chaque changement de planche.
 
 Limites : chaque écran garde son propre état (comme sur le canevas) ; un vrai scan est impossible ; les polices
 viennent de Google Fonts ; les textes de la page d'accueil et de la barre sont des propositions ; la mise à
-l'échelle emploie la propriété CSS « zoom » (Safari, Chrome ; Firefox depuis 2024).
+l'échelle emploie la propriété CSS « zoom » (Safari, Chrome ; Firefox depuis 2024). Le plein écran n'a pas pu
+être essayé ici (ni iOS ni Android) : il s'essaie sur un téléphone.
 """
 import datetime
 import glob
@@ -47,6 +51,30 @@ TEMOIN = '.version-de-test'  # le script n'efface qu'un dossier qu'il a lui-mêm
 # remplie avec ECRAN. Tally : le lien de partage suivi de ?ecran=ECRAN (champ caché « ecran »). None tant qu'il n'existe pas.
 # Le formulaire Tally de la porteuse, reçu le 08/12 (décision 311).
 FORMULAIRE = 'https://tally.so/r/4a8E9o?ecran=ECRAN'
+
+# Plein écran sur téléphone (porteuse, 08/12, décision 317) : la version de test, ajoutée à l'écran d'accueil, s'ouvre
+# sans les barres du navigateur. Le nom sous l'icône (proposition) dit que ce n'est pas l'application. Les icônes :
+# outils/icones-version-test.mjs. Barre d'état d'iOS « default » : opaque, l'écran commence sous elle.
+NOM_ICONE = 'Ficolia test'
+ICONES = os.path.join(RACINE, 'outils', 'sources', 'version-test')
+MANIFESTE = {
+    'name': 'Ficolia · version de test', 'short_name': NOM_ICONE, 'lang': 'fr', 'dir': 'ltr',
+    'start_url': './', 'scope': './', 'display': 'standalone',
+    'background_color': '#FFFFFF', 'theme_color': '#FFFFFF',
+    'icons': [{'src': 'icone-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any'},
+              {'src': 'icone-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any'},
+              {'src': 'icone-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}],
+}
+
+
+def tete_plein_ecran(chemin):
+    """Balises du plein écran ; chemin : de la page à la racine du site (« » ou « ../ »)."""
+    return ('<meta name="apple-mobile-web-app-capable" content="yes">\n'
+            '<meta name="mobile-web-app-capable" content="yes">\n'
+            f'<meta name="apple-mobile-web-app-title" content="{html.escape(NOM_ICONE, quote=True)}">\n'
+            '<meta name="apple-mobile-web-app-status-bar-style" content="default">\n'
+            f'<link rel="manifest" href="{chemin}manifest.webmanifest">\n'
+            f'<link rel="apple-touch-icon" href="{chemin}icone-180.png">\n')
 
 # L'écran d'ouverture de l'application, et les parcours du menu (provisoires : proposition du 02/11,
 # propositions/2026-11-02-version-de-test/proposition.md ; la porteuse choisit).
@@ -150,13 +178,15 @@ def ecrire(chemin, contenu):
 VT_CSS = """/* Version de test (outils/construire-version-test.py) : mise à l'écran et barre d'outils, hors de l'application. */
 html { background: #EDE7E0; }
 body { margin: 0 auto !important; width: 390px; background: #FFFFFF; }
-#vt-barre { position: fixed; left: 0; right: 0; bottom: 0; height: 52px; box-sizing: border-box; padding: 4px 8px;
-  padding-bottom: max(4px, env(safe-area-inset-bottom)); display: flex; gap: 8px; align-items: center; justify-content: center;
+#vt-barre { position: fixed; left: 0; right: 0; bottom: 0; height: calc(52px + env(safe-area-inset-bottom, 0px)); box-sizing: border-box;
+  padding: 4px 8px calc(4px + env(safe-area-inset-bottom, 0px)); display: flex; gap: 8px; align-items: center; justify-content: center;
   background: #321C31; font-family: 'Atkinson Hyperlegible Next', system-ui, -apple-system, sans-serif; z-index: 2147483647; }
 #vt-barre a { color: #FFFFFF; font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; min-height: 44px;
   box-sizing: border-box; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 999px; border: 1.5px solid #FFFFFF; }
 #vt-barre a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 [data-vt-masque] { display: none !important; }
+/* Plein écran (décision 317) : si l'écran passe sous la barre d'état, il commence sous elle. */
+@media (display-mode: standalone) { html { padding-top: env(safe-area-inset-top, 0px); } }
 """
 
 VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'écran et barre d'outils, hors de l'application.
@@ -183,8 +213,17 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
     var q = ms.getAttribute('content').split('|');
     suivi = { sel: q[0], t0: +q[1], t1: +q[2], hors: q[3], debut: Date.now() };
   }
+  // La barre mesure 52 px, plus la zone sûre du bas quand le téléphone en a une (barre d'accueil d'iOS, en plein écran
+  // ou quand Safari replie ses barres) ; en plein écran, la page peut commencer sous la barre d'état (vt.css).
+  if (window.navigator.standalone === true) document.documentElement.style.paddingTop = 'env(safe-area-inset-top, 0px)';
+  function hauteurBarre() {
+    var b = document.getElementById('vt-barre');
+    var h = b ? b.getBoundingClientRect().height : 0;
+    return h > 0 ? h : BARRE;
+  }
   function ajuster() {
-    var vw = window.innerWidth, vh = window.innerHeight - BARRE;
+    var hb = hauteurBarre(), haut = parseFloat(window.getComputedStyle(document.documentElement).paddingTop) || 0;
+    var vw = window.innerWidth, vh = window.innerHeight - hb - haut;
     var entiere = Math.min(vw / L, vh / H);
     var z, h;
     ancre = false;
@@ -194,7 +233,7 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
     if (!(z > 0)) { z = 1; h = H; ancre = false; }
     document.documentElement.style.setProperty('--vt-h', h + 'px');
     document.body.style.zoom = String(z);
-    document.body.style.paddingBottom = ancre ? (BARRE / z) + 'px' : '';
+    document.body.style.paddingBottom = ancre ? (hb / z) + 'px' : '';
     caler();
   }
   function caler() { if (ancre && !touche && !suivi) window.scrollTo(0, document.documentElement.scrollHeight); }
@@ -261,7 +300,9 @@ VT_JS = """// Version de test (outils/construire-version-test.py) : mise à l'é
     }
   }, true);
   function demarrer() {
-    ajuster(); barre(); masquerConseil();
+    barre(); ajuster(); masquerConseil();
+    var b = document.getElementById('vt-barre');
+    if (b && window.ResizeObserver) new ResizeObserver(function () { ajuster(); }).observe(b);
     if (window.MutationObserver) new MutationObserver(masquerConseil).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-vt-masque'] });
   }
   window.addEventListener('resize', ajuster);
@@ -276,7 +317,7 @@ ACCUEIL = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Ficolia · version de test</title>
+__PLEIN_ECRAN__<title>Ficolia · version de test</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap" rel="stylesheet">
@@ -296,6 +337,13 @@ li > span:first-child { display: block; padding: .6rem 0 0; }
 .liens a { display: inline-flex; align-items: center; }
 a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 .note { color: #6E5A6B; font-size: .95rem; }
+.plein-ecran { display: none; margin: 1.5rem 0 1.75rem; padding: 1rem 1.1rem; border: 1.5px solid #E7E1DA; border-radius: 16px;
+  background: #FAF8F4; }
+.plein-ecran h2 { margin: 0 0 .6rem; }
+.plein-ecran ul { padding-left: 1.2rem; margin: 0; }
+.plein-ecran li { margin: 0 0 .5rem; }
+@media (hover: none) and (pointer: coarse) { .plein-ecran { display: block; } }
+@media (display-mode: standalone) { .plein-ecran { display: none; } }
 </style>
 </head>
 <body>
@@ -303,6 +351,14 @@ a:focus-visible { outline: 3px solid #9EBE59; outline-offset: 2px; }
 <h1>Ficolia · version de test</h1>
 <p>Ce lien ouvre le prototype de Ficolia, une application en cours de conception. Ce n'est pas l'application elle-même.</p>
 <p>Sous chaque écran, « Commenter cet écran » ouvre un formulaire, hébergé par Tally. Merci de ne donner, dans vos commentaires, aucune information sur votre santé.</p>
+<section class="plein-ecran" aria-labelledby="plein-ecran">
+<h2 id="plein-ecran">Sur téléphone, en plein écran</h2>
+<p>Pour que les écrans aient plus de place, ajoutez cette page à l'écran d'accueil de votre téléphone, puis ouvrez-la depuis l'icône « __NOM_ICONE__ » : elle s'affiche alors sans les barres du navigateur.</p>
+<ul>
+<li><strong>iPhone</strong>, dans Safari : touchez le bouton Partager (un carré d'où sort une flèche ; s'il n'apparaît pas, touchez d'abord « ••• »), puis « Sur l'écran d'accueil » (ou « Ajouter à l'écran d'accueil »), puis « Ajouter ».</li>
+<li><strong>Android</strong>, dans Chrome : touchez ⋮, puis « Ajouter à l'écran d'accueil » ou « Installer l'application » ; si l'on vous propose « Installer », choisissez-le.</li>
+</ul>
+</section>
 <a class="ouvrir" href="app/__DEPART__.dc.html">Ouvrir l'application</a>
 <h2 id="parcours">Parcours</h2>
 <ol>
@@ -313,6 +369,8 @@ __PARCOURS__
 <script>
 // Chaque parcours repart de zéro, comme une planche ouverte sur le canevas : la mémoire de session de l'application
 // (clés « ficolia… » : chemin du « Retour », produit affiché, prise en main) est vidée au lancement d'un parcours.
+// Ouverte depuis l'écran d'accueil d'un iPhone, la page est déjà en plein écran : la consigne n'a plus lieu d'être.
+if (window.navigator.standalone === true) { var pe = document.querySelector('.plein-ecran'); if (pe) pe.style.display = 'none'; }
 document.addEventListener('click', function (e) {
   var a = e.target.closest ? e.target.closest('a[href^="app/"]') : null;
   if (!a) return;
@@ -380,6 +438,7 @@ def main():
             fixes.append(n)
         tete = ('<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
                 '<meta name="robots" content="noindex, nofollow">\n'
+                + tete_plein_ecran('../') +
                 f'<meta name="vt-ecran" content="{html.escape(ecran, quote=True)}">\n'
                 + ('' if variable else '<meta name="vt-hauteur-fixe" content="1">\n')
                 + (f'<meta name="vt-suivi" content="{html.escape("|".join(map(str, SUIVI[n])), quote=True)}">\n' if n in SUIVI else '')
@@ -405,7 +464,11 @@ def main():
         return f'<li><span id="parcours-{k}">{html.escape(t)}</span><span class="liens">{liens}</span></li>'
     lignes = '\n'.join(ligne(k, t, p) for k, (t, p) in enumerate(PARCOURS, 1))
     ecrire(os.path.join(sortie, 'index.html'), ACCUEIL.replace('__DEPART__', DEPART).replace('__PARCOURS__', lignes)
+           .replace('__PLEIN_ECRAN__', tete_plein_ecran('')).replace('__NOM_ICONE__', html.escape(NOM_ICONE))
            .replace('__DATE__', datetime.date.today().strftime('%d/%m/%Y')))
+    for n in (180, 192, 512):
+        shutil.copy2(os.path.join(ICONES, f'icone-{n}.png'), os.path.join(sortie, f'icone-{n}.png'))
+    ecrire(os.path.join(sortie, 'manifest.webmanifest'), json.dumps(MANIFESTE, ensure_ascii=False, indent=1) + '\n')
     ecrire(os.path.join(sortie, '.nojekyll'), '')
     ecrire(os.path.join(sortie, TEMOIN), "Écrit par outils/construire-version-test.py : ce dossier est effacé et réécrit à chaque construction.\n")
     ecrire(os.path.join(sortie, 'planches.json'), json.dumps({'gardees': gardees, 'reprises': sorted(reprises),

@@ -22,8 +22,17 @@
     var q = ms.getAttribute('content').split('|');
     suivi = { sel: q[0], t0: +q[1], t1: +q[2], hors: q[3], debut: Date.now() };
   }
+  // La barre mesure 52 px, plus la zone sûre du bas quand le téléphone en a une (barre d'accueil d'iOS, en plein écran
+  // ou quand Safari replie ses barres) ; en plein écran, la page peut commencer sous la barre d'état (vt.css).
+  if (window.navigator.standalone === true) document.documentElement.style.paddingTop = 'env(safe-area-inset-top, 0px)';
+  function hauteurBarre() {
+    var b = document.getElementById('vt-barre');
+    var h = b ? b.getBoundingClientRect().height : 0;
+    return h > 0 ? h : BARRE;
+  }
   function ajuster() {
-    var vw = window.innerWidth, vh = window.innerHeight - BARRE;
+    var hb = hauteurBarre(), haut = parseFloat(window.getComputedStyle(document.documentElement).paddingTop) || 0;
+    var vw = window.innerWidth, vh = window.innerHeight - hb - haut;
     var entiere = Math.min(vw / L, vh / H);
     var z, h;
     ancre = false;
@@ -33,7 +42,7 @@
     if (!(z > 0)) { z = 1; h = H; ancre = false; }
     document.documentElement.style.setProperty('--vt-h', h + 'px');
     document.body.style.zoom = String(z);
-    document.body.style.paddingBottom = ancre ? (BARRE / z) + 'px' : '';
+    document.body.style.paddingBottom = ancre ? (hb / z) + 'px' : '';
     caler();
   }
   function caler() { if (ancre && !touche && !suivi) window.scrollTo(0, document.documentElement.scrollHeight); }
@@ -100,7 +109,9 @@
     }
   }, true);
   function demarrer() {
-    ajuster(); barre(); masquerConseil();
+    barre(); ajuster(); masquerConseil();
+    var b = document.getElementById('vt-barre');
+    if (b && window.ResizeObserver) new ResizeObserver(function () { ajuster(); }).observe(b);
     if (window.MutationObserver) new MutationObserver(masquerConseil).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-vt-masque'] });
   }
   window.addEventListener('resize', ajuster);
