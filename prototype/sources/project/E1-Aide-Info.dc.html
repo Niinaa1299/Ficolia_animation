@@ -267,7 +267,7 @@ class Component extends DCLogic {
     var place = PLACES.indexOf(this.props.infoPlace);
     if (place < 0) place = 0;
     var infoOn = (true) && (this.props.infoNiveaux !== 'Niveaux 3 et 4 seulement' || i >= 2);
-    var NIV = ["Une absence de signal n'est pas une preuve d'innocuité.", '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
+    var NIV = ["Une absence de signal ne prouve pas que les ingrédients sont sans effet.", '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
     return {
       is1: i === 0, is2: i === 1, is3: i === 2, is4: i === 3,
       bg: c.bg, fg: c.fg, rang: String(i + 1), s: s, fs: fs,

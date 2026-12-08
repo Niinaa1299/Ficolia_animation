@@ -1,6 +1,8 @@
 # Les mots à passer en langage courant — action 6 de l'audit du 18/10
 
-Ficolia · prototype · 03/12/2026 · préparé pour la porteuse, à sa demande (« action 6 : prépare le tableau des mots à remplacer »). Rien n'est appliqué : chaque ligne attend son choix.
+Ficolia · prototype · 03/12/2026 · préparé pour la porteuse, à sa demande (« action 6 : prépare le tableau des mots à remplacer »).
+
+**Ses choix, 08/12, mot pour mot** (décision 307) : sur « grossesse physiologique » : « on garde ce terme » ; sur « Retirer l'entrée (il me faut ton accord pour supprimer). » : « ok » ; « action 6 : ok pour le reste sauf pour les commentaires inscrits ». Lu ainsi : les recommandations de Claude valent pour toutes les lignes, sauf la ligne 1, où le terme reste tel quel (ni a ni b, aucune explication ajoutée). Appliqué le 08/12 : ligne 2 (a), ligne 3 (la phrase de l'écran ; le lexique, i), ligne 4 (rien), ligne 5a (i, l'entrée retirée), ligne 5b (la proposition). Le §3 reste à observer pendant le test.
 
 **D'où ça vient.** Plan d'action de l'audit du 18/10 (`Ficolia — note de reprise.md`, « Plan d'action de l'audit du 18/10 ») : « Passer en langage courant « grossesse physiologique », « innocuité », « INCI », « données nuancées, sans position formelle », « Signalé », puis tester ». L'audit simulait le regard d'une femme enceinte : ses constats sont des hypothèses, que le test hors cible doit vérifier.
 

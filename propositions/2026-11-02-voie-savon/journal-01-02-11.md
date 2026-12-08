@@ -288,3 +288,29 @@ Une modification de même longueur, par exemple un mot remplacé par un autre de
 - **Remis** : le tableau des mots (action 6, décision 305), `propositions/2026-12-03-mots-courants/tableau-mots.md` ; le plan du test hors cible (décision 306), `propositions/2026-12-03-test-hors-cible/plan.md`.
 - **Essai de faisabilité de la version de test** (brouillon de la session, rien dans le dépôt ni en ligne). Cinq planches copiées telles quelles, avec React et `support.js` du dépôt, servies comme pages web par un petit serveur local. Elles s'affichent sans erreur ; le lien « Lire les conditions d'utilisation » ouvre l'écran des conditions ; l'écran produit porte ses sept liens. Non essayé : un téléphone réel, GitHub Pages, les vidéos.
 - **Le parfum** : les trois points rappelés à sa demande ; le sens de son « ok » est demandé (amorces adoptées pour le test ?). Rien n'est appliqué.
+
+## 08/12 : les mots courants (décision 307)
+
+**Sa réponse, mot pour mot**, au tableau des mots (`propositions/2026-12-03-mots-courants/tableau-mots.md`) :
+- > grossesse physiologique — « on garde ce terme »
+- > Retirer l'entrée (il me faut ton accord pour supprimer). — « ok »
+- « action 6 : ok pour le reste sauf pour les commentaires inscrits »
+
+Lu ainsi : les recommandations de Claude valent pour toutes les lignes du tableau, sauf la ligne 1, où le terme reste tel quel (ni explication ajoutée, ni autre mot). Les « commentaires inscrits » sont les deux réponses écrites dans son message ; aucun commentaire nouveau sur le canevas depuis le 25/11.
+
+**Ce qui en est fait, dans le dépôt** (73 planches) :
+- Volet « i », niveau 1 : « Une absence de signal n'est pas une preuve d'innocuité. » devient « Une absence de signal ne prouve pas que les ingrédients sont sans effet. » (53 planches).
+- Signaler une erreur, étape de l'ingrédient : « Parcourez la liste INCI de ce produit, dans l'ordre de l'emballage. » devient « Parcourez la liste des ingrédients de ce produit, dans l'ordre de l'emballage. » (19 planches).
+- Lexique (`E6-Methode-Lexique`) : l'entrée « Liste INCI » devient « Liste des ingrédients (INCI) », sa définition ne change pas ; l'entrée « Signalé » est retirée.
+- Gel douche, niveau 1 (G1b, grossesse ; A1b, allaitement) : « Au moins un ingrédient de ce produit est signalé. Cependant, … » devient « Au moins un ingrédient de ce produit appelle l'attention. Cependant, leurs effets sont atténués car ce produit se rince. » (2 planches grossesse, 22 planches allaitement). C'est une phrase qu'elle avait validée le 20/11 : l'écart est à reporter dans CT-1.2 v2.
+- Inchangé : « grossesse physiologique » ; « signalé par précaution » (G3a, A3a, lexique), qui n'est pas la mention nue relevée par l'audit ; les textes propres aux traces (`E0-Trace-2`, `E0-Trace-5`, `EA-Ingredients-Spray-Mention`). Les traces « CADUC » qui partagent le gabarit ont reçu le changement, comme pour les décisions 295 et « bébé ».
+
+**Vérifié** :
+- Chaque remplacement a été compté avant d'être appliqué ; tous les comptes attendus sont tombés juste.
+- Les 73 planches ont été rendues avant et après (0 erreur). 65 images par défaut sont identiques au pixel près, sur les couleurs (RGB). Huit diffèrent. Six portent la phrase changée, visible par défaut : `E1-Verdict-Gel`, `E2-Verdict-Gel`, `E1-Allaitement-Gel`, `E2-Allaitement-Gel`, `EA-Verdict-Gel` (G1b ou A1b, toujours sur trois lignes), `E4-Signalement-Ingredient` (la phrase de l'étape). La septième, `E5-Info-Volet-N1`, montre le volet ouvert. La huitième, `E4-Signalement-Envoye`, diffère par son animation : un second rendu de la même version diffère au même endroit.
+- Le lexique, défilé jusqu'aux entrées concernées : « Signalé » a disparu entre « Détermine ce niveau » et « Fonction cosmétique », et les séparateurs restent réguliers ; « Liste des ingrédients (INCI) » tient sur une ligne.
+- `outils/verifier-liens.py` : aucun lien cassé.
+
+**Limites.**
+- Dans les 65 autres planches, le texte changé n'est visible que dans un autre état : volet fermé, autre niveau, autre étape. Il a été vérifié par le texte et par les comptes, pas par l'image.
+- Le rendu est celui du moteur local, pas le canevas.

@@ -435,7 +435,7 @@ class Component extends DCLogic {
     var place = PLACES.indexOf(this.props.infoPlace);
     if (place < 0) place = 0;
     var infoOn = (level) && (this.props.infoNiveaux !== 'Niveaux 3 et 4 seulement' || i >= 2);
-    var NIV = ["Une absence de signal n'est pas une preuve d'innocuité.", '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
+    var NIV = ["Une absence de signal ne prouve pas que les ingrédients sont sans effet.", '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
     return {
       isLevel: level, isRappel: e === 2, isIncomplet: e === 0, isStale: e === 1 && !fresh, isReeval: e === 3, reevalHaut: e === 3 && i >= 2,
       // Sorties propres à chaque état (29/10, fil 0d38b1c8) : « Retour » et « Ingrédients » restent dans l'état affiché.

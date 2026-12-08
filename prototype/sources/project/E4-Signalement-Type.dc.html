@@ -289,7 +289,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700; font-style: normal; text-decoration-line: none">Ingrédient concerné</h1>
 <span></span>
 </div>
-<p style="flex-shrink: 0; margin: 6px 24px 0 24px; font-size: 15px; line-height: 1.4; color: #6E5A6B; text-align: center">Parcourez la liste INCI de ce produit, dans l'ordre de l'emballage.</p>
+<p style="flex-shrink: 0; margin: 6px 24px 0 24px; font-size: 15px; line-height: 1.4; color: #6E5A6B; text-align: center">Parcourez la liste des ingrédients de ce produit, dans l'ordre de l'emballage.</p>
 <div style="flex: 0 1 auto; min-height: 0; margin: 18px 20px 34px 20px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; overflow-y: auto; display: flex; flex-direction: column">
 <sc-for list="{{ingredients}}" as="item" hint-placeholder-count="10">
 <button type="button" sc-camel-on-click="{{item.pick}}" style="flex-shrink: 0; width: 100%; box-sizing: border-box; min-height: 52px; padding: 8px 16px; border: 0; border-bottom: 1px solid #E7E1DA; background: transparent; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.3; text-align: left; cursor: pointer">{{item.inci}}</button>
