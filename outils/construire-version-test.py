@@ -42,9 +42,9 @@ RUNTIME = os.path.join(RACINE, 'outils', 'runtime')
 MOTEUR = ['react.production.min.js', 'react-dom.production.min.js', 'support.js']
 TEMOIN = '.version-de-test'  # le script n'efface qu'un dossier qu'il a lui-même écrit
 
-# Le lien prérempli du formulaire Google des commentaires (Google Forms › « Obtenir le lien prérempli »), tel que Google
-# le donne, la question « Écran » remplie avec le mot ECRAN, que chaque écran remplace par son nom
-# (propositions/2026-12-08-version-de-test/formulaire.md). None tant qu'il n'existe pas.
+# Le lien du formulaire des commentaires, où le mot ECRAN tient la place du nom de l'écran, que chaque écran remplace par
+# le sien (propositions/2026-12-08-version-de-test/formulaire.md). Google Forms : le lien prérempli, la question « Écran »
+# remplie avec ECRAN. Tally : le lien de partage suivi de ?ecran=ECRAN (champ caché « ecran »). None tant qu'il n'existe pas.
 FORMULAIRE = None
 
 # L'écran d'ouverture de l'application, et les parcours du menu (provisoires : proposition du 02/11,
@@ -345,8 +345,8 @@ def main():
     for _, planche in PARCOURS + [('départ', DEPART)]:
         if planche not in gardees:
             sys.exit(f'parcours vers une planche absente ou exclue : {planche}')
-    if FORMULAIRE is not None and (FORMULAIRE.count('ECRAN') != 1 or not FORMULAIRE.startswith('https://docs.google.com/forms/')):
-        sys.exit('FORMULAIRE : un lien prérempli de Google Forms, avec le mot ECRAN une seule fois, est attendu')
+    if FORMULAIRE is not None and (FORMULAIRE.count('ECRAN') != 1 or not FORMULAIRE.startswith(('https://docs.google.com/forms/', 'https://tally.so/r/'))):
+        sys.exit('FORMULAIRE : un lien Google Forms ou Tally, avec le mot ECRAN une seule fois, est attendu')
     for n in HAUTEUR_FIXE:
         if n not in textes:
             sys.exit(f'HAUTEUR_FIXE : planche inconnue {n}')
