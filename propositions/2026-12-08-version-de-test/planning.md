@@ -1,0 +1,50 @@
+# Version de test : le planning de la soirée du 08/12
+
+Ficolia · prototype · tâche 2.8 de `prototype/A-FAIRE.md`. Demande de la porteuse, 08/12, mot pour mot : « programme de cette soirée : finir la version test ! planning minutieux afin de ne rien laisser au hasard. on fonctionne étape par étape, tout est poussé pour ne rien perdre. »
+
+Forme choisie le 02/11 (décision 245) : un lien hors de claude.ai, qui ouvre le prototype comme une application téléchargée ; navigation libre ; un menu des parcours visible des testeurs ; les commentaires par un formulaire Google. Plan du test entier : `propositions/2026-12-03-test-hors-cible/plan.md`.
+
+Chaque étape se termine par un enregistrement poussé sur la branche `claude/magical-mendel-cwpmji` ; la case est cochée ici au même moment.
+
+## Les étapes
+
+| # | Étape | Qui | Ce qui prouve qu'elle est finie | État |
+| --- | --- | --- | --- | --- |
+| 0 | Les mots courants (décision 307) dans le dépôt | Claude | rendus avant et après comparés ; poussé | fait (`17cb076`) |
+| 1 | **Le parfum** (décision 308) : ton amorce du niveau 2 sous le verdict du lait corps, en grossesse et en allaitement, avec son étiquette de statut | Claude | rendus avant et après ; seules les images du lait corps au niveau 2 changent ; poussé | |
+| 2 | **Le script de construction** `outils/construire-version-test.py` : il copie les planches de l'application dans `docs/`, les règle pour le test, ajoute la barre « Parcours du test » et « Commenter cet écran », et écrit la page d'accueil du test | Claude | `docs/` construit ; poussé | |
+| 3 | **La vérification automatique**, dans un navigateur, gardée dans le dépôt pour chaque reconstruction : chaque écran s'ouvre sans erreur ; chaque lien mène à un écran qui existe ; les étiquettes de statut sont masquées ; la barre est là ; l'écran tient sur un iPhone et sur un petit Android | Claude | rapport sans erreur ; poussé | |
+| 4 | **Les dix parcours joués** de bout en bout, en cliquant comme une testeuse ; captures | Claude | une planche de captures par parcours, envoyée ; poussé | |
+| 5 | **Tes choix sur les captures** (R6) : les parcours, la page d'accueil du test, les textes entre crochets | toi | ta réponse | |
+| 6 | **Le formulaire Google** : je te donne les questions ; tu le crées, puis tu m'envoies son lien prérempli (champ « Écran ») | Claude, puis toi | le lien reçu | |
+| 7 | **Le formulaire relié**, version reconstruite et revérifiée | Claude | vérification de l'étape 3 sans erreur ; poussé | |
+| 8 | **GitHub Pages** : réglages du dépôt › Pages › « Deploy from a branch » › branche `claude/magical-mendel-cwpmji`, dossier `/docs` › Save | toi | l'adresse donnée par GitHub | |
+| 9 | **L'essai sur ton téléphone** : ouvrir l'adresse, jouer un parcours, envoyer un commentaire d'essai | toi | le commentaire d'essai reçu dans les réponses du formulaire | |
+| 10 | **Le canevas** (R2) : publier les décisions 307 et 308, après le contrôle R3 | Claude | empreintes en ligne identiques au dépôt | |
+| 11 | **Les traces** : journal, `A-FAIRE.md`, note de reprise (décisions), plan du 03/12 | Claude | poussé | |
+
+Les étapes 1 à 4 ne demandent rien à la porteuse ; elle peut répondre aux questions ci-dessous pendant ce temps. L'étape 10 peut se faire pendant les étapes 6, 8 et 9.
+
+## Ce qu'il te faut trancher ce soir
+
+1. **Les parcours du menu.** Les dix provisoires du 02/11 (`propositions/2026-11-02-version-de-test/proposition.md`) :
+   1. Le premier lancement : ouverture, accueil, conditions, demande de caméra.
+   2. Scanner un produit évalué (le lait corps) : écran produit, verdict grossesse, ingrédients.
+   3. La ligne allaitement du même produit : verdict, cases « À savoir », explications.
+   4. Un soin des mamelons : le renvoi « Crevasses ».
+   5. Un gel douche : le lien vers « Toilette des seins ».
+   6. Une recherche par nom, puis une recherche sans résultat.
+   7. Un produit inconnu : la figue, puis la contribution photo.
+   8. Sans connexion : un verdict gardé, puis un verdict à actualiser.
+   9. Un produit réévalué, depuis l'historique.
+   10. Signaler une erreur.
+2. **Les textes entre crochets** (« [Texte à rédiger…] ») : les laisser visibles et prévenir les testeurs sur la page d'accueil du test (proposé), ou autre chose.
+3. **« Ce que ça change »** (`CT-1.4`) : hors de ce test (proposé ; le registre, `T-540`, le destine au test avec la cible).
+
+## Ce qu'il faut savoir avant de mettre en ligne
+
+- **Le dépôt est public.** `docs/` y sera visible comme le reste du prototype, qui l'est déjà. L'adresse GitHub Pages est publique pour qui la connaît, et devinable (`https://<compte>.github.io/Ficolia_animation/`). Les pages demandent aux moteurs de recherche de ne pas les indexer, sans garantie.
+- **Les commentaires passent par Google** : à dire aux testeurs, et ne rien leur demander sur leur santé (la page d'accueil du test le dit).
+- **Ce n'est pas l'application** : chaque écran garde son propre état, comme sur le canevas ; un vrai scan est impossible ; le menu choisit le produit « scanné ».
+- **Le réseau** : Babel (si le moteur en a besoin), les polices et les vidéos de l'ouverture se chargent par Internet ; le premier chargement sera plus lent sur un réseau mobile.
+- **Pages sur une branche de travail** : chaque poussée sur la branche met le site à jour en une à deux minutes. Pendant les tests, ne rien pousser qui touche `docs/` sans ton accord.
