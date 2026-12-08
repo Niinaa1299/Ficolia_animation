@@ -1,7 +1,7 @@
 // Version de test (outils/construire-version-test.py) : mise à l'écran et barre d'outils, hors de l'application.
 (function () {
   'use strict';
-  var FORMULAIRE = null;
+  var FORMULAIRE = "https://tally.so/r/4a8E9o?ecran=ECRAN";
   var L = 390, H = 844, BARRE = 52, HMIN = 560;
   var fixe = !!document.querySelector('meta[name="vt-hauteur-fixe"]');
   function ecran() {

@@ -23,6 +23,8 @@ Un site web hors de claude.ai : le prototype en plein écran, comme une applicat
 
 **Ce que tu fais** : créer le formulaire Google avec mes questions et m'en donner le lien prérempli ; activer GitHub Pages (Paramètres du dépôt › Pages › « Deploy from a branch », branche `claude/magical-mendel-cwpmji`, dossier `/docs`) ; régler le partage. **À savoir** : le dépôt est public, donc la page le sera aussi, pour qui a le lien, sans mot de passe ; les commentaires passent par Google (à dire aux testeurs).
 
+**Mis à jour le 08/12** : le formulaire est sur Tally (décision 311), créé par toi et relié à la version de test (`https://tally.so/r/4a8E9o`, champ caché « ecran »). Le dépôt reste public pendant les tests et passe en privé après (décision 315) : sur l'offre gratuite de GitHub, le site s'arrête alors. Les étapes qui restent : `propositions/2026-12-08-version-de-test/planning.md`.
+
 **Les textes entre crochets** (« [Fonctions cosmétiques — à relever à la source] », « [Texte propre au niveau 2 — à rédiger avec la toxicologue] », les conditions…) restent visibles : on ne peut pas inventer un texte de toxicologue ou de juriste, même pour un test. Je propose de les laisser et de prévenir les testeurs (« entre crochets : un texte pas encore écrit »), et de placer les tâches sur des écrans qui n'en dépendent pas.
 
 ## 3. Le calendrier

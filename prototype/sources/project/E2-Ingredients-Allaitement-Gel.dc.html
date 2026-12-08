@@ -432,8 +432,9 @@ class Component extends DCLogic {
       sel = { inci: it.inci, fonctions: it.fonctions, courant: it.courant, isDet: it.type === 'det', bg: c.bg, fg: c.fg,
         fnColor: it.fonctions.charAt(0) === '[' ? MUTED : INK, ncColor: it.courant.charAt(0) === '[' ? MUTED : INK, routes: routes(it),
         // Mention « produit rincé » (D-112, A2 ; CT-1.4), étendue à la ligne allaitement (porteuse, 08/12, décision 313) :
-        // ingrédient signalé d'un produit rincé (le gel douche), hors signal majeur ; même déclencheur que la ligne grossesse.
-        showRince: key === 'Gel' && !incomplet && (it.type === 'sig' || (it.type === 'det' && (lvl === 1 || lvl === 2))) };
+        // ingrédient signalé d'un produit rincé (le gel douche), hors signal majeur ; même déclencheur que la ligne grossesse :
+        // jamais sur l'ingrédient qui détermine le niveau (porteuse, 08/12, décision 316).
+        showRince: key === 'Gel' && !incomplet && it.type === 'sig' };
     }
     // L'explication d'une mention de portée est la même à toutes les couleurs : elle dit ce que l'évaluation ne couvre pas.
     var heads = over.map(function (e, k) {

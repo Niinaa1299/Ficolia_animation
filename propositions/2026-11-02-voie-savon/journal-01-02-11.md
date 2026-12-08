@@ -407,3 +407,18 @@ Ses mots : « 1. tally 2. ok 3. ok 4. non pas d'avertissement, oui on laisse ».
 - **Publié** : un seul envoi, en mode « patch », version 153 (`1796765720-4931`).
 - **Après** : liste relue. Les 250 fichiers `project/` en ligne sont identiques au dépôt (ou à leur copie préparée), et les 101 envoyés s'y retrouvent à leur empreinte.
 - **Limite** : la vérification porte sur les octets, pas sur l'affichage dans la page du canevas. Les rendus des planches ont été regardés dans le dépôt (étapes 0, 1 et CT-1.4) ; je n'ai pas ouvert le canevas lui-même.
+
+## 08/12, suite : décisions 315 et 316, le formulaire Tally relié (étapes 6 et 7)
+
+- **Décision 315, le dépôt** : à sa question « avant ça, passer en mode privé ? aucune conséquence ? », trois voies (A : rester public et activer Pages ; B : privé avec une offre payante de GitHub ; C : privé, plus un second dépôt public avec la seule version de test). D'abord « ok » à C, puis : « on reste en public, après les test on passe en privé ». Rien n'est changé de mon côté ; Pages reste à elle (étape 8). Après les tests, sur l'offre gratuite, le passage en privé arrête le site.
+- **Décision 316, « ce que ça change »** : à « ne jamais afficher la mention sur l'ingrédient qui détermine le niveau », « oui je suis d'accord ». Le déclencheur des 17 planches (12 grossesse, 5 allaitement) ne retient plus que l'ingrédient signalé.
+  - Contrôle systématique, avant puis après : chaque niveau (et « Évaluation incomplète » sur la ligne allaitement), l'ingrédient qui détermine le niveau et l'ingrédient signalé, « rincé » allumé (146 rendus chaque fois). 28 changements, tous attendus : l'ingrédient qui détermine le niveau perd la mention aux niveaux 2 et 3, dans les 14 planches où il l'avait ; l'ingrédient signalé la garde partout. 0 erreur.
+  - Rendues avec leurs réglages par défaut, les 17 planches sont inchangées. `E1-Ingredients-Idee4` et `-Idee5` varient d'un rendu à l'autre, même sans modification ; rendues à nouveau, elles sont identiques, octet pour octet, à un rendu d'avant.
+  - Spécification mise à jour (§3, §4, §5, §7 point 1) et nouvelle capture : `propositions/2026-12-08-ct-1-4-ce-que-ca-change/determinant-sans-mention.png`.
+  - Écart à la lettre de `D-112` A2 (NB 1 à 3 dans un produit rincé) : à inscrire au registre, à soumettre au toxicologue.
+- **Le formulaire relié** (décision 311 ; étapes 6 et 7) : lien reçu, `https://tally.so/r/4a8E9o`. `FORMULAIRE` posé dans `outils/construire-version-test.py` ; version reconstruite (13 planches de la 316, et `vt.js`).
+  - Dans un navigateur, sur cinq écrans, « Commenter cet écran » ouvre dans un nouvel onglet `https://tally.so/r/4a8E9o?ecran=` suivi du nom de l'écran (par exemple « E1-Scan · Scanner »).
+  - Vérification complète, 180 planches × 2 écrans : 0 erreur ; les 68 « à voir » sont les mêmes qu'avant (comparés triés).
+  - Les onze parcours rejoués : 0 incident. Le parcours 5 montre toujours la mention sur l'ingrédient signalé.
+  - Les captures des parcours 5 et 10 diffèrent de celles de 21 h 29 par le seul lissage des lettres (écart maximal 86 à 92 sur 255, contenu identique). Ni la 316 ni le lien n'en sont la cause : le parcours 10 ne passe par aucune planche de la 316, et rejoués avec l'ancien `vt.js` les deux parcours donnent le même écart. Les autres parcours sont identiques à l'octet près (le 1 diffère par l'instant de l'animation). Les planches de captures du dépôt sont gardées.
+  - **Limite** : je n'ai pas pu ouvrir le formulaire (le réseau de la session n'atteint pas Tally). Que le champ caché s'appelle bien `ecran`, seul ton essai `?ecran=essai` le prouve (`formulaire.md`, §4 ; étape 9).

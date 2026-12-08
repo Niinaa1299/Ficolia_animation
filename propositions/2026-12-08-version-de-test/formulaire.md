@@ -41,6 +41,8 @@ J'y ajoute `?ecran=ECRAN` (par exemple `https://tally.so/r/abc123?ecran=ECRAN`).
 
 Pour l'essayer toi-même avant : ouvre ton lien suivi de `?ecran=essai`, envoie une réponse, puis regarde dans les réponses de Tally que la colonne `ecran` porte bien « essai ».
 
+**Reçu le 08/12** : `https://tally.so/r/4a8E9o`. Relié le même soir : sur chaque écran de la version de test, « Commenter cet écran » ouvre, dans un nouvel onglet, `https://tally.so/r/4a8E9o?ecran=` suivi du nom de l'écran (par exemple « E1-Scan · Scanner »), vérifié dans un navigateur sur cinq écrans. **Reste à toi** : l'essai `?ecran=essai`. Lui seul prouve que le champ caché de ton formulaire s'appelle bien `ecran` (sans accent, en minuscules) ; s'il porte un autre nom, Tally ignore le nom de l'écran sans rien signaler. Je n'ai pas pu ouvrir le formulaire : le réseau de la session n'atteint pas Tally.
+
 ## 5. Limites
 
 - **Non vérifié par Claude** (pages de Tally inaccessibles depuis la session) : où Tally héberge les réponses, ses sous-traitants, les cookies posés chez le testeur, les limites de l'offre gratuite. À lire dans la politique de confidentialité de Tally avant le test, ou à demander à la juriste si c'est utile.

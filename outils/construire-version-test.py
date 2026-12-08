@@ -45,7 +45,8 @@ TEMOIN = '.version-de-test'  # le script n'efface qu'un dossier qu'il a lui-mêm
 # Le lien du formulaire des commentaires, où le mot ECRAN tient la place du nom de l'écran, que chaque écran remplace par
 # le sien (propositions/2026-12-08-version-de-test/formulaire.md). Google Forms : le lien prérempli, la question « Écran »
 # remplie avec ECRAN. Tally : le lien de partage suivi de ?ecran=ECRAN (champ caché « ecran »). None tant qu'il n'existe pas.
-FORMULAIRE = None
+# Le formulaire Tally de la porteuse, reçu le 08/12 (décision 311).
+FORMULAIRE = 'https://tally.so/r/4a8E9o?ecran=ECRAN'
 
 # L'écran d'ouverture de l'application, et les parcours du menu (provisoires : proposition du 02/11,
 # propositions/2026-11-02-version-de-test/proposition.md ; la porteuse choisit).
