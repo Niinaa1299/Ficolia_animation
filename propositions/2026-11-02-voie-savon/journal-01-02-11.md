@@ -564,3 +564,8 @@ Tes mots, en réponse à mon message sur les fiches : « ok » à la variante «
   - vérification complète, 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » ;
   - onze parcours, 0 incident ; les panneaux des parcours 4 et 5 portent les deux phrases.
 - **Limite** : `E3-Produit-Actualiser` et `E3-Verdict-Actualiser` restent dans la version de test, car les écrans de scan et la planche commune des verdicts contiennent des liens vers elles. Ces liens ne s'affichent que pour le résultat de scan « Verdict à actualiser », qui n'est plus proposé, ou dans l'état « avec connexion » lui-même (`retAct`). La version de test ne montre ni l'un ni l'autre, et aucun parcours n'y mène.
+- **Le canevas, version 168** (`1796826081-67c3`, R2) :
+  - avant l'envoi, le canevas était en version 167 (`1796824813-f96b`). Ce n'est pas un envoi de ma part ; ses 250 fichiers du projet sont identiques au dépôt d'avant mes modifications (`b93c491`), empreinte par empreinte, et `canvas.json` aussi. Cette version ne change donc aucun fichier, et il n'y a aucune retouche à rapatrier. Je ne sais pas ce qui l'a créée ;
+  - les 34 planches changées (`f76db56`) ont été envoyées en un seul envoi « patch » ; aucune ne cite `assets/` ;
+  - après l'envoi, les 250 empreintes en ligne sont celles du dépôt.
+  - **La prochaine séance compare à la version 168.**

@@ -8,6 +8,7 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 
 **Mise à jour du 09/12, après-midi** (décisions 324 à 327 ; détail : journal, « 09/12, après-midi »)
 - **Fait, dans le dépôt** : la variante « avec connexion » du verdict à actualiser retirée du plan et du simulateur de scan (324, planches gardées) ; la phrase du panneau du renvoi sur 22 planches (325) ; le guide de séance validé (326).
+- **Publié, version 168** (`1796826081-67c3`, commit `f76db56`) : les 34 planches de 324 et 325. Avant l'envoi, le canevas était en version 167 (`1796824813-f96b`), qui n'est pas de moi : ses 250 fichiers sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 168.**
 - **327, une séance dédiée à tous les textes de l'application** (ta proposition : « Les phrases sont trop génériques. le chantier me semble plus gros qu'une simple relecture. ») : remplace la relecture des deux fiches (`CT-2.4`) ; les fiches restent en Proposition, non validées. Date à fixer.
 - **À toi** : la phrase du niveau 1 du volet « i » (1 ou 2) ; « [Ingrédient déterminant — exemple] » dans le formulaire de signalement (retirer ? mon choix : oui) ; le repère du parfum sur les dix listes allaitement du lait corps (garder ? mon choix : oui) ; la date de la séance des textes.
 
