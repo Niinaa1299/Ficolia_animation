@@ -644,7 +644,7 @@ class Component extends DCLogic {
       // Préséance de l'attribut : jamais « mamelon et aréole non évalués » ni la consigne d'évitement (D-214, étape 6).
       if (!incomplet) els.push(zoneInc
         ? { rang: 1, titre: 'Tétée : évaluation incomplète', sujet: 'Tétée', etat: 'évaluation incomplète', sujetA: 'Produit présent à la tétée', etatA: 'évaluation incomplète', texte: "Ce produit s'applique aussi sur le mamelon. Au moins un de ses ingrédients n'a pas pu être évalué pour la tétée.", ligne: true, ic: 'Zone' }
-        : { rang: 1, titre: 'Tétée évaluée', sujet: 'Tétée', etat: 'évaluée', sujetA: 'Produit présent à la tétée', etatA: 'pris en compte', texte: "Ce produit s'applique aussi sur le mamelon. Ce verdict tient compte de ce qui peut en rester au moment de la tétée.", ligne: true, ic: 'Zone', attribut: true });
+        : { rang: 1, titre: 'Tétée évaluée', sujet: 'Tétée', etat: 'évaluée', sujetA: 'Produit présent à la tétée', etatA: 'est pris en compte', texte: "Ce produit s'applique aussi sur le mamelon. Ce verdict tient compte de ce qui peut en rester au moment de la tétée.", ligne: true, ic: 'Zone', attribut: true });
     } else if (d.corps) {
       // L'évitement est fondu dans la ligne zone de tétée (G2.2) ; le même texte sur toutes les couleurs (D-257).
       // Piste A, sujet · état, l'état en gras, à la même taille (porteuse, 04/11, 14:52, fil 111f9ffa : sujetA et etatA, ses mots ;
@@ -653,15 +653,15 @@ class Component extends DCLogic {
       // une seule étiquette par case, tout en gras, au même niveau de lecture (porteuse, 04/11, fil 1c156675 : « on laisse la
       // carte comme ca tout en gras au même niveau = même niveau de lecture », puis « oui » pour toutes les cases) ; pour cette
       // case, ses mots, « du mamelon et de l'aréole » (« oui ») ; le titre du volet ne change pas (« garde le titre actuel »).
-      els.push({ rang: 1, titre: 'Mamelon et aréole non évalués', label: "Zone du mamelon et de l'aréole non évaluée", sujet: 'Mamelon et aréole', etat: 'non évalués', sujetA: 'Application du produit sur le mamelon', etatA: 'pas pris en compte', ligne: true, ic: 'Zone',
+      els.push({ rang: 1, titre: 'Mamelon et aréole non évalués', label: "Zone du mamelon et de l'aréole non évaluée", sujet: 'Mamelon et aréole', etat: 'non évalués', sujetA: 'Application du produit sur le mamelon', etatA: "n'est pas prise en compte", ligne: true, ic: 'Zone',
         texte: "Ce verdict vaut pour l'usage prévu du produit. Il ne tient pas compte d'une application sur le mamelon ou l'aréole." });
     }
     // « Inhalation du produit par le bébé non évaluée » (porteuse, 30/10) ; au registre : « Inhalation par le nourrisson non
     // évaluée » (D-260), qui remplaçait « Évaluation établie hors présence du nourrisson » (D-161).
-    if (d.hors) els.push({ rang: 1, titre: 'Inhalation du produit par le bébé non évaluée', sujet: 'Inhalation du produit par le bébé', etat: 'non évaluée', sujetA: 'Inhalation du produit par bébé', etatA: 'pas pris en compte', texte: "Ce verdict ne tient pas compte de ce qu'un bébé tout proche peut respirer de ce produit.", ic: 'Air' });
+    if (d.hors) els.push({ rang: 1, titre: 'Inhalation du produit par le bébé non évaluée', sujet: 'Inhalation du produit par le bébé', etat: 'non évaluée', sujetA: 'Inhalation du produit par bébé', etatA: "n'est pas prise en compte", texte: "Ce verdict ne tient pas compte de ce qu'un bébé tout proche peut respirer de ce produit.", ic: 'Air' });
     // « Contact avec la peau du bébé non évalué » (porteuse, 30/10) ; au registre : « Contact rapproché non évalué » (D-259) ;
     // même champ, M3 : le produit resté sur la peau de la mère passe sur celle du bébé.
-    if (d.contact) els.push({ rang: 2, titre: 'Contact avec la peau du bébé non évalué', sujet: 'Contact avec la peau du bébé', etat: 'non évalué', sujetA: 'Dépôt du produit sur la peau de bébé', etatA: 'pas pris en compte', ic: 'Contact',
+    if (d.contact) els.push({ rang: 2, titre: 'Contact avec la peau du bébé non évalué', sujet: 'Contact avec la peau du bébé', etat: 'non évalué', sujetA: 'Dépôt du produit sur la peau de bébé', etatA: "n'est pas pris en compte", ic: 'Contact',
       texte: 'Ce verdict ne tient pas compte du produit déposé sur la peau de bébé.' });
     if (vj && d.parfum) els.push({ rang: 3, titre: 'Produit parfumé', sujet: 'Parfum', etat: 'produit parfumé', sujetA: 'Produit parfumé', etatA: '',
       // Texte de la porteuse (04/11, 15:00, fil 8b340b1d), en version neutre (15:31 : « OK ») ; il remplace sa forme de 14:11
@@ -752,14 +752,15 @@ class Component extends DCLogic {
           openPuce: function () { self.setState({ puce: k, renvoi: false }); },
           sujet: e.sujet || e.titre, etat: e.etat || '', fsSujet: fs.sujet, fsEtat: fs.etat, label: e.label || e.titre,
           sujetA: e.sujetA || e.sujet || e.titre, etatA: e.etatA || '', hasEtatA: !!e.etatA, wSujetA: e.etatA ? '400' : '700',
-          ariaA: (e.sujetA || e.sujet || e.titre) + (e.etatA ? ', ' + e.etatA : '')
+          // État en phrase, accordé au sujet (porteuse, 09/12, fil e762595a : « tout accordé ») : sujet et état se lisent d'une traite.
+          ariaA: (e.sujetA || e.sujet || e.titre) + (e.etatA ? (/^(n'est|est) /.test(e.etatA) ? ' ' : ', ') + e.etatA : '')
         }, e);
       });
     }
     var pk = (below && (forme === FORMES[2] || forme === FORMES[4]) && st.puce != null && shown[st.puce]) ? shown[st.puce] : null;
     // Titre du volet aligné sur la case, « sujet : état » (porteuse, 04/11, 15:32, fil 111f9ffa : « aligne les ») ; le champ titre
     // garde l'ancien libellé, qui sert aux autres présentations de Baume-Jaune.
-    var puce = icons({ titre: pk ? (pk.sujetA ? pk.sujetA + (pk.etatA ? ' : ' + pk.etatA : '') : pk.titre) : '', texte: pk ? pk.texte : '', hasTexte: !!(pk && pk.texte), hasSrc: !!(pk && pk.src),
+    var puce = icons({ titre: pk ? (pk.sujetA ? pk.sujetA + (pk.etatA ? (/^(n'est|est) /.test(pk.etatA) ? ' ' : ' : ') + pk.etatA : '') : pk.titre) : '', texte: pk ? pk.texte : '', hasTexte: !!(pk && pk.texte), hasSrc: !!(pk && pk.src),
       srcName: pk && pk.src ? SRC[pk.src].name : '',
       showStatut: !!pk && this.props.statuts !== false, statut: pk && pk.prop ? 'Proposition' : 'Texte provisoire',
       openSrc: function () { self.setState({ src: pk ? pk.src : null, srcClosed: false, puce: null }); } }, pk);
