@@ -23,7 +23,20 @@
   - Avec eux, une page de référence où tous les textes sont posés par-dessus les vidéos et se modifient au même endroit.
   - Mode d'emploi, intégration au canevas et limites : `ouverture/LISEZMOI.md`.
 
+## Quand chaque animation joue, dans l'application (décision 323, 09/12)
+
+Pour l'étape Flutter. Règle proposée le 08/12 : plus un écran revient souvent, moins il bouge. Quatre propositions, que la porteuse a reçues d'un « ok » le 09/12 ; Claude recommandait oui aux quatre, et lit ce « ok » comme un oui aux quatre (à corriger si ce n'est pas le cas).
+
+1. **Connexion insuffisante ou absente, produit inconnu, service indisponible** : l'animation la première fois de la séance, l'image fixe ensuite. « La séance » : depuis l'ouverture de l'application, ou après 30 minutes sans s'en servir (durée arbitraire, à fixer).
+2. **Délai de connexion** : rien pendant la première seconde (le scanner reste à l'écran) ; puis un seul tour des cent pas (4,3 s), puis l'image fixe ; si le produit arrive pendant l'animation, il s'affiche aussitôt. Cela remplace la boucle de la décision 137, qui s'écartait du critère 2.2.2 des WCAG au-delà de 5 s.
+3. **Lancements suivants** : un écran de démarrage fixe, sans figue animée (sur iPhone, le fond du scanner ; sur Android, le symbole sur fond uni, que les versions récentes affichent d'elles-mêmes, à vérifier pour la version visée).
+4. **Mode économie d'énergie** : l'image fixe, comme avec « réduire les animations » (décision 179). La lecture de ce mode par Flutter reste à vérifier.
+
+Inchangé : les formulaires envoyés (signalement, photo, support) et la mise à jour obligatoire jouent leur animation à chaque fois ; la figue redevenue fraîche joue une seule fois, à la première ouverture après la mise à jour ; les animations sont dans l'application, jamais téléchargées. Limite : les fréquences sont estimées, sans donnée d'usage. Détail et sources : journal du prototype (`propositions/2026-11-02-voie-savon/journal-01-02-11.md`, 09/12).
+
+## Ce qui n'est pas exporté
+
 Ne sont pas exportés, parce qu'ils ne sont pas encore validés :
-- l'écran de chargement court des lancements suivants (à proposer) ;
+- l'écran de chargement court des lancements suivants : fixe et sans figue animée (décision 323), sa forme exacte reste à dessiner ;
 - l'aide au bon moment ;
 - les autres pistes des maquettes, gardées pour mémoire.

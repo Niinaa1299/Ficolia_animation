@@ -184,7 +184,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 style="margin: 8px 0 0 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.25">{{volet.titre}}</h2>
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Ce niveau porte sur la composition, dans ce type de produit.</p>
+<sc-if value="{{volet.niveau}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty; color: {{volet.couleur}}">{{volet.niveau}}</p>
+</sc-if>
 <sc-if value="{{volet.liste}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">[Pour une huile essentielle pure : phrase à écrire]</p>
 </sc-if>
@@ -312,7 +314,7 @@ class Component extends DCLogic {
     var place = PLACES.indexOf(this.props.infoPlace);
     if (place < 0) place = 0;
     var infoOn = (true) && (this.props.infoNiveaux !== 'Niveaux 3 et 4 seulement' || i >= 2);
-    var NIV = ["Une absence de signal ne prouve pas que les ingrédients sont sans effet.", '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
+    var NIV = ["Une absence de signal ne prouve pas que les ingrédients sont sans effet.", '', '', ''];
     return {
       is1: i === 0, is2: i === 1, is3: i === 2, is4: i === 3,
       bg: c.bg, fg: c.fg, rang: String(i + 1), s: s, fs: fs,

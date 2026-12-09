@@ -420,7 +420,7 @@ class Component extends DCLogic {
       showDetLink: hasDet,
       rangLabel: sansNiveau ? 'Niveau non établi' : 'Niveau ' + (i + 1) + ' sur 4',
       noteEval: ev >= 2,
-      noteEvalTexte: ev === 2 ? "Le type de ce produit n'a pas été précisé : ses ingrédients sont listés sans évaluation." : ev === 3 ? "Les données de ce verdict sont trop anciennes : les ingrédients sont listés sans évaluation jusqu'à leur mise à jour." : '',
+      noteEvalTexte: ev === 2 ? "Le type de ce produit n'a pas été précisé : ses ingrédients sont listés sans évaluation." : ev === 3 ? "Ce verdict n'a pas été mis à jour par le téléphone depuis trop longtemps : les ingrédients sont listés sans évaluation." : '',
       items: items, dets: dets, detBg: c.bg,
       parf: ({
         "Pastille foncée (encre)": { bg: '#321C31', fg: '#FFFFFF', bord: '0', pad: '6px 12px 6px 10px', marge: '0', chev: '#FFFFFF' },

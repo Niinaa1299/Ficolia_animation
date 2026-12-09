@@ -127,6 +127,27 @@ SUIVI = {'E1-Ouverture-Arbre': ('video.fxo-v1', 6.0, 7.75, '.fxo-ecran.fxo-e-un,
 
 LIGNE_MOTEUR = '<script src="./support.js"></script>'
 
+# Volet du « i » du verdict : aux niveaux 2 à 4, le texte propre au niveau n'est pas encore écrit (crochets, décision 314).
+# La version de test masque cette seule ligne ; le canevas la garde (porteuse, 09/12, point C de CT-1.5 : « ok » au choix 2).
+CROCHETS_VOLET = ["'[Texte propre au niveau %d — à rédiger avec la toxicologue]'" % k for k in (2, 3, 4)]
+LIGNE_VOLET = ('<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty; color: {{volet.couleur}}">'
+               '{{volet.niveau}}</p>')
+LIGNE_VOLET_MASQUABLE = '<sc-if value="{{volet.niveau}}" hint-placeholder-val="{{ true }}">\n' + LIGNE_VOLET + '\n</sc-if>'
+
+
+def masquer_crochets_volet(texte, nom, compte):
+    """Vide les textes entre crochets du volet « i » (niveaux 2 à 4) et n'affiche plus la ligne quand elle est vide."""
+    if LIGNE_VOLET not in texte:
+        if any(c in texte for c in CROCHETS_VOLET):
+            sys.exit(f'{nom} : crochets du volet « i » sans la ligne attendue')
+        return texte
+    if texte.count(LIGNE_VOLET) != 1 or any(texte.count(c) != 1 for c in CROCHETS_VOLET):
+        sys.exit(f'{nom} : volet « i » inattendu (ligne ou crochets absents ou multiples)')
+    for c in CROCHETS_VOLET:
+        texte = texte.replace(c, "''")
+    compte['volet « i » sans crochets'] = compte.get('volet « i » sans crochets', 0) + 1
+    return texte.replace(LIGNE_VOLET, LIGNE_VOLET_MASQUABLE)
+
 
 def rubriques():
     sys.dont_write_bytecode = True  # ne laisse pas de outils/__pycache__ derrière soi
@@ -446,6 +467,7 @@ def main():
                 + '<link rel="stylesheet" href="./vt.css">\n<script src="./vt.js" defer></script>')
         t = t.replace(LIGNE_MOTEUR, tete)
         t = regler(t, n, compte)
+        t = masquer_crochets_volet(t, n, compte)
         ecrire(os.path.join(app, n + '.dc.html'), t)
 
     for n in SUIVI:
