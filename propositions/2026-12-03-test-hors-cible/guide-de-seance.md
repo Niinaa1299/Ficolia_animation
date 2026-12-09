@@ -131,7 +131,7 @@ Le parcours montre le même produit aux quatre niveaux, pour l'exemple, avec un 
   - Pour la phrase : l'ingrédient compte moins, parce que le produit se rince.
 
   **Réussi** : les deux. **Partiel** : l'un des deux. **Échec** : aucun.
-- **Dépend de** : la fiche « Toilette des seins », qui doit être écrite et validée avant les séances (`CT-2.1`). Sinon, ne garde que la question « qu'est-ce que vous vous attendez à y trouver ? ».
+- **Dépend de** : la fiche « Toilette des seins », écrite le 09/12 (`CT-2.1`, Proposition), à valider avant les séances. Sinon, ne garde que la question « qu'est-ce que vous vous attendez à y trouver ? ». Pose cette question avant que la personne touche le petit rond : le panneau qui s'ouvre nomme déjà la fiche.
 
 ### Tâche 7. Ce que ça change (parcours 5, ligne grossesse ; `CT-1.4`, décision 313)
 
@@ -216,4 +216,4 @@ Aucune information de santé dans cette grille.
 - **Les critères sont de Claude**, tirés du plan du 03/12, du registre et des spécifications. Ils sont à valider par toi avant la première séance, et ne changent plus ensuite.
 - **La durée** : 60 minutes pour dix tâches, c'est serré. Les priorités du §3 disent quoi sauter.
 - **Les textes non écrits** : le texte propre aux niveaux 2 à 4 du volet « i » est masqué dans la version de test (décision 322). D'autres crochets restent visibles (314), dont le nom de l'ingrédient de la tâche 7.
-- **La tâche 6 dépend de la fiche « Toilette des seins »**, à écrire (`CT-2.1`) et à valider avant les séances.
+- **La tâche 6 dépend de la fiche « Toilette des seins »**, écrite le 09/12 (`CT-2.1`, Proposition), à valider avant les séances.

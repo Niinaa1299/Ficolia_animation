@@ -495,3 +495,38 @@ Tes mots, en réponse au relevé des phrases sous le verdict (CT-1.5) et aux qua
 - **Enregistré et poussé** (`b973ad2`).
 - **Le canevas, version 165** (`1796817631-819e`, R2) : avant l'envoi, canevas en `1796816592-c5c5` (tes commentaires), les 250 fichiers du projet identiques au dépôt d'avant mes modifications (aucune retouche) ; 55 planches envoyées en un seul envoi « patch », aucune ne porte de ressource ; après, les 250 empreintes en ligne sont celles du dépôt. Réponse postée dans le fil a5b20715, non résolu.
 - **Limites** : Chromium, pas Safari ; le relevé des phrases suit les liens visibles, pas ceux qui n'apparaissent qu'après un toucher ; la lecture de ton « ok » sur les animations est une interprétation.
+
+
+## 09/12, midi : les fiches « Toilette des seins » et « Crevasses » (CT-2.1, CT-2.2)
+
+Ta consigne : « 4. Ok », en réponse à « Relire les deux fiches (CT-2.4), si je les écris ». Les deux fiches sont écrites, en Proposition, à relire par toi puis par la toxicologue. Aucun numéro de décision : rien n'est validé.
+
+- **Sources relues à l'original le 09/12.** Le site de la HAS a été autorisé dans l'environnement de la session (ton accord, 09/12) pour cette lecture.
+  - ANAES, « Allaitement maternel – Mise en œuvre et poursuite dans les 6 premiers mois de vie de l'enfant », recommandations, mai 2002, chapitre VII.1, sans grade, donc accord professionnel (P3). La page de la HAS porte « Mis en ligne le 01 mai 2002 - Mis à jour le 19 juil. 2006 » et ne signale aucun texte de remplacement (`T-606`, première moitié).
+  - Revue Cochrane CD007366.pub2 (Dennis, Jackson, Watson, 15/12/2014) : dernière version Cochrane dans PubMed le 09/12 (`T-606`, seconde moitié). Deux revues plus récentes, hors Cochrane, sont à peser par la toxicologue. Barja-Ore et al., 2026 : lait maternel contre lanoline, aucune différence, certitude très faible. Atli et al., 2026 : méthodes non médicamenteuses, lait maternel compris, jugées utiles, avec prudence.
+- **Correction à porter au registre** : `D-191` cite l'ANAES sur les topiques par « insuffisamment évalués pour être recommandés ». Le texte dit : « En cas de lésions du mamelon, l'utilisation de topiques, de protège-mamelon et de coupelles d'allaitement a été insuffisamment évaluée pour être recommandée. » Le sens est le même, les guillemets ne l'étaient pas. Ma première version de la fiche « Crevasses » reprenait la citation fautive ; corrigée avant tout envoi. La citation de `D-191` sur l'hygiène est exacte, mot pour mot.
+- **« Toilette des seins »** (`E6-Fiche-ToiletteSeins`) :
+  - l'introduction est ton texte de la condition savon (17/10), repris mot pour mot ;
+  - « Pourquoi ce conseil » rend en mots simples « semble augmenter l'incidence des douleurs des mamelons » ;
+  - « Un conseil sur un geste » dit pourquoi la fiche paraît sur le verdict d'un nettoyant (`D-339`, motif 1) ;
+  - le rappel général est à la fin.
+- **« Crevasses »** (`E6-Fiche-Crevasses`) : les quatre points obligatoires de `D-274`, rien de plus.
+  - La cause et l'aide d'un professionnel, d'après l'ANAES.
+  - Les soins appliqués sur le mamelon, d'après Cochrane et l'ANAES.
+  - Ce que dit un verdict : il porte sur la composition et ne dit pas de renoncer à soigner.
+  - Le rappel général, à la fin.
+  - Pas de section « Sur le mamelon et l'aréole » (fil 9d5fb425, 04/11). Le dernier point en est voisin, mais `D-274` l'exige : c'est à toi de le garder ou non.
+- **Écarté, faute de place dans `D-274` ou par la règle `T-402`** :
+  - l'ANAES : « Une sensibilité douloureuse est souvent inévitable au début de l'allaitement » ; « La persistance de la douleur malgré une prise correcte du sein doit faire évoquer une pathologie, en particulier une mycose » ;
+  - Cochrane : la douleur redescend à un niveau léger vers 7 à 10 jours pour la plupart (une durée, `T-402`, et une forme de promesse).
+- **Contrôles** :
+  - rendus regardés, haut et bas de chaque fiche, 0 erreur ;
+  - version de test reconstruite : seules les deux fiches changent dans `docs/` ;
+  - vérification complète, 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » ;
+  - onze parcours, 0 incident ; les parcours 4 et 5 ouvrent les fiches, étiquettes de statut masquées.
+- **Reste visible dans les parcours 4 et 5** : la phrase du panneau du renvoi, « [Ce que la fiche apporte, en une phrase — à rédiger] », sur 24 planches de verdict. Proposition en conversation, rien n'est appliqué.
+- **Limites** :
+  - Chromium, pas Safari ;
+  - PubMed seulement pour Cochrane, la bibliothèque Cochrane n'a pas été consultée ;
+  - les deux revues de 2026 ne sont lues que par leur résumé ;
+  - « de la façon dont le bébé prend le sein » adoucit « une mauvaise prise du sein » de l'ANAES ; le sens est gardé, le mot ne l'est pas.

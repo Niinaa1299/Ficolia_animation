@@ -45,27 +45,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <p style="margin: 0; font-size: 13px; font-weight: 700; line-height: 1.3; letter-spacing: 0.08em; text-transform: uppercase; color: #6E5A6B">Allaitement</p>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Selon les recommandations professionnelles, la douche habituelle suffit : nettoyer les mamelons avant ou après une tétée complique inutilement l'allaitement.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.4; color: #6E5A6B">Source : ANAES, 2002 · [référence à vérifier]</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.4; color: #6E5A6B">Source : ANAES, recommandations sur l'allaitement maternel, 2002</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire · test hors cible (texte de la condition savon, 17/10)</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte de la condition savon (17/10), repris mot pour mot</span>
 </sc-if>
 </div>
 <section aria-labelledby="fc-1" style="display: flex; flex-direction: column; gap: 8px">
-<h2 id="fc-1" style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; text-wrap: balance">[Intertitre]</h2>
-<div style="padding: 12px 14px; border: 1.5px dashed #6E5A6B; border-radius: 14px; font-size: 15px; line-height: 1.4; color: #6E5A6B">[Texte de la section — à rédiger]</div>
+<h2 id="fc-1" style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; text-wrap: balance">Pourquoi ce conseil</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Selon ces mêmes recommandations, nettoyer les mamelons avant ou après une tétée semble rendre les douleurs des mamelons plus fréquentes.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.4; color: #6E5A6B">Source : ANAES, recommandations sur l'allaitement maternel, 2002</p>
+</section>
+<section aria-labelledby="fc-2" style="display: flex; flex-direction: column; gap: 8px">
+<h2 id="fc-2" style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; text-wrap: balance">Un conseil sur un geste</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ce conseil porte sur un geste, pas sur un produit. Il est le même pour tous les produits lavants. Le verdict d'un produit, lui, porte sur sa composition.</p>
 </section>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Pour toute question de santé, adressez-vous à un professionnel de santé.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Rappel général : sa place suivra le texte de la fiche</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Rappel général, à la fin de la fiche</span>
 </sc-if>
 </div>
-<section aria-labelledby="fc-2" style="display: flex; flex-direction: column; gap: 8px">
-<h2 id="fc-2" style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; text-wrap: balance">[Intertitre]</h2>
-<div style="padding: 12px 14px; border: 1.5px dashed #6E5A6B; border-radius: 14px; font-size: 15px; line-height: 1.4; color: #6E5A6B">[Texte de la section — à rédiger]</div>
-</section>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes à rédiger : toxicologue et porteuse</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition de Claude (09/12), à relire</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Citation relue le 09/12 dans le texte de l'ANAES</span>
 </sc-if>
 </div>
 </div>
@@ -166,11 +168,15 @@ class Component extends DCLogic {
       window.addEventListener('pointerdown', fxbMaj, true); window.addEventListener('keydown', fxbMaj, true); window.addEventListener('focusin', fxbMaj, true); } } catch (e) {}
 
     // Fiche « Toilette des seins », thème allaitement : cible de la troisième voie du savon (porteuse, 01/11 et 02/11 ; journal du 29/10, §37),
-    // ouverte depuis le verdict d'un nettoyant vert ou jaune. Gabarit repris de la fiche « Crevasses ». Texte d'introduction provisoire,
-    // pour le test hors cible (texte de la condition savon, 17/10). Textes à rédiger
-    // par la toxicologue et la porteuse : ni fréquence, ni quantité, ni durée (T-402), aucune supposition sur la lectrice (D-114, C1).
-    // Rappel général sur chaque fiche, là où le texte en a besoin : un renvoi ouvre la fiche sans passer par la liste
-    // (porteuse, 30/10 ; D-114, C8 ; O-27). Sa place exacte suivra le texte de la toxicologue.
+    // ouverte depuis le verdict d'un nettoyant vert ou jaune. Gabarit repris de la fiche « Crevasses ». Introduction : texte de la
+    // condition savon (17/10), repris mot pour mot. Sections : proposition de Claude (09/12, CT-2.1), à relire par la porteuse
+    // et la toxicologue : ni fréquence, ni quantité, ni durée (T-402), aucune supposition sur la lectrice (D-114, C1). Seule source :
+    // l'ANAES 2002 (P3, D-191 ; D-274 : P1 à P3 seulement), relue le 09/12 (recommandations de mai 2002, chapitre VII.1, sans
+    // grade, donc accord professionnel) : « Une hygiène quotidienne (douche) est suffisante. Le nettoyage des mamelons avant et/ou
+    // après une tétée semble augmenter l'incidence des douleurs des mamelons et complique inutilement l'allaitement. » La
+    // citation de D-191 est exacte. « Pourquoi ce conseil » rend en mots simples « semble augmenter l'incidence des douleurs
+    // des mamelons ». « Un conseil sur un geste » dit pourquoi la fiche paraît sur le verdict d'un
+    // nettoyant (D-339, motif 1). Rappel général à la fin (porteuse, 30/10 ; D-114, C8 ; O-27).
     return {
       fromMenu: true,
       showStatus: this.props.statuts !== false
