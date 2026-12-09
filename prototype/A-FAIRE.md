@@ -12,6 +12,7 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
   - 332 : le formulaire reprend les listes de l'ingrédient non reconnu, du type non précisé et du verdict à actualiser (8 verdicts, 19 formulaires) ; les six planches d'étude allaitement notent leur état et mènent au formulaire allaitement ;
   - 333 : tâche 8 bis « Un produit inconnu » au guide de séance, tâche 10 à 5 minutes.
 - **Contrôles** : 31 couples verdict → ingrédients concordants (8 discordaient) ; listes écran/formulaire identiques sur 27 des 28 verdicts du test et sur les six planches d'étude ; version de test : 0 erreur, 70 « à voir », onze parcours sans incident.
+- **Publié, version 173** (`1796832263-7274`, commit `d2d8355`) : les 63 planches. Avant l'envoi, le canevas était en version 172 (`1796831973-e4b7`), qui n'est pas de moi : ses 250 fichiers de planches sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques (les 19 copies préparées du formulaire comprises). **La prochaine séance compare à la version 173.**
 - **À toi** : `EA-Ingredients-Gel` n'a ni l'ingrédient signalé ni la mention « produit rincé » de la décision 313 (écart ancien, dans la version de test) : y appliquer 313 ? ; la date de la séance des textes (327).
 
 **Mise à jour du 09/12, soir** (décisions 328 à 330 ; détail : journal, « 09/12, soir »)

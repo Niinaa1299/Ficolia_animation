@@ -646,3 +646,8 @@ Tes mots, en réponse à mon message de 328 à 330 :
   2. Sur le canevas, la mémoire de session est commune à l'onglet. Si ton dernier geste dans l'onglet a mené d'un verdict à un écran des ingrédients, cette planche montre le niveau de ce verdict sur la page du canevas, jusqu'au geste suivant. Elle reprend son réglage dès qu'on touche la barre d'onglets ou une planche `E0`. C'est déjà le cas des boutons « Retour » (décision 288).
   3. Le niveau suit le verdict, pas les autres réglages de l'écran des ingrédients (panneau ouvert au départ, produit rincé, photosensibilité).
   4. Les autres limites de 330 restent : la carte du formulaire suit l'écran produit (278) ; les produits sans liste d'exemple prennent celle du lait corps.
+- **Le canevas, version 173** (`1796832263-7274`, commit `d2d8355`) :
+  - avant l'envoi, il était en version 172 (`1796831973-e4b7`), qui n'est pas de moi. Ses 250 fichiers de planches sont identiques au dépôt (commit `4c0ec80` et copies préparées) : aucune retouche à rapatrier ;
+  - envoyées : les 63 planches touchées. 44 directement ; les 19 du formulaire de signalement, qui référencent `assets/`, par `outils/preparer-publication.py` ;
+  - après l'envoi, 250 empreintes identiques au dépôt (les 19 copies préparées comprises) ;
+  - **la prochaine séance compare à la version 173.**
