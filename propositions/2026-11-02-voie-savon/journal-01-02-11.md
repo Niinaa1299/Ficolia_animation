@@ -524,6 +524,8 @@ Ta consigne : « 4. Ok », en réponse à « Relire les deux fiches (CT-2.4), si
   - version de test reconstruite : seules les deux fiches changent dans `docs/` ;
   - vérification complète, 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » ;
   - onze parcours, 0 incident ; les parcours 4 et 5 ouvrent les fiches, étiquettes de statut masquées.
+- **Enregistré et poussé** (`6b38e78`).
+- **Le canevas, version 166** (`1796818806-d120`, R2). Avant l'envoi, le canevas était en version 165 (`1796817631-819e`) et ses 250 fichiers du projet étaient identiques au dépôt d'avant mes modifications : aucune retouche de ta part. Les deux fiches ont été envoyées en un seul envoi « patch » ; elles n'utilisent aucune ressource. Après l'envoi, les 250 empreintes sont identiques au dépôt.
 - **Reste visible dans les parcours 4 et 5** : la phrase du panneau du renvoi, « [Ce que la fiche apporte, en une phrase — à rédiger] », sur 24 planches de verdict. Proposition en conversation, rien n'est appliqué.
 - **Limites** :
   - Chromium, pas Safari ;
