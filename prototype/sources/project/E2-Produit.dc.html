@@ -52,9 +52,12 @@ input::placeholder{color:#80707D;opacity:1}
 <p role="status" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0">{{srStatus}}</p>
 </div>
 <div style="flex-grow: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 16px 16px 12px 16px; background: #FFFFFF; border-radius: 28px 28px 0 0">
-<!-- Recherche sans connexion dans le catalogue embarqué (D-91, D-368 ; décision 287 : « à modéliser » ; porteuse, 25/11 : captures d'abord, puis l'encadré bleu d'information). Réglage « Sans connexion : recherche ». Texte : Proposition. -->
+<!-- Recherche sans connexion dans le catalogue embarqué (D-91, D-368 ; décision 287 : « à modéliser » ; porteuse, 25/11 : captures d'abord, puis l'encadré bleu d'information ; 08/12 : celui à « i », comme le message « pas de connexion », au lieu du bleu ardoise, fil 66d544cc). Réglage « Sans connexion : recherche ». Texte : Proposition. -->
 <sc-if value="{{hlCatalogue}}" hint-placeholder-val="{{ false }}">
-<p role="note" style="margin: 0 0 12px 0; padding: 12px 14px; border: 1px solid #C9D6E2; border-radius: 14px; background: #E9EFF4; font-size: 16px; line-height: 1.45; color: #2F4A62; text-wrap: pretty">Sans connexion : la recherche porte sur les produits enregistrés dans l'application.</p>
+<div role="note" style="margin: 0 0 12px 0; padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
+<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
+<p style="margin: 0; padding-top: 1px; font-size: 16px; line-height: 1.45; text-wrap: pretty">Sans connexion : la recherche porte sur les produits enregistrés dans l'application.</p>
+</div>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="display: inline-block; margin: 0 0 12px 0; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
 </sc-if>

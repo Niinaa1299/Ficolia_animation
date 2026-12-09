@@ -81,7 +81,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </div>
 </div>
 <!-- Liste d'ingrédients collée (D-344 ; porteuse, 05/11 : « oui modélise A et C ») : modélisée à côté des options de T-517, son inclusion au lancement se tranche au thème catalogue (CA-6.2, T-640). Textes : Proposition. -->
-<p role="note" style="margin: 12px 12px 0 12px; padding: 12px 14px; border: 1px solid #C9D6E2; border-radius: 14px; background: #E9EFF4; font-size: 16px; line-height: 1.45; color: #2F4A62; text-wrap: pretty">Verdict calculé sur une liste collée, non vérifiée sur l'emballage.</p>
+<p role="note" style="margin: 12px 12px 12px 12px; padding: 12px 14px; border: 1px solid #C9D6E2; border-radius: 14px; background: #E9EFF4; font-size: 16px; line-height: 1.45; color: #2F4A62; text-wrap: pretty">Verdict calculé sur une liste collée, non vérifiée sur l'emballage.</p>
 <section aria-label="Verdict" style="flex-shrink: 0; margin: {{vTop}} 12px 0 12px; padding: 20px 15px 18px 15px; border-radius: 24px; border: 1px solid rgba(0,0,0,0.16); background: {{bg}}; color: {{fg}}; display: flex; flex-direction: column; gap: 10px">
 <sc-if value="{{is1}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 10px">
@@ -337,7 +337,9 @@ class Component extends DCLogic {
       card: photo
         ? { flex: '1 1 auto', minH: '210px', maxH: '300px', photo: 'block', sep: '1px solid #E7E1DA' }
         : { flex: '0 0 auto', minH: '0px', maxH: 'none', photo: 'none', sep: 'none' },
-      vTop: photo ? '12px' : 'auto',
+      // L'encadré « liste collée » porte la marge de 12 px sous lui : la carte du verdict n'en ajoute pas, sinon 24 px avec la photo ; sans
+      // photo, « auto » la pousse vers le bas s'il reste de la place, sans jamais la coller à l'encadré (porteuse, 08/12, fil 7855b9fc).
+      vTop: photo ? '0px' : 'auto',
       showStatus: this.props.statuts !== false,
       // Phrases sous le verdict (CT-1.2 v2, 20/11), chemin choisi par produit d'exemple (table du 25/11, porteuse : « ok » ; décision 295).
       statusText: i === 1 ? 'Phrase validée (CT-1.3, le seul parfum)' : (function (ch) { return ch ? (i === 3 ? 'Libellé provisoire · phrase validée (CT-1.2, ' : 'Phrase validée (CT-1.2, ') + ch + ')' : 'Aucun chemin pour un produit rincé'; })(['G1a',null,'G3a','G4b'][i]),

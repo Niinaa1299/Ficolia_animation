@@ -80,7 +80,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </a>
 </div>
 </div>
-<div style="flex-shrink: 0; padding-top: 4px; position: sticky; bottom: 0; z-index: 2; background: #FFFFFF">
+<!-- La barre reste en bas de l'écran même quand le contenu est court (sans photo, le cadre ne fait que 132 px) : « margin-top: auto » (porteuse, 08/12, fil ec2527b0). -->
+<div style="flex-shrink: 0; margin-top: auto; padding-top: 4px; position: sticky; bottom: 0; z-index: 2; background: #FFFFFF">
 <nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FAF8F4; border: 1px solid #E7E1DA; box-shadow: 0 8px 24px rgba(50,28,49,0.10); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
 <a href="E1-Scan.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>

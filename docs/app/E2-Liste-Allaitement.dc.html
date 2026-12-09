@@ -115,7 +115,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </div>
 <sc-if value="{{isLevel}}" hint-placeholder-val="{{ true }}">
 <!-- Liste d'ingrédients collée (D-344 ; porteuse, 05/11 : « oui modélise A et C ») : modélisée à côté des options de T-517, son inclusion au lancement se tranche au thème catalogue (CA-6.2, T-640). Textes : Proposition. -->
-<p role="note" style="margin: 12px 12px 0 12px; padding: 12px 14px; border: 1px solid #C9D6E2; border-radius: 14px; background: #E9EFF4; font-size: 16px; line-height: 1.45; color: #2F4A62; text-wrap: pretty">Verdict calculé sur une liste collée, non vérifiée sur l'emballage.</p>
+<p role="note" style="margin: 12px 12px 12px 12px; padding: 12px 14px; border: 1px solid #C9D6E2; border-radius: 14px; background: #E9EFF4; font-size: 16px; line-height: 1.45; color: #2F4A62; text-wrap: pretty">Verdict calculé sur une liste collée, non vérifiée sur l'emballage.</p>
 <section aria-label="Verdict" style="flex-shrink: 0; margin: {{vTop}} 12px 0 12px; padding: 20px 15px 18px 15px; border-radius: {{vRadius}}; border: 1px solid rgba(0,0,0,0.16); background: {{bg}}; color: {{fg}}; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: flex-start; gap: 4px">
 <h2 style="flex: 1 1 auto; min-width: 0; margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">{{label}}</h2>
@@ -156,7 +156,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </sc-if>
 <sc-if value="{{isIncomplet}}" hint-placeholder-val="{{ false }}">
 <!-- Liste d'ingrédients collée (D-344 ; porteuse, 05/11 : « oui modélise A et C ») : modélisée à côté des options de T-517, son inclusion au lancement se tranche au thème catalogue (CA-6.2, T-640). Textes : Proposition. -->
-<p role="note" style="margin: 12px 12px 0 12px; padding: 12px 14px; border: 1px solid #C9D6E2; border-radius: 14px; background: #E9EFF4; font-size: 16px; line-height: 1.45; color: #2F4A62; text-wrap: pretty">Verdict calculé sur une liste collée, non vérifiée sur l'emballage.</p>
+<p role="note" style="margin: 12px 12px 12px 12px; padding: 12px 14px; border: 1px solid #C9D6E2; border-radius: 14px; background: #E9EFF4; font-size: 16px; line-height: 1.45; color: #2F4A62; text-wrap: pretty">Verdict calculé sur une liste collée, non vérifiée sur l'emballage.</p>
 <section aria-label="Verdict" style="flex-shrink: 0; margin: {{vTop}} 12px 0 12px; padding: 20px 15px 18px 15px; border: 1px solid #6E5A6B; border-radius: {{vRadius}}; background: #FAF8F4; color: #321C31; display: flex; flex-direction: column; gap: 10px">
 <h2 style="margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Évaluation incomplète</h2>
 <p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty; color: #6E5A6B">{{raison}}</p>
@@ -843,7 +843,9 @@ class Component extends DCLogic {
       card: photo
         ? { flex: '1 1 auto', minH: '190px', maxH: '300px', photo: 'block', sep: '1px solid #E7E1DA' }
         : { flex: '0 0 auto', minH: '0px', maxH: 'none', photo: 'none', sep: 'none' },
-      vTop: photo ? '12px' : 'auto',
+      // L'encadré « liste collée » porte la marge de 12 px sous lui : la carte du verdict n'en ajoute pas, sinon 24 px avec la photo ; sans
+      // photo, « auto » la pousse vers le bas s'il reste de la place, sans jamais la coller à l'encadré (porteuse, 08/12, fil 7855b9fc).
+      vTop: photo ? '0px' : 'auto',
       showStatus: this.props.statuts !== false
     };
     KEYS.forEach(function (k) { vals['c' + k] = k === key; });

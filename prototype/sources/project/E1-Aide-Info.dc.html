@@ -22,10 +22,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 .e1-volet{animation:e1-monte 280ms cubic-bezier(0.32,0.72,0,1)}
 .e1-voile{animation:e1-fondu 200ms cubic-bezier(0.23,1,0.32,1)}
 @media (prefers-reduced-motion:reduce){.e1-volet{animation:e1-fondu 200ms ease}}
+.e1-fond{transition:filter 320ms cubic-bezier(0.23,1,0.32,1)}
+@media (prefers-reduced-motion:reduce){.e1-fond{transition:none}}
 </style>
 </helmet>
 <div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
-<div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; padding-bottom: 12px">
+<div class="e1-fond" style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; padding-bottom: 12px; filter: {{fondFiltre}}">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
 <a href="E1-Produit.dc.html" aria-label="Retour au produit" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
@@ -138,7 +140,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <span>Signaler une erreur</span>
 </a>
 </div>
-<div style="flex-shrink: 0; padding-top: 8px">
+<div class="e1-fond" style="flex-shrink: 0; padding-top: 8px; filter: {{fondFiltre}}">
 <nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FAF8F4; border: 1px solid #E7E1DA; box-shadow: 0 8px 24px rgba(50,28,49,0.10); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
 <a href="E1-Scan.dc.html" aria-current="true" style="min-height: 56px; border-radius: 22px; background: #4C2944; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #FFF7F0; font-size: 12px; font-weight: 700">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
@@ -194,7 +196,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </div>
 </sc-if>
 <sc-if value="{{aideInfo}}" hint-placeholder-val="{{ true }}">
-<div role="note" aria-label="Conseil" style="position: absolute; z-index: 5; left: {{bulle.left}}px; bottom: {{bulle.bottom}}px; width: 260px; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
+<div role="note" aria-label="Conseil" style="position: absolute; z-index: 5; left: {{bulle.left}}px; bottom: calc({{bulle.bottom}}px + var(--vt-h, 844px) - 844px + clamp(0px, 844px - var(--vt-h, 844px), 45px)); width: 260px; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4; text-wrap: pretty">{{texteInfo}}</p>
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
 <sc-if value="{{aideStatut}}" hint-placeholder-val="{{ true }}">
@@ -362,8 +364,14 @@ class Component extends DCLogic {
     v.aideStatut = this.props.statuts !== false;
     var echelle = this.props.cible === "L'échelle (deuxième verdict)";
     v.bulle = echelle ? { left: 110, bottom: 555, pointe: 206 } : { left: 118, bottom: 482, pointe: 229 };
+    // Mesuré sur 844 px de haut. La version de test raccourcit l'écran du téléphone (--vt-h) : la bulle garde sa distance au
+    // haut, où sont le « i » et l'échelle ; et, l'écran étant plus court que le contenu, le cadre de la photo s'y tasse
+    // (jusqu'à 45 px), ce qui remonte le « i » et l'échelle d'autant (clamp). Sur le canevas, --vt-h n'existe pas : rien ne change.
     v.texteInfo = echelle ? (this.props.texteEchelle || "Ce repère se lit de gauche à droite : quatre niveaux, de « sans signal identifié » à « incompatible ».") : (this.props.texteInfo || "Touchez « i » pour comprendre ce niveau.");
     v.fermerAide = function () { self.setState({ aideVue: true }); };
+    // Tant que la bulle est là, l'écran derrière elle est en gris ; « Compris » (ou le « i », qui ferme la bulle) rend les
+    // couleurs, en fondu (sans fondu si « réduire les animations »). La bulle garde les siennes (porteuse, 08/12, fil 14547e9e).
+    v.fondFiltre = v.aideInfo ? 'grayscale(1)' : 'none';
     return v;
   }
 }

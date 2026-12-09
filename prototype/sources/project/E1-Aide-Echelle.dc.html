@@ -194,7 +194,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </div>
 </sc-if>
 <sc-if value="{{aideInfo}}" hint-placeholder-val="{{ true }}">
-<div role="note" aria-label="Conseil" style="position: absolute; z-index: 5; left: {{bulle.left}}px; bottom: {{bulle.bottom}}px; width: 260px; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
+<div role="note" aria-label="Conseil" style="position: absolute; z-index: 5; left: {{bulle.left}}px; bottom: calc({{bulle.bottom}}px + var(--vt-h, 844px) - 844px + clamp(0px, 844px - var(--vt-h, 844px), 45px)); width: 260px; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4; text-wrap: pretty">{{texteInfo}}</p>
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
 <sc-if value="{{aideStatut}}" hint-placeholder-val="{{ true }}">
@@ -362,6 +362,9 @@ class Component extends DCLogic {
     v.aideStatut = this.props.statuts !== false;
     var echelle = this.props.cible === "L'échelle (deuxième verdict)";
     v.bulle = echelle ? { left: 110, bottom: 555, pointe: 206 } : { left: 118, bottom: 482, pointe: 229 };
+    // Mesuré sur 844 px de haut. La version de test raccourcit l'écran du téléphone (--vt-h) : la bulle garde sa distance au
+    // haut, où sont le « i » et l'échelle ; et, l'écran étant plus court que le contenu, le cadre de la photo s'y tasse
+    // (jusqu'à 45 px), ce qui remonte le « i » et l'échelle d'autant (clamp). Sur le canevas, --vt-h n'existe pas : rien ne change.
     v.texteInfo = echelle ? (this.props.texteEchelle || "Ce repère se lit de gauche à droite : quatre niveaux, de « sans signal identifié » à « incompatible ».") : (this.props.texteInfo || "Touchez « i » pour comprendre ce niveau.");
     v.fermerAide = function () { self.setState({ aideVue: true }); };
     return v;
