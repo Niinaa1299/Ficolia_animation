@@ -651,3 +651,18 @@ Tes mots, en réponse à mon message de 328 à 330 :
   - envoyées : les 63 planches touchées. 44 directement ; les 19 du formulaire de signalement, qui référencent `assets/`, par `outils/preparer-publication.py` ;
   - après l'envoi, 250 empreintes identiques au dépôt (les 19 copies préparées comprises) ;
   - **la prochaine séance compare à la version 173.**
+
+## 09/12, nuit : décisions 334 et 335
+
+Tes mots, en réponse à ma question « J'ajoute l'ingrédient signalé et la mention « produit rincé » à `EA-Ingredients-Gel`, puis je publie cette planche et je reconstruis la version de test avant la relecture complète ? » : « oui, la séance des textes interviendra après la relecture complete pour les tests ».
+
+- **334, la décision 313 sur les listes `EA-Ingredients-*`** :
+  - la liste allaitement du gel douche reçoit « [Ingrédient signalé — exemple] », et son panneau la mention « L'incidence de cet ingrédient sur le verdict reste limitée, car ce produit se rince. », dans la forme de la décision 316 (jamais sur l'ingrédient qui détermine le niveau ; pas de mention si l'évaluation est incomplète) ;
+  - appliqué à `EA-Ingredients-Gel`, et aussi aux quatre autres planches de la même famille (`EA-Ingredients-Baume`, `-Lait`, `-Spray`, `-Spray-Mention`). Elles portent la même liste du gel, que leur réglage « Produit d'exemple » affiche. C'est ainsi que 313 avait été posée le 08/12 : sur toutes les listes allaitement qui portent le gel, y compris celles dont le produit par défaut est un autre. Ces quatre planches ne changent pas avec leurs réglages par défaut.
+- **335, la séance des textes (327)** : elle aura lieu après la relecture complète faite pour les tests. Sa date reste à fixer ; ta réponse ne dit pas si elle vient avant ou après les séances de test des 12 et 13/12.
+- **Contrôles** :
+  - rendus avant et après des cinq planches : seule `EA-Ingredients-Gel` change (une ligne de plus dans la liste) ; les quatre autres sont identiques au pixel près ;
+  - le panneau de l'ingrédient signalé, aux niveaux 1 et 2 et en évaluation incomplète, est identique au pixel près à celui de `E1-Ingredients-Allaitement-Gel`, la planche qui portait déjà 313. Réglées sur le gel, `EA-Ingredients-Baume`, `-Lait` et `-Spray` sont aussi identiques à elle. `-Spray-Mention` en diffère seulement sous le panneau : c'est une variante d'étude, avec sa mention en tête de liste ;
+  - version de test reconstruite : 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » ; onze parcours, 0 incident ;
+  - listes de l'écran des ingrédients et du formulaire : **28 verdicts sur 28 identiques** (l'écart de `EA-Verdict-Gel` est corrigé).
+- **Limite** : `EA-Ingredients-Spray-Mention` n'est pas dans la version de test ; sa correction ne se voit que sur le canevas, en réglant son produit sur le gel.

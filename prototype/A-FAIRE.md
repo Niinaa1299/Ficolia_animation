@@ -6,6 +6,11 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 09/12, nuit** (décisions 334 et 335 ; détail : journal, « 09/12, nuit »)
+- **Fait** : 334, l'ingrédient signalé et la mention « produit rincé » (313, forme 316) sur la liste allaitement du gel des cinq planches `EA-Ingredients-*` ; listes écran/formulaire identiques sur les 28 verdicts du test ; version de test : 0 erreur, onze parcours sans incident.
+- **Décidé** : 335, la séance des textes (327) aura lieu après la relecture complète de la version de test. Date à fixer.
+- **Ensuite** : la relecture complète de la version de test, puis le contrôle du lien en ligne.
+
 **Mise à jour du 09/12, fin de soirée** (décisions 331 à 333 ; détail : journal, « 09/12, fin de soirée »)
 - **Fait** :
   - 331 : l'écran des ingrédients suit le niveau du verdict d'où l'on arrive (14 listes ; 16 verdicts allaitement notent aussi la zone de tétée) ;
@@ -13,7 +18,7 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
   - 333 : tâche 8 bis « Un produit inconnu » au guide de séance, tâche 10 à 5 minutes.
 - **Contrôles** : 31 couples verdict → ingrédients concordants (8 discordaient) ; listes écran/formulaire identiques sur 27 des 28 verdicts du test et sur les six planches d'étude ; version de test : 0 erreur, 70 « à voir », onze parcours sans incident.
 - **Publié, version 173** (`1796832263-7274`, commit `d2d8355`) : les 63 planches. Avant l'envoi, le canevas était en version 172 (`1796831973-e4b7`), qui n'est pas de moi : ses 250 fichiers de planches sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques (les 19 copies préparées du formulaire comprises). **La prochaine séance compare à la version 173.**
-- **À toi** : `EA-Ingredients-Gel` n'a ni l'ingrédient signalé ni la mention « produit rincé » de la décision 313 (écart ancien, dans la version de test) : y appliquer 313 ? ; la date de la séance des textes (327).
+- **À toi** : ~~`EA-Ingredients-Gel` n'a ni l'ingrédient signalé ni la mention « produit rincé » de la décision 313 (écart ancien, dans la version de test) : y appliquer 313 ?~~ « oui », fait (334) ; ~~la date de la séance des textes (327)~~ : après la relecture complète (335), date à fixer.
 
 **Mise à jour du 09/12, soir** (décisions 328 à 330 ; détail : journal, « 09/12, soir »)
 - **Tes réponses aux trois points de l'après-midi** :
