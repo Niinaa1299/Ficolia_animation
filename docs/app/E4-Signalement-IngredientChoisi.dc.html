@@ -584,6 +584,7 @@ class Component extends DCLogic {
       var allait = meme ? e.ligne === 'allaitement' : allaitPlanche;
       var niv = meme && typeof e.niveau === 'number' ? e.niveau : { Lait: 1, Gel: 0, Spray: 1, Baume: 1 }[key];
       var inc = meme && !!e.incomplet;
+      var ev = meme && typeof e.evaluation === 'string' ? e.evaluation : null;
       var GROSSESSE = ['Aqua', 'Glycerin', 'Caprylic/Capric Triglyceride', '[Ingrédient signalé — exemple]', 'Butyrospermum Parkii Butter', '[Ingrédient déterminant — exemple]', 'Parfum', '[Ingrédient — exemple A]', '[Ingrédient — exemple B]', '[Ingrédient — exemple C]', '[Ingrédient déterminant — exemple 2]'];
       var L = {
         Lait: ['Aqua', 'Glycerin', '[Ingrédient signalé — exemple]', '[Ingrédient déterminant — exemple]', 'Parfum', '[Ingrédient — exemple A]', '[Ingrédient — exemple B]'],
@@ -595,6 +596,10 @@ class Component extends DCLogic {
       // incomplète ; en grossesse, pas non plus au niveau 2 du lait corps, où le parfum détermine le niveau.
       var liste, garde;
       if (allait) { liste = L[key]; garde = !inc && niv >= 1; }
+      // Décision 332 : évaluation incomplète ou verdict à actualiser, mêmes listes que E3-Ingredients-Incomplet, -TypeNonPrecise et
+      // -Actualiser : aucun niveau affiché, donc aucun exemple déterminant ; l'ingrédient non reconnu est dans la liste de son cas.
+      else if (key === 'Lait' && ev) { liste = GROSSESSE.slice(); garde = false;
+        if (ev === 'Ingrédient non reconnu') liste.splice(liste.indexOf('Parfum'), 0, '[Ingrédient non reconnu — exemple]'); }
       else if (key === 'Lait') { liste = GROSSESSE; garde = niv >= 2; }
       else { liste = L[key]; garde = niv >= 1; }
       return liste.filter(function (n) { return garde || n.indexOf('[Ingrédient déterminant — exemple') !== 0; });

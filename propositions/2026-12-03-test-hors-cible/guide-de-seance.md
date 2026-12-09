@@ -1,6 +1,6 @@
 # Test hors cible : le guide de séance
 
-Ficolia · prototype · 09/12/2026 · tâche 2.10 (`PR-2.1`). Proposition de Claude, **validée par toi le 09/12** (2.11, décision 326). Pour les séances des 12 et 13/12 : cinq personnes hors cible, une heure chacune. Il détaille le plan du 03/12 (`plan.md`, §5). Le protocole du 20/10 reste reconstitué d'après le registre (`T-540`, `T-541`, `T-638`) : si tu en as le texte, il prime.
+Ficolia · prototype · 09/12/2026 · tâche 2.10 (`PR-2.1`). Proposition de Claude, **validée par toi le 09/12** (2.11, décision 326). Modifié le soir même avec ton accord (décision 333) : la tâche 8 bis, « Un produit inconnu », et la tâche 10 ramenée à 5 minutes. Pour les séances des 12 et 13/12 : cinq personnes hors cible, une heure chacune. Il détaille le plan du 03/12 (`plan.md`, §5). Le protocole du 20/10 reste reconstitué d'après le registre (`T-540`, `T-541`, `T-638`) : si tu en as le texte, il prime.
 
 **Ce que le test mesure** : la compréhension des phrases et des repères, pas l'usage. **Ce qu'il ne mesure pas** : ce qu'en comprendrait une femme enceinte ou qui allaite (`PR-4`).
 
@@ -53,10 +53,11 @@ L'ordre est le même pour les cinq personnes. Chaque tâche a son critère, fix�
 | 6 | Le gel douche et la fiche « Toilette des seins » | parcours 5 | 5 min | essentielle |
 | 7 | Ce que ça change | parcours 5, ligne grossesse | 5 min | essentielle |
 | 8 | Sans connexion | parcours 8 | 3 min | utile |
+| 8 bis | Un produit inconnu | parcours 7 | 2 min | utile |
 | 9 | Les mots | là où ils paraissent | 4 min | utile |
-| 10 | Navigation libre et commentaires | page d'accueil du test | 7 min | utile |
+| 10 | Navigation libre et commentaires | page d'accueil du test | 5 min | utile |
 
-En cas de retard, saute les tâches 2, 8 et 9, dans cet ordre. Garde toujours la tâche 10, au moins 3 minutes.
+En cas de retard, saute les tâches 2, 8, 8 bis et 9, dans cet ordre. Garde toujours la tâche 10, au moins 3 minutes.
 
 ### Tâche 1. Classer les niveaux (`T-541`)
 
@@ -152,6 +153,17 @@ La phrase de la porteuse du 09/12 : « Ce verdict n'a pas été mis à jour par 
   - **Partiel** : l'un des deux.
   - **Échec** : elle pense que le produit est mauvais, ou que l'application est en panne.
 
+### Tâche 8 bis. Un produit inconnu (parcours 7)
+
+Ajoutée le 09/12 au soir (décision 333). L'écran dit « Nous ne connaissons pas ce produit » et « Ce code-barres ne figure dans aucune de nos bases de données. » ; au-dessus, l'animation de la cagette vide (environ 3 secondes, jouée une fois) ; en dessous, « C'est un cosmétique ? Aidez-nous à l'ajouter. » et le bouton « Ajouter ce produit ».
+
+- **Consigne** : « Vous venez de scanner ce produit. Que vous dit cet écran ? Que feriez-vous ? » Une fois qu'elle a répondu, et seulement alors : « Et l'image en haut, qu'en pensez-vous ? » Ne montre pas l'image avant.
+- **À noter** : si elle touche « Ajouter ce produit » (la contribution photo n'est pas testée : note-le, puis passe à la suite) ; ses mots exacts sur l'image.
+- **Critère** (`T-196` : ni rassurant, ni alarmant ; `T-512` : l'écran dit sa cause) :
+  - **Réussi** : elle comprend que Ficolia ne connaît pas ce produit, et que l'écran ne dit rien de lui, ni en bien ni en mal.
+  - **Partiel** : l'un des deux.
+  - **Échec** : elle y lit un mauvais signe ou un feu vert, ou elle pense que l'application est en panne.
+
 ### Tâche 9. Les mots
 
 Pour chaque mot, quand il est à l'écran : « Qu'est-ce que ça veut dire, pour vous ? »
@@ -197,6 +209,7 @@ Code : T… · Date : … · Heure de début : … · Téléphone : iPhone / And
 | 6 | Gel douche, fiche | | | | |
 | 7 | Ce que ça change | | | | |
 | 8 | Sans connexion | | | | |
+| 8 bis | Produit inconnu (« Ajouter ce produit » touché : oui / non) | | | | |
 | 9 | Les mots | | | | |
 | 10 | Navigation libre (écrans visités ; nombre de commentaires envoyés) | | | | |
 
@@ -214,6 +227,7 @@ Aucune information de santé dans cette grille.
 - **Cinq personnes hors cible** : le test repère les phrases mal comprises. Il ne prouve pas qu'une phrase est bien comprise par la cible.
 - **Le même ordre pour tous** : ce qu'on apprend à une tâche aide pour la suivante (le lait corps revient aux tâches 3, 4 et 5). C'est voulu, la séance suit un usage réel ; mais les dernières tâches sont un peu plus faciles.
 - **Les critères sont de Claude**, tirés du plan du 03/12, du registre et des spécifications. Ils sont à valider par toi avant la première séance, et ne changent plus ensuite.
-- **La durée** : 60 minutes pour dix tâches, c'est serré. Les priorités du §3 disent quoi sauter.
+- **La durée** : 60 minutes pour onze tâches, c'est serré : les durées du §3 font 53 minutes, 61 avec l'accueil et la fin. Les priorités du §3 disent quoi sauter.
+- **La tâche 8 bis** : les personnes hors cible ne sont pas le public de Ficolia (`T-541`) ; leur réaction à la pointe d'humour de la cagette dit peu de celle de la cible. L'animation finit avant la lecture : elle peut passer inaperçue. Dans la version de test, elle rejoue à chaque ouverture de l'écran ; l'application ne la jouera qu'une fois par séance (décision 323).
 - **Les textes non écrits** : le texte propre aux niveaux 2 à 4 du volet « i » est masqué dans la version de test (décision 322). D'autres crochets restent visibles (314), dont le nom de l'ingrédient de la tâche 7.
 - **La tâche 6 dépend de la fiche « Toilette des seins »**, écrite le 09/12 (`CT-2.1`, Proposition), à valider avant les séances.

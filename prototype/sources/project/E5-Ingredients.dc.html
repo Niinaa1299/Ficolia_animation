@@ -267,6 +267,15 @@ class Component extends DCLogic {
     ];
     var i = OPTS.indexOf(this.props.niveau);
     if (i < 0) i = 1;
+    // Décision 331 (porteuse, 09/12 : « ok ») : arrivé ici depuis un verdict (dernier pas de « ficolia-pile », parti du verdict noté
+    // dans « ficolia-verdict »), l'écran prend le niveau de ce verdict s'il est du même produit et de la même ligne (« ficolia-verdict-etat »,
+    // décision 330). Planche ouverte seule sur le canevas, ou arrivée d'ailleurs : son réglage reste.
+    var fxnEtat = (function (moi) { try {
+      var p = JSON.parse(sessionStorage.getItem('ficolia-pile') || '[]'), d = Array.isArray(p) ? p[p.length - 1] : null;
+      var e = JSON.parse(sessionStorage.getItem('ficolia-verdict-etat') || 'null');
+      return d && e && d.vers === moi && d.de === sessionStorage.getItem('ficolia-verdict') ? e : null; } catch (x) { return null; } })('E5-Ingredients.dc.html');
+    if (fxnEtat && fxnEtat.ligne === (this.props.ligne === 'Allaitement' ? 'allaitement' : 'grossesse')
+      && (fxnEtat.nom == null || fxnEtat.nom === 'Lait corps nourrissant') && fxnEtat.niveau >= 0 && fxnEtat.niveau <= 3) i = fxnEtat.niveau;
     var c = PAL[i];
     var s = {};
     PAL.forEach(function (l, k) {

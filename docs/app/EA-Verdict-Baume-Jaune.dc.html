@@ -653,8 +653,9 @@ class Component extends DCLogic {
     var zoneInc = !!d.attribut && this.props.zone === 'Évaluation incomplète';
     // L'état incomplet ne s'affiche seul que si rien n'est établi au-dessus du vert ; sinon il devient une mention (D-147 ; D-214, étape 8).
     var incomplet = lvl === 4 || (zoneInc && lvl === 0);
-    // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau).
-    try { window.__fxoEtat = { nom: d.nom, ligne: 'allaitement', niveau: lvl, incomplet: incomplet }; } catch (e) {}
+    // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau) ;
+    // décision 331 : l'écran des ingrédients le lit aussi, zone de tétée comprise.
+    try { window.__fxoEtat = { nom: d.nom, ligne: 'allaitement', niveau: lvl, incomplet: incomplet, zone: zoneInc }; } catch (e) {}
     var vj = !incomplet && lvl <= 1;
     // Éléments sous la couleur (D-214, étape 6 ; bloc G) : les mentions de portée s'affichent sur toutes les couleurs, sans source ;
     // les conditions, sur le vert et le jaune seulement, avec leur source (G2.1). Rang : ingestion ou inhalation par le nourrisson,

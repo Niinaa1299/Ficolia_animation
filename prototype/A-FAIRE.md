@@ -6,6 +6,14 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 09/12, fin de soirée** (décisions 331 à 333 ; détail : journal, « 09/12, fin de soirée »)
+- **Fait** :
+  - 331 : l'écran des ingrédients suit le niveau du verdict d'où l'on arrive (14 listes ; 16 verdicts allaitement notent aussi la zone de tétée) ;
+  - 332 : le formulaire reprend les listes de l'ingrédient non reconnu, du type non précisé et du verdict à actualiser (8 verdicts, 19 formulaires) ; les six planches d'étude allaitement notent leur état et mènent au formulaire allaitement ;
+  - 333 : tâche 8 bis « Un produit inconnu » au guide de séance, tâche 10 à 5 minutes.
+- **Contrôles** : 31 couples verdict → ingrédients concordants (8 discordaient) ; listes écran/formulaire identiques sur 27 des 28 verdicts du test et sur les six planches d'étude ; version de test : 0 erreur, 70 « à voir », onze parcours sans incident.
+- **À toi** : `EA-Ingredients-Gel` n'a ni l'ingrédient signalé ni la mention « produit rincé » de la décision 313 (écart ancien, dans la version de test) : y appliquer 313 ? ; la date de la séance des textes (327).
+
 **Mise à jour du 09/12, soir** (décisions 328 à 330 ; détail : journal, « 09/12, soir »)
 - **Tes réponses aux trois points de l'après-midi** :
   - 328 : sur la ligne allaitement du lait corps, le parfum ne détermine plus le niveau ; au niveau 2, la phrase validée A2a-2 revient (10 listes, 22 verdicts) ;
@@ -14,8 +22,8 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 - **Contrôles** : version de test reconstruite (0 erreur, 70 « à voir », onze parcours sans incident) ; sept trajets jusqu'au formulaire, listes attendues.
 - **Publié, version 170** (`1796829361-45ce`, commit `4c0ec80`) : les 82 planches. Avant l'envoi, le canevas était en version 169 (`1796827012-a5fe`), qui n'est pas de moi : ses 250 fichiers sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 170.**
 - **À toi** :
-  - **défaut ancien relevé ce soir** : depuis les verdicts de niveau 3 et 4 du parcours 11, l'écran des ingrédients reste à son niveau 2 (« Composition à signal modéré », parfum déterminant). Proposition : qu'il suive le niveau du verdict d'où l'on arrive ;
-  - l'animation « produit inconnu » dans le guide de séance : une tâche courte après la tâche 8 ? (le guide est validé, 326) ;
+  - ~~le niveau de l'écran des ingrédients aux niveaux 3 et 4 du parcours 11~~ : « ok », fait (331) ;
+  - ~~l'animation « produit inconnu » dans le guide de séance~~ : « ok », fait (333) ;
   - la date de la séance des textes (327).
 
 **Mise à jour du 09/12, après-midi** (décisions 324 à 327 ; détail : journal, « 09/12, après-midi »)

@@ -421,6 +421,10 @@ class Component extends DCLogic {
     // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau).
     try { window.__fxoEtat = { nom: 'Lait corps nourrissant', ligne: 'grossesse', niveau: i, incomplet: false }; } catch (e) {}
     var fresh = !!(this.state && this.state.fresh);
+    // Décision 332 : le signalement reprend aussi la liste de l'écran des ingrédients que ce verdict ouvre (ingrédient non reconnu,
+    // type de produit non précisé, verdict à actualiser) ; sinon, la liste ordinaire à son niveau.
+    try { if (window.__fxoEtat) window.__fxoEtat.evaluation = e === 0 ? (r === 0 ? 'Ingrédient non reconnu' : 'Type de produit non précisé')
+      : (e === 1 && !fresh ? 'Verdict à actualiser' : null); } catch (x) {}
     // Verdict à actualiser : cadre gris sans niveau ; le niveau ne revient qu'après l'actualisation.
     var level = e === 2 || e === 3 || (e === 1 && fresh);
     var self = this;

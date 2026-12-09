@@ -613,3 +613,36 @@ Puis ta question : « l'animation produit inconnu peut être glissé dans le tes
   - envoyées : les 82 planches touchées. 63 directement ; les 19 du formulaire de signalement, qui référencent `assets/`, par `outils/preparer-publication.py` ;
   - après l'envoi, 250 empreintes identiques au dépôt (les 19 copies préparées comprises) ;
   - **la prochaine séance compare à la version 170.**
+
+## 09/12, fin de soirée : décisions 331 à 333
+
+Tes mots, en réponse à mon message de 328 à 330 :
+- sur ma proposition « que l'écran des ingrédients suive le niveau du verdict d'où l'on arrive, seulement quand on y arrive depuis ce verdict. Les planches ouvertes seules sur le canevas garderaient leur réglage » : « ok » ;
+- sur la limite « Évaluation incomplète et verdict à actualiser : leurs listes propres ne sont pas reprises dans le formulaire. Six planches d'étude allaitement, hors de la version de test, mènent encore au formulaire grossesse » : « à corriger » ;
+- sur ma question « est-ce que je corrige l'écran des ingrédients […] et est-ce que j'ajoute la tâche 8 bis « produit inconnu » au guide de séance, en passant la tâche 10 à 5 minutes ? » : « ok ».
+
+- **331, l'écran des ingrédients suit le verdict** :
+  - cinq listes grossesse (`E1-`, `E2-`, `E5-Ingredients`, `E1-`, `E2-Ingredients-Gel`) et neuf listes allaitement (`E1-`, `E2-Ingredients-Allaitement(-Gel)`, `E5-Ingredients-Allaitement`, `EA-Ingredients-Baume`, `-Gel`, `-Lait`, `-Spray`) ;
+  - elles prennent le niveau du verdict noté (décision 330) à une condition : le dernier pas noté dans la mémoire de session (`ficolia-pile`, décision 288) mène du verdict noté à cet écran. Le produit et la ligne doivent aussi être les mêmes ;
+  - sur la ligne allaitement, la zone de tétée incomplète suit aussi : les 16 verdicts allaitement la notent désormais (`zone`) ;
+  - planche ouverte seule, ou arrivée d'ailleurs : son réglage reste.
+- **332, les listes propres et les six planches d'étude** :
+  - les huit verdicts à état (`E3-Verdict-*`, `E5-Verdict-Reevalue`, `-N3`) notent la liste qu'ils ouvrent : ingrédient non reconnu, type de produit non précisé, verdict à actualiser ;
+  - le formulaire (19 planches) en reprend la liste. Pour l'ingrédient non reconnu, « [Ingrédient non reconnu — exemple] » est ajouté. Dans les trois cas, aucun exemple déterminant, comme sur ces écrans (aucun niveau affiché) ;
+  - les six planches d'étude (`EA-Verdict-Renvoi-Panneau`, `-Photo`, `-Rond`, `EA-Verdict-Gel-Icones`, `EA-Verdict-Lait-Drapeau`, `EA-Verdict-Baume-RenvoiLien`) notent leur état (décisions 275, 330) et mènent au formulaire allaitement (`E4-Signalement-Allaitement`).
+- **333, le guide de séance** :
+  - tâche 8 bis « Un produit inconnu » (parcours 7, 2 min, utile), après la tâche 8 : consigne, critère (`T-196`, `T-512`), notes, ligne dans la grille ;
+  - la tâche 10 passe de 7 à 5 minutes ; la 8 bis rejoint les tâches à sauter en cas de retard (2, 8, 8 bis, 9) ;
+  - limites ajoutées : public hors cible, animation qui peut passer inaperçue, animation rejouée à chaque ouverture dans le test (323).
+- **Contrôles** :
+  - rendus avant et après des 63 planches touchées : identiques au pixel près, à part l'animation du formulaire envoyé. Deux écarts d'un premier rendu venaient du rendu « avant » lui-même (deux nouveaux rendus « avant » sont identiques aux rendus « après ») ;
+  - version de test reconstruite : 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » ; onze parcours, 0 incident ;
+  - **31 couples verdict → écran des ingrédients** dans la version de test : 8 discordaient avant (parcours 11 aux niveaux 1, 3 et 4 ; `E5-Verdict-Reevalue-N3` ; quatre planches `EA-Verdict-*`), aucun après ;
+  - **28 verdicts** de la version de test, liste de l'écran des ingrédients comparée à celle du formulaire : 27 identiques, 1 écart (limite 1). Mêmes contrôles sur les six planches d'étude, dans une version de test temporaire qui les inclut, hors du dépôt : 6 identiques, et « Retour au verdict » du formulaire ramène à la planche d'étude ;
+  - les sept trajets de la décision 330 donnent toujours les listes attendues ;
+  - écran des ingrédients ouvert seul, ou rouvert après la barre d'onglets : son réglage (niveau 2).
+- **Limites** :
+  1. **Écart ancien, relevé ce soir** : la liste allaitement du gel douche de `EA-Ingredients-Gel` n'a ni « [Ingrédient signalé — exemple] » ni la mention « produit rincé ». La décision 313 (08/12) les avait ajoutés aux cinq autres listes allaitement du gel, pas à celle-ci. Elle est dans la version de test (depuis `EA-Verdict-Gel`) ; le formulaire, lui, propose l'ingrédient signalé. Proposition en conversation : y appliquer 313.
+  2. Sur le canevas, la mémoire de session est commune à l'onglet. Si ton dernier geste dans l'onglet a mené d'un verdict à un écran des ingrédients, cette planche montre le niveau de ce verdict sur la page du canevas, jusqu'au geste suivant. Elle reprend son réglage dès qu'on touche la barre d'onglets ou une planche `E0`. C'est déjà le cas des boutons « Retour » (décision 288).
+  3. Le niveau suit le verdict, pas les autres réglages de l'écran des ingrédients (panneau ouvert au départ, produit rincé, photosensibilité).
+  4. Les autres limites de 330 restent : la carte du formulaire suit l'écran produit (278) ; les produits sans liste d'exemple prennent celle du lait corps.

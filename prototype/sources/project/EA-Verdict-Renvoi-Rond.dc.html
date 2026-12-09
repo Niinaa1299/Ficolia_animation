@@ -323,7 +323,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </div>
 </sc-if>
 </div>
-<a href="E4-Signalement.dc.html" style="align-self: flex-start; flex-shrink: 0; margin: 10px 16px 0 16px; min-height: 44px; padding: 0 6px; display: flex; align-items: center; gap: 8px; font-size: {{fs.small}}; color: #6E5A6B">
+<a href="E4-Signalement-Allaitement.dc.html" style="align-self: flex-start; flex-shrink: 0; margin: 10px 16px 0 16px; min-height: 44px; padding: 0 6px; display: flex; align-items: center; gap: 8px; font-size: {{fs.small}}; color: #6E5A6B">
 <svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M5 21V4"></path><path d="M5 4h12l-2.5 4.5L17 13H5"></path></svg>
 <span>Signaler une erreur</span>
 </a>
@@ -537,6 +537,14 @@ class Component extends DCLogic {
     } catch (e) {} };
       window.addEventListener('pointerdown', fxbMaj, true); window.addEventListener('keydown', fxbMaj, true); window.addEventListener('focusin', fxbMaj, true); } } catch (e) {}
 
+    // Retour exact du signalement (décision 275) : le verdict touché en dernier se note dans la mémoire de session ;
+    // le signalement la relit pour « Retour au verdict ». Sans mémoire, le retour par défaut reste. Ajouté le 09/12 (décision 332).
+    try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'EA-Verdict-Renvoi-Rond.dc.html';
+      var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom);
+        // Décision 330 : le verdict note aussi son produit, sa ligne et son niveau ; le signalement en tire la liste des ingrédients.
+        if (window.__fxoEtat) sessionStorage.setItem('ficolia-verdict-etat', JSON.stringify(window.__fxoEtat)); else sessionStorage.removeItem('ficolia-verdict-etat'); } catch (e) {} };
+      window.addEventListener('pointerdown', fxoNote, true); window.addEventListener('keydown', fxoNote, true); } } catch (e) {}
+
     // Verdict de la ligne allaitement. Depuis la décision 217 (31/10, appliquée le 01/11), ce gabarit sert aussi au parcours principal (étapes 1, 2, 5) ;
     // les textes restent provisoires, et le module reste « non clos » au registre (D-105).
     // Produits d'exemple, fictifs (T-506). corps : liste « zone de tétée » des soins du corps (G1.1, à retravailler) ;
@@ -564,6 +572,9 @@ class Component extends DCLogic {
     var zoneInc = !!d.attribut && this.props.zone === 'Évaluation incomplète';
     // L'état incomplet ne s'affiche seul que si rien n'est établi au-dessus du vert ; sinon il devient une mention (D-147 ; D-214, étape 8).
     var incomplet = lvl === 4 || (zoneInc && lvl === 0);
+    // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau) ;
+    // décision 331 : l'écran des ingrédients le lit aussi, zone de tétée comprise.
+    try { window.__fxoEtat = { nom: d.nom, ligne: 'allaitement', niveau: lvl, incomplet: incomplet, zone: zoneInc }; } catch (e) {}
     var vj = !incomplet && lvl <= 1;
     // Éléments sous la couleur (D-214, étape 6 ; bloc G) : les mentions de portée s'affichent sur toutes les couleurs, sans source ;
     // les conditions, sur le vert et le jaune seulement, avec leur source (G2.1). Rang : ingestion ou inhalation par le nourrisson,
