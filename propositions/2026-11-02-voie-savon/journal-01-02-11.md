@@ -526,9 +526,41 @@ Ta consigne : « 4. Ok », en réponse à « Relire les deux fiches (CT-2.4), si
   - onze parcours, 0 incident ; les parcours 4 et 5 ouvrent les fiches, étiquettes de statut masquées.
 - **Enregistré et poussé** (`6b38e78`).
 - **Le canevas, version 166** (`1796818806-d120`, R2). Avant l'envoi, le canevas était en version 165 (`1796817631-819e`) et ses 250 fichiers du projet étaient identiques au dépôt d'avant mes modifications : aucune retouche de ta part. Les deux fiches ont été envoyées en un seul envoi « patch » ; elles n'utilisent aucune ressource. Après l'envoi, les 250 empreintes sont identiques au dépôt.
-- **Reste visible dans les parcours 4 et 5** : la phrase du panneau du renvoi, « [Ce que la fiche apporte, en une phrase — à rédiger] », sur 24 planches de verdict. Proposition en conversation, rien n'est appliqué.
+- **Reste visible dans les parcours 4 et 5** : la phrase du panneau du renvoi, « [Ce que la fiche apporte, en une phrase — à rédiger] », sur 22 planches de verdict (j'avais écrit 24 : c'est le nombre de planches qui mènent à « Crevasses »). Proposition en conversation, rien n'est appliqué.
 - **Limites** :
   - Chromium, pas Safari ;
   - PubMed seulement pour Cochrane, la bibliothèque Cochrane n'a pas été consultée ;
   - les deux revues de 2026 ne sont lues que par leur résumé ;
   - « de la façon dont le bébé prend le sein » adoucit « une mauvaise prise du sein » de l'ANAES ; le sens est gardé, le mot ne l'est pas.
+
+
+## 09/12, après-midi : tes réponses (décisions 324 à 327)
+
+Tes mots, en réponse à mon message sur les fiches : « ok » à la variante « avec connexion » (mon choix 1), « ok » aux deux phrases du panneau, « ok » à la validation du guide de séance ; sur la relecture des fiches : « Je propose une session dédiée à tous les contenus textes de l'application. Les phrases sont trop génériques. le chantier me semble plus gros qu'une simple relecture. » ; sur les points plus anciens : « lesquels ? ».
+
+- **324, le verdict à actualiser avec connexion** (fil a5b20715, option 1 de ma réponse du 09/12) :
+  - le plan (`E0-Plan`) ne mène plus à `E3-Produit-Actualiser` ni à `E3-Verdict-Actualiser` (« 209 écrans » au lieu de 211) ;
+  - le simulateur de scan ne propose plus « Verdict à actualiser », sur les 11 écrans qui le portent (`E1-Scan`, `E1-Aide-Scan`, les quatre `E3-Scan-*`, les cinq `E5-Scan-*`) ; sa liste interne garde l'entrée, pour que les autres résultats gardent leur numéro ;
+  - les planches de verdict et d'ingrédients gardent « Verdict à actualiser » dans leur réglage d'état : c'est lui qui fait de `E3-Verdict-Actualiser` la variante gardée pour mémoire ;
+  - les deux planches restent sur le canevas, pour mémoire ;
+  - `E3-Ingredients-Actualiser` reste au plan : la chaîne sans connexion y mène aussi.
+  - Je n'ai pas répondu dans le fil : ton « ok » est venu en conversation.
+- **325, la phrase du panneau du renvoi**, ta validation de ma proposition :
+  - « Ce que disent les recommandations sur les crevasses. » ;
+  - « Ce que disent les recommandations sur la toilette des seins. »
+  - Elle est posée sur 22 planches. Sur 16, une valeur `ficheApport` suit la fiche ouverte ; les 6 autres ne mènent qu'à « Crevasses ».
+  - Le texte prend la couleur du texte courant (`#321C31`), le gris étant réservé aux crochets.
+- **326, le guide de séance validé** (2.11, pour le guide). La version de test se revoit à la relecture finale.
+- **327, une séance dédiée à tous les textes de l'application** (ta proposition). Elle remplace la relecture des deux fiches (`CT-2.4`) ; les fiches restent en Proposition, non validées. Date à fixer ; mon avis : après les tests, qui diront quelles phrases ne passent pas.
+- **Correction de mon erreur du matin** : dans `A-FAIRE.md`, j'avais laissé en attente l'essai en plein écran et la phrase de santé du formulaire Tally, alors que ta réponse « 1. Fait » les couvrait.
+- **Les points plus anciens, relevés pour ta question** :
+  - « [Ingrédient déterminant — exemple] » dans le formulaire de signalement, 19 planches (mon choix : le retirer) ;
+  - le repère du parfum sur les dix listes allaitement du lait corps, que j'ai ajouté de moi-même le 09/12 (mon choix : le garder) ;
+  - la phrase du niveau 1 du volet « i » (1 ou 2).
+- **Contrôles** :
+  - rendus avant et après des 24 premières planches changées : 21 identiques au pixel près ; le plan et les deux planches qui montrent le panneau ouvert changent comme prévu ; puis les 10 autres simulateurs de scan : voir ci-dessous ;
+  - les 10 autres simulateurs de scan : identiques au pixel près (seule la liste du réglage change) ;
+  - version de test reconstruite : les 16 planches à `ficheApport` et les simulateurs de scan présents dans la version de test changent dans `docs/` ;
+  - vérification complète, 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » ;
+  - onze parcours, 0 incident ; les panneaux des parcours 4 et 5 portent les deux phrases.
+- **Limite** : `E3-Produit-Actualiser` et `E3-Verdict-Actualiser` restent dans la version de test, car les écrans de scan et la planche commune des verdicts contiennent des liens vers elles. Ces liens ne s'affichent que pour le résultat de scan « Verdict à actualiser », qui n'est plus proposé, ou dans l'état « avec connexion » lui-même (`retAct`). La version de test ne montre ni l'un ni l'autre, et aucun parcours n'y mène.

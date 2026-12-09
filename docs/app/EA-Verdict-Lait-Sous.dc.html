@@ -440,7 +440,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>
 </button>
 </div>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: #6E5A6B">[Ce que la fiche apporte, en une phrase — à rédiger]</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: #321C31">{{ficheApport}}</p>
 <a href="{{ficheHref}}" style="min-height: 52px; box-sizing: border-box; padding: 8px 16px 8px 20px; border: 1px solid #E7E1DA; border-radius: 999px; background: #FAF8F4; color: #321C31; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 17px; font-weight: 700">Lire la fiche<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></a>
 </div>
 </div>
@@ -823,7 +823,8 @@ class Component extends DCLogic {
       showRenvoiCase: renvoi && rForme === RFORMES[2] && below && forme === FORMES[4],
       showRenvoiPuceSeule: renvoi && rForme === RFORMES[2] && !below,
       renvoiOpen: renvoiOpen,
-      ficheNom: renvoiSavon ? 'Toilette des seins' : 'Crevasses', ficheHref: renvoiSavon ? 'E6-Fiche-ToiletteSeins.dc.html' : 'E6-Fiche-Crevasses.dc.html',
+      // Phrase du panneau du renvoi (porteuse, 09/12, décision 325).
+      ficheNom: renvoiSavon ? 'Toilette des seins' : 'Crevasses', ficheApport: renvoiSavon ? 'Ce que disent les recommandations sur la toilette des seins.' : 'Ce que disent les recommandations sur les crevasses.', ficheHref: renvoiSavon ? 'E6-Fiche-ToiletteSeins.dc.html' : 'E6-Fiche-Crevasses.dc.html',
       // Conseil du petit rond sur la photo : à la première utilisation ; « Compris » ou le rond le ferment (porteuse, 30/10).
       conseilRond: renvoi && rForme === RFORMES[1] && photo && !!this.props.conseilRond && !st.conseilVu && !renvoiOpen && st.puce == null,
       fermerConseil: function () { self.setState({ conseilVu: true }); },

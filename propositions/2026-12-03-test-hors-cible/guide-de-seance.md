@@ -1,6 +1,6 @@
 # Test hors cible : le guide de séance
 
-Ficolia · prototype · 09/12/2026 · tâche 2.10 (`PR-2.1`). **Proposition** de Claude, à valider par toi (2.11). Pour les séances des 12 et 13/12 : cinq personnes hors cible, une heure chacune. Il détaille le plan du 03/12 (`plan.md`, §5). Le protocole du 20/10 reste reconstitué d'après le registre (`T-540`, `T-541`, `T-638`) : si tu en as le texte, il prime.
+Ficolia · prototype · 09/12/2026 · tâche 2.10 (`PR-2.1`). Proposition de Claude, **validée par toi le 09/12** (2.11, décision 326). Pour les séances des 12 et 13/12 : cinq personnes hors cible, une heure chacune. Il détaille le plan du 03/12 (`plan.md`, §5). Le protocole du 20/10 reste reconstitué d'après le registre (`T-540`, `T-541`, `T-638`) : si tu en as le texte, il prime.
 
 **Ce que le test mesure** : la compréhension des phrases et des repères, pas l'usage. **Ce qu'il ne mesure pas** : ce qu'en comprendrait une femme enceinte ou qui allaite (`PR-4`).
 
