@@ -569,3 +569,42 @@ Tes mots, en réponse à mon message sur les fiches : « ok » à la variante «
   - les 34 planches changées (`f76db56`) ont été envoyées en un seul envoi « patch » ; aucune ne cite `assets/` ;
   - après l'envoi, les 250 empreintes en ligne sont celles du dépôt.
   - **La prochaine séance compare à la version 168.**
+
+## 09/12, soir : tes réponses sur les trois points anciens (décisions 328 à 330)
+
+Tes mots, en réponse à mon message de l'après-midi :
+- sur le parfum de la ligne allaitement : « pour la ligne allaitement : ne pas mettre le parfum comme ingrédient déterminant afin de pouvoir tester une autre phrase du niveau jaune. » ;
+- sur la phrase du niveau 1 du volet « i » : « supprimer cette phrase elle est trop ambigue » ;
+- sur « [Ingrédient déterminant — exemple] » dans le formulaire de signalement : « adaoter en fonction de la liste inci depuis la grossesse/ depuis l'allaitement pour que tout soit cohérent ».
+
+Puis ta question : « l'animation produit inconnu peut être glissé dans le test ? si oui à quel moment ? » (réponse en conversation, rien de changé).
+
+- **328, la ligne allaitement du lait corps** :
+  - les dix listes allaitement : le parfum ne détermine plus le niveau ; au niveau 2, l'exemple « [Ingrédient déterminant — exemple] » revient, marqué « Détermine ce niveau ». C'est l'état d'avant mon extension du 09/12 (fil d12449e8) ;
+  - les 22 verdicts allaitement : au niveau 2 du lait corps, la phrase validée A2a-2 revient, celle de la table du 25/11 (décision 295) : « Au moins un ingrédient de ce produit est peu étudié pour l'allaitement. De plus, ce type de produit augmente l'exposition aux ingrédients. » ;
+  - la ligne grossesse ne change pas : le parfum y détermine le niveau 2, avec sa phrase (308) ;
+  - « Contient du parfum » en tête de liste et la case « Produit parfumé » du verdict restent ;
+  - c'est mon choix de phrase pour « une autre phrase du niveau jaune » : A2a-2 est la phrase que la table attribuait à ce cas. Autre possible : A2c, « Pour ce type de produit, un ingrédient est signalé par précaution. », déjà sur le spray.
+- **329, la phrase du niveau 1 du volet « i »** :
+  - retirée des 53 planches qui la portaient, dans le canevas comme dans la version de test ;
+  - la ligne vide ne s'affiche pas (même mécanisme que la décision 322) ;
+  - le volet du niveau 1 garde « Ce niveau porte sur la composition, dans ce type de produit. » et le rappel « Ce n'est pas un avis médical… » ;
+  - `outils/construire-version-test.py` n'enveloppe plus deux fois cette ligne.
+- **330, la liste du formulaire de signalement** :
+  - les 47 écrans de verdict notent, au toucher, leur produit, leur ligne et leur niveau (mémoire de session, `ficolia-verdict-etat`, à côté de `ficolia-verdict` de la décision 275) ;
+  - les 19 planches du formulaire en tirent la liste de « Choisir dans la liste ». C'est celle de l'écran des ingrédients, pour le produit de la carte (décision 278), sur la ligne et au niveau du dernier verdict touché de ce produit ;
+  - sans verdict de ce produit, la liste prend la ligne de la planche (allaitement pour `E4-Signalement-Allaitement`, grossesse sinon) et le niveau du verdict d'exemple du produit ;
+  - mêmes listes et mêmes règles que les écrans des ingrédients : pas d'exemple déterminant au niveau 1, ni pour une évaluation incomplète, ni au niveau 2 du lait corps en grossesse (le parfum) ;
+  - conséquence : depuis la grossesse, « [Ingrédient déterminant — exemple] » n'est plus proposé au niveau 2 du lait corps ; depuis l'allaitement, il l'est.
+- **Contrôles** :
+  - rendus avant et après des 82 planches touchées. 13 changent comme prévu : les verdicts allaitement du lait corps au niveau 2, ses listes, le volet ouvert du niveau 1, la liste du formulaire. Cinq autres varient d'un rendu à l'autre sans changement de source (leurs animations : vérifié en rendant deux fois l'état actuel). Les autres sont identiques au pixel près ;
+  - sept trajets réels, du produit au verdict puis à « Choisir dans la liste », dans la version de test : lait corps en grossesse et en allaitement, niveaux 1 et 3 du parcours 11, gel douche, baume, formulaire ouvert seul. Les sept listes sont celles attendues, 0 erreur ;
+  - dans les mêmes trajets, la liste du formulaire est identique à celle de l'écran des ingrédients, sauf aux niveaux 3 et 4 du parcours 11 (limite 1) ;
+  - version de test reconstruite : 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » ; onze parcours, 0 incident ; le parcours 3 montre A2a-2.
+- **Limites** :
+  1. **Défaut ancien, relevé ce soir** : depuis `E2-Verdict-N3` et `E2-Verdict-N4` (parcours 11), l'écran des ingrédients (`E2-Ingredients`) s'ouvre à son propre niveau, le 2. Il affiche « Composition à signal modéré » et le parfum déterminant, sous un verdict de niveau 3 ou 4. Le formulaire, lui, suit le verdict. Proposition en conversation : que l'écran des ingrédients suive aussi le niveau du verdict d'où l'on arrive.
+  2. La liste suit le produit de la carte. Si le dernier verdict touché est celui d'un autre produit, la liste est celle du produit de la carte, à son niveau d'exemple : cohérente avec la carte, pas avec ce verdict. La carte elle-même suit l'écran produit (décision 278), pas le verdict.
+  3. Les produits sans liste d'exemple (gel hydroalcoolique, crème mains, coloration, coffret, huile essentielle) gardent la liste du lait corps, comme avant.
+  4. Les listes propres à l'évaluation incomplète et au verdict à actualiser (« [Ingrédient non reconnu — exemple] ») ne sont pas reprises : le formulaire montre la liste ordinaire au niveau noté.
+  5. Six planches d'étude allaitement (`EA-Verdict-Renvoi-*`, `-Gel-Icones`, `-Lait-Drapeau`, `-Baume-RenvoiLien`) ne notent rien et mènent au formulaire grossesse. Elles sont hors de la version de test.
+  6. Au niveau 2 de la ligne allaitement, le lait corps a désormais deux causes : le parfum et l'exemple déterminant. La règle quand deux causes donnent le même niveau reste ouverte (CT-1.2 v2, §5 ; 309) : A2a-2 est le choix du test, pas une règle.

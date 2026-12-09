@@ -439,7 +439,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 style="margin: 8px 0 0 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.25">{{volet.titre}}</h2>
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Ce niveau porte sur la composition, dans ce type de produit.</p>
+<sc-if value="{{volet.niveau}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty; color: {{volet.couleur}}">{{volet.niveau}}</p>
+</sc-if>
 <sc-if value="{{volet.liste}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">La liste des ingrédients indique ce qui est en cause, avec la source de l'évaluation.</p>
 </sc-if>
@@ -587,7 +589,9 @@ class Component extends DCLogic {
     // Retour exact du signalement (décision 275) : le verdict touché en dernier se note dans la mémoire de session ;
     // le signalement la relit pour « Retour au verdict ». Sans mémoire, le retour par défaut reste.
     try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'EA-Verdict-Baume-Incomplet.dc.html';
-      var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom); } catch (e) {} };
+      var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom);
+        // Décision 330 : le verdict note aussi son produit, sa ligne et son niveau ; le signalement en tire la liste des ingrédients.
+        if (window.__fxoEtat) sessionStorage.setItem('ficolia-verdict-etat', JSON.stringify(window.__fxoEtat)); else sessionStorage.removeItem('ficolia-verdict-etat'); } catch (e) {} };
       window.addEventListener('pointerdown', fxoNote, true); window.addEventListener('keydown', fxoNote, true); } } catch (e) {}
 
     // Verdict de la ligne allaitement. Depuis la décision 217 (31/10, appliquée le 01/11), ce gabarit sert aussi au parcours principal (étapes 1, 2, 5) ;
@@ -608,13 +612,17 @@ class Component extends DCLogic {
     if (ci < 0) ci = 0;
     // Phrases sous le verdict (CT-1.2 v2, 20/11), chemin choisi par produit d'exemple : lait corps, spray solaire, gel douche, baume
     // (table du 25/11, porteuse : « ok » ; décision 295). A1c renvoie à la phrase d'A1a. Gel douche rincé : aucun chemin aux niveaux 2 et 3.
-    var PHR = [[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'parfum', s: 'Phrase validée (CT-1.3, le seul parfum)', t: 'Ce produit contient du parfum, dont la composition exacte n\'est pas déclarée. De plus, ce type de produit augmente l\'exposition aux ingrédients.'},{c: 'A3a', t: 'Au moins un ingrédient de ce produit est signalé par précaution. De plus, ce type de produit en accentue les effets.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2c', t: 'Pour ce type de produit, un ingrédient est signalé par précaution.'},{c: 'A3b', t: 'Un ingrédient dans ce type de produit a montré des effets nocifs durant l\'allaitement.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1b', t: 'Au moins un ingrédient de ce produit appelle l\'attention. Cependant, ce produit se rince, ce qui en atténue les effets.'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: 'A4a', t: 'Un ingrédient de ce produit est interdit dans les cosmétiques.'}],[{c: 'A1c', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2d', t: 'Un ingrédient de ce produit est signalé par précaution si un bébé l\'avale en tétant.'},{c: 'A3c', t: 'Un ingrédient de ce produit a montré des effets nocifs si un bébé l\'avale en tétant.'},{c: 'A4c', t: 'Un ingrédient de ce produit est officiellement déconseillé chez les bébés.'}]];
+    // Lait corps, niveau 2 : la phrase validée A2a-2 revient, au lieu de celle du seul parfum (porteuse, 09/12 : « afin de pouvoir tester
+    // une autre phrase du niveau jaune », décision 328) ; la ligne grossesse garde la phrase du parfum (décision 308).
+    var PHR = [[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2a-2', t: 'Au moins un ingrédient de ce produit est peu étudié pour l\'allaitement. De plus, ce type de produit augmente l\'exposition aux ingrédients.'},{c: 'A3a', t: 'Au moins un ingrédient de ce produit est signalé par précaution. De plus, ce type de produit en accentue les effets.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2c', t: 'Pour ce type de produit, un ingrédient est signalé par précaution.'},{c: 'A3b', t: 'Un ingrédient dans ce type de produit a montré des effets nocifs durant l\'allaitement.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1b', t: 'Au moins un ingrédient de ce produit appelle l\'attention. Cependant, ce produit se rince, ce qui en atténue les effets.'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: 'A4a', t: 'Un ingrédient de ce produit est interdit dans les cosmétiques.'}],[{c: 'A1c', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2d', t: 'Un ingrédient de ce produit est signalé par précaution si un bébé l\'avale en tétant.'},{c: 'A3c', t: 'Un ingrédient de ce produit a montré des effets nocifs si un bébé l\'avale en tétant.'},{c: 'A4c', t: 'Un ingrédient de ce produit est officiellement déconseillé chez les bébés.'}]];
     var key = KEYS[ci], d = D[key];
     var lvl = N.indexOf(this.props.niveau);
     if (lvl < 0) lvl = 1;
     var zoneInc = !!d.attribut && this.props.zone === 'Évaluation incomplète';
     // L'état incomplet ne s'affiche seul que si rien n'est établi au-dessus du vert ; sinon il devient une mention (D-147 ; D-214, étape 8).
     var incomplet = lvl === 4 || (zoneInc && lvl === 0);
+    // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau).
+    try { window.__fxoEtat = { nom: d.nom, ligne: 'allaitement', niveau: lvl, incomplet: incomplet }; } catch (e) {}
     var vj = !incomplet && lvl <= 1;
     // Éléments sous la couleur (D-214, étape 6 ; bloc G) : les mentions de portée s'affichent sur toutes les couleurs, sans source ;
     // les conditions, sur le vert et le jaune seulement, avec leur source (G2.1). Rang : ingestion ou inhalation par le nourrisson,
@@ -773,7 +781,9 @@ class Component extends DCLogic {
     // « i » du verdict (porteuse, 17/10) : le volet de première alerte s'ouvre de lui-même une seule fois, au premier verdict de
     // niveau 3 ou 4 ; le « i » le rouvre à tout moment. Niveaux et place à trancher. Hors du cadre : neutre (D-115, D2) ; dans le
     // cadre : la couleur du texte. Cible de 44 px, libellé pour les lecteurs d'écran (D-58, T-388). Un texte par niveau, à valider
-    // par la toxicologue ; au niveau 1, la limite proposée par la porteuse.
+    // par la toxicologue. Au niveau 1, aucun texte : la phrase « Une absence de signal ne prouve pas que les ingrédients sont
+    // sans effet. » est retirée (porteuse, 09/12 : « supprimer cette phrase elle est trop ambigue », décision 329) ; une ligne vide
+    // ne s'affiche pas.
     var PLACES = ["Dans le cadre, en bas à droite", "Dans le cadre, à côté du libellé", "Hors du cadre, en haut à droite"];
     var place = PLACES.indexOf(this.props.infoPlace);
     if (place < 0) place = 0;
@@ -784,7 +794,7 @@ class Component extends DCLogic {
     var nCol = t[0] >= 2 ? 1 : (t[0] > 1 ? 2 : 3);
     if (this.props.cases !== 'Taille fixe (trois par rangée)') nCol = Math.max(1, Math.min(nCol, nCases));
     var renvoiOpen = renvoi && (st.renvoi !== undefined ? !!st.renvoi : !!this.props.renvoiOuvert);
-    var NIV = ["Une absence de signal ne prouve pas que les ingrédients sont sans effet.", '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
+    var NIV = ['', '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
     var vals = {
       isLevel: !incomplet, isIncomplet: incomplet,
       label: incomplet ? '' : LABELS[lvl],

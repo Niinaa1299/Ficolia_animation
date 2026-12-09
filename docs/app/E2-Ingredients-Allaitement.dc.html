@@ -397,15 +397,14 @@ class Component extends DCLogic {
     };
     // Un niveau 1 n'a aucun ingrédient coloré (D-112, A1) ; l'état incomplet non plus.
     var hasDet = !incomplet && lvl >= 1;
-    // Le lait corps est au niveau 2 à cause du seul parfum (CT-1.3, la phrase sous le verdict allaitement ; décisions 308 et 313) :
-    // à ce niveau, la liste marque le parfum comme l'ingrédient qui détermine le niveau, et l'exemple de déterminant n'y paraît plus
-    // (porteuse, 09/12, fil d12449e8 : « 1 », étendu à la ligne allaitement, qui portait le même repère). Autres cas inchangés.
-    var parfumDet = hasDet && key === 'Lait' && lvl === 1;
-    var list = L[key].filter(function (it) { return it.type !== 'det' || (hasDet && !parfumDet); });
+    // Ligne allaitement : le parfum ne détermine pas le niveau du lait corps ; l'exemple de déterminant reste marqué (porteuse, 09/12 :
+    // « ne pas mettre le parfum comme ingrédient déterminant afin de pouvoir tester une autre phrase du niveau jaune », décision 328,
+    // qui revient sur l'extension du 09/12 au fil d12449e8). La ligne grossesse garde le parfum déterminant (décision 308).
+    var list = L[key].filter(function (it) { return it.type !== 'det' || hasDet; });
     var self = this;
     var items = list.map(function (it, k) {
       return {
-        inci: it.inci, fonctions: it.fonctions, isDet: parfumDet ? it.type === 'parfum' : it.type === 'det', isSig: it.type === 'sig' && !incomplet,
+        inci: it.inci, fonctions: it.fonctions, isDet: it.type === 'det', isSig: it.type === 'sig' && !incomplet,
         bg: c.bg, fg: c.fg, sep: k === 0 ? 'none' : '1px solid #E7E1DA',
         open: function () { self.setState({ sel: it.key, closed: false, mention: null }); }
       };
@@ -441,12 +440,11 @@ class Component extends DCLogic {
     var mk = st.mention !== undefined ? st.mention : (st.closed ? null : (this.props.panneau === 'Mention en tête de liste' ? 0 : null));
     var mention = mk != null && over[mk] && over[mk].expl ? over[mk] : null;
     var want = (st.closed || mention) ? null : (st.sel || MAP[this.props.panneau] || null);
-    if (want === 'det' && parfumDet) want = 'parfum';
     var it = null;
-    L[key].forEach(function (x) { if (x.key === want && (x.type !== 'det' || (hasDet && !parfumDet))) it = x; });
+    L[key].forEach(function (x) { if (x.key === want && (x.type !== 'det' || hasDet)) it = x; });
     var sel = { inci: '', fonctions: '', courant: '', isDet: false, bg: c.bg, fg: c.fg, fnColor: INK, ncColor: INK, routes: [], showRince: false };
     if (it) {
-      sel = { inci: it.inci, fonctions: it.fonctions, courant: it.courant, isDet: parfumDet ? it.type === 'parfum' : it.type === 'det', bg: c.bg, fg: c.fg,
+      sel = { inci: it.inci, fonctions: it.fonctions, courant: it.courant, isDet: it.type === 'det', bg: c.bg, fg: c.fg,
         fnColor: it.fonctions.charAt(0) === '[' ? MUTED : INK, ncColor: it.courant.charAt(0) === '[' ? MUTED : INK, routes: routes(it),
         // Mention « produit rincé » (D-112, A2 ; CT-1.4), étendue à la ligne allaitement (porteuse, 08/12, décision 313) :
         // ingrédient signalé d'un produit rincé (le gel douche), hors signal majeur ; même déclencheur que la ligne grossesse :

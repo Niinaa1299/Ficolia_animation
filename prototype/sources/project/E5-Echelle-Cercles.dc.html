@@ -178,7 +178,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 style="margin: 8px 0 0 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.25">{{volet.titre}}</h2>
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Ce niveau porte sur la composition, dans ce type de produit.</p>
+<sc-if value="{{volet.niveau}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty; color: {{volet.couleur}}">{{volet.niveau}}</p>
+</sc-if>
 <sc-if value="{{volet.liste}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">La liste des ingrédients indique ce qui est en cause, avec la source de l'évaluation.</p>
 </sc-if>
@@ -258,7 +260,9 @@ class Component extends DCLogic {
     // Retour exact du signalement (décision 275) : le verdict touché en dernier se note dans la mémoire de session ;
     // le signalement la relit pour « Retour au verdict ». Sans mémoire, le retour par défaut reste.
     try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'E5-Echelle-Cercles.dc.html';
-      var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom); } catch (e) {} };
+      var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom);
+        // Décision 330 : le verdict note aussi son produit, sa ligne et son niveau ; le signalement en tire la liste des ingrédients.
+        if (window.__fxoEtat) sessionStorage.setItem('ficolia-verdict-etat', JSON.stringify(window.__fxoEtat)); else sessionStorage.removeItem('ficolia-verdict-etat'); } catch (e) {} };
       window.addEventListener('pointerdown', fxoNote, true); window.addEventListener('keydown', fxoNote, true); } } catch (e) {}
 
     var OPTS = ['1 · Composition sans signal identifié', '2 · Composition à signal modéré', '3 · Composition préoccupante', '4 · Composition incompatible'];
@@ -279,6 +283,8 @@ class Component extends DCLogic {
     var pal = P[this.props.palette] || P['Retenue'];
     var i = OPTS.indexOf(this.props.niveau);
     if (i < 0) i = 1;
+    // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau).
+    try { window.__fxoEtat = { nom: 'Lait corps nourrissant', ligne: 'grossesse', niveau: i, incomplet: false }; } catch (e) {}
     var c = pal[i];
     var s = {};
     pal.forEach(function (l, k) {
@@ -309,12 +315,14 @@ class Component extends DCLogic {
     // « i » du verdict (porteuse, 17/10) : le volet de première alerte s'ouvre de lui-même une seule fois, au premier verdict de
     // niveau 3 ou 4 ; le « i » le rouvre à tout moment. Niveaux et place à trancher. Hors du cadre : neutre (D-115, D2) ; dans le
     // cadre : la couleur du texte. Cible de 44 px, libellé pour les lecteurs d'écran (D-58, T-388). Un texte par niveau, à valider
-    // par la toxicologue ; au niveau 1, la limite proposée par la porteuse.
+    // par la toxicologue. Au niveau 1, aucun texte : la phrase « Une absence de signal ne prouve pas que les ingrédients sont
+    // sans effet. » est retirée (porteuse, 09/12 : « supprimer cette phrase elle est trop ambigue », décision 329) ; une ligne vide
+    // ne s'affiche pas.
     var PLACES = ["Dans le cadre, en bas à droite", "Dans le cadre, à côté du libellé", "Hors du cadre, en haut à droite"];
     var place = PLACES.indexOf(this.props.infoPlace);
     if (place < 0) place = 0;
     var infoOn = (true) && (this.props.infoNiveaux !== 'Niveaux 3 et 4 seulement' || i >= 2);
-    var NIV = ["Une absence de signal ne prouve pas que les ingrédients sont sans effet.", '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
+    var NIV = ['', '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
     return {
       is1: i === 0, is2: i === 1, is3: i === 2, is4: i === 3,
       bg: c.bg, fg: c.fg, rang: String(i + 1), s: s, fs: fs,

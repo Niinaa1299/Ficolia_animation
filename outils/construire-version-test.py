@@ -146,6 +146,9 @@ def masquer_crochets_volet(texte, nom, compte):
     for c in CROCHETS_VOLET:
         texte = texte.replace(c, "''")
     compte['volet « i » sans crochets'] = compte.get('volet « i » sans crochets', 0) + 1
+    # Depuis la décision 329 (09/12 : la phrase du niveau 1 retirée), les sources masquent déjà la ligne vide : ne pas l'envelopper deux fois.
+    if LIGNE_VOLET_MASQUABLE in texte:
+        return texte
     return texte.replace(LIGNE_VOLET, LIGNE_VOLET_MASQUABLE)
 
 

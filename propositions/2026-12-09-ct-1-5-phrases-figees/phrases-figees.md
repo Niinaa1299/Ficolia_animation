@@ -2,12 +2,15 @@
 
 09/12/2026. Relevé fait dans la version de test (52 écrans de verdict) ; choix de la porteuse du même jour (« ok » aux points A2, B2 et C2 ; sa phrase pour le verdict à actualiser, fil a5b20715). Décisions 319 à 322. Les phrases sont recopiées mot pour mot des planches.
 
+**Mis à jour le 09/12 au soir** (décisions 328 et 329) : la ligne allaitement du lait corps reprend la phrase A2a-2 au niveau 2 (phrase 2 bis) ; la phrase du niveau 1 du volet « i » est retirée (§3).
+
 ## 1. Dans les onze parcours du test
 
 | # | Phrase | Où | Statut |
 | --- | --- | --- | --- |
 | 1 | « Les ingrédients de ce produit sont sans effet nocif connu pour la grossesse. » | niveau 1, grossesse (parcours 11) | validée le 20/11 (G1a) |
-| 2 | « Ce produit contient du parfum, dont la composition exacte n'est pas déclarée. De plus, ce type de produit augmente l'exposition aux ingrédients. » | lait corps, niveau 2, grossesse et allaitement (parcours 2, 3, 9, 11) | validée le 08/12 (308) |
+| 2 | « Ce produit contient du parfum, dont la composition exacte n'est pas déclarée. De plus, ce type de produit augmente l'exposition aux ingrédients. » | lait corps, niveau 2, grossesse (parcours 2, 9, 11) | validée le 08/12 (308) ; sur la ligne allaitement jusqu'au 09/12 au soir |
+| 2 bis | « Au moins un ingrédient de ce produit est peu étudié pour l'allaitement. De plus, ce type de produit augmente l'exposition aux ingrédients. » | lait corps, niveau 2, allaitement (parcours 3) | validée le 20/11 (A2a-2) ; revenue le 09/12 au soir (328), pour tester une autre phrase du niveau 2 |
 | 3 | « Au moins un ingrédient de ce produit est signalé par précaution. De plus, ce type de produit en accentue les effets. » | niveau 3, grossesse et allaitement (parcours 11) | G3a, A3a ; fin réécrite le 09/12 (320) |
 | 4 | « Un ingrédient de ce produit est officiellement déconseillé pendant la grossesse. » | niveau 4 (parcours 11) ; le libellé « Composition incompatible » reste provisoire | validée (G4b) |
 | 5 | « Au moins un ingrédient de ce produit appelle l'attention. Cependant, ce produit se rince, ce qui en atténue les effets. » | gel douche, niveau 1, grossesse et allaitement (parcours 5) | G1b, A1b ; fin réécrite le 09/12 (320) |
@@ -25,11 +28,11 @@
 ## 3. Autour du verdict : le volet « i »
 
 - Niveaux 2 à 4 : le texte propre au niveau reste à écrire avec la toxicologue (crochets, décision 314). **Dans la version de test seulement, la ligne est masquée** (322, `outils/construire-version-test.py`) ; le canevas la garde.
-- Niveau 1 : « Une absence de signal ne prouve pas que les ingrédients sont sans effet. » La porteuse la trouve peu claire (09/12) : à réécrire, propositions en conversation. Contrainte : ce volet paraît pour tout verdict de niveau 1, y compris le gel douche, dont la phrase dit qu'un ingrédient « appelle l'attention » ; une phrase qui dirait « aucun effet nocif n'est connu » y serait fausse.
+- Niveau 1 : la phrase « Une absence de signal ne prouve pas que les ingrédients sont sans effet. » est **retirée** (porteuse, 09/12 au soir : « supprimer cette phrase elle est trop ambigue », décision 329), dans le canevas comme dans la version de test ; le volet du niveau 1 n'a plus de texte propre au niveau. Contrainte, si un texte revient : ce volet paraît pour tout verdict de niveau 1, y compris le gel douche, dont la phrase dit qu'un ingrédient « appelle l'attention » ; une phrase qui dirait « aucun effet nocif n'est connu » y serait fausse.
 
 ## 4. Ce qui reste ouvert
 
-- La phrase du niveau 2 quand un autre ingrédient noté 1 accompagne le parfum (309).
+- La phrase du niveau 2 quand un autre ingrédient noté 1 accompagne le parfum (309). Depuis le 09/12 au soir, la ligne allaitement du lait corps montre ce cas (le parfum et l'exemple d'ingrédient déterminant), avec A2a-2 : c'est le choix du test (328), pas une règle ; la règle quand deux causes donnent le même niveau reste ouverte (CT-1.2 v2, §5).
 - La relecture de la toxicologue (`D-105`, `T-604`) : toutes ces phrases restent provisoires pour l'application ; elles sont figées pour le test.
 
 ## 5. Limites

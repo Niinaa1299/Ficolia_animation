@@ -6,11 +6,22 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 09/12, soir** (décisions 328 à 330 ; détail : journal, « 09/12, soir »)
+- **Tes réponses aux trois points de l'après-midi** :
+  - 328 : sur la ligne allaitement du lait corps, le parfum ne détermine plus le niveau ; au niveau 2, la phrase validée A2a-2 revient (10 listes, 22 verdicts) ;
+  - 329 : la phrase du niveau 1 du volet « i » est retirée (53 planches) ;
+  - 330 : la liste du formulaire de signalement suit celle de l'écran des ingrédients, sur la ligne et au niveau du dernier verdict touché (47 verdicts, 19 formulaires).
+- **Contrôles** : version de test reconstruite (0 erreur, 70 « à voir », onze parcours sans incident) ; sept trajets jusqu'au formulaire, listes attendues.
+- **À toi** :
+  - **défaut ancien relevé ce soir** : depuis les verdicts de niveau 3 et 4 du parcours 11, l'écran des ingrédients reste à son niveau 2 (« Composition à signal modéré », parfum déterminant). Proposition : qu'il suive le niveau du verdict d'où l'on arrive ;
+  - l'animation « produit inconnu » dans le guide de séance : une tâche courte après la tâche 8 ? (le guide est validé, 326) ;
+  - la date de la séance des textes (327).
+
 **Mise à jour du 09/12, après-midi** (décisions 324 à 327 ; détail : journal, « 09/12, après-midi »)
 - **Fait, dans le dépôt** : la variante « avec connexion » du verdict à actualiser retirée du plan et du simulateur de scan (324, planches gardées) ; la phrase du panneau du renvoi sur 22 planches (325) ; le guide de séance validé (326).
 - **Publié, version 168** (`1796826081-67c3`, commit `f76db56`) : les 34 planches de 324 et 325. Avant l'envoi, le canevas était en version 167 (`1796824813-f96b`), qui n'est pas de moi : ses 250 fichiers sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 168.**
 - **327, une séance dédiée à tous les textes de l'application** (ta proposition : « Les phrases sont trop génériques. le chantier me semble plus gros qu'une simple relecture. ») : remplace la relecture des deux fiches (`CT-2.4`) ; les fiches restent en Proposition, non validées. Date à fixer.
-- **À toi** : la phrase du niveau 1 du volet « i » (1 ou 2) ; « [Ingrédient déterminant — exemple] » dans le formulaire de signalement (retirer ? mon choix : oui) ; le repère du parfum sur les dix listes allaitement du lait corps (garder ? mon choix : oui) ; la date de la séance des textes.
+- **À toi** (réponses le soir même, 328 à 330, sauf la date) : la phrase du niveau 1 du volet « i » (1 ou 2) ; « [Ingrédient déterminant — exemple] » dans le formulaire de signalement (retirer ? mon choix : oui) ; le repère du parfum sur les dix listes allaitement du lait corps (garder ? mon choix : oui) ; la date de la séance des textes.
 
 **Mise à jour du 09/12, midi** (détail : journal, « 09/12, midi »)
 - **Publié, version 166** (`1796818806-d120`, commit `6b38e78`) : les deux fiches. Avant l'envoi, 250 fichiers identiques au dépôt, aucune retouche ; après, 250 empreintes identiques. **La prochaine séance compare à la version 166.**

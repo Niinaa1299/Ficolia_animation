@@ -556,8 +556,36 @@ class Component extends DCLogic {
     // Signalement d'une erreur (D-55). Deux temps : l'objet, puis le détail. Aucune adresse demandée (décision 69).
     var E = ['Objet à choisir', 'Détail du signalement', 'Ingrédient à choisir', 'Réaction à un produit', 'Signalement envoyé', 'Envoi impossible', 'Ingrédient absent', 'Type à choisir'];
     var O = ['Écran de verdict', 'Écran produit'];
-    // Même liste de démonstration que l'écran des ingrédients (aucun produit réel).
-    var INGR = ['Aqua', 'Glycerin', 'Caprylic/Capric Triglyceride', '[Ingrédient signalé — exemple]', 'Butyrospermum Parkii Butter', '[Ingrédient déterminant — exemple]', 'Parfum', '[Ingrédient — exemple A]', '[Ingrédient — exemple B]', '[Ingrédient — exemple C]'];
+    // Décision 330 (porteuse, 09/12 : « adapter en fonction de la liste inci depuis la grossesse/ depuis l'allaitement pour que tout soit
+    // cohérent ») : la liste proposée est celle de l'écran des ingrédients, pour le produit de la carte, sur la ligne et au niveau du
+    // dernier verdict touché de ce produit (noté par lui : « ficolia-verdict-etat ») ; sans verdict de ce produit, sur la ligne de cette
+    // planche et au niveau de son verdict d'exemple. Mêmes listes et mêmes règles que E1-Ingredients (lait corps, grossesse : le parfum
+    // détermine le niveau 2, décision 308), E1-Ingredients-Gel et E1-Ingredients-Allaitement (décision 328). Aucun produit réel ; un
+    // produit sans liste d'exemple prend celle du lait corps.
+    var INGR = (function (allaitPlanche) {
+      var nom = 'Lait corps nourrissant', e = null;
+      try { var p = JSON.parse(sessionStorage.getItem('ficolia-produit-id') || 'null'); if (p && p.nom) nom = p.nom; } catch (x) {}
+      try { e = JSON.parse(sessionStorage.getItem('ficolia-verdict-etat') || 'null'); } catch (x) {}
+      var key = { 'Lait corps nourrissant': 'Lait', 'Gel douche surgras': 'Gel', 'Spray solaire corps': 'Spray', 'Baume apaisant mamelons': 'Baume' }[nom] || 'Lait';
+      var meme = !!(e && e.nom && e.nom === nom);
+      var allait = meme ? e.ligne === 'allaitement' : allaitPlanche;
+      var niv = meme && typeof e.niveau === 'number' ? e.niveau : { Lait: 1, Gel: 0, Spray: 1, Baume: 1 }[key];
+      var inc = meme && !!e.incomplet;
+      var GROSSESSE = ['Aqua', 'Glycerin', 'Caprylic/Capric Triglyceride', '[Ingrédient signalé — exemple]', 'Butyrospermum Parkii Butter', '[Ingrédient déterminant — exemple]', 'Parfum', '[Ingrédient — exemple A]', '[Ingrédient — exemple B]', '[Ingrédient — exemple C]', '[Ingrédient déterminant — exemple 2]'];
+      var L = {
+        Lait: ['Aqua', 'Glycerin', '[Ingrédient signalé — exemple]', '[Ingrédient déterminant — exemple]', 'Parfum', '[Ingrédient — exemple A]', '[Ingrédient — exemple B]'],
+        Spray: ['Aqua', '[Ingrédient — exemple D]', '[Ingrédient déterminant — exemple]', '[Ingrédient — exemple A]', '[Ingrédient — exemple B]'],
+        Gel: ['Aqua', '[Tensioactif — exemple]', '[Ingrédient signalé — exemple]', '[Ingrédient déterminant — exemple]', '[Ingrédient — exemple A]', '[Ingrédient — exemple B]'],
+        Baume: ['[Ingrédient déterminant — exemple]', '[Ingrédient — exemple A]', '[Ingrédient — exemple B]', '[Ingrédient — exemple C]']
+      };
+      // Les exemples d'ingrédient déterminant n'apparaissent que si la liste en marque un : jamais au niveau 1 ni pour une évaluation
+      // incomplète ; en grossesse, pas non plus au niveau 2 du lait corps, où le parfum détermine le niveau.
+      var liste, garde;
+      if (allait) { liste = L[key]; garde = !inc && niv >= 1; }
+      else if (key === 'Lait') { liste = GROSSESSE; garde = niv >= 2; }
+      else { liste = L[key]; garde = niv >= 1; }
+      return liste.filter(function (n) { return garde || n.indexOf('[Ingrédient déterminant — exemple') !== 0; });
+    })(true);
     var ABSENT = '#absent';
     var st = this.state || {};
     var self = this;

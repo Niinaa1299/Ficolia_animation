@@ -397,7 +397,9 @@ class Component extends DCLogic {
     // Retour exact du signalement (décision 275) : le verdict touché en dernier se note dans la mémoire de session ;
     // le signalement la relit pour « Retour au verdict ». Sans mémoire, le retour par défaut reste.
     try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'E5-Verdict-Reevalue-N3.dc.html';
-      var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom); } catch (e) {} };
+      var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom);
+        // Décision 330 : le verdict note aussi son produit, sa ligne et son niveau ; le signalement en tire la liste des ingrédients.
+        if (window.__fxoEtat) sessionStorage.setItem('ficolia-verdict-etat', JSON.stringify(window.__fxoEtat)); else sessionStorage.removeItem('ficolia-verdict-etat'); } catch (e) {} };
       window.addEventListener('pointerdown', fxoNote, true); window.addEventListener('keydown', fxoNote, true); } } catch (e) {}
 
     // « Produit réévalué » (étape 5) : le niveau affiché a changé depuis la dernière consultation ; ni l'ancien niveau ni une date ne sont montrés (D-52).
@@ -416,6 +418,8 @@ class Component extends DCLogic {
     if (r < 0) r = 0;
     var i = OPTS.indexOf(this.props.niveau);
     if (i < 0) i = 1;
+    // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau).
+    try { window.__fxoEtat = { nom: 'Lait corps nourrissant', ligne: 'grossesse', niveau: i, incomplet: false }; } catch (e) {}
     var fresh = !!(this.state && this.state.fresh);
     // Verdict à actualiser : cadre gris sans niveau ; le niveau ne revient qu'après l'actualisation.
     var level = e === 2 || e === 3 || (e === 1 && fresh);
@@ -447,12 +451,14 @@ class Component extends DCLogic {
     // « i » du verdict (porteuse, 17/10) : le volet de première alerte s'ouvre de lui-même une seule fois, au premier verdict de
     // niveau 3 ou 4 ; le « i » le rouvre à tout moment. Niveaux et place à trancher. Hors du cadre : neutre (D-115, D2) ; dans le
     // cadre : la couleur du texte. Cible de 44 px, libellé pour les lecteurs d'écran (D-58, T-388). Un texte par niveau, à valider
-    // par la toxicologue ; au niveau 1, la limite proposée par la porteuse.
+    // par la toxicologue. Au niveau 1, aucun texte : la phrase « Une absence de signal ne prouve pas que les ingrédients sont
+    // sans effet. » est retirée (porteuse, 09/12 : « supprimer cette phrase elle est trop ambigue », décision 329) ; une ligne vide
+    // ne s'affiche pas.
     var PLACES = ["Dans le cadre, en bas à droite", "Dans le cadre, à côté du libellé", "Hors du cadre, en haut à droite"];
     var place = PLACES.indexOf(this.props.infoPlace);
     if (place < 0) place = 0;
     var infoOn = (level) && (this.props.infoNiveaux !== 'Niveaux 3 et 4 seulement' || i >= 2);
-    var NIV = ["Une absence de signal ne prouve pas que les ingrédients sont sans effet.", '', '', ''];
+    var NIV = ['', '', '', ''];
     return {
       isLevel: level, isRappel: e === 2, isIncomplet: e === 0, isStale: e === 1 && !fresh, isReeval: e === 3, reevalHaut: e === 3 && i >= 2,
       // Sorties propres à chaque état (29/10, fil 0d38b1c8) : « Retour » et « Ingrédients » restent dans l'état affiché.
