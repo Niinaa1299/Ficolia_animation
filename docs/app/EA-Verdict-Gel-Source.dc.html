@@ -828,7 +828,7 @@ class Component extends DCLogic {
       isLevel: !incomplet, isIncomplet: incomplet,
       label: incomplet ? '' : LABELS[lvl],
       phrase: incomplet ? '' : PHR[ci][lvl].t,
-      raison: zoneInc ? '[Raison propre à la zone de tétée — à rédiger (G5.1)]' : '[Raison — à rédiger]',
+      raison: zoneInc ? '[Raison propre à la zone de tétée — à rédiger]' : '[Raison — à rédiger]',
       statusText: incomplet ? '' : PHR[ci][lvl] && PHR[ci][lvl].s ? PHR[ci][lvl].s : PHR[ci][lvl] && PHR[ci][lvl].c ? (lvl === 3 ? 'Libellé provisoire · phrase validée (CT-1.2, ' : 'Phrase validée (CT-1.2, ') + PHR[ci][lvl].c + (PHR[ci][lvl].c === 'A1c' ? ' → A1a' : '') + ')' : 'Aucun chemin pour un produit rincé',
       bg: c.bg, fg: c.fg, rule: c.fg === '#FFFFFF' ? 'rgba(255,255,255,0.45)' : 'rgba(0,0,0,0.22)',
       rangLabel: incomplet ? 'Niveau non établi' : 'Niveau ' + (lvl + 1) + ' sur 4',

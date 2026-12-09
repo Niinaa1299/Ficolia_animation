@@ -61,7 +61,8 @@ await new Promise(r => serveur.listen(0, '127.0.0.1', r));
 const base = process.env.BASE || `http://127.0.0.1:${serveur.address().port}/`;
 
 const ECRANS = [{ nom: 'iphone', w: 390, h: 664 }, { nom: 'android', w: 360, h: 640 }];
-const STATUTS = ['Phrase validée (CT-', 'Texte provisoire', 'Textes provisoires', 'Libellé provisoire', 'Titres provisoires', 'Statut :'];
+// « Proposition » ajouté le 09/12 (décision 336) : l'étiquette « Proposition · » de E2-Liste-Coller, visible sans condition, échappait au contrôle.
+const STATUTS = ['Phrase validée (CT-', 'Proposition', 'Texte provisoire', 'Textes provisoires', 'Libellé provisoire', 'Titres provisoires', 'Statut :'];
 
 const browser = await chromium.launch();
 const rapport = { dossier, date: new Date().toISOString(), planches: {}, hotes: {}, accueil: null };

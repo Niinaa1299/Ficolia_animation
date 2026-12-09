@@ -1,6 +1,6 @@
 # Test hors cible : le guide de séance
 
-Ficolia · prototype · 09/12/2026 · tâche 2.10 (`PR-2.1`). Proposition de Claude, **validée par toi le 09/12** (2.11, décision 326). Modifié le soir même avec ton accord (décision 333) : la tâche 8 bis, « Un produit inconnu », et la tâche 10 ramenée à 5 minutes. Pour les séances des 12 et 13/12 : cinq personnes hors cible, une heure chacune. Il détaille le plan du 03/12 (`plan.md`, §5). Le protocole du 20/10 reste reconstitué d'après le registre (`T-540`, `T-541`, `T-638`) : si tu en as le texte, il prime.
+Ficolia · prototype · 09/12/2026 · tâche 2.10 (`PR-2.1`). Proposition de Claude, **validée par toi le 09/12** (2.11, décision 326). Modifié le soir même avec ton accord (décision 333) : la tâche 8 bis, « Un produit inconnu », et la tâche 10 ramenée à 5 minutes. Retouché après la relecture complète, avec ton accord (09/12, nuit, décision 336) : tâches 5, 6 et 9, et les limites (§8). Pour les séances des 12 et 13/12 : cinq personnes hors cible, une heure chacune. Il détaille le plan du 03/12 (`plan.md`, §5). Le protocole du 20/10 reste reconstitué d'après le registre (`T-540`, `T-541`, `T-638`) : si tu en as le texte, il prime.
 
 **Ce que le test mesure** : la compréhension des phrases et des repères, pas l'usage. **Ce qu'il ne mesure pas** : ce qu'en comprendrait une femme enceinte ou qui allaite (`PR-4`).
 
@@ -116,8 +116,9 @@ Le parcours montre le même produit aux quatre niveaux, pour l'exemple, avec un 
 ### Tâche 5. La ligne allaitement (parcours 3)
 
 - **Consigne** : « Le même produit, cette fois pour une personne qui allaite. Dites ce que vous comprenez. »
-- **Puis** : « Touchez une des cases sous le verdict, lisez, et dites avec vos mots ce qu'elle veut dire. »
-- **Critère** : pour la case lue, par exemple « Application du produit sur le mamelon n'est pas prise en compte », la personne comprend que le verdict ne tient pas compte de cet usage. Elle n'en conclut ni que cet usage est permis, ni qu'il est interdit.
+- **Puis** : « Touchez la première case sous le verdict, lisez, et dites avec vos mots ce qu'elle veut dire. »
+  - À savoir : l'écran a deux cases côte à côte. La première, à gauche, est « Application du produit sur le mamelon n'est pas prise en compte » ; la seconde, « Produit parfumé ». Si la personne touche la seconde, note-le : le critère ne vaut que pour la première (retouche du 09/12, décision 336).
+- **Critère** : pour la case « Application du produit sur le mamelon n'est pas prise en compte », la personne comprend que le verdict ne tient pas compte de cet usage. Elle n'en conclut ni que cet usage est permis, ni qu'il est interdit.
   - **Réussi** : ce sens, sans rien ajouter.
   - **Partiel** : ce sens, avec une hésitation sur ce qui est permis.
   - **Échec** : « c'est permis », « c'est interdit », ou un contresens.
@@ -125,14 +126,15 @@ Le parcours montre le même produit aux quatre niveaux, pour l'exemple, avec un 
 ### Tâche 6. Le gel douche et la fiche « Toilette des seins » (parcours 5)
 
 - **Consigne** : « Voici un gel douche. Dites ce que vous comprenez de ce que l'application en dit. » La phrase, la même sur les deux lignes : « Au moins un ingrédient de ce produit appelle l'attention. Cependant, ce produit se rince, ce qui en atténue les effets. »
-- **Puis** : « Pour ce même produit, cherchez un lien qui parle de toilette des seins. Avant de l'ouvrir : qu'est-ce que vous vous attendez à y trouver ? » Puis : « Ouvrez-le. »
+- **Puis** : « Pour ce même produit, cherchez un lien qui parle de toilette des seins. Avant de l'ouvrir : qu'est-ce que vous vous attendez à y trouver ? »
   - À savoir : le lien est sur le verdict **allaitement** du gel douche, pas sur le verdict grossesse. Le chercher fait partie de la tâche.
+  - Pose la question avant que la personne touche le petit rond : le panneau qui s'ouvre nomme déjà la fiche (« Toilette des seins », « Ce que disent les recommandations sur la toilette des seins. », « Lire la fiche »).
+  - **La tâche s'arrête à ce panneau** : ne fais pas toucher « Lire la fiche ». Les fiches ne sont pas validées (décisions 327 et 335) ; dans la version de test, leur texte est remplacé par « [Fiche en cours de rédaction] » (décision 336). Si la personne l'ouvre d'elle-même, ici ou en navigation libre, note-le, sans commentaire.
 - **Critère** : deux éléments.
-  - Le lien mène à des conseils généraux, et non au verdict de ce gel douche.
+  - Ce qu'elle attend du lien : des conseils généraux, et non le verdict de ce gel douche.
   - Pour la phrase : l'ingrédient compte moins, parce que le produit se rince.
 
   **Réussi** : les deux. **Partiel** : l'un des deux. **Échec** : aucun.
-- **Dépend de** : la fiche « Toilette des seins », écrite le 09/12 (`CT-2.1`, Proposition), à valider avant les séances. Sinon, ne garde que la question « qu'est-ce que vous vous attendez à y trouver ? ». Pose cette question avant que la personne touche le petit rond : le panneau qui s'ouvre nomme déjà la fiche.
 
 ### Tâche 7. Ce que ça change (parcours 5, ligne grossesse ; `CT-1.4`, décision 313)
 
@@ -172,9 +174,13 @@ Pour chaque mot, quand il est à l'écran : « Qu'est-ce que ça veut dire, pour
 - « signalé par précaution »
 - « appelle l'attention »
 - « augmente l'exposition aux ingrédients »
-- dans le panneau d'un ingrédient : « Données insuffisantes », « Non évalué »
+- dans le panneau d'un ingrédient : « Données insuffisantes », « Non évalué ». Où les trouver : liste des ingrédients du lait corps (parcours 2), panneaux de « [Ingrédient — exemple B] » (« Données insuffisantes ») et de « [Ingrédient — exemple C] » (« Non évalué »).
 
-**Critère** : la définition donnée est proche de celle du lexique de l'application (« Méthode »). Note les mots exacts et les écarts : ce relevé alimente le tableau des mots (`propositions/2026-12-03-mots-courants/tableau-mots.md`, §3).
+**Critère** (retouché le 09/12, décision 336) :
+- « sans signal identifié » et « à signal modéré » : la définition donnée est proche de celle du lexique de l'application (« Méthode », entrées « Composition sans signal identifié » et « Composition à signal modéré »).
+- Les cinq autres mots n'ont pas d'entrée au lexique. « appelle l'attention » et « signalé par précaution » n'apparaissent que dans la définition des niveaux 2 et 3 ; « augmente l'exposition aux ingrédients », « Données insuffisantes » et « Non évalué » n'y sont pas du tout. Pour eux, pas de critère : note la définition donnée.
+
+Note les mots exacts et les écarts : ce relevé alimente le tableau des mots (`propositions/2026-12-03-mots-courants/tableau-mots.md`, §3).
 
 ### Tâche 10. Navigation libre et commentaires
 
@@ -226,8 +232,8 @@ Aucune information de santé dans cette grille.
 
 - **Cinq personnes hors cible** : le test repère les phrases mal comprises. Il ne prouve pas qu'une phrase est bien comprise par la cible.
 - **Le même ordre pour tous** : ce qu'on apprend à une tâche aide pour la suivante (le lait corps revient aux tâches 3, 4 et 5). C'est voulu, la séance suit un usage réel ; mais les dernières tâches sont un peu plus faciles.
-- **Les critères sont de Claude**, tirés du plan du 03/12, du registre et des spécifications. Ils sont à valider par toi avant la première séance, et ne changent plus ensuite.
+- **Les critères sont de Claude**, tirés du plan du 03/12, du registre et des spécifications. Tu les as validés avec le guide le 09/12 (décision 326). Ils ont été retouchés avec ton accord le 09/12 dans la nuit, après la relecture complète (décision 336 : tâches 5, 6 et 9). Ils ne changent plus ensuite.
 - **La durée** : 60 minutes pour onze tâches, c'est serré : les durées du §3 font 53 minutes, 61 avec l'accueil et la fin. Les priorités du §3 disent quoi sauter.
 - **La tâche 8 bis** : les personnes hors cible ne sont pas le public de Ficolia (`T-541`) ; leur réaction à la pointe d'humour de la cagette dit peu de celle de la cible. L'animation finit avant la lecture : elle peut passer inaperçue. Dans la version de test, elle rejoue à chaque ouverture de l'écran ; l'application ne la jouera qu'une fois par séance (décision 323).
 - **Les textes non écrits** : le texte propre aux niveaux 2 à 4 du volet « i » est masqué dans la version de test (décision 322). D'autres crochets restent visibles (314), dont le nom de l'ingrédient de la tâche 7.
-- **La tâche 6 dépend de la fiche « Toilette des seins »**, écrite le 09/12 (`CT-2.1`, Proposition), à valider avant les séances.
+- **La tâche 6 s'arrête avant la fiche « Toilette des seins »**, non validée (décisions 327, 335 et 336) : le test ne dit rien des fiches elles-mêmes. En navigation libre, une personne qui ouvre l'une des deux fiches ne lit que « [Fiche en cours de rédaction] ».

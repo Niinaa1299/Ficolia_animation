@@ -152,6 +152,32 @@ def masquer_crochets_volet(texte, nom, compte):
     return texte.replace(LIGNE_VOLET, LIGNE_VOLET_MASQUABLE)
 
 
+# Les fiches « Toilette des seins » et « Crevasses » (CT-2.1, CT-2.2) ne sont pas validées : la séance des textes vient après
+# la relecture (décisions 327 et 335). Dans la version de test seulement, leur texte devient « [Fiche en cours de rédaction] » ;
+# le titre, la rubrique « Allaitement » et le rappel général restent. Le canevas garde les fiches entières
+# (porteuse, 09/12 : « ok » à l'option c de la relecture, décision 336).
+FICHES_EN_REDACTION = ('E6-Fiche-ToiletteSeins', 'E6-Fiche-Crevasses')
+FICHE_RUBRIQUE = ('<p style="margin: 0; font-size: 13px; font-weight: 700; line-height: 1.3; letter-spacing: 0.08em; '
+                  'text-transform: uppercase; color: #6E5A6B">Allaitement</p>\n')
+FICHE_RAPPEL = ('<div style="display: flex; flex-direction: column; gap: 8px">\n<p style="margin: 0; font-size: 17px; '
+                'line-height: 1.45; text-wrap: pretty">Pour toute question de santé, adressez-vous à un professionnel de santé.</p>')
+FICHE_CROCHET = '<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">[Fiche en cours de rédaction]</p>\n'
+
+
+def fiche_en_redaction(texte, nom, compte):
+    """Remplace le texte d'une fiche non validée, entre la rubrique et le rappel général, par un crochet."""
+    if nom not in FICHES_EN_REDACTION:
+        return texte
+    if texte.count(FICHE_RUBRIQUE) != 1 or texte.count(FICHE_RAPPEL) != 1:
+        sys.exit(f'{nom} : rubrique ou rappel de la fiche introuvable ou multiple')
+    debut = texte.index(FICHE_RUBRIQUE) + len(FICHE_RUBRIQUE)
+    fin = texte.index(FICHE_RAPPEL)
+    if fin <= debut or 'Source' not in texte[debut:fin]:
+        sys.exit(f'{nom} : texte de la fiche inattendu')
+    compte['fiche en cours de rédaction'] = compte.get('fiche en cours de rédaction', 0) + 1
+    return texte[:debut] + FICHE_CROCHET + texte[fin:]
+
+
 def rubriques():
     sys.dont_write_bytecode = True  # ne laisse pas de outils/__pycache__ derrière soi
     spec =importlib.util.spec_from_file_location('plan_du_prototype', os.path.join(RACINE, 'outils', 'plan-du-prototype.py'))
@@ -471,6 +497,7 @@ def main():
         t = t.replace(LIGNE_MOTEUR, tete)
         t = regler(t, n, compte)
         t = masquer_crochets_volet(t, n, compte)
+        t = fiche_en_redaction(t, n, compte)
         ecrire(os.path.join(app, n + '.dc.html'), t)
 
     for n in SUIVI:
