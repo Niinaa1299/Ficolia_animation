@@ -666,3 +666,8 @@ Tes mots, en réponse à ma question « J'ajoute l'ingrédient signalé et la me
   - version de test reconstruite : 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » ; onze parcours, 0 incident ;
   - listes de l'écran des ingrédients et du formulaire : **28 verdicts sur 28 identiques** (l'écart de `EA-Verdict-Gel` est corrigé).
 - **Limite** : `EA-Ingredients-Spray-Mention` n'est pas dans la version de test ; sa correction ne se voit que sur le canevas, en réglant son produit sur le gel.
+- **Le canevas, version 175** (`1796844928-199e`, commit `1d07c62`) :
+  - avant l'envoi, il était en version 174 (`1796833125-1a7e`), qui n'est pas de moi : seul le moteur de l'artéfact y change (`artifact-type/app.js`) ; ses 250 fichiers de planches sont identiques au dépôt, aucune retouche à rapatrier ;
+  - envoyées : les cinq planches `EA-Ingredients-*`, directement (aucune ne référence `assets/`) ;
+  - après l'envoi, 250 empreintes identiques au dépôt ; les cinq planches envoyées sont exactement celles du commit `1d07c62` ;
+  - **la prochaine séance compare à la version 175.**

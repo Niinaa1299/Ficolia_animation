@@ -9,6 +9,7 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 **Mise à jour du 09/12, nuit** (décisions 334 et 335 ; détail : journal, « 09/12, nuit »)
 - **Fait** : 334, l'ingrédient signalé et la mention « produit rincé » (313, forme 316) sur la liste allaitement du gel des cinq planches `EA-Ingredients-*` ; listes écran/formulaire identiques sur les 28 verdicts du test ; version de test : 0 erreur, onze parcours sans incident.
 - **Décidé** : 335, la séance des textes (327) aura lieu après la relecture complète de la version de test. Date à fixer.
+- **Publié, version 175** (`1796844928-199e`, commit `1d07c62`) : les cinq planches. Avant l'envoi, le canevas était en version 174 (`1796833125-1a7e`), qui n'est pas de moi (seul le moteur de l'artéfact y change) : ses 250 fichiers de planches sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 175.**
 - **Ensuite** : la relecture complète de la version de test, puis le contrôle du lien en ligne.
 
 **Mise à jour du 09/12, fin de soirée** (décisions 331 à 333 ; détail : journal, « 09/12, fin de soirée »)
