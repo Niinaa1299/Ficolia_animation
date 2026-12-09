@@ -68,7 +68,7 @@ const PARCOURS = [
     { note: 'Le produit' }, { clic: /^Grossesse$/, note: 'Le verdict à actualiser' } ] },
   { n: 9, titre: 'Un produit réévalué', gestes: [
     { note: "L'alerte à l'ouverture" }, { clic: /^Voir l'historique$/, note: "L'historique" },
-    { clic: /Lait corps nourrissant.*Réévalué/, note: 'Le produit réévalué' }, { clic: /^Grossesse$/, note: 'Le verdict' } ] },
+    { clic: /Lait corps nourrissant.*Réévalué/, note: 'Le produit réévalué' }, { clic: /^Allaitement.*Réévalué/, note: 'Le verdict réévalué' } ] },
   { n: 10, titre: 'Signaler une erreur', gestes: [
     { note: 'Le signalement' }, { clic: /^Un ingrédient est mal évalué$/, note: 'Un ingrédient' } ] },
   { n: 11, titre: 'Les quatre niveaux', gestes: [
