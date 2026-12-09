@@ -608,3 +608,8 @@ Puis ta question : « l'animation produit inconnu peut être glissé dans le tes
   4. Les listes propres à l'évaluation incomplète et au verdict à actualiser (« [Ingrédient non reconnu — exemple] ») ne sont pas reprises : le formulaire montre la liste ordinaire au niveau noté.
   5. Six planches d'étude allaitement (`EA-Verdict-Renvoi-*`, `-Gel-Icones`, `-Lait-Drapeau`, `-Baume-RenvoiLien`) ne notent rien et mènent au formulaire grossesse. Elles sont hors de la version de test.
   6. Au niveau 2 de la ligne allaitement, le lait corps a désormais deux causes : le parfum et l'exemple déterminant. La règle quand deux causes donnent le même niveau reste ouverte (CT-1.2 v2, §5 ; 309) : A2a-2 est le choix du test, pas une règle.
+- **Le canevas, version 170** (`1796829361-45ce`, commit `4c0ec80`) :
+  - avant l'envoi, il était en version 169 (`1796827012-a5fe`), qui n'est pas de moi. Ses 250 fichiers de planches sont identiques au dépôt (commit `e046440` et copies préparées) : aucune retouche à rapatrier ;
+  - envoyées : les 82 planches touchées. 63 directement ; les 19 du formulaire de signalement, qui référencent `assets/`, par `outils/preparer-publication.py` ;
+  - après l'envoi, 250 empreintes identiques au dépôt (les 19 copies préparées comprises) ;
+  - **la prochaine séance compare à la version 170.**

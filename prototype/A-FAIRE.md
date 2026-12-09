@@ -12,6 +12,7 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
   - 329 : la phrase du niveau 1 du volet « i » est retirée (53 planches) ;
   - 330 : la liste du formulaire de signalement suit celle de l'écran des ingrédients, sur la ligne et au niveau du dernier verdict touché (47 verdicts, 19 formulaires).
 - **Contrôles** : version de test reconstruite (0 erreur, 70 « à voir », onze parcours sans incident) ; sept trajets jusqu'au formulaire, listes attendues.
+- **Publié, version 170** (`1796829361-45ce`, commit `4c0ec80`) : les 82 planches. Avant l'envoi, le canevas était en version 169 (`1796827012-a5fe`), qui n'est pas de moi : ses 250 fichiers sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 170.**
 - **À toi** :
   - **défaut ancien relevé ce soir** : depuis les verdicts de niveau 3 et 4 du parcours 11, l'écran des ingrédients reste à son niveau 2 (« Composition à signal modéré », parfum déterminant). Proposition : qu'il suive le niveau du verdict d'où l'on arrive ;
   - l'animation « produit inconnu » dans le guide de séance : une tâche courte après la tâche 8 ? (le guide est validé, 326) ;
