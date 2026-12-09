@@ -171,3 +171,4 @@ Ta réponse, à « J'applique les corrections 1 à 5 et les quatre retouches du 
   - publié en **version 178** (`1796848657-1f30`, commit `96bd6e0`) : les 45 planches, toutes envoyées directement ;
   - après l'envoi, 250 empreintes identiques au dépôt.
 - **Le lien** : les 237 fichiers en ligne sont identiques à `docs/`.
+- **Listes de l'écran des ingrédients et du formulaire** : 28 verdicts sur 28 identiques, 0 écart.

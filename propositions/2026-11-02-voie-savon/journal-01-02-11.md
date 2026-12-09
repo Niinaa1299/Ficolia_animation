@@ -716,6 +716,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - version de test : 0 erreur, les mêmes 70 « à voir », onze parcours sans incident ;
   - canevas en version 178 (`1796848657-1f30`, commit `96bd6e0`), 250 empreintes identiques au dépôt ;
   - lien en ligne : 237 fichiers sur 237 identiques.
+  - listes de l'écran des ingrédients et du formulaire : 28 verdicts sur 28 identiques.
 - **Le canevas avant l'envoi** :
   - versions 176 (`1796847100-050b`) et 177 (`1796848064-c18f`), qui ne sont pas de moi : mise à jour du moteur, son `SKILL.md` compris, relu ;
   - ses 250 planches étaient identiques au dépôt : aucune retouche ;
