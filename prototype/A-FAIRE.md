@@ -6,10 +6,19 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 09/12, nuit, fin : décision 336** (détail : journal, « 09/12, nuit, fin » ; rapport de relecture, §8)
+- **Fait** : les corrections de la relecture (étiquette « Proposition », phrase « vérifié » de l'écran de collage, crochets sans références du registre, « la toxicologue ») ; les deux fiches en « [Fiche en cours de rédaction] » dans la version de test seulement ; le guide retouché (tâches 5, 6 et 9).
+- **Contrôles** : version de test 0 erreur, mêmes 70 « à voir », onze parcours sans incident ; lien en ligne : 237 fichiers identiques.
+- **Publié, version 178** (`1796848657-1f30`, commit `96bd6e0`) : les 45 planches. Avant l'envoi, le canevas était en version 177 (`1796848064-c18f`), mise à jour du moteur qui n'est pas de moi : ses 250 planches sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 178.**
+- **À toi** (deux points tenus, mes propositions heurtaient des décisions que je n'avais pas vérifiées) :
+  - la mention « non vérifiée sur l'emballage » des verdicts sur liste collée (`D-344`) : la garder (mon choix) ?
+  - la phrase de la contribution photo (décision 152) : « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » (mon choix), ou la garder telle quelle ?
+- **Toujours ouvert** : la date de la séance des textes (327, 335).
+
 **Mise à jour du 09/12, nuit, suite : la relecture complète** (détail : journal, « 09/12, nuit, suite » ; rapport : `propositions/2026-12-09-relecture-version-de-test/relecture.md`)
 - **Fait** : relecture du guide de séance (chaque phrase citée comparée aux écrans des onze parcours) et des textes des 180 planches de la version de test (rendu, 1016 touchers, mots interdits, règles du brief, fautes) ; aucune faute d'orthographe. Mon outil de rejeu corrigé (parcours 9, commit `dd9eeb6`).
 - **Le lien** : les 237 fichiers en ligne sont identiques à `docs/` ; canevas toujours en version 175, rien publié.
-- **À toi** (rien n'est corrigé sans ton accord) :
+- **À toi** (~~rien n'est corrigé sans ton accord~~ : « ok », décision 336, bloc ci-dessus ; deux points tenus) :
   - les six corrections proposées (rapport §2) : l'étiquette « Proposition » visible de `E2-Liste-Coller` ; « vérifié » (`E2-Liste-*`) ; « pas de verdict tout de suite » (13 planches `E4-Photo*`) ; les références du registre dans deux crochets ; « validation du toxicologue » ; les deux fiches non validées (a, b ou c ; mon choix : c) ;
   - les quatre retouches du guide de séance (rapport §3) ;
   - à faire avant vendredi soir (limite pour `docs/`) si tu dis oui.

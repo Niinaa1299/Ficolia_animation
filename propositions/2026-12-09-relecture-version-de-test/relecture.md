@@ -126,3 +126,48 @@ Tout le reste du guide correspond aux écrans :
 ## 7. Si tu dis « ok » aux §2 et §3
 
 Je corrige dans le dépôt (sources, puis version de test reconstruite), je rends et je regarde chaque écran touché, je vérifie et je rejoue les onze parcours, je pousse, je publie les planches sur le canevas, et je contrôle le lien en ligne. Durée estimée : une à deux heures. C'est faisable avant vendredi soir, la limite que tu as fixée pour ne plus toucher `docs/`.
+
+## 8. Après ton « ok » (09/12, nuit) : décision 336, et deux erreurs de cette relecture
+
+Ta réponse, à « J'applique les corrections 1 à 5 et les quatre retouches du guide, avec l'option (c) pour les fiches, puis je reconstruis la version de test, je pousse, je publie les planches sur le canevas et je revérifie le lien ? » : « ok ».
+
+### 8.1 Fait
+
+- **2.1** : « Proposition · » retiré de la pastille de `E2-Liste-Coller` ; « Proposition » ajouté aux étiquettes que l'outil de vérification ne doit pas voir.
+- **2.2, la phrase de l'écran de collage** : « Le verdict portera sur la liste telle que vous l'avez collée. Quand vous aurez le produit en main, vous pourrez aussi le scanner. » (Proposition).
+- **2.4** : les références du registre retirées des deux crochets (22 planches chacun dans le dépôt).
+- **2.5** : « validation de la toxicologue » (12 planches).
+- **2.6, option (c)** : dans la version de test seulement, le texte des deux fiches devient « [Fiche en cours de rédaction] » ; le titre, la rubrique « Allaitement » et le rappel général restent. Le canevas garde les fiches entières.
+- **§3** : le guide retouché (tâches 5, 6 et 9, limites). Pour la tâche 5, des deux formes proposées, j'ai retenu « la première case » : elle éprouve la forme « sujet · état » sans demander de critère nouveau. L'autre case, « Produit parfumé », est notée si elle est touchée.
+
+### 8.2 Tenu pour ton avis : deux propositions qui heurtaient des décisions que je n'avais pas vérifiées
+
+- **2.2, la mention des verdicts sur liste collée** (« Verdict calculé sur une liste collée, non vérifiée sur l'emballage. », 3 planches) : **pas changée**.
+  - Cette mention est la forme candidate de `D-344` (registre v7.0) : « un verdict marqué « sur la liste fournie, non vérifiée sur l'emballage », y compris en capture d'écran ». Elle sert contre le détournement d'une capture d'écran et contre les contrefaçons.
+  - Tu as gardé cette forme pour le prototype le 25/11 (note d'inscription 218-288).
+  - Ma proposition (« Verdict calculé sur la liste que vous avez collée. ») perdait « non vérifiée sur l'emballage ».
+  - « non vérifiée » nie une vérification, alors que la liste du §2 de `textes.md` vise les promesses (« vérifié », « sécurisé »…). **Ma recommandation : garder la mention telle quelle.**
+- **2.3, la phrase de la contribution photo** (13 planches) : **pas changée**.
+  - Ta décision 152 (14/10) garde « vérifiée » dans cette phrase (« la liste doit d'abord être lue et vérifiée »), par exception à la liste des mots interdits, le mot décrivant une relecture humaine. Mon second motif (« vérifiée est dans la liste du §2 ») l'ignorait. Ma proposition retirait aussi toute la fin de la phrase.
+  - Le premier motif tient toujours : « pas tout de suite » annonce un verdict à venir (brief §4, « Aucune promesse » ; `T-81`).
+  - **Ma recommandation** : « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » (Proposition). Elle garde les mots de 152 et retire « tout de suite » et « d'abord ».
+  - Limite : « doit être lue et vérifiée » laisse encore deviner une suite, mais n'annonce ni verdict ni délai.
+
+### 8.3 Autres corrections de ce rapport
+
+- **§3, point 2** : « augmente l'exposition aux ingrédients » n'est pas du tout dans le lexique (je l'avais dit présent dans les définitions des niveaux). Seuls « appelle l'attention » (niveau 2) et « signalé par précaution » (niveaux 2 et 3) y apparaissent dans une définition. Le guide le dit juste.
+- **2.2, l'écran de collage** : « Pour un verdict vérifié sur l'emballage, scannez… » venait lui aussi de la forme candidate de `D-344` (« à la réception, « scannez le produit » pour le verdict vérifié »), une proposition de Claude. La nouvelle phrase garde l'invitation à scanner et retire « vérifié ». C'est un écart à cette forme candidate, à inscrire à l'étape 8.
+- **Relevé, non corrigé** : « du toxicologue » reste sur deux planches de traçabilité (`E0-Trace-2`, `E0-Trace-5`), hors de la version de test. Les textes du canevas sont au féminin depuis le 17/10.
+- **Comptes** : dans le dépôt, 22 planches portent chacun des deux crochets du 2.4 et 12 le 2.5 ; dans la version de test, 17, 16 et 8.
+
+### 8.4 Contrôles
+
+- **Rendus** : 45 planches rendues avant et après. À l'écran par défaut, un seul écart, voulu : la raison de la zone de tétée de `EA-Verdict-Baume-Incomplet`, qui tient sur une ligne.
+- **Rendus regardés** : l'écran de collage défilé jusqu'en bas, le panneau du parfum, la raison de la zone de tétée, le panneau de l'ingrédient signalé du gel et la fiche « Toilette des seins » de la version de test.
+- **Version de test** : 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » qu'avant. Aucune étiquette de statut visible, « Proposition » compris. Onze parcours, 0 incident.
+- **Canevas** :
+  - avant l'envoi, il était en version 177 (`1796848064-c18f`), qui n'est pas de moi : mise à jour du moteur, son `SKILL.md` compris, relu ;
+  - ses 250 planches étaient identiques au dépôt : aucune retouche ;
+  - publié en **version 178** (`1796848657-1f30`, commit `96bd6e0`) : les 45 planches, toutes envoyées directement ;
+  - après l'envoi, 250 empreintes identiques au dépôt.
+- **Le lien** : les 237 fichiers en ligne sont identiques à `docs/`.

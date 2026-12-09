@@ -696,3 +696,27 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - non vérifiés : les états qui demandent une saisie, un long défilement ou plus de deux gestes ; les retours à la ligne sur un vrai téléphone avec le texte agrandi ;
   - la grammaire est relue à la main (aucun correcteur grammatical disponible) ;
   - le formulaire Tally ne s'ouvre pas depuis la session.
+
+## 09/12, nuit, fin : décision 336
+
+- **Ta réponse** : « ok », à « J'applique les corrections 1 à 5 et les quatre retouches du guide, avec l'option (c) pour les fiches, puis je reconstruis la version de test, je pousse, je publie les planches sur le canevas et je revérifie le lien ? ».
+- **336, fait** :
+  - l'étiquette « Proposition · » de `E2-Liste-Coller` retirée ;
+  - la phrase « vérifié » de l'écran de collage remplacée ;
+  - les références du registre retirées de deux crochets ;
+  - « validation de la toxicologue » ;
+  - les deux fiches en « [Fiche en cours de rédaction] » dans la version de test seulement ;
+  - le guide retouché (tâches 5, 6 et 9, limites).
+  - Détail : rapport de relecture, §8.
+- **Tenu pour ton avis**, parce que mes propositions heurtaient des décisions que je n'avais pas vérifiées pendant la relecture :
+  - la mention « non vérifiée sur l'emballage » des verdicts sur liste collée (`D-344`, forme gardée le 25/11) ; ma recommandation : la garder ;
+  - la phrase de la contribution photo (décision 152) ; ma recommandation : « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » (Proposition).
+- **Contrôles** :
+  - 45 planches rendues avant et après, un seul écart voulu ;
+  - version de test : 0 erreur, les mêmes 70 « à voir », onze parcours sans incident ;
+  - canevas en version 178 (`1796848657-1f30`, commit `96bd6e0`), 250 empreintes identiques au dépôt ;
+  - lien en ligne : 237 fichiers sur 237 identiques.
+- **Le canevas avant l'envoi** :
+  - versions 176 (`1796847100-050b`) et 177 (`1796848064-c18f`), qui ne sont pas de moi : mise à jour du moteur, son `SKILL.md` compris, relu ;
+  - ses 250 planches étaient identiques au dépôt : aucune retouche ;
+  - **la prochaine séance compare à la version 178.**
