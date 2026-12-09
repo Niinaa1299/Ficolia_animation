@@ -671,3 +671,28 @@ Tes mots, en réponse à ma question « J'ajoute l'ingrédient signalé et la me
   - envoyées : les cinq planches `EA-Ingredients-*`, directement (aucune ne référence `assets/`) ;
   - après l'envoi, 250 empreintes identiques au dépôt ; les cinq planches envoyées sont exactement celles du commit `1d07c62` ;
   - **la prochaine séance compare à la version 175.**
+
+## 09/12, nuit, suite : la relecture complète de la version de test
+
+Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste est bien celle du lien » ; et « la séance des textes interviendra après la relecture complete pour les tests » (335).
+
+- **Rapport** : `propositions/2026-12-09-relecture-version-de-test/relecture.md`, avec deux annexes. La première est le détail de l'agent qui a relu les textes. La seconde liste les textes entre crochets, planche par planche.
+- **Relu** :
+  - le guide de séance : chaque phrase qu'il cite est comparée aux écrans des onze parcours ;
+  - le plan du 03/12 et la page d'accueil du test ;
+  - les textes des 180 planches de la version de test : rendu, 1016 touchers sur deux niveaux, chaînes du gabarit et du script ;
+  - contrôles : mots interdits, règles du brief, fautes, incohérences, restes de travail.
+- **Constats repris** : chacun vérifié dans les fichiers ; les comptes de planches sont refaits par recherche dans `docs/app` et dans les sources. Aucune faute d'orthographe.
+- **Proposé, en attente de ton accord** (rien n'est corrigé dans `docs/` ni sur le canevas) :
+  - six corrections avant les séances (rapport §2) ;
+  - quatre retouches du guide de séance (§3).
+- **Rappelé sans proposition** (§4) : des points que tu as déjà tranchés (262/320, 60, 132, 264/265, 118, le rappel du volet « i » chez la juriste).
+- **Fait** : mon outil de rejeu, qui ouvrait au parcours 9 la ligne grossesse du produit réévalué au lieu de la ligne allaitement (commit `dd9eeb6`) ; la version de test n'est pas touchée.
+- **Le lien** :
+  - les 237 fichiers de `docs/` en ligne sur GitHub Pages sont identiques au dépôt, octet pour octet (contrôle refait en fin de relecture, cache contourné) ;
+  - `docs/` est inchangé depuis `1d07c62` ;
+  - le canevas est toujours en version 175 (`1796844928-199e`) : rien n'a été publié.
+- **Limites** :
+  - non vérifiés : les états qui demandent une saisie, un long défilement ou plus de deux gestes ; les retours à la ligne sur un vrai téléphone avec le texte agrandi ;
+  - la grammaire est relue à la main (aucun correcteur grammatical disponible) ;
+  - le formulaire Tally ne s'ouvre pas depuis la session.

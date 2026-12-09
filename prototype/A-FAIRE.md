@@ -6,11 +6,19 @@ Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). 
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 09/12, nuit, suite : la relecture complète** (détail : journal, « 09/12, nuit, suite » ; rapport : `propositions/2026-12-09-relecture-version-de-test/relecture.md`)
+- **Fait** : relecture du guide de séance (chaque phrase citée comparée aux écrans des onze parcours) et des textes des 180 planches de la version de test (rendu, 1016 touchers, mots interdits, règles du brief, fautes) ; aucune faute d'orthographe. Mon outil de rejeu corrigé (parcours 9, commit `dd9eeb6`).
+- **Le lien** : les 237 fichiers en ligne sont identiques à `docs/` ; canevas toujours en version 175, rien publié.
+- **À toi** (rien n'est corrigé sans ton accord) :
+  - les six corrections proposées (rapport §2) : l'étiquette « Proposition » visible de `E2-Liste-Coller` ; « vérifié » (`E2-Liste-*`) ; « pas de verdict tout de suite » (13 planches `E4-Photo*`) ; les références du registre dans deux crochets ; « validation du toxicologue » ; les deux fiches non validées (a, b ou c ; mon choix : c) ;
+  - les quatre retouches du guide de séance (rapport §3) ;
+  - à faire avant vendredi soir (limite pour `docs/`) si tu dis oui.
+
 **Mise à jour du 09/12, nuit** (décisions 334 et 335 ; détail : journal, « 09/12, nuit »)
 - **Fait** : 334, l'ingrédient signalé et la mention « produit rincé » (313, forme 316) sur la liste allaitement du gel des cinq planches `EA-Ingredients-*` ; listes écran/formulaire identiques sur les 28 verdicts du test ; version de test : 0 erreur, onze parcours sans incident.
 - **Décidé** : 335, la séance des textes (327) aura lieu après la relecture complète de la version de test. Date à fixer.
 - **Publié, version 175** (`1796844928-199e`, commit `1d07c62`) : les cinq planches. Avant l'envoi, le canevas était en version 174 (`1796833125-1a7e`), qui n'est pas de moi (seul le moteur de l'artéfact y change) : ses 250 fichiers de planches sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 175.**
-- **Ensuite** : la relecture complète de la version de test, puis le contrôle du lien en ligne.
+- **Ensuite** : ~~la relecture complète de la version de test, puis le contrôle du lien en ligne~~ : faits (bloc ci-dessus).
 
 **Mise à jour du 09/12, fin de soirée** (décisions 331 à 333 ; détail : journal, « 09/12, fin de soirée »)
 - **Fait** :

@@ -1,0 +1,387 @@
+- **E1-Accueil-Conditions**
+  - [date] — ouverture
+- **E1-Ingredients**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Ingrédient — exemple C] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source — à définir pour Parfum] — après un toucher (« Contient du parfum »)
+  - [État de l'ingrédient — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source — non renseignée dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« Caprylic/Capric Triglyceride »)
+  - [Texte « ce qui est en cause » — à rédiger, validation du toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source : nature, référence et date de publication] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source — à définir pour cet état] — après un toucher (« [Ingrédient — exemple C] »)
+- **E1-Ingredients-Allaitement**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient déterminant — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source : nature, référence et date de publication, voie par voie] — après un toucher (« Contient du parfum »)
+  - [État pour cette voie — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **E1-Ingredients-Allaitement-Gel**
+  - [Tensioactif — exemple] — ouverture
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [État pour cette voie — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source : nature, référence et date de publication, voie par voie] — après un toucher (« Aqua »)
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« [Tensioactif — exemple] »)
+  - [Nom courant] — après un toucher (« [Tensioactif — exemple] »)
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **E1-Ingredients-Gel**
+  - [Tensioactif — exemple] — ouverture
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [État de l'ingrédient — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source — non renseignée dans le prototype] — après un toucher (« Aqua »)
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« [Tensioactif — exemple] »)
+  - [Nom courant] — après un toucher (« [Tensioactif — exemple] »)
+  - [Texte « ce qui est en cause » — à rédiger, validation du toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source : nature, référence et date de publication] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **E2-Ingredients**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Ingrédient — exemple C] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source — à définir pour Parfum] — après un toucher (« Contient du parfum »)
+  - [État de l'ingrédient — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source — non renseignée dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« Caprylic/Capric Triglyceride »)
+  - [Texte « ce qui est en cause » — à rédiger, validation du toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source : nature, référence et date de publication] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source — à définir pour cet état] — après un toucher (« [Ingrédient — exemple C] »)
+- **E2-Ingredients-Allaitement**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient déterminant — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source : nature, référence et date de publication, voie par voie] — après un toucher (« Contient du parfum »)
+  - [État pour cette voie — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **E2-Ingredients-Allaitement-Gel**
+  - [Tensioactif — exemple] — ouverture
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [État pour cette voie — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source : nature, référence et date de publication, voie par voie] — après un toucher (« Aqua »)
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« [Tensioactif — exemple] »)
+  - [Nom courant] — après un toucher (« [Tensioactif — exemple] »)
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **E2-Ingredients-Gel**
+  - [Tensioactif — exemple] — ouverture
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [État de l'ingrédient — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source — non renseignée dans le prototype] — après un toucher (« Aqua »)
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« [Tensioactif — exemple] »)
+  - [Nom courant] — après un toucher (« [Tensioactif — exemple] »)
+  - [Texte « ce qui est en cause » — à rédiger, validation du toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source : nature, référence et date de publication] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **E2-Liste-Coller**
+  - [Prototype : liste d'exemple déjà collée ; le nom et la marque sont envoyés : à soumettre à la juriste] — ouverture
+- **E2-Liste-Type**
+  - [Autres groupes : visage, cheveux, hygiène… — à compléter avec la table des paramètres] — ouverture
+- **E3-Ingredients-Actualiser**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Ingrédient — exemple C] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source — à définir pour Parfum] — après un toucher (« Contient du parfum »)
+  - [Source — non renseignée dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« Caprylic/Capric Triglyceride »)
+- **E3-Ingredients-Incomplet**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient non reconnu — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Ingrédient — exemple C] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source — à définir pour Parfum] — après un toucher (« Contient du parfum »)
+  - [État de l'ingrédient — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source — non renseignée dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« Caprylic/Capric Triglyceride »)
+  - [Texte « ce qui est en cause » — à rédiger, validation du toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source : nature, référence et date de publication] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Fonctions — inconnues : ingrédient non reconnu] — après un toucher (« [Ingrédient non reconnu — exemple] Non reconnu »)
+  - [Aucune source : ingrédient non reconnu] — après un toucher (« [Ingrédient non reconnu — exemple] Non reconnu »)
+  - [Source — à définir pour cet état] — après un toucher (« [Ingrédient — exemple C] »)
+- **E3-Ingredients-TypeNonPrecise**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Ingrédient — exemple C] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source — à définir pour Parfum] — après un toucher (« Contient du parfum »)
+  - [Source — non renseignée dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« Caprylic/Capric Triglyceride »)
+- **E3-MiseAJour-Faite** *(hors liens écrits)*
+  - [Titre à écrire] — ouverture
+  - [Phrase à écrire] — ouverture
+  - [Libellé à écrire] — ouverture
+- **E3-SansVerdict-Frontiere**
+  - [Produit à la frontière du cosmétique, ou médicament : phrase de refus à écrire] — ouverture
+- **E3-Scan-Reglages**
+  - [Réglages du téléphone, page de Ficolia. Écran du téléphone, non dessiné.] — après un toucher (« Ouvrir les réglages »)
+- **E3-Verdict-Actualiser**
+  - [Prototype : les données sont mises à jour] — ouverture
+- **E4-Photo**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Photo-CameraRefusee** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — après un toucher (« Retour »)
+- **E4-Photo-Echec** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — après un toucher (« Retour à la prise de vue > Fermer »)
+- **E4-Photo-Face** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — après un toucher (« Fermer »)
+- **E4-Photo-Ingredients** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — après un toucher (« Fermer »)
+- **E4-Photo-Liste**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Photo-Relecture** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — après un toucher (« Retour à la prise de vue > Fermer »)
+- **E4-Photo-Signalement**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Photo-SignalementIngredient**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Photo-SignalementProduit**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Signalement**
+  - [durée à fixer avec la juriste] — après un toucher (« Ce n'est pas le bon produit »)
+- **E4-Signalement-Allaitement**
+  - [durée à fixer avec la juriste] — après un toucher (« Ce n'est pas le bon produit »)
+- **E4-Signalement-Echec** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+  - [Ingrédient signalé — exemple] — après un toucher (« Choisir dans la liste »)
+  - [Ingrédient — exemple A] — après un toucher (« Choisir dans la liste »)
+  - [Ingrédient — exemple B] — après un toucher (« Choisir dans la liste »)
+  - [Ingrédient — exemple C] — après un toucher (« Choisir dans la liste »)
+- **E4-Signalement-Ingredient** *(hors liens écrits)*
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Ingrédient — exemple C] — ouverture
+  - [durée à fixer avec la juriste] — après un toucher (« Retour au signalement »)
+- **E4-Signalement-IngredientAbsent**
+  - [Ingrédient signalé — exemple] — après un toucher (« Retour à la liste »)
+  - [Ingrédient — exemple A] — après un toucher (« Retour à la liste »)
+  - [Ingrédient — exemple B] — après un toucher (« Retour à la liste »)
+  - [Ingrédient — exemple C] — après un toucher (« Retour à la liste »)
+  - [durée à fixer avec la juriste] — après un toucher (« Retour à la liste > Retour au signalement »)
+- **E4-Signalement-IngredientChoisi** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+  - [Ingrédient signalé — exemple] — après un toucher (« Glycerin »)
+  - [Ingrédient — exemple A] — après un toucher (« Glycerin »)
+  - [Ingrédient — exemple B] — après un toucher (« Glycerin »)
+  - [Ingrédient — exemple C] — après un toucher (« Glycerin »)
+- **E4-Signalement-IngredientEcrit** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+  - [Ingrédient signalé — exemple] — après un toucher (« Tocopherol »)
+  - [Ingrédient — exemple A] — après un toucher (« Tocopherol »)
+  - [Ingrédient — exemple B] — après un toucher (« Tocopherol »)
+  - [Ingrédient — exemple C] — après un toucher (« Tocopherol »)
+- **E4-Signalement-IngredientJointes**
+  - [durée à fixer avec la juriste] — ouverture
+  - [Ingrédient signalé — exemple] — après un toucher (« Absent de notre liste »)
+  - [Ingrédient — exemple A] — après un toucher (« Absent de notre liste »)
+  - [Ingrédient — exemple B] — après un toucher (« Absent de notre liste »)
+  - [Ingrédient — exemple C] — après un toucher (« Absent de notre liste »)
+- **E4-Signalement-Liste**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Signalement-ListeJointes**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Signalement-Message** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+  - [Ingrédient signalé — exemple] — après un toucher (« Choisir dans la liste »)
+  - [Ingrédient — exemple A] — après un toucher (« Choisir dans la liste »)
+  - [Ingrédient — exemple B] — après un toucher (« Choisir dans la liste »)
+  - [Ingrédient — exemple C] — après un toucher (« Choisir dans la liste »)
+- **E4-Signalement-Produit**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Signalement-ProduitJointes**
+  - [durée à fixer avec la juriste] — ouverture
+- **E4-Signalement-Reaction**
+  - [durée à fixer avec la juriste] — après un toucher (« Retour au choix > Ce n'est pas le bon produit »)
+- **E4-Signalement-Type** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+  - [Libellés provisoires, repris de la question de catégorie : à ne pas figer avant un test.] — après un toucher (« Choisir dans la liste »)
+- **E4-Signalement-TypeChoisi** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+  - [Libellés provisoires, repris de la question de catégorie : à ne pas figer avant un test.] — après un toucher (« Crème après-solaire »)
+- **E4-Signalement-Types** *(hors liens écrits)*
+  - [Libellés provisoires, repris de la question de catégorie : à ne pas figer avant un test.] — ouverture
+  - [durée à fixer avec la juriste] — après un toucher (« Retour au signalement »)
+- **E4-Signalement-Verdict** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+- **E5-Historique**
+  - [Dans le prototype, seul « Lait corps nourrissant, Marque exemple, 250 ml » mène à un écran de verdict.] — après un toucher (« Shampooing doux Marque exemple 250 ml > Allaitement »)
+- **E5-Historique-Attente** *(hors liens écrits)*
+  - [Dans le prototype, seul « Lait corps nourrissant, Marque exemple, 250 ml » mène à un écran de verdict.] — après un toucher (« Shampooing doux Marque exemple 250 ml > Allaitement »)
+- **E5-Historique-Evalue**
+  - [Dans le prototype, seul « Lait corps nourrissant, Marque exemple, 250 ml » mène à un écran de verdict.] — après un toucher (« Crème mains réparatrice Marque essai Maintenant évalué 50 ml > Allaitement »)
+- **E5-Historique-Reevalue**
+  - [Dans le prototype, seul « Lait corps nourrissant, Marque exemple, 250 ml » mène à un écran de verdict.] — après un toucher (« Shampooing doux Marque exemple 250 ml > Allaitement »)
+- **E5-Historique-Reevalues**
+  - [Dans le prototype, seul « Lait corps nourrissant, Marque exemple, 250 ml » mène à un écran de verdict.] — après un toucher (« Baume lèvres Marque essai Réévalué 4,8 g > Allaitement Réévalué »)
+- **E5-Historique-TypeAPreciser** *(hors liens écrits)*
+  - [Prototype : ouvrir l'écran produit, type à préciser] — après un toucher (« Lait corps hydratant Marque essai Type du produit à préciser 200 ml »)
+- **E5-Ingredients**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Ingrédient — exemple C] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source — à définir pour Parfum] — après un toucher (« Contient du parfum »)
+  - [État de l'ingrédient — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source — non renseignée dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« Caprylic/Capric Triglyceride »)
+  - [Texte « ce qui est en cause » — à rédiger, validation du toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source : nature, référence et date de publication] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Source — à définir pour cet état] — après un toucher (« [Ingrédient — exemple C] »)
+- **E5-Ingredients-Allaitement**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient déterminant — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source : nature, référence et date de publication, voie par voie] — après un toucher (« Contient du parfum »)
+  - [État pour cette voie — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **E6-BonnesPratiques-Themes**
+  - [Fiche à écrire] — ouverture
+- **E6-CGU**
+  - [date] — ouverture
+  - [Conditions d'utilisation — texte à rédiger, à relire par la juriste] — ouverture
+  - [Portée : Ficolia est conçue pour la France — à rédiger avec les conditions d'utilisation] — ouverture
+  - [Limites de la méthode — à rédiger] — ouverture
+- **E6-CGU-Accueil**
+  - [date] — ouverture
+  - [Conditions d'utilisation — texte à rédiger, à relire par la juriste] — ouverture
+  - [Portée : Ficolia est conçue pour la France — à rédiger avec les conditions d'utilisation] — ouverture
+  - [Limites de la méthode — à rédiger] — ouverture
+- **E6-Confidentialite**
+  - [Politique de confidentialité — texte à rédiger, à relire par la juriste] — ouverture
+- **E6-Confidentialite-Accueil**
+  - [Politique de confidentialité — texte à rédiger, à relire par la juriste] — ouverture
+- **E6-Ecrire**
+  - [durée à fixer avec la juriste] — ouverture
+- **E6-Ecrire-Echec** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+- **E6-Ecrire-Envoye** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — après un toucher (« Corriger l'adresse »)
+- **E6-Ecrire-Limite** *(hors liens écrits)*
+  - [durée à fixer avec la juriste] — ouverture
+- **E6-Fiche-DejaUtilise**
+  - [Texte à rédiger pour la ligne grossesse : le niveau décrit la composition du produit, ce n'est pas un diagnostic — toxicologue et juriste] — ouverture
+  - [Texte à rédiger pour la ligne allaitement : le niveau décrit la composition du produit, ce n'est pas un diagnostic — toxicologue et juriste] — ouverture
+- **E6-MentionsLegales**
+  - [Éditeur, directeur de la publication, hébergeur — à renseigner] — ouverture
+- **E6-Menu**
+  - [numéro] — ouverture
+- **E6-Methode**
+  - [Qui établit les évaluations — à rédiger] — ouverture
+  - [Qui finance Ficolia — à rédiger] — ouverture
+  - [Engagement de non-valorisation des données — à rédiger] — ouverture
+  - [date] — ouverture
+  - [numéro] — ouverture
+  - [Présentation générale de la méthode, sans entrer dans le détail — à rédiger] — ouverture
+  - [Rappel des limites de la méthode — à rédiger] — ouverture
+- **E6-Methode-Lexique**
+  - [Explication à rédiger avec la toxicologue] — ouverture
+- **E7-Allaitement** *(hors liens écrits)*
+  - [Verdict allaitement — en attente de la clôture du module allaitement] — ouverture
+- **E7-Fiche** *(hors liens écrits)*
+  - [Texte de la toxicologue — à rédiger. Ni protocole d'emploi, ni dosage, ni dilution.] — ouverture
+  - [Source — à renseigner] — ouverture
+- **E7-Verdict** *(hors liens écrits)*
+  - [Pour une huile essentielle pure : phrase à écrire] — après un toucher (« Information sur ce niveau »)
+- **EA-Ingredients-Baume**
+  - [Ingrédient déterminant — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Ingrédient — exemple C] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — ouverture
+  - [Nom courant] — ouverture
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — ouverture
+  - [Source : nature, référence et date de publication, voie par voie] — ouverture
+- **EA-Ingredients-Gel**
+  - [Tensioactif — exemple] — ouverture
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [État pour cette voie — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source : nature, référence et date de publication, voie par voie] — après un toucher (« Aqua »)
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« [Tensioactif — exemple] »)
+  - [Nom courant] — après un toucher (« [Tensioactif — exemple] »)
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **EA-Ingredients-Lait**
+  - [Ingrédient signalé — exemple] — ouverture
+  - [Ingrédient déterminant — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« Contient du parfum »)
+  - [Ce qui est en cause pour le parfum (noté 1, D-306, D-307) — texte à rédiger avec la toxicologue (D-68)] — après un toucher (« Contient du parfum »)
+  - [Source : nature, référence et date de publication, voie par voie] — après un toucher (« Contient du parfum »)
+  - [État pour cette voie — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Nom courant] — après un toucher (« [Ingrédient signalé — exemple] »)
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — après un toucher (« [Ingrédient signalé — exemple] »)
+- **EA-Ingredients-Spray**
+  - [Ingrédient — exemple D] — ouverture
+  - [Ingrédient déterminant — exemple] — ouverture
+  - [Ingrédient — exemple A] — ouverture
+  - [Ingrédient — exemple B] — ouverture
+  - [Liste d'exemple du prototype, sans valeur d'évaluation] — ouverture
+  - [État pour cette voie — non renseigné dans le prototype] — après un toucher (« Aqua »)
+  - [Source : nature, référence et date de publication, voie par voie] — après un toucher (« Aqua »)
+  - [Fonctions cosmétiques — à relever à la source] — après un toucher (« [Ingrédient — exemple D] »)
+  - [Nom courant] — après un toucher (« [Ingrédient — exemple D] »)
+  - [Texte « ce qui est en cause » pour cette voie — à rédiger, validation de la toxicologue] — après un toucher (« [Ingrédient déterminant — exemple] Détermine ce niveau »)
+- **EA-Produit-Baume**
+  - [Prototype : le verdict grossesse de ce produit n'est pas dessiné dans l'étude de la ligne allaitement.] — après un toucher (« Grossesse »)
+- **EA-Produit-Gel**
+  - [Prototype : le verdict grossesse de ce produit n'est pas dessiné dans l'étude de la ligne allaitement.] — après un toucher (« Grossesse »)
+- **EA-Produit-Spray**
+  - [Prototype : le verdict grossesse de ce produit n'est pas dessiné dans l'étude de la ligne allaitement.] — après un toucher (« Grossesse »)
+- **EA-Verdict-Baume-Incomplet** *(hors liens écrits)*
+  - [Raison propre à la zone de tétée — à rédiger (G5.1)] — ouverture
+- **EA-Verdict-Gel-Source** *(hors liens écrits)*
+  - [Travaux de Schaal et Marlier — références à préciser (annexe B du document de reprise)] — ouverture
+  - [Date de publication] — ouverture
+  - [Lien vers une source officielle stable] — ouverture
+
