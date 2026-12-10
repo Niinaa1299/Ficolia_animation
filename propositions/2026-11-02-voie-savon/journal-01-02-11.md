@@ -719,7 +719,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - listes de l'écran des ingrédients et du formulaire : 28 verdicts sur 28 identiques.
 - **Le canevas avant l'envoi** :
   - versions 176 (`1796847100-050b`) et 177 (`1796848064-c18f`), qui ne sont pas de moi : mise à jour du moteur, son `SKILL.md` compris, relu ;
-  - ses 250 planches étaient identiques au dépôt : aucune retouche ;
+  - ses 250 fichiers (212 planches, 37 ressources, `canvas.json`) étaient identiques au dépôt : aucune retouche ;
   - **la prochaine séance compare à la version 178.**
 
 ## 10/12, matin : décision 337, clôture avant les séances de test
@@ -734,6 +734,14 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - lien en ligne : 237 fichiers sur 237 identiques.
 - **Le canevas avant l'envoi** :
   - versions 179 à 181 (`1796889077-779c`, `1796890099-778e`, `1796893916-8673`), qui ne sont pas de moi : entre la 178 et la 181, seuls les fichiers du moteur changent ; `SKILL.md` et `canvas.json` sont inchangés ;
-  - ses 250 planches étaient identiques au dépôt : aucune retouche ;
+  - ses 250 fichiers (212 planches, 37 ressources, `canvas.json`) étaient identiques au dépôt : aucune retouche ;
   - **la prochaine séance compare à la version 182.**
 - **Clôture** : toutes les décisions jusqu'à 337 sont appliquées, poussées et publiées ; la version de test en ligne est celle du dépôt. Rien n'attend Claude avant les séances des 12 et 13/12. Restent ouverts, à toi : la date de la séance des textes (327, 335) ; « du toxicologue » dans deux notes de traçabilité (`E0-Trace-2`, `E0-Trace-5`, hors version de test), relevé, non corrigé.
+
+## 10/12, midi : registre v7.1, coches, la liste « à faire » remise à jour
+
+- **Tes mots** : « le dépot est mis ajour avec la derniere version du registre / met à jour "à faire" / les coches sont faites ».
+- **Coches relues** dans la page « Planning Ficolia » : `CT-1.5`, `PR-2.8`, `PR-3.11`, `PR-3.12`, cochées par toi le 10/12 (187 sous-tâches cochées en tout).
+- **Registre v7.1** (25/11), sur `main` (commit `a46a416`, 10/12), copié dans la branche de travail (SHA-256 `aee6e3cb…`). Il n'inscrit aucune décision du prototype (`D-223`) ; `D-438` annotée (compteurs et règle 5.1.1(ii) de l'App Store, à régler avec les avocats) ; `D-528` nouvelle (« ne jamais faire perdre un scan », décisions 53, 107 et 112 du prototype). Pour l'étape 8 : 17 entrées citées par la note 218-288 et 32 par l'annexe A ont changé de la v7.0 à la v7.1 ; à repasser.
+- **`prototype/A-FAIRE.md`** : bloc « 10/12, midi » en tête (ce qui reste, dans l'ordre) ; lignes périmées des §2 à §4 corrigées ; registre et planning de référence mis à jour (§0, « Sur quoi elle s'appuie », §7, §8).
+- **Erratum** : « 250 planches » (09/12 et 10/12 au matin) : 250 fichiers du canevas, soit 212 planches, 37 ressources et `canvas.json`, tous comparés.

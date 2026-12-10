@@ -167,7 +167,7 @@ Ta réponse, à « J'applique les corrections 1 à 5 et les quatre retouches du 
 - **Version de test** : 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir » qu'avant. Aucune étiquette de statut visible, « Proposition » compris. Onze parcours, 0 incident.
 - **Canevas** :
   - avant l'envoi, il était en version 177 (`1796848064-c18f`), qui n'est pas de moi : mise à jour du moteur, son `SKILL.md` compris, relu ;
-  - ses 250 planches étaient identiques au dépôt : aucune retouche ;
+  - ses 250 fichiers (212 planches, 37 ressources, `canvas.json`) étaient identiques au dépôt : aucune retouche ;
   - publié en **version 178** (`1796848657-1f30`, commit `96bd6e0`) : les 45 planches, toutes envoyées directement ;
   - après l'envoi, 250 empreintes identiques au dépôt.
 - **Le lien** : les 237 fichiers en ligne sont identiques à `docs/`.
@@ -203,7 +203,7 @@ Ta réponse, à « J'applique les corrections 1 à 5 et les quatre retouches du 
 - **Version de test** : 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir ». Onze parcours, 0 incident ; la nouvelle phrase au parcours 7. Seuls changent les 13 `E4-Photo*` et la date de construction de `docs/index.html`.
 - **Canevas** :
   - avant l'envoi, il était en version 181 (`1796893916-8673`). Les versions 179 à 181 (`1796889077-779c`, `1796890099-778e`, `1796893916-8673`) ne sont pas de moi : entre la 178 et la 181, seuls les fichiers du moteur changent (`index.html` du type compris) ; `SKILL.md` et `canvas.json` sont inchangés ;
-  - ses 250 planches étaient identiques au dépôt : aucune retouche ;
+  - ses 250 fichiers (212 planches, 37 ressources, `canvas.json`) étaient identiques au dépôt : aucune retouche ;
   - les 13 planches référencent des ressources : elles sont passées par `outils/preparer-publication.py`. Chaque copie ne différait de sa version en ligne que par la phrase ;
   - publié en **version 182** (`1796894433-0527`) ;
   - après l'envoi, 250 empreintes identiques au dépôt.
