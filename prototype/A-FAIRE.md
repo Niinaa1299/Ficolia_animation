@@ -1,18 +1,27 @@
 # Ce qui reste à faire pour clore le prototype et lancer les tests
 
-Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi). On la met à jour à chaque séance : une tâche faite reçoit sa date et son commit, une tâche tranchée reçoit les mots de la porteuse.
+Liste de suivi, tenue tâche par tâche. État au **05/11/2026** (après-midi) ; blocs datés de « Reprendre ici » jusqu'au **10/12/2026**. On la met à jour à chaque séance : une tâche faite reçoit sa date et son commit, une tâche tranchée reçoit les mots de la porteuse.
 
 ## 0. Reprendre ici (note de passation, fin de la séance du 04-05/11)
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
+
+**Mise à jour du 10/12, matin : décision 337, clôture avant les séances de test** (détail : journal, « 10/12, matin » ; rapport de relecture, §9)
+- **Tes réponses aux deux points tenus** (« montre moi en brouillon avant de publier », puis « ok puis cloture tout et pousse et met a jour le lien ») :
+  - 337 a : la mention « non vérifiée sur l'emballage » des verdicts sur liste collée reste telle quelle (`D-344`) ;
+  - 337 b : « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » (Proposition, en attente de la juriste) dans les 13 planches `E4-Photo*` (commit `a1f2a30`).
+- **Contrôles** : version de test 0 erreur, mêmes 70 « à voir », onze parcours sans incident ; lien en ligne : 237 fichiers identiques.
+- **Publié, version 182** (`1796894433-0527`) : les 13 planches, par `outils/preparer-publication.py`. Avant l'envoi, le canevas était en version 181 (`1796893916-8673`) ; les versions 179 à 181 ne sont pas de moi : seul le moteur change, `SKILL.md` et `canvas.json` inchangés ; ses 250 planches sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 182.**
+- **Clôture** : tout est appliqué, poussé et publié ; la version de test en ligne est celle du dépôt. `docs/` ne se touche plus sans ton accord à partir de vendredi 11/12 au soir.
+- **À toi** : la date de la séance des textes (327, 335). Relevé, non corrigé : « du toxicologue » dans deux notes de traçabilité (`E0-Trace-2`, `E0-Trace-5`), hors version de test.
 
 **Mise à jour du 09/12, nuit, fin : décision 336** (détail : journal, « 09/12, nuit, fin » ; rapport de relecture, §8)
 - **Fait** : les corrections de la relecture (étiquette « Proposition », phrase « vérifié » de l'écran de collage, crochets sans références du registre, « la toxicologue ») ; les deux fiches en « [Fiche en cours de rédaction] » dans la version de test seulement ; le guide retouché (tâches 5, 6 et 9).
 - **Contrôles** : version de test 0 erreur, mêmes 70 « à voir », onze parcours sans incident ; lien en ligne : 237 fichiers identiques.
 - **Publié, version 178** (`1796848657-1f30`, commit `96bd6e0`) : les 45 planches. Avant l'envoi, le canevas était en version 177 (`1796848064-c18f`), mise à jour du moteur qui n'est pas de moi : ses 250 planches sont identiques au dépôt, aucune retouche. Après, 250 empreintes identiques. **La prochaine séance compare à la version 178.**
 - **À toi** (deux points tenus, mes propositions heurtaient des décisions que je n'avais pas vérifiées) :
-  - la mention « non vérifiée sur l'emballage » des verdicts sur liste collée (`D-344`) : la garder (mon choix) ?
-  - la phrase de la contribution photo (décision 152) : « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » (mon choix), ou la garder telle quelle ?
+  - ~~la mention « non vérifiée sur l'emballage » des verdicts sur liste collée (`D-344`) : la garder (mon choix) ?~~ gardée (337 a, bloc ci-dessus) ;
+  - ~~la phrase de la contribution photo (décision 152) : « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » (mon choix), ou la garder telle quelle ?~~ remplacée, après brouillon (337 b, bloc ci-dessus).
 - **Toujours ouvert** : la date de la séance des textes (327, 335).
 
 **Mise à jour du 09/12, nuit, suite : la relecture complète** (détail : journal, « 09/12, nuit, suite » ; rapport : `propositions/2026-12-09-relecture-version-de-test/relecture.md`)

@@ -721,3 +721,19 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - versions 176 (`1796847100-050b`) et 177 (`1796848064-c18f`), qui ne sont pas de moi : mise à jour du moteur, son `SKILL.md` compris, relu ;
   - ses 250 planches étaient identiques au dépôt : aucune retouche ;
   - **la prochaine séance compare à la version 178.**
+
+## 10/12, matin : décision 337, clôture avant les séances de test
+
+- **Tes réponses** : à « je garde « non vérifiée sur l'emballage » telle quelle sur les trois verdicts sur liste collée, et je remplace la phrase des 13 écrans de contribution photo par « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » ? » : « montre moi en brouillon avant de publier » ; puis, devant le brouillon : « ok puis cloture tout et pousse et met a jour le lien ».
+- **337 a** : la mention « Verdict calculé sur une liste collée, non vérifiée sur l'emballage. » reste telle quelle (`D-344`, forme gardée le 25/11).
+- **337 b** : dans les 13 planches `E4-Photo*`, « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » (Proposition, en attente de la juriste) remplace « …pas de verdict tout de suite : la liste doit d'abord être lue et vérifiée. ». « lue et vérifiée » reste (décision 152). Commit `a1f2a30`. Visible seulement à l'étape « Avant de commencer » hors signalement ; détail et limites : rapport de relecture, §9.
+- **Contrôles** :
+  - 13 planches rendues avant et après : deux écarts voulus (`E4-Photo`, `E4-Photo-Liste`) ; celui de `E4-Photo-Envoyees` vient de l'instant de capture de son animation (deux rendus de l'ancienne version diffèrent de même) ;
+  - version de test : 0 erreur, les mêmes 70 « à voir », onze parcours sans incident ;
+  - canevas en version 182 (`1796894433-0527`), 250 empreintes identiques au dépôt ;
+  - lien en ligne : 237 fichiers sur 237 identiques.
+- **Le canevas avant l'envoi** :
+  - versions 179 à 181 (`1796889077-779c`, `1796890099-778e`, `1796893916-8673`), qui ne sont pas de moi : entre la 178 et la 181, seuls les fichiers du moteur changent ; `SKILL.md` et `canvas.json` sont inchangés ;
+  - ses 250 planches étaient identiques au dépôt : aucune retouche ;
+  - **la prochaine séance compare à la version 182.**
+- **Clôture** : toutes les décisions jusqu'à 337 sont appliquées, poussées et publiées ; la version de test en ligne est celle du dépôt. Rien n'attend Claude avant les séances des 12 et 13/12. Restent ouverts, à toi : la date de la séance des textes (327, 335) ; « du toxicologue » dans deux notes de traçabilité (`E0-Trace-2`, `E0-Trace-5`, hors version de test), relevé, non corrigé.

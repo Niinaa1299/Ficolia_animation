@@ -172,3 +172,39 @@ Ta réponse, à « J'applique les corrections 1 à 5 et les quatre retouches du 
   - après l'envoi, 250 empreintes identiques au dépôt.
 - **Le lien** : les 237 fichiers en ligne sont identiques à `docs/`.
 - **Listes de l'écran des ingrédients et du formulaire** : 28 verdicts sur 28 identiques, 0 écart.
+
+## 9. Tes choix sur les deux points tenus (10/12) : décision 337
+
+À ma question « je garde « non vérifiée sur l'emballage » telle quelle sur les trois verdicts sur liste collée, et je remplace la phrase des 13 écrans de contribution photo par « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » ? », ta réponse : « montre moi en brouillon avant de publier ». Puis, devant le brouillon (avant et après sur `E4-Photo` et `E4-Photo-Liste`) : « ok puis cloture tout et pousse et met a jour le lien ».
+
+### 9.1 Décidé et fait
+
+- **337 a, la mention des verdicts sur liste collée** : « Verdict calculé sur une liste collée, non vérifiée sur l'emballage. » reste telle quelle (`D-344`, forme gardée le 25/11). Rien à changer.
+- **337 b, la phrase de la contribution photo** : « Ficolia ne donne pas de verdict à partir de ces photos : la liste doit être lue et vérifiée. » (Proposition, en attente de la juriste) remplace « Ficolia ne donne pas de verdict tout de suite : la liste doit d'abord être lue et vérifiée. » dans les 13 planches `E4-Photo*`.
+  - « tout de suite » et « d'abord » partent : la phrase n'annonce plus de verdict à venir (brief §4, « Aucune promesse » ; `L-7`).
+  - « lue et vérifiée » reste (décision 152).
+  - Commit `a1f2a30`.
+- **Où on la voit** : seulement à l'étape « Avant de commencer » d'une contribution qui ne vient pas d'un signalement :
+  - sans rien toucher sur `E4-Photo` (produit inconnu, parcours 7 et tâche 8 bis) et `E4-Photo-Liste` (liste absente) ;
+  - après « Retour », « Fermer » ou « revenir au début » sur les 9 autres planches de cette origine ;
+  - jamais sur les 3 planches qui viennent d'un signalement (`E4-Photo-Signalement*`), dont la phrase propre (« Vos photos servent à corriger la fiche… ») ne change pas.
+
+### 9.2 Limites, dites avec le brouillon
+
+- « ces photos » se lit avant la prise. Il renvoie aux photos annoncées juste au-dessus ; la phrase suivante (« Vos photos servent à… ») fait de même.
+- Sur `E4-Photo-Liste`, une seule ligne est annoncée, mais la liste peut se prendre en plusieurs photos (« 1 photo », « 2 photos ») : le pluriel tient.
+- « doit être lue et vérifiée » laisse deviner une suite. La phrase pose une condition, pas une promesse, et ne parle pas de publication (`T-81`). Elle reste à soumettre à la juriste.
+
+### 9.3 Contrôles
+
+- **Rendus** : les 13 planches rendues avant et après.
+  - Deux écarts, voulus : `E4-Photo` et `E4-Photo-Liste` (phrase sur deux lignes au lieu de trois, encadré plus court).
+  - `E4-Photo-Envoyees` diffère dans la zone de son animation. Deux rendus de l'ancienne version y diffèrent de la même façon : c'est l'instant de capture, pas la modification.
+- **Version de test** : 180 planches × 2 écrans, 0 erreur, les mêmes 70 « à voir ». Onze parcours, 0 incident ; la nouvelle phrase au parcours 7. Seuls changent les 13 `E4-Photo*` et la date de construction de `docs/index.html`.
+- **Canevas** :
+  - avant l'envoi, il était en version 181 (`1796893916-8673`). Les versions 179 à 181 (`1796889077-779c`, `1796890099-778e`, `1796893916-8673`) ne sont pas de moi : entre la 178 et la 181, seuls les fichiers du moteur changent (`index.html` du type compris) ; `SKILL.md` et `canvas.json` sont inchangés ;
+  - ses 250 planches étaient identiques au dépôt : aucune retouche ;
+  - les 13 planches référencent des ressources : elles sont passées par `outils/preparer-publication.py`. Chaque copie ne différait de sa version en ligne que par la phrase ;
+  - publié en **version 182** (`1796894433-0527`) ;
+  - après l'envoi, 250 empreintes identiques au dépôt.
+- **Le lien** : les 237 fichiers en ligne sont identiques à `docs/`.
