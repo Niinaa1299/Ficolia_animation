@@ -759,3 +759,27 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **Relevé, sans correction** : `T-242` et `D-502` (le seuil long, sous l'état « verdict à actualiser ») ; `T-373` et `O-74`, encore ouverts au registre (écarts pour l'étape 8) ; `O-107` réduit ; « la juriste » sur les planches (183 occurrences sur 109 planches ; 101 crochets sur 86 pages de la version de test), écart d'`O-73`, non corrigé (planches, canevas, `docs/`) ; l'envoi du nom et de la marque d'une liste collée (272) absent du dossier v4.
 - **Ton calendrier**, tracé aux points 5 et 6 : ce week-end, s'il te reste des jetons Claude ; sinon, la semaine du 14/12.
 - **Limites** : le contrôle dit si chaque entrée citée existe et dit ce que la liste lui fait dire ; il ne dit pas si la liste oublie une entrée utile. Les blocs datés gardent les références de leur jour. Les numéros du dossier v4 viennent d'une copie ; le dossier est à l'archive.
+
+## 14/12 : ce qui est décidé ici est-il répertorié ?
+
+- **Ta question** : « tout ce qui est décidé ici est répertorié ? ».
+- **R1 et R3** : canevas lisible, version `1797284277-6272` ; ses 250 fichiers (212 planches, 37 ressources, `canvas.json`) identiques au dépôt, empreinte par empreinte ; depuis la 182, seuls les fichiers du moteur ont changé. Aucune retouche à rapatrier ; la prochaine séance compare à cette version.
+- **Méthode** :
+  - tous tes messages de cette conversation, du 02/12 au 14/12, ont été tirés de sa transcription : ceux envoyés entre deux tâches, ceux envoyés pendant que je travaillais, et les commentaires du canevas envoyés à Claude ;
+  - chacun a été rapproché de sa trace ;
+  - pour chaque numéro de 289 à 337, j'ai compté où il paraît : journal, `prototype/A-FAIRE.md`, tableau numéroté du complément de la note de reprise (§2 bis), passation du 02/12.
+- **Résultat** :
+  - les décisions 296 à 337 sont toutes au journal, avec tes mots, et dans `A-FAIRE.md` ;
+  - le tableau numéroté s'arrêtait à 318 : **319 à 337 y sont ajoutées**, d'après le journal ;
+  - trois choix des fils du canevas (nuit du 08 au 09/12) étaient appliqués et publiés sans numéro : **numérotés 338 à 340**, après coup (écran grisé derrière la bulle du « i », fil `14547e9e` ; accord des cases allaitement, fil `e762595a` ; parfum déterminant dans les listes grossesse du lait corps, fil `d12449e8`) ;
+  - ce qui n'est pas numéroté (corrections de défauts, deux propositions restées sans réponse, réponses de méthode) est dit sous le tableau ;
+  - le titre du §2 bis, « Décisions 218 à 272 », devient « Décisions 218 à 340 » (l'ancien titre est noté) ;
+  - dans `A-FAIRE.md`, l'étape 8 porte sur les décisions 289 à 340.
+- **Sans réponse de ta part à ce jour** :
+  - le passage du dépôt en privé après les tests (315) ;
+  - « la juriste » sur les planches (10/12) ;
+  - le compte rendu des séances des 12 et 13/12, dont je ne sais rien.
+- **Limites** :
+  - la transcription est relue par programme puis à l'œil : un message coupé, ou mêlé à un autre texte, a pu échapper ;
+  - le contrôle porte sur cette conversation seulement, pas sur les autres conversations du projet (registre, juridique, planning) ;
+  - `CLAUDE.md` dit encore « décisions jusqu'à 295, canevas en version 148 » pour la passation du 02/12. C'est exact pour cette note, mais ce n'est plus l'état du prototype. Non modifié sans ton accord.
