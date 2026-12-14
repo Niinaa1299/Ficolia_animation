@@ -1,5 +1,7 @@
 # Test hors cible : le plan pour le passer au plus tard les 12 et 13/12
 
+**14/12 : les séances n'ont pas eu lieu les 12 et 13/12** (porteuse : « Pas encore faites »). Nouvelle date à fixer. Le reste du plan vaut toujours, dont le contrôle « économie d'énergie » avant chaque séance (§5).
+
 Ficolia · prototype · 03/12/2026 (jeudi) · à la demande de la porteuse : « but urgent : lancer la phase de test hors cible ce weeken ou dans la semaine (weekend prochain au plus tard. Travaillons en fonction de cet objectif ». Tâches 2.3 à 2.12 de `prototype/A-FAIRE.md` (planning : `CT-1`, `PR-2`).
 
 ## 1. Ce que le test est, et n'est pas
