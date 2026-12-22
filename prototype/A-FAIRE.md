@@ -6,6 +6,15 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 22/12 : la taille des vignettes** (détail : journal, « 22/12 »)
+- **R1 et R3** : canevas lisible, en version `1797884243-39ae`. Ses 250 fichiers de projet sont identiques au dépôt : aucune retouche à rapatrier. Seuls les fichiers du moteur ont changé depuis le 14/12.
+- **Ta question** (« la taille des vignettes dont les écrans ont besoin (240 ou 320 px ?) », pour `D-437` et `O-94`) : mesurée sur les 212 planches. 126 montrent la photo du catalogue. La plus grande est sur l'écran produit : 141 × 183 points, dans un disque de 220.
+  - **240** suffit aux listes (52 points) et au formulaire de signalement (64 points), pas à l'écran produit : floue.
+  - **320** : presque nette sur un téléphone ×2, douce sur un téléphone ×3.
+  - **Net sur l'écran produit** : environ 480 px pour un téléphone ×2,6, 550 px pour un ×3.
+  - **Ma réponse : 320 entre les deux ; environ 480 si le poids le permet.** Le poids reste à mesurer sur de vraies photos (`O-94`).
+- **À toi** : choisir la taille, ici ou dans la conversation de l'architecture. Un essai sur téléphone avec une vraie photo à 240, 320 et 480 dirait si une photo un peu floue suffit à reconnaître son produit.
+
 **Mise à jour du 14/12 : ce qui est décidé ici est-il répertorié ?** (détail : journal, « 14/12 »)
 - **R1 et R3** : canevas lisible, en version `1797284277-6272`. Ses 250 fichiers (212 planches, 37 ressources, `canvas.json`) sont identiques au dépôt, empreinte par empreinte : aucune retouche à rapatrier. Depuis la 182, seuls les fichiers du moteur du canevas ont changé (`SKILL.md`, `index.html`, `artifact-type/…`). **La prochaine séance compare à cette version.**
 - **Ta question** (« tout ce qui est décidé ici est répertorié ? ») : tous tes messages de cette conversation (02 au 14/12) ont été relus et rapprochés des traces.

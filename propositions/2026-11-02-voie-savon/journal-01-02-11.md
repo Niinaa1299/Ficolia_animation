@@ -784,3 +784,45 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - le contrôle porte sur cette conversation seulement, pas sur les autres conversations du projet (registre, juridique, planning) ;
   - `CLAUDE.md` dit encore « décisions jusqu'à 295, canevas en version 148 » pour la passation du 02/12. C'est exact pour cette note, mais ce n'est plus l'état du prototype. Non modifié sans ton accord.
 - **Les séances de test** : à ma question « Les séances de test des 12 et 13/12 ont-elles eu lieu ? », ta réponse : « Pas encore faites ». Nouvelle date à fixer. Noté dans `A-FAIRE.md` (bloc du 14/12, « Ce qui reste », point 1, ligne 2.12) et en tête du plan du test (`propositions/2026-12-03-test-hors-cible/plan.md`). La version de test et le guide ne portent pas de date : inchangés. Le dépôt reste public jusqu'à la dernière séance (315).
+
+## 22/12 : la taille des vignettes (240 ou 320 px ?)
+
+- **R1 et R3** : canevas lisible, en version `1797884243-39ae`. Ses 250 fichiers de projet sont identiques au dépôt, empreinte par empreinte : aucune retouche à rapatrier. Depuis la `1797284277-6272` (14/12), seuls les fichiers du moteur ont changé. Aucune autre session n'a poussé sur la branche.
+- **Ta question** : « la taille des vignettes dont les écrans ont besoin (240 ou 320 px ?) ». Elle prolonge `D-437` (« la photo, une vignette livrée avec le catalogue ») et `O-94` (« le poids du catalogue et des vignettes, à mesurer »). Le registre ne donne aucune taille en pixels.
+- **Méthode** : les 212 planches rendues avec le moteur du canevas, chacune dans son état par défaut, sur l'écran du prototype (390 × 844 points). Chaque dessin de produit est mesuré, avec ou sans libellé, ainsi que son cadre. Outil : `outils/verification/tailles-photos.mjs`. Aucun écran ne permet d'agrandir la photo.
+- **Ce que les écrans affichent** : 126 planches montrent la photo du catalogue. Tailles en points d'écran (la taille « logique », avant la densité du téléphone) :
+
+| Écran | Planches | Dessin du produit | Cadre |
+| --- | --- | --- | --- |
+| Écran produit (dont coffret, rappel, autre version) | 18 | 141 × 183 (coffret : 160 × 183) | disque blanc de 220, dans une carte de 350 × 273 |
+| Sans verdict | 4 | 128 × 166 | disque de 184 |
+| Type à préciser | 3 | de 88 × 115 à 101 × 132 | disque de 164 à 188 |
+| Verdicts et volets | 51 | de 62 × 81 à 129 × 168, selon la longueur du texte du verdict | en-tête de 348 de large |
+| Listes (recherche, historique, listes, ingrédients) | 36 | 30 × 39 | carré de 52 |
+| Formulaire de signalement | 14 | 37 × 48 | carré de 64 |
+
+  Écartés, parce qu'ils ne viennent pas du catalogue : tes propres photos dans le parcours photo et dans les « photos jointes » (cadres de 44 et 64), et les dessins de l'aide et du scanner.
+- **Ce qu'il faut en pixels**, sur le plus grand côté de l'image, pour qu'elle soit nette : taille en points × densité du téléphone (×2 ou ×3, les deux tailles pour lesquelles iOS et Android préparent les images) :
+
+| Affichage | Plus grand côté (points) | Net à ×2 | Net à ×3 |
+| --- | --- | --- | --- |
+| Écran produit, la photo à la place du dessin | 183 | 366 | 549 |
+| Écran produit, la photo remplit le disque | 220 | 440 | 660 |
+| Verdict, au plus grand | 168 | 336 | 504 |
+| Formulaire de signalement | 64 | 128 | 192 |
+| Listes | 52 | 104 | 156 |
+
+- **Ce que donnent 240 et 320** :
+  - **240** suffit aux listes et au formulaire, même à ×3. Sur l'écran produit, l'image est étirée ×1,5 sur un téléphone ×2 et ×2,3 sur un téléphone ×3 : floue.
+  - **320** suffit aussi aux listes et au formulaire. Sur l'écran produit, elle est étirée ×1,14 à ×2 (presque nette) et ×1,7 à ×3 (douce). Sur le plus grand verdict, elle est presque nette à ×2 (étirée ×1,05).
+  - **Aucune des deux n'est nette sur l'écran produit à ×3.** Il faudrait environ 480 px pour être net à ×2,6 et 550 px à ×3 (lecture « à la place du dessin »).
+- **Pourquoi l'écran produit fixe la taille** : la photo y sert à reconnaître son produit, « seule barrière contre un mauvais appariement silencieux » (dossier de conception, §3.1, repris par `C-403`). Et une seule image doit servir partout. `D-437` veut que « tout ce qui s'affiche voyage avec le catalogue » (condition 2), et ne laisse partir du téléphone que certaines demandes (condition 3) : aller chercher une photo plus grande au moment de l'afficher dirait quel produit on regarde. Les listes n'ont pas besoin d'un fichier à part : le téléphone réduit l'image.
+- **Ma réponse** : entre les deux, **320**. Si le poids le permet, environ 480 est le meilleur compromis pour l'écran produit.
+- **Le poids** : le nombre de pixels est multiplié par 1,78 de 240 à 320, et par 4 de 240 à 480. Le poids réel ne suit pas exactement : il se mesure sur de vraies photos (`O-94`).
+- **Limites** :
+  - mesuré sur le prototype, état par défaut de chaque planche, avec des dessins et non des photos ;
+  - comment une vraie photo sera cadrée (à la place du dessin, dans le disque ou dans toute la carte) n'est pas décidé, d'où les deux lignes de l'écran produit ;
+  - en Flutter, si la photo suit la largeur de l'écran, elle grandit d'environ 10 % sur un téléphone de 430 points ;
+  - 240 et 320 sont lus comme le plus grand côté de l'image ; si c'est la largeur d'une image en portrait, le calcul change ;
+  - la part des téléphones ×2 et ×3 en France ne m'est pas connue ;
+  - savoir si une photo un peu floue suffit à reconnaître son produit n'est pas vérifié : un essai sur téléphone, avec une vraie photo à 240, 320 et 480, le dirait.
