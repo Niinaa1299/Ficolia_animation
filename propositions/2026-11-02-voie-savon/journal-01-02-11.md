@@ -918,3 +918,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - `T-404` attend l'avocat retenu ;
   - `E0-Plan` ne la nomme pas ;
   - pas sur le canevas sans ton accord (planche nouvelle, R6).
+- **Sur le canevas** (ta réponse : « Ajouter le niveau 4 ») :
+  - la version était passée de `1798065118-dd5d` à `1798066871-3a82` sans envoi de ma part ; seul le moteur du canevas avait changé (`artifact-type/app.js`) ;
+  - la liste des fichiers s'affichait sans copie sur disque : j'en ai recopié les empreintes (12 premiers caractères) pour la machine. Elle a relevé 4 écarts, tous des fautes de recopie, vérifiées une à une dans la liste. Les 213 planches et l'index étaient identiques au dépôt ;
+  - envoyés : `E5-Verdict-Reevalue-N4` et `canvas.json` ; nouvelle version `1798067238-326c`, 252 fichiers ; empreintes des deux fichiers en ligne identiques au dépôt.

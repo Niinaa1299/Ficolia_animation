@@ -10,7 +10,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Planche nouvelle `E5-Verdict-Reevalue-N4`** : copie de `E5-Verdict-Reevalue-N3`. Changent seulement le niveau par défaut (« 4 · Composition incompatible »), le titre et le nom de la pile « Retour ». Entrée dans `canvas.json` : page « Étape 5 », à droite du niveau 3 (x 4230, y 964).
 - **Vérifié** : rendu sans erreur ; image identique au pixel près à la planche du niveau 3 réglée sur le niveau 4. Encadré « Ce produit a été réévalué. », lien « J'ai déjà utilisé ce produit », phrase validée G4b, volet « i » du niveau 4.
 - **Limites** : le volet « i » garde « [Texte propre au niveau 4 — à rédiger avec la toxicologue] » ; les textes de `T-404` attendent la phase 2 de l'avocat retenu ; `E0-Plan` ne la nomme pas encore.
-- **À toi** : l'accord pour mettre cette planche nouvelle sur le canevas (R6). Capture : `propositions/2026-12-23-pr-3-13-lot-1/planche-D-reevalue-n4.png`.
+- **Sur le canevas** (ta réponse : « Ajouter le niveau 4 ») : version `1798067238-326c`. R3 avant, sur la version `1798066871-3a82` : le moteur du canevas avait changé, les 213 planches et l'index étaient identiques au dépôt. Envoyés : la planche et `canvas.json`. Vérifié après : empreintes identiques au dépôt, 252 fichiers. Capture : `propositions/2026-12-23-pr-3-13-lot-1/planche-D-reevalue-n4.png`.
 - **CT32-D13** : laissé tel quel pour l'instant (23/12 : « c'est un prototype il se peut qu'on ne rencontre jamais ce cas »).
 
 **Mise à jour du 23/12, nuit, suite : les reports de CT-3.2 (ton relevé du 23/12, « non exhaustif »), en attente de ton feu vert**
