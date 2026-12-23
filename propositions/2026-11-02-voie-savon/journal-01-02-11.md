@@ -934,3 +934,22 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - 72 rendus sans erreur ;
   - 60 identiques au pixel près, 11 différences voulues, une de 2/255 sans changement de contenu ;
   - huit captures : fin de liste sur les deux lignes ; volet aux niveaux 1, 2 et 4, en allaitement, pour l'huile pure, et à 200 %.
+
+### 24/12, suite : PR-3.13, lot 5, les deux écrans de JU-7.2
+
+- **Sources** :
+  - JU-7.2 suite, décisions 2 et 6, correction 4 ;
+  - points verts, décisions 8 à 13 et §7.5 (le 15/12, les textes devaient servir de base ; on ne les retrouve ni dans les fichiers ni dans l'analyse) ;
+  - analyse d'impact (Claude Docs, révision 889), lue par recherche, sans écriture : règles et deux messages de fin.
+- **Construit** :
+  - quatrième cas de l'alerte à l'ouverture (10 copies du scanner), avec sa variante de l'onglet « Historique ». Elle manquait d'abord : l'onglet disparaissait, repéré sur la capture ;
+  - deux états de l'historique (7 copies), avec ligne et volet ;
+  - annulation sur « C'est noté » (13 copies). Le volet avait d'abord été placé dans la vue de relecture et ne s'ouvrait pas ; déplacé ;
+  - phrase de l'effacement (4 copies) ;
+  - trois planches nouvelles.
+- **Incident** : un premier script s'est arrêté sur la deuxième copie de l'historique, l'ancre variant d'une copie à l'autre. La première copie, déjà écrite, a été remise à son état enregistré ; le script a été refait en deux passes (toutes les ancres vérifiées avant toute écriture).
+- **Correction du lot 1** : conditions `{showStatus}` à accolades simples, toujours vraies, dans 17 copies ; corrigées et vérifiées.
+- **Contrôles** :
+  - rendus sans erreur ;
+  - comparaison au pixel près : 31 identiques, 2 voulues, 2 dues à l'animation ;
+  - 17 captures.

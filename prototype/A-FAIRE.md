@@ -6,6 +6,29 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 24/12, suite : PR-3.13, lot 5 — « Photos à reprendre » et « Annuler l'avertissement » (JU-7.2), en captures** (ta réponse : « on le fait maintenant »)
+- **Écran 1, « Photos à reprendre »** (décision 6 du 09/12 ; décisions 10 et 11 du 16/12) :
+  - à l'ouverture, une carte neutre sans nom de produit : « Des photos que vous avez envoyées n'ont pas pu être utilisées. », puis « Voir ». C'est un quatrième cas de l'alerte, dans les 10 copies du scanner, plus `E5-Scan-PhotosAReprendre` ;
+  - « Voir » ouvre l'historique : la ligne « Produit inconnu » porte l'étiquette « Photos à reprendre » ;
+  - la ligne ouvre un volet : « Les photos envoyées pour ce produit n'ont pas pu être utilisées. Si vous l'avez encore, vous pouvez en prendre de nouvelles. », avec « Reprendre les photos » et « Retirer ce rappel » ;
+  - dans les 7 copies de l'historique, plus `E5-Historique-PhotosAReprendre`.
+  - **Forme à trancher par toi sur ce dessin** (16/12 : « je trancherai une fois que j'aurai vu l'écran »).
+- **Écran 2, « Annuler l'avertissement »** (option B du 03/12 ; décision 13 du 16/12) :
+  - sur « C'est noté » (13 copies du parcours photo), « Annuler l'avertissement », une confirmation, puis « C'est fait : votre adresse est effacée. » ;
+  - dans l'historique (`E5-Historique-Avertissement`), la ligne garde « Avertissement par e-mail » tant qu'il attend, et ouvre le même geste. Un réglage montre le jeton inconnu : « Il n'y a plus rien à annuler : nous ne gardons pas votre adresse. » ;
+  - confirmation d'« Effacer l'historique » (4 copies des réglages) : « Les avertissements par e-mail en attente seront annulés. »
+- **Correction du lot 1** (déjà sur le canevas) : trois mentions de statut s'affichaient même statuts coupés, faute de doubles accolades (photo en grand ; copie et rapport d'erreur des réglages). Corrigé dans les 17 copies ; vérifié statuts coupés.
+- **Textes** : Proposition, sauf les deux messages de fin, écrits dans l'analyse d'impact le 16/12. Les textes du 15/12 n'étaient ni dans les fichiers de travail ni dans l'analyse, qui ne garde que les règles et ces deux messages : ceux de l'écran 1 sont donc nouveaux.
+- **Vérifié** :
+  - 34 planches modifiées et 3 nouvelles, rendues sans erreur ;
+  - 31 identiques au pixel près (dont `E5-Historique-Evalue` au second rendu, le premier ayant varié seul), 2 changements voulus, 2 différences dues à l'instant de l'animation (vérifié en rendant deux fois la version d'avant) ;
+  - captures : `propositions/2026-12-23-pr-3-13-lot-1/planche-F-ju72-deux-ecrans.png`.
+- **Limites** :
+  - le prototype ne modélise ni la règle « photos envoyées le jour du constat ou avant », ni l'arrêt du rappel après un nouvel envoi (correction 4 du 09/12), ni le plafond de la trace ;
+  - le code affiché reste « 0 000000 000000 », comme la ligne « Produit inconnu » existante ; aucune date, selon `D-52` ;
+  - le focus n'est pas déplacé à l'ouverture des volets ;
+  - pas sur le canevas sans ton accord : 3 planches nouvelles (page « Étape 5 », y 3856, x 470 à 1410) et 34 modifiées.
+
 **Mise à jour du 24/12 : PR-3.13, lot 4 — les trois limites de l'avocat (CT-3.4, CT34-D2), en captures** (ta réponse : « ok ca me va », « vas y »)
 - **18 écrans « Ingrédients »** : sous la liste, un encadré avec CT34-P1 (« La liste des ingrédients ne dit pas en quelle quantité chacun est présent. Le verdict n'en tient donc pas compte. ») et CT34-P2 (« Une formule peut changer sans que le code-barres change. Le verdict porte sur la liste relevée par Ficolia. »). Non touchés : les quatre idées du 29/10 (`E1-Ingredients-Idee*`, pour mémoire) et `E4-Photo-Ingredients` (la photo de la liste, pas l'écran des ingrédients).
 - **54 volets « i »** (les 53 de l'inventaire, plus le niveau 4 réévalué) : section « Ce que ce verdict ne dit pas », avec CT34-P3 (« Chaque produit est évalué seul. L'effet de plusieurs produits ensemble n'est pas évalué. »), placée avant « Ce n'est pas un avis médical. ». Aucune ligne de plus sur l'écran du verdict.

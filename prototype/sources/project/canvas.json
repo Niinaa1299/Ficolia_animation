@@ -1917,6 +1917,33 @@
       "w": 390,
       "x": 4230,
       "y": 964
+    },
+    "E5-Scan-PhotosAReprendre.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Alerte à l'ouverture · photos à reprendre, carte neutre sans nom de produit (JU-7.2, écran 1 ; PR-3.13)",
+      "w": 390,
+      "x": 470,
+      "y": 3856
+    },
+    "E5-Historique-PhotosAReprendre.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Historique · ligne « Photos à reprendre », volet et « Retirer ce rappel » (JU-7.2, écran 1 ; PR-3.13)",
+      "w": 390,
+      "x": 940,
+      "y": 3856
+    },
+    "E5-Historique-Avertissement.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Historique · avertissement par e-mail en attente, « Annuler l'avertissement » (JU-7.2, écran 2 ; PR-3.13)",
+      "w": 390,
+      "x": 1410,
+      "y": 3856
     }
   },
   "createdOnFiles": {
@@ -2155,7 +2182,10 @@
     "EA-Verdict-Renvoi-Photo.dc.html",
     "EA-Verdict-Renvoi-Panneau.dc.html",
     "E3-Code-DeuxProduits.dc.html",
-    "E5-Verdict-Reevalue-N4.dc.html"
+    "E5-Verdict-Reevalue-N4.dc.html",
+    "E5-Scan-PhotosAReprendre.dc.html",
+    "E5-Historique-PhotosAReprendre.dc.html",
+    "E5-Historique-Avertissement.dc.html"
   ],
   "pages": [
     {
