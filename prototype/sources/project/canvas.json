@@ -1899,6 +1899,15 @@
       "w": 390,
       "x": 470,
       "y": 1928
+    },
+    "E3-Code-DeuxProduits.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Saisie du code · deux produits pour un même code (RF2-R11, 01/12 ; PR-3.13)",
+      "w": 390,
+      "x": 1880,
+      "y": 1928
     }
   },
   "createdOnFiles": {
@@ -2135,7 +2144,8 @@
     "EA-Ingredients-Spray-Mention.dc.html",
     "EA-Verdict-Renvoi-Rond.dc.html",
     "EA-Verdict-Renvoi-Photo.dc.html",
-    "EA-Verdict-Renvoi-Panneau.dc.html"
+    "EA-Verdict-Renvoi-Panneau.dc.html",
+    "E3-Code-DeuxProduits.dc.html"
   ],
   "pages": [
     {
