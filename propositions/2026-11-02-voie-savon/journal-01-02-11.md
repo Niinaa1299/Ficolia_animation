@@ -904,3 +904,17 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - envoyés : `E3-Scan-InfoAndroid` et `canvas.json`, pour le titre de l'écran ;
   - version `1798065118-dd5d` ; vérifié après : 251 fichiers identiques au dépôt.
 - **Ton relevé CT-3.2** (« pour que tu saches ce que j'ai inventorié (non exhaustif) ») : six reports au prototype, aucun fait. Noté dans `A-FAIRE.md` avec la réserve des avocats sur « interdit » (18/12, II.1), qui touche CT32-D13. Rien n'est modifié sans ton feu vert.
+
+### 23/12, nuit, fin : PR-3.13, lot 3, le produit réévalué au niveau 4
+
+- **Ta réponse** sur CT32-D13 : « pour l'instant on laisse tel quel, car c'est un prototype il se peut qu'on ne rencontre jamais ce cas. ne nous perdons pas. suivons le fil rouge de la séance ».
+- **Fil de la séance** : dans le plan de PR-3.13, il restait un seul point à construire, la réévaluation vers un niveau 4 (« photos à reprendre » et « annuler l'avertissement » sont sur « pas maintenant »). Le reste est fait aux lots 1 et 2.
+- **`E5-Verdict-Reevalue-N4`** : copie du niveau 3 (04/11, décision 270). Seuls changent le niveau par défaut, le titre et le nom de la pile « Retour ». Placée sur la page « Étape 5 », à droite du niveau 3.
+- **Contrôles** :
+  - rendu sans erreur ;
+  - identique au pixel près à la planche du niveau 3 réglée sur le niveau 4.
+- **Limites** :
+  - texte propre au niveau 4 du volet « i » encore à rédiger ;
+  - `T-404` attend l'avocat retenu ;
+  - `E0-Plan` ne la nomme pas ;
+  - pas sur le canevas sans ton accord (planche nouvelle, R6).

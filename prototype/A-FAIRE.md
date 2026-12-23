@@ -6,6 +6,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 23/12, nuit, fin : PR-3.13, lot 3 — le produit réévalué au niveau 4** (fil de la séance : le dernier point du plan de PR-3.13 qui restait à construire ; CT32-D13 laissé tel quel, ta réponse : « pour l'instant on laisse tel quel… suivons le fil rouge de la séance »)
+- **Planche nouvelle `E5-Verdict-Reevalue-N4`** : copie de `E5-Verdict-Reevalue-N3`. Changent seulement le niveau par défaut (« 4 · Composition incompatible »), le titre et le nom de la pile « Retour ». Entrée dans `canvas.json` : page « Étape 5 », à droite du niveau 3 (x 4230, y 964).
+- **Vérifié** : rendu sans erreur ; image identique au pixel près à la planche du niveau 3 réglée sur le niveau 4. Encadré « Ce produit a été réévalué. », lien « J'ai déjà utilisé ce produit », phrase validée G4b, volet « i » du niveau 4.
+- **Limites** : le volet « i » garde « [Texte propre au niveau 4 — à rédiger avec la toxicologue] » ; les textes de `T-404` attendent la phase 2 de l'avocat retenu ; `E0-Plan` ne la nomme pas encore.
+- **À toi** : l'accord pour mettre cette planche nouvelle sur le canevas (R6). Capture : `propositions/2026-12-23-pr-3-13-lot-1/planche-D-reevalue-n4.png`.
+- **CT32-D13** : laissé tel quel pour l'instant (23/12 : « c'est un prototype il se peut qu'on ne rencontre jamais ce cas »).
+
 **Mise à jour du 23/12, nuit, suite : les reports de CT-3.2 (ton relevé du 23/12, « non exhaustif »), en attente de ton feu vert**
 - **Six reports demandés par CT-3.2 (§11), aucun fait** :
   - **CT32-D13** : la phrase « La liste de ce produit cite un ingrédient interdit dans les cosmétiques. » n'est sur aucun écran. L'ancienne phrase reste dans le code de 24 écrans, visible sur 2. CT-3.2 la voulait « dès maintenant ».
@@ -78,7 +85,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   6. interrupteur des compteurs dans « Réglages » : **fait** (21/11, décision 285, publié le 22/11) ;
   7. aucun retour quand une correction ne change pas le niveau : **aucune trace** ; il n'y a peut-être rien à dessiner, à confirmer ;
   8. photos inutilisables sans courriel : **absent** ;
-  9. réévaluation vers un niveau 3 ou 4 (`T-404`) : **le niveau 3 existe** (`E5-Verdict-Reevalue-N3`, 04/11), **pas le niveau 4** ; `T-404` attend la phase 2 de l'avocat retenu.
+  9. réévaluation vers un niveau 3 ou 4 (`T-404`) : **le niveau 3 existe** (`E5-Verdict-Reevalue-N3`, 04/11) ; **le niveau 4 construit le 23/12** (`E5-Verdict-Reevalue-N4`, PR-3.13, lot 3) ; `T-404` attend la phase 2 de l'avocat retenu.
 - **Où sont les décisions** : à l'archive Drive, `a_inscrire_registre_JU7-2_suite_03-12_2026.md`, `…_JU7-2_deux_colonnes_10-12_2026.md`, `…_JU7-2_points_verts_10-14_12_2026.md`. Le fichier de `PU-1` n'est pas trouvé par son titre. Aucun n'est au dépôt ni dans le registre v7.1 (25/11). Non lus à ce jour : à lire avant de construire.
 
 **Mise à jour du 22/12 : la taille des vignettes** (détail : journal, « 22/12 »)

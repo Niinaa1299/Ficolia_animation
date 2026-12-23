@@ -1908,6 +1908,15 @@
       "w": 390,
       "x": 1880,
       "y": 1928
+    },
+    "E5-Verdict-Reevalue-N4.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Verdict réévalué au niveau 4 · lien « J'ai déjà utilisé ce produit » (3.17 B ; PR-3.13)",
+      "w": 390,
+      "x": 4230,
+      "y": 964
     }
   },
   "createdOnFiles": {
@@ -2145,7 +2154,8 @@
     "EA-Verdict-Renvoi-Rond.dc.html",
     "EA-Verdict-Renvoi-Photo.dc.html",
     "EA-Verdict-Renvoi-Panneau.dc.html",
-    "E3-Code-DeuxProduits.dc.html"
+    "E3-Code-DeuxProduits.dc.html",
+    "E5-Verdict-Reevalue-N4.dc.html"
   ],
   "pages": [
     {
