@@ -6,7 +6,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
-**Mise à jour du 23/12, fin : PR-3.13, lot 1 construit, en captures** (`propositions/2026-12-23-pr-3-13-lot-1/` ; journal, « 23/12 »)
+**Mise à jour du 23/12, fin : PR-3.13, lot 1 construit, montré en captures, puis mis sur le canevas** (ton accord : « Publier le lot 1 ») (`propositions/2026-12-23-pr-3-13-lot-1/` ; journal, « 23/12 »)
 - **Construit dans les sources, enregistré sur la branche, rien publié sur le canevas** (ton accord d'abord, R6) :
   - réglages : « Copier l'historique dans la sauvegarde » (8 A), rapport d'erreur à part, désactivé par défaut (décision 7 du 09/12), statistiques sans les erreurs ;
   - saisie du code à 8, 12, 13 ou 14 chiffres (RF-2, D6) ;
@@ -14,9 +14,12 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - « Vos photos » : photo en grand, « Vérifiez qu'on ne voit que le produit. » ;
   - « C'est noté » : adresse indiquée et « Corriger l'adresse ».
 - **Vérifié** : aucune erreur au rendu ; les autres états sont identiques au pixel près avant et après (« Photos envoyées » ne diffère que par l'instant de la vidéo).
-- **À toi** :
-  - les textes proposés ;
-  - l'accord pour publier les 18 planches modifiées et l'écran nouveau, celui-ci avec son entrée dans `canvas.json`.
+- **Sur le canevas, version `1798064163-04d1`** :
+  - R3 fait juste avant : 250 fichiers identiques au dépôt, aucune retouche de ta part ;
+  - 20 fichiers envoyés : 17 planches modifiées, l'écran nouveau `E3-Code-DeuxProduits` (page « Étape 3 », rangée du scanner, x 1880, y 1928) et `canvas.json` ;
+  - vérifié après : 251 fichiers identiques au dépôt et aux copies préparées.
+- **À toi** : les textes restent provisoires ; dis-moi ce que tu veux changer.
+- **Non fait** : le plan du prototype (`E0-Plan`) ne nomme pas encore l'écran nouveau ; la version de test (`docs/`) n'est pas touchée.
 - **Pas fait dans ce lot** : l'écran caméra Android (il attend ton choix du parcours par défaut) ; les écrans 1 et 2 de JU-7.2 (« pas maintenant ») ; les limites de l'avocat (textes à arrêter).
 
 **Mise à jour du 23/12, suite : inventaire des écrans apparus depuis la v7.1 ; les tests hors cible ont eu lieu** (détail : `propositions/2026-12-23-inventaire-ecrans-v7-1/inventaire.md` ; journal, « 23/12 »)

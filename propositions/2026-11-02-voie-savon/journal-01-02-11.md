@@ -875,3 +875,9 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - la vue en grand montre l'illustration du prototype, une seule photo de la liste même s'il y en a deux, et le focus de la fenêtre n'est pas géré ;
   - « Aucun des deux » mène à « Nous ne connaissons pas ce produit » : c'est ma proposition, RF2-R11 ne dit rien de ce cas ;
   - l'écran nouveau n'a pas encore son entrée dans `canvas.json`, à ajouter à la publication.
+- **Mise sur le canevas** (ta réponse : « Publier le lot 1 ») :
+  - R3 juste avant : version `1798064019-4e0e`, 250 fichiers identiques au dépôt d'avant le lot ;
+  - le mode d'emploi du type de canevas (`SKILL.md`) a changé ; relu pour l'ajout d'une planche : fichier, entrée dans `boards`, place dans `order`, position libre sur la page ;
+  - envoyés : 20 fichiers (17 planches modifiées, `E3-Code-DeuxProduits`, `canvas.json`) ; le parcours photo passe par `outils/preparer-publication.py` ;
+  - nouvelle version `1798064163-04d1` ; vérifié après : 251 fichiers identiques au dépôt et aux copies préparées ;
+  - non fait : `E0-Plan` ne nomme pas encore l'écran nouveau ; `docs/` n'est pas touché.
