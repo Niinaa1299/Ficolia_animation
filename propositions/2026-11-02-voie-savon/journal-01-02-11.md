@@ -895,3 +895,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - à la taille par défaut, la carte touche presque la barre du bas (2 px), à cause de la mention « Proposition », absente de l'application réelle ;
   - le texte agrandi est simulé (police imposée à 26 px), pas le réglage du téléphone ;
   - rien sur le canevas tant que tu n'as pas vu l'écran revu.
+- **Sur le canevas** (Android par défaut, que tu as décidé) :
+  - R3 juste avant : version `1798064163-04d1`, 251 fichiers identiques au dépôt ;
+  - envoyées : les quatre copies de l'accueil seules, par `outils/preparer-publication.py`. Chaque copie diffère de sa version en ligne par la seule ligne du réglage ;
+  - nouvelle version `1798064743-273a` ; vérifié après : tout est identique au dépôt, sauf `E3-Scan-InfoAndroid` (écran revu, gardé hors ligne jusqu'à ton accord). Sur le canevas, « Accepter » mène donc pour l'instant à l'ancien écran Android.
