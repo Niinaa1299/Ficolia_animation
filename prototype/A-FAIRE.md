@@ -6,6 +6,21 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 23/12 : `PR-3.13` n'est pas faite**
+- **Ce qu'elle est** (page « Planning Ficolia », plan du 16/12, version `1797451782-3981`) : « Prototyper les écrans et textes décidés depuis le 30/11 », d'après les fichiers de `PU-1`, de `JU-7.2` et de sa suite, et les points que tu as demandé de garder (08/10 et 18/11). 8 h, estimation de Claude. Elle est placée avant le contrôle final (`PR-3.7`), semaine 10, celle du 04/01/2027. Ajoutée au plan le 10/12 : cette liste ne la portait pas, parce qu'elle avait été tenue sur le plan du 27/11.
+- **Pas cochée** : aucune des 227 coches ne la porte (relu le 23/12).
+- **Point par point, dans le prototype au 23/12** :
+  1. écran d'information avant la caméra sur Android : **existe** (`E3-Scan-InfoAndroid`, décision 293, 25/11) ; à relire contre ce qui a été décidé après le 30/11 ;
+  2. statut « photos à reprendre » : **absent** ;
+  3. annulation, depuis l'application, de l'avertissement par courriel : **absent** (« C'est noté. Ficolia vous préviendra si ce produit est publié. » n'offre pas d'annuler) ;
+  4. rapport d'erreur « sur option » : **à changer**, si « sur option » veut dire « si l'utilisatrice le choisit » (ma lecture). Aujourd'hui il partage l'interrupteur des compteurs, actif par défaut sous réserve des avocats (21/11, `D-438`, `D-439`) ;
+  5. adresse rappelée et « Corriger l'adresse » : **faits sur « Message envoyé »** (« Nous écrire », 21/11), **pas sur « C'est noté »** (contribution photo) ;
+  6. interrupteur des compteurs dans « Réglages » : **fait** (21/11, décision 285, publié le 22/11) ;
+  7. aucun retour quand une correction ne change pas le niveau : **aucune trace** ; il n'y a peut-être rien à dessiner, à confirmer ;
+  8. photos inutilisables sans courriel : **absent** ;
+  9. réévaluation vers un niveau 3 ou 4 (`T-404`) : **le niveau 3 existe** (`E5-Verdict-Reevalue-N3`, 04/11), **pas le niveau 4** ; `T-404` attend la phase 2 de l'avocat retenu.
+- **Où sont les décisions** : à l'archive Drive, `a_inscrire_registre_JU7-2_suite_03-12_2026.md`, `…_JU7-2_deux_colonnes_10-12_2026.md`, `…_JU7-2_points_verts_10-14_12_2026.md`. Le fichier de `PU-1` n'est pas trouvé par son titre. Aucun n'est au dépôt ni dans le registre v7.1 (25/11). Non lus à ce jour : à lire avant de construire.
+
 **Mise à jour du 22/12 : la taille des vignettes** (détail : journal, « 22/12 »)
 - **R1 et R3** : canevas lisible, en version `1797884243-39ae`. Ses 250 fichiers de projet sont identiques au dépôt : aucune retouche à rapatrier. Seuls les fichiers du moteur ont changé depuis le 14/12.
 - **Ta question** (« la taille des vignettes dont les écrans ont besoin (240 ou 320 px ?) », pour `D-437` et `O-94`) : mesurée sur les 212 planches. 126 montrent la photo du catalogue. La plus grande est sur l'écran produit : 141 × 183 points, dans un disque de 220.
