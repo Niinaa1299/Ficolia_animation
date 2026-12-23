@@ -6,6 +6,17 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 23/12, nuit, suite : les reports de CT-3.2 (ton relevé du 23/12, « non exhaustif »), en attente de ton feu vert**
+- **Six reports demandés par CT-3.2 (§11), aucun fait** :
+  - **CT32-D13** : la phrase « La liste de ce produit cite un ingrédient interdit dans les cosmétiques. » n'est sur aucun écran. L'ancienne phrase reste dans le code de 24 écrans, visible sur 2. CT-3.2 la voulait « dès maintenant ».
+  - **CT32-D20** : fiche « Toilette des seins », « Un geste recommandé ».
+  - **CT32-D32** : le rappel « Pour toute question de santé… » est encore au volet « i » des écrans de verdict et au panneau d'un ingrédient (22 écrans « Ingrédients », ligne allaitement comprise).
+  - **CT32-D33** : « Contient du parfum » au lexique, « Produit parfumé » à part, « Traçabilité 5 », un écran « Ingrédients ».
+  - **CT32-D34** : « Traçabilité 5 » : « … car ce produit se rince. »
+  - **CT32-D35** : anciennes formes encore là. « via le lait maternel » (lexique) ; en-tête des pages légales ; « Type du produit à préciser » ; « scannés » (historique, sous condition) ; « bonnes pratiques » précédées du nom de la fiche ; « par bébé » (dans le code de 16 écrans, affichage non vérifié). « Version [numéro] » : non trouvé. Deux-points des zones non évaluées : non vérifiable par simple recherche.
+- **Point à trancher avant CT32-D13** (inventaire du 23/12, §4) : les avocats réservent « interdit » et « non conforme » aux situations juridiquement vérifiées (18/12, II.1). La phrase décidée à CT-3.2 (14 au 16/12) emploie « interdit » ; elle est antérieure à cette réserve.
+- **Claude** : je ne touche à aucun de ces écrans sans ton feu vert. Ton relevé n'est pas encore revérifié de mon côté.
+
 **Mise à jour du 23/12, nuit : Android par défaut ; l'écran caméra Android revu (PR-3.13, lot 2)** (ta réponse : « Android par défaut »)
 - **Parcours de référence** : le réglage `telephone` des quatre copies de l'accueil (`E1-Accueil-Bienvenue`, `E1-Accueil-Conditions`, `E1-Ouverture-Arbre`, `E1-Ouverture-Arbre-Reduit`) passe à « Android » par défaut. « Accepter » mène donc à `E3-Scan-InfoAndroid` ; « iPhone » reste au réglage. Décision 299 révisée selon PU12-D6 (g). L'image de ces écrans ne change pas (vérifié au pixel près). **Sur le canevas** (version `1798064743-273a`) : R3 juste avant, 251 fichiers identiques ; ces quatre planches seules envoyées ; vérifié après, tout est identique au dépôt sauf `E3-Scan-InfoAndroid`, gardé hors ligne exprès.
 - **`E3-Scan-InfoAndroid`** (PU12-D1 et PU12-D6, 01/12 ; JU-7.2 suite, L17), construit et montré en captures (`propositions/2026-12-23-pr-3-13-lot-1/planche-C-camera-android.png`) :
@@ -14,8 +25,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - l'écran revient avant chaque fenêtre du téléphone, y compris après « Activer la caméra » ; deux refus, puis les réglages ;
   - la zone centrale défile : avec un texte agrandi, la barre du bas reste en place (`T-220`).
 - **Textes** : Proposition, à soumettre aux avocats avec les libellés (question 1.17).
-- **À toi** : l'accord pour mettre l'écran Android revu sur le canevas.
-- **Pas fait** : `E0-Plan` (titre de l'écran Android, écran des deux produits) ; le titre de l'écran Android dans `canvas.json` ; la version de test (`docs/`), qui garde iPhone par défaut.
+- **Sur le canevas** (ta réponse : « Mettre l'écran Android ») : version `1798065118-dd5d`. R3 juste avant : l'écran en ligne était l'ancienne version du dépôt, sans retouche de ta part. Envoyés : `E3-Scan-InfoAndroid` et `canvas.json` (titre de l'écran : « revu le 23/12 selon PU12-D1 »). Vérifié après : 251 fichiers identiques au dépôt.
+- **Pas fait** : `E0-Plan` (titre de l'écran Android, écran des deux produits) ; la version de test (`docs/`), qui garde iPhone par défaut.
 
 **Mise à jour du 23/12, fin : PR-3.13, lot 1 construit, montré en captures, puis mis sur le canevas** (ton accord : « Publier le lot 1 ») (`propositions/2026-12-23-pr-3-13-lot-1/` ; journal, « 23/12 »)
 - **Construit dans les sources, enregistré sur la branche, rien publié sur le canevas** (ton accord d'abord, R6) :

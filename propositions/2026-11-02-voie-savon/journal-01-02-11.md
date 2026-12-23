@@ -899,3 +899,8 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - R3 juste avant : version `1798064163-04d1`, 251 fichiers identiques au dépôt ;
   - envoyées : les quatre copies de l'accueil seules, par `outils/preparer-publication.py`. Chaque copie diffère de sa version en ligne par la seule ligne du réglage ;
   - nouvelle version `1798064743-273a` ; vérifié après : tout est identique au dépôt, sauf `E3-Scan-InfoAndroid` (écran revu, gardé hors ligne jusqu'à ton accord). Sur le canevas, « Accepter » mène donc pour l'instant à l'ancien écran Android.
+- **Écran Android revu, sur le canevas** (ta réponse : « Mettre l'écran Android ») :
+  - R3 avant : l'écran en ligne était l'ancienne version du dépôt (même empreinte), sans retouche de ta part ;
+  - envoyés : `E3-Scan-InfoAndroid` et `canvas.json`, pour le titre de l'écran ;
+  - version `1798065118-dd5d` ; vérifié après : 251 fichiers identiques au dépôt.
+- **Ton relevé CT-3.2** (« pour que tu saches ce que j'ai inventorié (non exhaustif) ») : six reports au prototype, aucun fait. Noté dans `A-FAIRE.md` avec la réserve des avocats sur « interdit » (18/12, II.1), qui touche CT32-D13. Rien n'est modifié sans ton feu vert.
