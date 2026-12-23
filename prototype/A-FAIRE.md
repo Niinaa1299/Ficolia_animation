@@ -6,6 +6,12 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 24/12, fin : lots 4 et 5 sur le canevas** (ta réponse : « Mettre les lots 4 et 5 ») — version `1798069106-5e42`, 255 fichiers
+- **R3 avant** : le canevas était encore à la version `1798067238-326c`, celle de mon envoi précédent, vérifiée alors. Aucune version nouvelle, donc aucune retouche entre-temps.
+- **Envoyés** : 110 fichiers (107 planches modifiées depuis `35d81e4`, 3 nouvelles, `canvas.json`). Les 13 planches du parcours photo sont passées par `outils/preparer-publication.py`.
+- **Vérifié après** : les 110 fichiers relus depuis le canevas (`read_file`, quatre lots) sont identiques, octet par octet, au dépôt et aux copies préparées.
+- **Reste** : `E0-Plan` (écran des deux produits, niveau 4, trois planches de JU-7.2) ; la version de test (`docs/`) n'est pas touchée.
+
 **Mise à jour du 24/12, suite : PR-3.13, lot 5 — « Photos à reprendre » et « Annuler l'avertissement » (JU-7.2), en captures** (ta réponse : « on le fait maintenant »)
 - **Écran 1, « Photos à reprendre »** (décision 6 du 09/12 ; décisions 10 et 11 du 16/12) :
   - à l'ouverture, une carte neutre sans nom de produit : « Des photos que vous avez envoyées n'ont pas pu être utilisées. », puis « Voir ». C'est un quatrième cas de l'alerte, dans les 10 copies du scanner, plus `E5-Scan-PhotosAReprendre` ;

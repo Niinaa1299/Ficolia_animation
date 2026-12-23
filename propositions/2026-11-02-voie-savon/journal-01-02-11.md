@@ -953,3 +953,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - rendus sans erreur ;
   - comparaison au pixel près : 31 identiques, 2 voulues, 2 dues à l'animation ;
   - 17 captures.
+- **Lots 4 et 5 sur le canevas** (ta réponse : « Mettre les lots 4 et 5 ») :
+  - R3 : canevas toujours à `1798067238-326c`, ma version précédente, aucune version intermédiaire ;
+  - 110 fichiers envoyés en un appel ; nouvelle version `1798069106-5e42`, 255 fichiers ;
+  - relecture des 110 fichiers depuis le canevas : identiques octet par octet au dépôt et aux copies préparées.
