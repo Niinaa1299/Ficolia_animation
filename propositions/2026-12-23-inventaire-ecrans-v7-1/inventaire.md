@@ -160,7 +160,7 @@ Ce ne sont pas des décisions nouvelles. La liste de CT-3.1 (14/12, ses constats
    - le 22/12 à 0 h 26, la décision 1 de JU-7.8 dit : « Dépublier tout de suite la page de test sur GitHub Pages », puis relire le formulaire, exporter, écrire aux cinq personnes, et supprimer les réponses dans Tally avant le 31/12/2026 ;
    - vérifié le 23/12 : la page répond encore (200), le dépôt est public et GitHub Pages est actif.
 
-   La dépublication passe par les réglages du dépôt (désactiver Pages, ou passer le dépôt en privé, comme le prévoyait la décision 315 après les tests). Je ne l'ai pas faite : c'est une action sur un service extérieur, qui demande ton accord.
+   La dépublication passe par les réglages du dépôt (désactiver Pages, ou passer le dépôt en privé, comme le prévoyait la décision 315 après les tests). Je ne l'ai pas faite : c'est une action sur un service extérieur, qui demande ton accord. Ta réponse (23/12) : « Je le ferai moi. Ne t'en préoccupes pas ».
 2. **`A-FAIRE.md` disait les séances « pas encore faites » (14/12)** : à corriger d'après ce que tu as dit le 21/12. PR-2.4 est à cocher par toi ; l'analyse PR-2.5 revient à Claude, à trois conditions (noms et détails personnels retirés ; le message le dit ; réglage d'entraînement du compte Claude coupé).
 3. **La version de test de PR-4 ne sera pas sur GitHub Pages** : son hébergeur est statichost.eu (JU-7.8, décision 9).
 

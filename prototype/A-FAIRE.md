@@ -24,7 +24,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   7. supprimer la copie au plus tard le 31/01/2027.
 - **La page de test est encore en ligne** (vérifié le 23/12 : réponse 200, dépôt public, GitHub Pages actif). Rien n'a été touché sans ton accord.
 - **À toi** :
-  - la dépublication (ou ton accord pour que je désactive GitHub Pages) ;
+  - ~~la dépublication~~ : **tu la fais toi-même** (23/12 : « Je le ferai moi. Ne t'en préoccupes pas »), sans rappel de Claude ;
   - le parcours de référence (Android par défaut, PU12-D6, contre la décision 299) ;
   - la liste des écrans à prototyper maintenant, d'après l'inventaire.
 
