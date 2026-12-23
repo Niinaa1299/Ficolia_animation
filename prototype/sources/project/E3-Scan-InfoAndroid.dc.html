@@ -70,7 +70,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </button>
 </div>
 </sc-if>
-<div style="flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center">
+<div style="flex-grow: 1; min-height: 0; overflow-y: auto; padding: 8px 0; display: flex; flex-direction: column; align-items: center; justify-content: safe center">
 <sc-if value="{{camOn}}" hint-placeholder-val="{{ true }}">
 <div style="width: 358px; display: flex; flex-direction: column; align-items: center; gap: 14px">
 <div style="position: relative">
@@ -147,18 +147,22 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </sc-if>
 </div>
 </sc-if>
-<!-- Écran d'information caméra propre à Android (O-71, option A ; porteuse, 25/11 : « ok », décision 287 ; captures d'abord). Sur Android, la fenêtre du téléphone ne porte aucun motif écrit par l'application : cet écran le dit juste avant. Un seul bouton, sans incitation (logique de la décision 52). Écart au cap (§2, « Rien ne s'intercale entre l'acceptation et le premier scan ») : l'écran s'affiche sur le scanner, au premier usage, sur Android seulement. Textes : Proposition. -->
+<!-- Écran d'information caméra propre à Android (O-71, option A ; porteuse, 25/11 : « ok », décision 287 ; captures d'abord). Sur Android, la fenêtre du téléphone ne porte aucun motif écrit par l'application : cet écran le dit juste avant. Jusqu'au 23/12, un seul bouton, sans incitation (logique de la décision 52) ; depuis, deux boutons et un texte sur les données (PU12-D1 et PU12-D6, 01/12 ; voir le commentaire dans la carte). Écart au cap (§2, « Rien ne s'intercale entre l'acceptation et le premier scan ») : l'écran s'affiche sur le scanner, au premier usage, sur Android seulement. Textes : Proposition. -->
 <sc-if value="{{isAsk}}" hint-placeholder-val="{{ true }}">
 <sc-if value="{{isInfo}}" hint-placeholder-val="{{ true }}">
 <div style="width: 318px; display: flex; flex-direction: column; align-items: center; gap: 14px">
-<section aria-labelledby="e3-info-titre" style="width: 318px; box-sizing: border-box; padding: 24px 20px 20px 20px; border-radius: 24px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<section aria-labelledby="e3-info-titre" style="flex-shrink: 0; width: 318px; box-sizing: border-box; padding: 20px 20px 18px 20px; border-radius: 24px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
 <svg width="48" height="48" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
 <h2 id="e3-info-titre" style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; text-wrap: balance">La caméra lit le code-barres</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia utilise la caméra pour lire le code-barres d'un produit.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre téléphone va vous demander l'autorisation.</p>
-<button type="button" sc-camel-on-click="{{continuer}}" style="align-self: stretch; margin-top: 6px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Continuer</button>
+<!-- 23/12 (PR-3.13) : écran décidé le 01/12 (PU-1, PU12-D1 et PU12-D6) : écran à part entière, qui dit les données et leur usage (l'image lue sur le téléphone ; seul le code d'un produit absent du catalogue part, D-437 ; les photos d'un ajout ne partent que si on les envoie ; motif complété, la caméra prend aussi les photos, JU-7.2 suite, L17) ; « Autoriser la caméra » (libellé de travail) et « Pas maintenant », qui mène au parcours sans caméra (T-212) ; l'écran précède chaque demande du téléphone, y compris après « Activer la caméra ». Textes : Proposition, à soumettre aux avocats avec les libellés (question 1.17). -->
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia utilise la caméra pour lire le code-barres d'un produit, et pour le photographier si vous choisissez de l'ajouter.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">L'image est lue sur ce téléphone et n'en sort pas. Si Ficolia ne connaît pas le produit, son code lui est envoyé.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Les photos d'un produit ne partent que si vous les envoyez.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre téléphone va ensuite vous demander l'autorisation.</p>
+<button type="button" sc-camel-on-click="{{continuer}}" style="align-self: stretch; margin-top: 6px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Autoriser la caméra</button>
+<button type="button" sc-camel-on-click="{{pasMaintenant}}" style="align-self: stretch; min-height: 52px; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Pas maintenant</button>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · Android seulement (O-71)</span>
+<span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · Android seulement (PU12-D1, 01/12) · texte aux avocats</span>
 </sc-if>
 </section>
 </div>
@@ -291,8 +295,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <script type="text/x-dc" data-dc-script="" data-props="{&quot;etat&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Caméra active&quot;,&quot;Demande du téléphone&quot;,&quot;Caméra refusée&quot;,&quot;Réglages du téléphone&quot;,&quot;Code non lu&quot;],&quot;default&quot;:&quot;Demande du téléphone&quot;,&quot;section&quot;:&quot;État du scanner&quot;},&quot;resultat&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Produit évalué&quot;,&quot;Produit inconnu&quot;,&quot;Produit reconnu, non évalué&quot;,&quot;Pas un cosmétique&quot;,&quot;Produit frontière&quot;,&quot;Liste absente&quot;,&quot;Service indisponible&quot;,&quot;Pas de connexion&quot;,&quot;Réseau faible&quot;,&quot;Produit reconnu, question du type (option b)&quot;,&quot;Produit reconnu, type suggéré (piste a)&quot;,&quot;Évaluation incomplète&quot;,&quot;Verdict à actualiser, sans connexion&quot;,&quot;Rappel de lot&quot;,&quot;Huile essentielle pure&quot;,&quot;Produit évalué : gel douche surgras (D-354)&quot;,&quot;Produit évalué : plusieurs versions connues (D-347)&quot;],&quot;default&quot;:&quot;Produit évalué&quot;,&quot;section&quot;:&quot;Résultat du scan (prototype)&quot;},&quot;alerte&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Aucune&quot;,&quot;Un produit réévalué&quot;,&quot;Plusieurs verdicts mis à jour&quot;,&quot;Un produit maintenant évalué&quot;],&quot;default&quot;:&quot;Aucune&quot;,&quot;section&quot;:&quot;Alerte à l'ouverture (étape 5)&quot;},&quot;bandeau&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Alerte à l'ouverture (étape 5)&quot;},&quot;alertes&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Alertes de l'historique (réglage de l'application)&quot;},&quot;son&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;État de départ&quot;},&quot;lampe&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;État de départ&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidUpdate(prevProps) {
-    if (prevProps && prevProps.etat !== this.props.etat && this.state && (this.state.etat || this.state.sys || this.state.retried)) {
-      this.setState({ etat: null, sys: false, retried: false });
+    if (prevProps && prevProps.etat !== this.props.etat && this.state && (this.state.etat || this.state.sys || this.state.refus || this.state.continuer)) {
+      this.setState({ etat: null, sys: false, refus: 0, continuer: false });
     }
     if (prevProps && (prevProps.alerte !== this.props.alerte || prevProps.bandeau !== this.props.bandeau) && this.state && typeof this.state.alClosed === 'boolean') {
       this.setState({ alClosed: null });
@@ -412,19 +416,21 @@ class Component extends DCLogic {
       isRead: etat === E[0],
       isUnread: etat === E[4],
       isAsk: etat === E[1],
-      // Android (O-71) : l'écran d'information d'abord ; « Continuer » ouvre la fenêtre du téléphone. Après un refus, « Réessayer »
-      // rouvre directement la fenêtre : l'information a déjà été donnée.
+      // Android (O-71 ; PU12-D1, 01/12) : l'écran d'information d'abord ; « Autoriser la caméra » ouvre la fenêtre du téléphone.
+      // 23/12 : l'écran précède chaque demande, y compris après « Activer la caméra » (PU12-D1, condition a) ; « Pas maintenant » mène
+      // au parcours sans caméra sans compter comme un refus ; deux refus dans la fenêtre du téléphone, et seuls les réglages rouvrent la caméra.
       isInfo: etat === E[1] && !st.continuer,
       isAndroidAsk: etat === E[1] && !!st.continuer,
       continuer: function () { self.setState({ continuer: true }); },
+      pasMaintenant: function () { self.setState({ etat: E[2], continuer: false, sys: false }); },
       isRefused: etat === E[2],
       isGuide: etat === E[3] && !sys,
       isSys: etat === E[3] && sys,
       showStatus: this.props.statuts !== false,
       // Après un premier refus, le téléphone peut redemander une fois ; si le refus se répète, seuls les réglages rouvrent la caméra.
-      retry: function () { self.setState({ etat: E[1], retried: true }); },
-      allow: function () { self.setState({ etat: E[0], sys: false, retried: false }); },
-      refuse: function () { self.setState({ etat: st.retried ? E[3] : E[2], sys: false }); },
+      retry: function () { self.setState({ etat: E[1], continuer: false }); },
+      allow: function () { self.setState({ etat: E[0], sys: false, refus: 0, continuer: false }); },
+      refuse: function () { var n = (st.refus || 0) + 1; self.setState({ etat: n >= 2 ? E[3] : E[2], sys: false, refus: n, continuer: false }); },
       openSettings: function () { self.setState({ sys: true }); },
       sysBack: function () { self.setState({ sys: false }); },
       soundOn: sound,

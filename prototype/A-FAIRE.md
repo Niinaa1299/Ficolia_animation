@@ -6,6 +6,17 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 23/12, nuit : Android par défaut ; l'écran caméra Android revu (PR-3.13, lot 2)** (ta réponse : « Android par défaut »)
+- **Parcours de référence** : le réglage `telephone` des quatre copies de l'accueil (`E1-Accueil-Bienvenue`, `E1-Accueil-Conditions`, `E1-Ouverture-Arbre`, `E1-Ouverture-Arbre-Reduit`) passe à « Android » par défaut. « Accepter » mène donc à `E3-Scan-InfoAndroid` ; « iPhone » reste au réglage. Décision 299 révisée selon PU12-D6 (g). L'image de ces écrans ne change pas (vérifié au pixel près).
+- **`E3-Scan-InfoAndroid`** (PU12-D1 et PU12-D6, 01/12 ; JU-7.2 suite, L17), construit et montré en captures (`propositions/2026-12-23-pr-3-13-lot-1/planche-C-camera-android.png`) :
+  - un texte qui dit les données : l'image reste sur le téléphone, le code d'un produit inconnu part (`D-437`), les photos ne partent que si on les envoie, la caméra sert aussi aux photos ;
+  - « Autoriser la caméra » (libellé de travail) et « Pas maintenant », qui mène au parcours sans caméra (`T-212`) sans compter comme un refus ;
+  - l'écran revient avant chaque fenêtre du téléphone, y compris après « Activer la caméra » ; deux refus, puis les réglages ;
+  - la zone centrale défile : avec un texte agrandi, la barre du bas reste en place (`T-220`).
+- **Textes** : Proposition, à soumettre aux avocats avec les libellés (question 1.17).
+- **À toi** : l'accord pour mettre l'écran Android revu sur le canevas.
+- **Pas fait** : `E0-Plan` (titre de l'écran Android, écran des deux produits) ; le titre de l'écran Android dans `canvas.json` ; la version de test (`docs/`), qui garde iPhone par défaut.
+
 **Mise à jour du 23/12, fin : PR-3.13, lot 1 construit, montré en captures, puis mis sur le canevas** (ton accord : « Publier le lot 1 ») (`propositions/2026-12-23-pr-3-13-lot-1/` ; journal, « 23/12 »)
 - **Construit dans les sources, enregistré sur la branche, rien publié sur le canevas** (ton accord d'abord, R6) :
   - réglages : « Copier l'historique dans la sauvegarde » (8 A), rapport d'erreur à part, désactivé par défaut (décision 7 du 09/12), statistiques sans les erreurs ;

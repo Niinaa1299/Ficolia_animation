@@ -881,3 +881,17 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - envoyés : 20 fichiers (17 planches modifiées, `E3-Code-DeuxProduits`, `canvas.json`) ; le parcours photo passe par `outils/preparer-publication.py` ;
   - nouvelle version `1798064163-04d1` ; vérifié après : 251 fichiers identiques au dépôt et aux copies préparées ;
   - non fait : `E0-Plan` ne nomme pas encore l'écran nouveau ; `docs/` n'est pas touché.
+
+### 23/12, nuit : Android par défaut, l'écran caméra Android (PR-3.13, lot 2)
+
+- **Ta réponse** : « Android par défaut ». Le réglage `telephone` des quatre copies de l'accueil passe à « Android » ; la décision 299 (03/12) est révisée selon PU12-D6 (g) (01/12).
+- **`E3-Scan-InfoAndroid`** revu selon PU12-D1 : texte sur les données, « Autoriser la caméra » et « Pas maintenant », écran avant chaque fenêtre du téléphone. Le compteur de refus remplace l'ancien indicateur `retried` : « Pas maintenant » ne compte pas comme un refus ; deux refus dans la fenêtre du téléphone mènent aux réglages.
+- **Contrôles** :
+  - rendu sans erreur, sur sept parcours de l'écran et deux états de texte agrandi ;
+  - liens d'« Accepter » vérifiés : Android → `E3-Scan-InfoAndroid` sur les quatre copies ; iPhone → `E3-Scan-Demande` ;
+  - les autres états de l'écran et les écrans d'accueil sont identiques au pixel près, avant et après.
+- **Limites** :
+  - « Seul le code… » retiré : rien ne prouve l'exclusivité ; la phrase dit seulement que le code d'un produit inconnu part ;
+  - à la taille par défaut, la carte touche presque la barre du bas (2 px), à cause de la mention « Proposition », absente de l'application réelle ;
+  - le texte agrandi est simulé (police imposée à 26 px), pas le réglage du téléphone ;
+  - rien sur le canevas tant que tu n'as pas vu l'écran revu.
