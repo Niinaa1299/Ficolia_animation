@@ -6,6 +6,28 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 23/12, suite : inventaire des écrans apparus depuis la v7.1 ; les tests hors cible ont eu lieu** (détail : `propositions/2026-12-23-inventaire-ecrans-v7-1/inventaire.md` ; journal, « 23/12 »)
+- **Ta demande** : « Fais d'abord l'inventaire des nouveaux écrans qui sont apparus à modéliser depuis v7.1. »
+- **Lu** : les 47 fichiers de travail versés à l'archive du 30/11 au 23/12 (rien n'est encore au registre), la consultation de l'avocat (18/12), le cadre des tests (22/12), la liste fermée des textes (CT-3.1) ; puis rapproché des 212 planches.
+- **Résultat** :
+  - **écrans nouveaux** : 5 décidés (« photos à reprendre », « annuler l'avertissement », choisir entre deux produits, avis de service, écran d'information des testeuses de PR-4), 1 à trancher (produit suspendu, TE-2.6), 5 conditionnels ;
+  - **éléments nouveaux sur des écrans existants** : 15, dont 2 à trancher (le parcours Android par défaut ; la liste collée sans verdict rassurant, CA-6.2) ;
+  - des **textes** à changer (CT-3.2, CT-3.4) ; 7 points à trancher avant de dessiner ; 10 manques plus anciens.
+- **PR-3.13** n'en couvre qu'une partie ; tu as dit « pas maintenant » (16/12) au dessin de ses deux écrans de JU-7.2 ; son estimation de 8 h est à refaire.
+- **Les tests hors cible ont eu lieu** : tu l'as dit le 21/12 dans la conversation de JU-7.7 (« les test sont déjà passé »). Le 22/12, JU-7.8 a décidé :
+  1. dépublier tout de suite la page de test ;
+  2. relire le formulaire ;
+  3. exporter les réponses ;
+  4. écrire aux cinq personnes ;
+  5. supprimer les réponses dans Tally avant le 31/12/2026 ;
+  6. confier l'analyse à Claude (PR-2.5), à trois conditions ;
+  7. supprimer la copie au plus tard le 31/01/2027.
+- **La page de test est encore en ligne** (vérifié le 23/12 : réponse 200, dépôt public, GitHub Pages actif). Rien n'a été touché sans ton accord.
+- **À toi** :
+  - la dépublication (ou ton accord pour que je désactive GitHub Pages) ;
+  - le parcours de référence (Android par défaut, PU12-D6, contre la décision 299) ;
+  - la liste des écrans à prototyper maintenant, d'après l'inventaire.
+
 **Mise à jour du 23/12 : `PR-3.13` n'est pas faite**
 - **Ce qu'elle est** (page « Planning Ficolia », plan du 16/12, version `1797451782-3981`) : « Prototyper les écrans et textes décidés depuis le 30/11 », d'après les fichiers de `PU-1`, de `JU-7.2` et de sa suite, et les points que tu as demandé de garder (08/10 et 18/11). 8 h, estimation de Claude. Elle est placée avant le contrôle final (`PR-3.7`), semaine 10, celle du 04/01/2027. Ajoutée au plan le 10/12 : cette liste ne la portait pas, parce qu'elle avait été tenue sur le plan du 27/11.
 - **Pas cochée** : aucune des 227 coches ne la porte (relu le 23/12).
@@ -37,7 +59,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - **Manquait** : le tableau numéroté (§2 bis du complément de la note de reprise) s'arrêtait à 318. Les décisions 319 à 337 y sont ajoutées.
   - **Manquait aussi** : trois choix faits dans les fils du canevas (nuit du 08 au 09/12), appliqués et publiés, mais jamais numérotés. Ils le sont après coup : 338, l'écran grisé derrière la bulle du « i » (fil `14547e9e`) ; 339, l'accord des cases allaitement (« oui ok : tout accordé », fil `e762595a`) ; 340, le parfum qui détermine le niveau 2 dans les listes grossesse du lait corps (« 1 », fil `d12449e8`).
   - Ce qui n'est pas numéroté (corrections de défauts, propositions restées sans réponse, réponses de méthode) est dit sous le tableau.
-- **Les séances de test n'ont pas eu lieu les 12 et 13/12** (toi, 14/12 : « Pas encore faites »). **Nouvelle date à fixer.** La version de test et le guide de séance ne portent pas de date : rien à y changer. Restent valables le contrôle « économie d'énergie » avant chaque séance (318) et le gel de `docs/` sans ton accord.
+- **Les séances de test n'ont pas eu lieu les 12 et 13/12** (toi, 14/12 : « Pas encore faites »). **Nouvelle date à fixer.** *(23/12 : elles ont eu lieu depuis, d'après ce que tu as dit le 21/12 ; voir le bloc du 23/12.)* La version de test et le guide de séance ne portent pas de date : rien à y changer. Restent valables le contrôle « économie d'énergie » avant chaque séance (318) et le gel de `docs/` sans ton accord.
 - **Encore à toi, sans réponse à ce jour** :
   - **le dépôt en privé après les tests** (315 : « on reste en public, après les test on passe en privé ») : c'est toi qui le fais, dans les réglages du dépôt. Sur l'offre gratuite, le lien de la version de test cesse alors de marcher : le dépôt reste donc public jusqu'à la dernière séance ;
   - **« la juriste » sur les planches** (bloc du 10/12, après-midi) : je remplace par « l'avocat retenu », ou pas ? `docs/` est figé sans ton accord depuis le 11/12 au soir. Les séances étant reportées, il reste le temps de le faire avant, si tu le veux ;
@@ -68,7 +90,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Erratum** : « 250 planches » dans les blocs du 09/12 et du 10/12 au matin : ce sont 250 fichiers (212 planches, 37 ressources, `canvas.json`), tous comparés ; corrigé là où la phrase disait « ses 250 planches ».
 - **Remis à jour dans cette liste** : 2.5, 2.6, 2.8, 2.11, 2.12, 3.6a, 3.12, 3.18, 3.24, 3.25, le §4 entier, « Où trouver ce qui sert », « Sur quoi elle s'appuie », §7 et §8.
 - **Ce qui reste, dans l'ordre** :
-  1. toi : les cinq séances, ~~samedi 12 et dimanche 13/12~~ **pas encore faites au 14/12, date à fixer**, avec le contrôle « économie d'énergie » avant chacune (2.12, `PR-2.4`) ;
+  1. toi : les cinq séances, ~~samedi 12 et dimanche 13/12~~ ~~pas encore faites au 14/12, date à fixer~~ **faites avant le 21/12** (toi, 21/12, conversation de JU-7.7) ; `PR-2.4` à cocher par toi ; régularisation décidée le 22/12 (JU-7.8), avec le contrôle « économie d'énergie » avant chacune (2.12, `PR-2.4`) ;
   2. Claude : l'analyse (2.13, `PR-2.5`) ; puis toi et Claude : les corrections, reportées dans les planches (2.14, `PR-2.6`) ;
   3. Claude : le contrôle final, puis toi : sa validation (3.25 et 3.26, `PR-3.7` et `PR-3.8`) ;
   4. l'étape 8 : Claude repasse la note 218-288 et l'annexe A sur la v7.1, y ajoute tes réponses (294, 295) et les décisions 289 à 340, puis écrit la note des décisions 1 à 217 ; toi : la validation, dont les questions en attente depuis le 25/11 (4.1 à 4.5, `PR-3.9` et `PR-3.10`) ;
@@ -290,7 +312,7 @@ Régler tout de suite les quelques points qui bloquent ou qui pressent (§1). Pu
 | 2.9 | Recruter cinq personnes hors cible (`PR-2.2`) | toi | 1 h | — | **fait le 02/11** : 2 hommes, 3 femmes |
 | 2.10 | Préparer les tâches et les critères, selon le protocole du 20/10, dont une tâche sur le lien de la troisième voie du savon (`PR-2.1`) ; ce lien est celui de la fiche « Toilette des seins », validé le 02/11 sous réserve du test (2.7) | Claude | 1 h | 2.5 | **fait le 09/12** : `propositions/2026-12-03-test-hors-cible/guide-de-seance.md`, validé le même jour (326) |
 | 2.11 | Valider la préparation (`PR-2.3`) | toi | 2 h | 2.8, 2.10 | **guide validé le 09/12** (326, « ok »), `PR-2.3` coché le 09/12 ; ~~la version de test se revoit à la relecture finale, avant les séances~~ relue le 09/12, corrigée (336, 337), validée le 10/12 (`PR-2.8`) |
-| 2.12 | Passer les cinq tests (`PR-2.4`) | toi | 5 h | 2.9, 2.11 | ~~samedi 12 et dimanche 13/12~~ **pas faites à ces dates** (toi, 14/12 : « Pas encore faites ») ; **date à fixer** ; contrôle « économie d'énergie » avant chaque séance (318) ; guide : `propositions/2026-12-03-test-hors-cible/guide-de-seance.md` |
+| 2.12 | Passer les cinq tests (`PR-2.4`) | toi | 5 h | 2.9, 2.11 | ~~samedi 12 et dimanche 13/12~~ **pas faites à ces dates** (toi, 14/12 : « Pas encore faites ») ; **faites avant le 21/12** (toi, 21/12, conversation de JU-7.7) ; page de test à dépublier (JU-7.8, décision 1, 22/12 ; encore en ligne le 23/12) ; contrôle « économie d'énergie » avant chaque séance (318) ; guide : `propositions/2026-12-03-test-hors-cible/guide-de-seance.md` |
 | 2.13 | Analyser les résultats (`PR-2.5`) | Claude | 1 h | 2.12 | à faire |
 | 2.14 | Lire l'analyse ; corriger les phrases et les repères (`PR-2.6`), puis les reporter dans les planches (Claude) | toi, Claude | 3 h + ? | 2.13 | à faire |
 

@@ -826,3 +826,33 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - 240 et 320 sont lus comme le plus grand côté de l'image ; si c'est la largeur d'une image en portrait, le calcul change ;
   - la part des téléphones ×2 et ×3 en France ne m'est pas connue ;
   - savoir si une photo un peu floue suffit à reconnaître son produit n'est pas vérifié : un essai sur téléphone, avec une vraie photo à 240, 320 et 480, le dirait.
+
+## 23/12 : PR-3.13, puis l'inventaire des écrans apparus depuis la v7.1
+
+- **Ta question** : « PR 3.13 est elle faite ? ». **Réponse** : non.
+  - Elle n'est pas cochée (227 coches relues).
+  - Elle a été ajoutée au plan le 10/12 (« écrans et textes décidés depuis le 30/11 », 8 h, semaine du 04/01/2027).
+  - État point par point : `prototype/A-FAIRE.md`, bloc du 23/12.
+- **Ta demande suivante** : « Fais d'abord l'inventaire des nouveaux écrans qui sont apparus à modéliser depuis v7.1. » **Fait** : `propositions/2026-12-23-inventaire-ecrans-v7-1/inventaire.md`.
+- **Méthode** :
+  - **corpus** : les 47 fichiers de travail versés à l'archive du 30/11 au 23/12 (la v7.1 a inscrit ceux d'avant), plus la consultation de l'avocat (18/12), le cadre des tests (22/12), les relectures de l'analyse d'impact (10/12) et la liste fermée des textes (CT-3.1, v1.4) ;
+  - téléchargés à part, fouillés par programme, puis lus en entier dans leurs sections « Décisions », « Planning » et « À reporter au prototype » ;
+  - rapprochés des 212 planches par leur texte ;
+  - 60 références citées dans l'inventaire, toutes retrouvées par programme dans les sources ou le registre.
+- **Résultat** :
+  - écrans nouveaux : 5 décidés, 1 à trancher, 5 conditionnels ;
+  - 15 éléments nouveaux sur des écrans existants ;
+  - des textes à changer ; 7 points à trancher avant de dessiner ; 10 manques plus anciens ;
+  - PR-3.13 n'en couvre qu'une partie.
+- **Trouvé en chemin, hors écrans** :
+  - les tests hors cible ont eu lieu (toi, 21/12, conversation de JU-7.7) ;
+  - JU-7.8 a décidé le 22/12 de dépublier tout de suite la page de test ; elle est encore en ligne le 23/12 (réponse 200, dépôt public, GitHub Pages actif) ;
+  - rien n'a été touché sans ton accord ;
+  - `A-FAIRE.md` corrigé là où il disait les séances « pas encore faites ».
+- **Écart relevé** : PU-1 a décidé le 01/12 que l'écran caméra Android entre dans le parcours des testeuses (PU12-D6, g) ; le prototype a mis iPhone par défaut le 03/12 (décision 299). À trancher par toi.
+- **Limites** :
+  - seuls les fichiers de l'archive Drive ont été lus (pas ceux restés au projet, ni les conversations) ;
+  - dernière version de chaque fichier, pas nécessairement celle que désigne l'index ;
+  - les fichiers scientifiques n'ont été lus que par leurs passages ;
+  - les textes « proposés » ne sont pas arrêtés ;
+  - le prototype est vérifié par le texte de ses sources, dans l'état par défaut des réglages.
