@@ -184,6 +184,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <sc-if value="{{volet.liste}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">La liste des ingrédients indique ce qui est en cause, avec la source de l'évaluation.</p>
 </sc-if>
+<!-- CT-3.4, CT34-D2 (23/12) : à l'ouverture du « i », sans ligne de plus sur l'écran du verdict. Texte CT34-P3 : Proposition, à arrêter. -->
+<h3 style="margin: 6px 0 0 0; font-size: {{fs.row}}; font-weight: 700; line-height: 1.3">Ce que ce verdict ne dit pas</h3>
+<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Chaque produit est évalué seul. L'effet de plusieurs produits ensemble n'est pas évalué.</p>
+<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · texte à arrêter (CT34-P3)</span>
+</sc-if>
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Ce n'est pas un avis médical. Pour toute question de santé, adressez-vous à un professionnel de santé.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>

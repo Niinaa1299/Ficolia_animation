@@ -6,6 +6,17 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 24/12 : PR-3.13, lot 4 — les trois limites de l'avocat (CT-3.4, CT34-D2), en captures** (ta réponse : « ok ca me va », « vas y »)
+- **18 écrans « Ingrédients »** : sous la liste, un encadré avec CT34-P1 (« La liste des ingrédients ne dit pas en quelle quantité chacun est présent. Le verdict n'en tient donc pas compte. ») et CT34-P2 (« Une formule peut changer sans que le code-barres change. Le verdict porte sur la liste relevée par Ficolia. »). Non touchés : les quatre idées du 29/10 (`E1-Ingredients-Idee*`, pour mémoire) et `E4-Photo-Ingredients` (la photo de la liste, pas l'écran des ingrédients).
+- **54 volets « i »** (les 53 de l'inventaire, plus le niveau 4 réévalué) : section « Ce que ce verdict ne dit pas », avec CT34-P3 (« Chaque produit est évalué seul. L'effet de plusieurs produits ensemble n'est pas évalué. »), placée avant « Ce n'est pas un avis médical. ». Aucune ligne de plus sur l'écran du verdict.
+- **Textes** : Proposition, à arrêter (CT-5.2, toxicologue, avocat).
+- **Vérifié** : 72 planches rendues sans erreur. Avant et après au pixel près : 60 identiques ; 11 diffèrent là où c'est voulu (listes courtes, volet ouvert d'office) ; une diffère de 2/255 au plus derrière un voile semi-transparent (`EA-Ingredients-Baume`), sans changement de contenu. Captures : `propositions/2026-12-23-pr-3-13-lot-1/planche-E-limites-avocat.png`.
+- **Limites** :
+  - la place sous la liste est mon choix (CT34-D2 dit « dans l'écran Ingrédients »). En haut de la liste, l'encadré serait plus visible mais passerait avant les ingrédients ;
+  - au niveau 1, on ouvre moins ces deux écrans (CT34-L5) ;
+  - CT34-P2 ajoute une phrase sans date ni état dégradé, à rapprocher de `D-16` (CT34-L9) ;
+  - pas sur le canevas sans ton accord.
+
 **Mise à jour du 23/12, nuit, fin : PR-3.13, lot 3 — le produit réévalué au niveau 4** (fil de la séance : le dernier point du plan de PR-3.13 qui restait à construire ; CT32-D13 laissé tel quel, ta réponse : « pour l'instant on laisse tel quel… suivons le fil rouge de la séance »)
 - **Planche nouvelle `E5-Verdict-Reevalue-N4`** : copie de `E5-Verdict-Reevalue-N3`. Changent seulement le niveau par défaut (« 4 · Composition incompatible »), le titre et le nom de la pile « Retour ». Entrée dans `canvas.json` : page « Étape 5 », à droite du niveau 3 (x 4230, y 964).
 - **Vérifié** : rendu sans erreur ; image identique au pixel près à la planche du niveau 3 réglée sur le niveau 4. Encadré « Ce produit a été réévalué. », lien « J'ai déjà utilisé ce produit », phrase validée G4b, volet « i » du niveau 4.

@@ -922,3 +922,15 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - la version était passée de `1798065118-dd5d` à `1798066871-3a82` sans envoi de ma part ; seul le moteur du canevas avait changé (`artifact-type/app.js`) ;
   - la liste des fichiers s'affichait sans copie sur disque : j'en ai recopié les empreintes (12 premiers caractères) pour la machine. Elle a relevé 4 écarts, tous des fautes de recopie, vérifiées une à une dans la liste. Les 213 planches et l'index étaient identiques au dépôt ;
   - envoyés : `E5-Verdict-Reevalue-N4` et `canvas.json` ; nouvelle version `1798067238-326c`, 252 fichiers ; empreintes des deux fichiers en ligne identiques au dépôt.
+
+### 24/12 : PR-3.13, lot 4, les trois limites de l'avocat
+
+- **Tes réponses** : « on le fait maintenant » (« Photos à reprendre », « Annuler l'avertissement ») ; « ok ca me va » (textes CT34-P1 à P3 marqués « Proposition », captures d'abord) ; « vas y ».
+- **Construit** :
+  - encadré sous la liste des 18 écrans « Ingrédients » (CT34-P1, CT34-P2) ;
+  - section « Ce que ce verdict ne dit pas » dans les 54 volets « i » (CT34-P3). Le volet avait un seul balisage dans 53 planches, et une variante voisine dans `E7-Verdict` : même ancre, même ajout.
+- **Non touchés** : `E1-Ingredients-Idee*` (idées du 29/10, pour mémoire) ; `E4-Photo-Ingredients`.
+- **Contrôles** :
+  - 72 rendus sans erreur ;
+  - 60 identiques au pixel près, 11 différences voulues, une de 2/255 sans changement de contenu ;
+  - huit captures : fin de liste sur les deux lignes ; volet aux niveaux 1, 2 et 4, en allaitement, pour l'huile pure, et à 200 %.
