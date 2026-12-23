@@ -47,8 +47,23 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </span>
 </button>
 </div>
+<!-- Historique et sauvegarde (JU-7.2 suite, recommandation 8 A, 03/12, confirmée le 09/12 ; « deux colonnes », décision 9, 10/12) : l'historique n'entre dans la sauvegarde du téléphone que si elle est chiffrée ; cet interrupteur l'en retire tout à fait (dossier jamais sauvegardé), ce qui coupe aussi le transfert direct d'un téléphone à l'autre, et doit le dire. Activé par défaut. Textes : Proposition (PR-3.13, 23/12). -->
+<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span id="e5-copie-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Copier l'historique dans la sauvegarde</span>
+<span id="e5-copie-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">La copie n'est faite que si la sauvegarde du téléphone est chiffrée. Sans copie, l'historique et ses alertes restent sur ce téléphone : ils ne suivent pas un changement de téléphone, même par transfert direct.</span>
+</div>
+<button type="button" role="switch" aria-checked="{{copieChecked}}" aria-labelledby="e5-copie-nom" aria-describedby="e5-copie-aide" sc-camel-on-click="{{toggleCopie}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{scBorder}}; border-radius: 999px; background: {{scBg}}">
+<span class="e5-pouce" style="position: absolute; top: 3px; left: 3px; width: 23px; height: 23px; border-radius: 999px; background: {{scThumb}}; transform: translateX({{scX}})"></span>
+</span>
+</button>
+</div>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
+</sc-if>
+<sc-if value="{showStatus}" hint-placeholder-val="{ true }">
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · copie : règle décidée le 03/12, texte à relire</span>
 </sc-if>
 </div>
 <div style="flex-shrink: 0; margin: 20px 20px 0 20px; display: flex; flex-direction: column; gap: 12px">
@@ -62,11 +77,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </div>
 <!-- Compteurs du niveau 2 et rapport d'erreur (D-438, D-439 ; porteuse, 21/11 : « à faire ») : troisième ligne des réglages (D-114, C1), qui coupe le comptage et l'envoi ; actif par défaut sous réserve des avocats ; libellé sans « anonymes » tant que l'adresse IP n'est pas tranchée. Textes : Proposition. Ce qui est dit est vrai de la liste fermée : des totaux (scans, niveaux affichés, erreurs), et pour une erreur sa description technique avec la version du système et le modèle du téléphone ; jamais un code, une marque, un texte ni l'historique. -->
 <div style="flex-shrink: 0; margin: 28px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
-<h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Statistiques</h2>
+<h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Statistiques et erreurs</h2>
 <div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span id="e5-stats-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Envoyer des statistiques d'utilisation</span>
-<span id="e5-stats-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Ficolia reçoit des totaux : nombre de scans, niveaux affichés, erreurs de l'application. Pour une erreur, s'y ajoutent sa description technique, la version du système et le modèle du téléphone. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.</span>
+<span id="e5-stats-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Ficolia reçoit des totaux : nombre de scans et niveaux affichés. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.</span>
 </div>
 <button type="button" role="switch" aria-checked="{{statsChecked}}" aria-labelledby="e5-stats-nom" aria-describedby="e5-stats-aide" sc-camel-on-click="{{toggleStats}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{ssBorder}}; border-radius: 999px; background: {{ssBg}}">
@@ -75,7 +90,25 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </button>
 </div>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · actif par défaut, à confirmer avec les avocats</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · actif par défaut si les avocats le confirment</span>
+</sc-if>
+<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Liste des totaux à relire (25 compteurs, 14/12)</span>
+</sc-if>
+<!-- Rapport d'erreur (JU-7.2 suite, décision 7, 09/12 : « sur option, avec son propre interrupteur, distinct de celui des compteurs ») : désactivé tant que l'utilisatrice ne l'active pas. Textes : Proposition (PR-3.13, 23/12). -->
+<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span id="e5-rapport-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Envoyer un rapport en cas d'erreur</span>
+<span id="e5-rapport-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Si l'application rencontre une erreur, Ficolia reçoit sa description technique, la version du système et le modèle du téléphone. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.</span>
+</div>
+<button type="button" role="switch" aria-checked="{{rapportChecked}}" aria-labelledby="e5-rapport-nom" aria-describedby="e5-rapport-aide" sc-camel-on-click="{{toggleRapport}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{srBorder}}; border-radius: 999px; background: {{srBg}}">
+<span class="e5-pouce" style="position: absolute; top: 3px; left: 3px; width: 23px; height: 23px; border-radius: 999px; background: {{srThumb}}; transform: translateX({{srX}})"></span>
+</span>
+</button>
+</div>
+<sc-if value="{showStatus}" hint-placeholder-val="{ true }">
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · désactivé par défaut (décision du 09/12)</span>
 </sc-if>
 </div>
 <div style="flex-shrink: 0; margin: 28px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
@@ -186,12 +219,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;depart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Alertes actives&quot;,&quot;Alertes arrêtées&quot;,&quot;Confirmation&quot;,&quot;Historique effacé&quot;],&quot;default&quot;:&quot;Alertes arrêtées&quot;,&quot;section&quot;:&quot;État de départ&quot;},&quot;statistiques&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Activées&quot;,&quot;Désactivées&quot;],&quot;default&quot;:&quot;Activées&quot;,&quot;section&quot;:&quot;Statistiques d'utilisation (prototype)&quot;},&quot;camera&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Autorisé&quot;,&quot;Refusé&quot;],&quot;default&quot;:&quot;Autorisé&quot;,&quot;section&quot;:&quot;Accès à la caméra (prototype)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;depart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Alertes actives&quot;,&quot;Alertes arrêtées&quot;,&quot;Confirmation&quot;,&quot;Historique effacé&quot;],&quot;default&quot;:&quot;Alertes arrêtées&quot;,&quot;section&quot;:&quot;État de départ&quot;},&quot;statistiques&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Activées&quot;,&quot;Désactivées&quot;],&quot;default&quot;:&quot;Activées&quot;,&quot;section&quot;:&quot;Statistiques d'utilisation (prototype)&quot;},&quot;copie&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Activée&quot;,&quot;Désactivée&quot;],&quot;default&quot;:&quot;Activée&quot;,&quot;section&quot;:&quot;Copie de l'historique dans la sauvegarde (prototype)&quot;},&quot;rapport&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Désactivé&quot;,&quot;Activé&quot;],&quot;default&quot;:&quot;Désactivé&quot;,&quot;section&quot;:&quot;Rapport d'erreur (prototype)&quot;},&quot;camera&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Autorisé&quot;,&quot;Refusé&quot;],&quot;default&quot;:&quot;Autorisé&quot;,&quot;section&quot;:&quot;Accès à la caméra (prototype)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidUpdate(prevProps) {
     if (prevProps && prevProps.statistiques !== this.props.statistiques && this.state && typeof this.state.stats === 'boolean') { this.setState({ stats: null }); }
+    if (prevProps && prevProps.copie !== this.props.copie && this.state && typeof this.state.copie === 'boolean') { this.setState({ copie: null }); }
+    if (prevProps && prevProps.rapport !== this.props.rapport && this.state && typeof this.state.rapport === 'boolean') { this.setState({ rapport: null }); }
     if (prevProps && prevProps.depart !== this.props.depart && this.state && this.state.touched) {
-      this.setState({ touched: false, alertes: null, confirm: null, erased: null, stats: null });
+      this.setState({ touched: false, alertes: null, confirm: null, erased: null, stats: null, copie: null, rapport: null });
     }
   }
   renderVals() {
@@ -258,6 +293,9 @@ class Component extends DCLogic {
     if (d < 0) d = 0;
     var alertes = typeof st.alertes === 'boolean' ? st.alertes : d !== 1;
     var stats = typeof st.stats === 'boolean' ? st.stats : this.props.statistiques !== 'Désactivées';
+    // Copie de l'historique dans la sauvegarde (8 A, 03/12) : activée par défaut ; rapport d'erreur (décision 7, 09/12) : désactivé par défaut.
+    var copie = typeof st.copie === 'boolean' ? st.copie : this.props.copie !== 'Désactivée';
+    var rapport = typeof st.rapport === 'boolean' ? st.rapport : this.props.rapport === 'Activé';
     var confirm = typeof st.confirm === 'boolean' ? st.confirm : d === 2;
     var erased = (typeof st.erased === 'boolean' ? st.erased : d === 3) && !confirm;
     return {
@@ -281,6 +319,18 @@ class Component extends DCLogic {
       ssThumb: stats ? '#FFFFFF' : '#6E5A6B',
       ssX: stats ? '20px' : '0px',
       toggleStats: function () { self.setState({ stats: !stats, touched: true }); },
+      copieChecked: copie ? 'true' : 'false',
+      scBg: copie ? '#4C2944' : '#FFFFFF',
+      scBorder: copie ? '#4C2944' : '#6E5A6B',
+      scThumb: copie ? '#FFFFFF' : '#6E5A6B',
+      scX: copie ? '20px' : '0px',
+      toggleCopie: function () { self.setState({ copie: !copie, touched: true }); },
+      rapportChecked: rapport ? 'true' : 'false',
+      srBg: rapport ? '#4C2944' : '#FFFFFF',
+      srBorder: rapport ? '#4C2944' : '#6E5A6B',
+      srThumb: rapport ? '#FFFFFF' : '#6E5A6B',
+      srX: rapport ? '20px' : '0px',
+      toggleRapport: function () { self.setState({ rapport: !rapport, touched: true }); },
       // Caméra (porteuse, 30/10) : l'état de l'autorisation ; elle ne se change que dans les réglages du téléphone.
       camTexte: this.props.camera === 'Refusé' ? 'refusé' : 'autorisé',
       showStatus: this.props.statuts !== false

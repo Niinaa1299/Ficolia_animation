@@ -6,6 +6,19 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 23/12, fin : PR-3.13, lot 1 construit, en captures** (`propositions/2026-12-23-pr-3-13-lot-1/` ; journal, « 23/12 »)
+- **Construit dans les sources, enregistré sur la branche, rien publié sur le canevas** (ton accord d'abord, R6) :
+  - réglages : « Copier l'historique dans la sauvegarde » (8 A), rapport d'erreur à part, désactivé par défaut (décision 7 du 09/12), statistiques sans les erreurs ;
+  - saisie du code à 8, 12, 13 ou 14 chiffres (RF-2, D6) ;
+  - **écran nouveau** `E3-Code-DeuxProduits` (RF2-R11) ;
+  - « Vos photos » : photo en grand, « Vérifiez qu'on ne voit que le produit. » ;
+  - « C'est noté » : adresse indiquée et « Corriger l'adresse ».
+- **Vérifié** : aucune erreur au rendu ; les autres états sont identiques au pixel près avant et après (« Photos envoyées » ne diffère que par l'instant de la vidéo).
+- **À toi** :
+  - les textes proposés ;
+  - l'accord pour publier les 18 planches modifiées et l'écran nouveau, celui-ci avec son entrée dans `canvas.json`.
+- **Pas fait dans ce lot** : l'écran caméra Android (il attend ton choix du parcours par défaut) ; les écrans 1 et 2 de JU-7.2 (« pas maintenant ») ; les limites de l'avocat (textes à arrêter).
+
 **Mise à jour du 23/12, suite : inventaire des écrans apparus depuis la v7.1 ; les tests hors cible ont eu lieu** (détail : `propositions/2026-12-23-inventaire-ecrans-v7-1/inventaire.md` ; journal, « 23/12 »)
 - **Ta demande** : « Fais d'abord l'inventaire des nouveaux écrans qui sont apparus à modéliser depuis v7.1. »
 - **Lu** : les 47 fichiers de travail versés à l'archive du 30/11 au 23/12 (rien n'est encore au registre), la consultation de l'avocat (18/12), le cadre des tests (22/12), la liste fermée des textes (CT-3.1) ; puis rapproché des 212 planches.

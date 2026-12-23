@@ -856,3 +856,22 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - les fichiers scientifiques n'ont été lus que par leurs passages ;
   - les textes « proposés » ne sont pas arrêtés ;
   - le prototype est vérifié par le texte de ses sources, dans l'état par défaut des réglages.
+
+### 23/12, suite : PR-3.13, lot 1
+
+- **Ta réponse** : « Commencer PR-3.13 ». Lot construit dans les sources, rendu et montré en captures (`propositions/2026-12-23-pr-3-13-lot-1/`) ; rien publié.
+- **Planches** :
+  - `E5-Reglages` et ses trois copies : deux interrupteurs (copie dans la sauvegarde, activée par défaut ; rapport d'erreur, désactivé par défaut) ; texte des statistiques sans les erreurs ;
+  - `E1-Code` : 14 chiffres ; exemple « Deux produits » (04120179, valide en EAN-8 et en UPC-E, calculé) ;
+  - `E3-Code-DeuxProduits` : écran nouveau ;
+  - les 13 copies `E4-Photo*` : photo en grand sur « Vos photos » ; adresse indiquée et « Corriger l'adresse » sur « C'est noté ».
+- **Contrôles** :
+  - rendu sans erreur ;
+  - avant et après comparés au pixel près sur les 18 planches modifiées : différences là où elles sont voulues seulement ;
+  - « Photos envoyées » ne diffère que par l'instant de capture de la vidéo, vérifié en rendant deux fois la version d'avant.
+- **Limites** :
+  - le texte des statistiques garde « nombre de scans et niveaux affichés » sans détailler les 25 compteurs (à relire) ;
+  - « chiffrée » simplifie la règle 8 A, qui varie selon la version d'Android ;
+  - la vue en grand montre l'illustration du prototype, une seule photo de la liste même s'il y en a deux, et le focus de la fenêtre n'est pas géré ;
+  - « Aucun des deux » mène à « Nous ne connaissons pas ce produit » : c'est ma proposition, RF2-R11 ne dit rien de ce cas ;
+  - l'écran nouveau n'a pas encore son entrée dans `canvas.json`, à ajouter à la publication.

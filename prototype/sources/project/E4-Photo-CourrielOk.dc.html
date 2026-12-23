@@ -17,6 +17,7 @@ a,button{touch-action:manipulation;-webkit-user-select:none;user-select:none;tra
 a:active,button:active{transform:scale(0.97)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C2944;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){a,button{transition:none}a:active,button:active{transform:none}}
+@keyframes e4-monte{from{transform:translateY(100%)}to{transform:translateY(0)}}@keyframes e4-fondu{from{opacity:0}to{opacity:1}}.e4-volet{animation:e4-monte 280ms cubic-bezier(0.32,0.72,0,1)}.e4-voile{animation:e4-fondu 200ms cubic-bezier(0.23,1,0.32,1)}@media (prefers-reduced-motion:reduce){.e4-volet{animation:e4-fondu 200ms ease}}
 .fxv-video{display:block}.fxv-fige{display:none}@media (prefers-reduced-motion:reduce){.fxv-video{display:none}.fxv-fige{display:block}}
 </style>
 </helmet>
@@ -209,9 +210,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <div style="flex-shrink: 0; margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 10px">
 <sc-if value="{{entier}}" hint-placeholder-val="{{ true }}">
 <div style="min-height: 84px; box-sizing: border-box; padding: 10px 10px 10px 12px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 12px">
-<span style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<button type="button" sc-camel-on-click="{{voirFace}}" aria-label="Voir en grand la photo de la face avant" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; padding: 0; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <svg aria-hidden="true" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
-</span>
+</button>
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Face avant</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">1 photo</span>
@@ -220,9 +221,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </div>
 </sc-if>
 <div style="min-height: 84px; box-sizing: border-box; padding: 10px 10px 10px 12px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 12px">
-<span style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<button type="button" sc-camel-on-click="{{voirListe}}" aria-label="Voir en grand la photo de la liste d'ingrédients" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; padding: 0; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <svg aria-hidden="true" width="40" height="52" sc-camel-view-box="0 0 230 300"><rect x="1" y="1" width="228" height="298" rx="14" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="22" y="30" width="96" height="10" rx="5" fill="#7E8285"></rect><rect x="22" y="70" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="92" width="170" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="114" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="136" width="150" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="158" width="180" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="180" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="202" width="128" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="224" width="176" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="246" width="96" height="7" rx="3.5" fill="#C9CCCE"></rect></svg>
-</span>
+</button>
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Liste d'ingrédients</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">{{shotsLabel}}</span>
@@ -258,6 +259,29 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <a href="E4-Signalement-IngredientJointes.dc.html" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Joindre au signalement</a>
 </sc-if>
 </div>
+<!-- Photo en grand (JU-7.2 « deux colonnes », point 7 ; porteuse, 10/12, 13 h 16 : « ouverture en grand et « Vérifiez qu'on ne voit que le produit. » ; pas de recadrage par l'utilisatrice ») : toucher une vignette ouvre la photo ; « Reprendre » reste le seul moyen de la changer. Mise en page : Proposition (PR-3.13, 23/12). -->
+<sc-if value="{{grandOn}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end">
+<button type="button" class="e4-voile" sc-camel-on-click="{{fermerGrand}}" aria-label="Fermer" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(30,26,30,0.38); cursor: pointer; transform: none"></button>
+<div role="dialog" aria-modal="true" aria-labelledby="e4-grand-titre" aria-describedby="e4-grand-texte" class="e4-volet" style="position: relative; box-sizing: border-box; max-height: 92%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column; gap: 12px">
+<span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
+<h2 id="e4-grand-titre" style="margin: 8px 0 0 0; font-size: 22px; font-weight: 700; line-height: 1.25">{{grandTitre}}</h2>
+<div style="align-self: stretch; height: 340px; box-sizing: border-box; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{grandFace}}" hint-placeholder-val="{{ true }}">
+<svg role="img" aria-label="Photo de la face avant (illustration du prototype)" width="200" height="260" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
+</sc-if>
+<sc-if value="{{grandListe}}" hint-placeholder-val="{{ false }}">
+<svg role="img" aria-label="Photo de la liste d'ingrédients (illustration du prototype)" width="230" height="300" sc-camel-view-box="0 0 230 300"><rect x="1" y="1" width="228" height="298" rx="14" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="22" y="30" width="96" height="10" rx="5" fill="#7E8285"></rect><rect x="22" y="70" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="92" width="170" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="114" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="136" width="150" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="158" width="180" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="180" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="202" width="128" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="224" width="176" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="246" width="96" height="7" rx="3.5" fill="#C9CCCE"></rect></svg>
+</sc-if>
+</div>
+<p id="e4-grand-texte" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Vérifiez qu'on ne voit que le produit.</p>
+<sc-if value="{showStatus}" hint-placeholder-val="{ true }">
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte décidé le 10/12 · mise en page : Proposition</span>
+</sc-if>
+<button type="button" sc-camel-on-click="{{fermerGrand}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Fermer</button>
+</div>
+</div>
+</sc-if>
 </div>
 </sc-if>
 <sc-if value="{{isSent}}" hint-placeholder-val="{{ false }}">
@@ -377,6 +401,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </div>
 <h1 style="margin: 0; font-size: 30px; font-weight: 700; line-height: 1.15; text-wrap: balance">C'est noté</h1>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia vous préviendra si ce produit est publié.</p>
+<!-- Adresse rappelée (JU-7.2 « deux colonnes », point 5 ; porteuse, 10/12, 13 h 16) : comme « Message envoyé » (E6-Ecrire-Envoye), l'adresse saisie est rappelée et « Corriger l'adresse » revient au champ, adresse gardée ; le courriel ne part qu'à la publication, il reste le temps de corriger. Textes : Proposition (PR-3.13, 23/12). -->
+<p style="margin: 4px 0 0 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Adresse indiquée :</p>
+<p style="margin: 0; max-width: 100%; font-size: 19px; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere">{{emailAffiche}}</p>
+<button type="button" sc-camel-on-click="{{corrigerMail}}" style="min-height: 44px; box-sizing: border-box; padding: 0 18px; border: 1px solid #4C2944; border-radius: 999px; background: #FFFFFF; color: #4C2944; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer">Corriger l'adresse</button>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
 </sc-if>
@@ -502,7 +530,7 @@ class Component extends DCLogic {
   componentDidUpdate(prevProps) {
     this.fxvJoue();
     if (prevProps && (prevProps.etat !== this.props.etat || prevProps.origine !== this.props.origine) && this.state && this.state.touched) {
-      this.setState({ touched: false, view: null, shots: null, failed: null, email: null, flash: null });
+      this.setState({ touched: false, view: null, shots: null, failed: null, email: null, flash: null, grand: null });
     }
   }
   __fxvVals() {
@@ -527,7 +555,7 @@ class Component extends DCLogic {
     var flash = st.flash === true;
     var mailOk = email.indexOf('@') > 0 && email.indexOf('.', email.indexOf('@')) > 0;
     function go(v, extra) {
-      var s = { view: v, touched: true };
+      var s = { view: v, touched: true, grand: null };
       if (extra) { for (var k in extra) { s[k] = extra[k]; } }
       self.setState(s);
     }
@@ -581,6 +609,16 @@ class Component extends DCLogic {
       redoListe: function () { go('liste', { shots: 0 }); },
       send: function () { go('sent', { failed: false }); },
       toMail: function () { go('mail'); },
+      // Photo en grand (JU-7.2 « deux colonnes », point 7, 10/12) et adresse rappelée sur « C'est noté » (point 5, 10/12) : PR-3.13, 23/12.
+      grandOn: view === 'relecture' && (st.grand === 'face' || st.grand === 'liste'),
+      grandFace: st.grand === 'face',
+      grandListe: st.grand === 'liste',
+      grandTitre: st.grand === 'liste' ? "Liste d'ingrédients" : 'Face avant',
+      voirFace: function () { self.setState({ grand: 'face', touched: true }); },
+      voirListe: function () { self.setState({ grand: 'liste', touched: true }); },
+      fermerGrand: function () { self.setState({ grand: null }); },
+      emailAffiche: email || 'nom@exemple.fr',
+      corrigerMail: function () { go('mail', { email: email || 'nom@exemple.fr' }); },
       toSent: function () { go('sent'); },
       onMail: function (e) { self.setState({ email: String(e.target.value).slice(0, 120), touched: true }); },
       validMail: function () { if (mailOk) { go('mailok'); } }
