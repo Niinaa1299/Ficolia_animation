@@ -6,6 +6,23 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 24/12, nuit : PR-3.13, lot 8 — statistiques et textes de CT-3.2** (tes réponses : « AJOUTE » ; « pour l'instant laisser actif, à modifier sur réponse des avocats » ; « oui vas y »)
+- **Statistiques** (`E5-Reglages` et ses trois copies) :
+  - à quoi servent les totaux : « … Ils servent à mesurer le bon fonctionnement de l'application et à repérer les difficultés d'usage. » ;
+  - lien « Le détail des totaux, dans la politique de confidentialité » (cible 44 px) ;
+  - actif par défaut, avec la mention « actif par défaut pour l'instant, à modifier selon la réponse des avocats » ;
+  - dans les six pages légales, la vue « Politique de confidentialité » réserve la place de la liste des 25 compteurs (texte à rédiger).
+- **CT-3.2, reportés** :
+  - D32 : « Ce n'est pas un avis médical. » seul au volet « i » (54 écrans) ; rappel retiré du panneau d'un ingrédient (18 écrans, **les deux lignes** : le relevé de CT-3.1 ne parlait que de l'allaitement, mais le panneau est le même sur les deux lignes et C8 l'exclut partout ; à confirmer) ; accueil, pages légales, fiches et « Nous écrire » gardent le rappel ;
+  - D20 : « Un geste recommandé », « Pourquoi ce geste est recommandé » ;
+  - D33 : « Contient du parfum » au lexique (même définition ; « Produit parfumé » y est déjà défini à part), à la page « Traçabilité 5 » et dans `EA-Ingredients-Spray-Mention` ;
+  - D34 : « … car ce produit se rince. » (« Traçabilité 5 ») ;
+  - D35 : « par le bébé » ; « par le lait maternel » ; « Inhalation du produit par le bébé non évaluée » partout ; « Type de produit à préciser » ; « Bonnes pratiques » avec majuscule sur la case de renvoi ; la phrase de l'accueil dans les pages légales ; « Les produits consultés apparaîtront ici. » (l'historique reçoit aussi les produits trouvés par la recherche, sans limite de nombre) ; aide de l'historique « Retrouvez ici les produits que vous avez consultés. ». « Version [numéro] » : rien à corriger ;
+  - état « incomplet » de la zone de tétée : « Zone de tétée : évaluation incomplète » et « Tétée : évaluation incomplète » deviennent **« Zone de tétée évaluée en partie »** (Proposition : il fallait une forme sans deux-points ; à valider). Ces titres ne paraissent pas dans les vues par défaut.
+- **Vérifié** : 98 écrans rendus avant et après, sans erreur ; 87 identiques au pixel près ; les 11 autres changent là où le texte change. Captures : `propositions/2026-12-23-pr-3-13-lot-1/planche-I-statistiques-ct32.png`.
+- **Pas touché** : les planches « pour mémoire » `E1-Ingredients-Idee*` ; la version de test (`docs/`) ; « Dépôt du produit sur la peau de bébé » (sans article, hors décision : question posée) ; le corps de la fiche « Toilette des seins » (« Ce conseil porte sur un geste… »), la décision ne visant que les titres.
+- **Pas encore sur le canevas** : ton accord d'abord.
+
 **Mise à jour du 24/12, fin de soirée : brouillons tranchés** (tes réponses : sur la liste collée sans signal, « j'aime pas du tout » ; « ok pour les 3 autres tu peux publier »)
 - **Liste collée sans signal : brouillon écarté.** Le cas reste ouvert (CA2-O6, CA2-D5) : sans signal relevé, pas de verdict rassurant possible ; la forme est à trouver, ou la liste collée sort du lancement (CA-6.2, `T-640`). La liste collée avec un signal est déjà le comportement du prototype : rien à changer.
 - **Produit suspendu** : planche nouvelle `E3-Produit-Suspendu` (page « Étape 3 », x 4700, y 964), avec la mention « Proposition ». `E0-Plan` à 218 écrans.

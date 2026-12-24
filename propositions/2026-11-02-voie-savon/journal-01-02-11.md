@@ -1004,3 +1004,12 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - canevas en version `1798074614-9b17`, 16 fichiers relus, identiques.
 - **PR-3.13, point 7 du plan** (« aucun retour quand une correction ne change pas le niveau ») : rien à dessiner, confirmé (« oui ok »).
 - **Statistiques, précision** : la finalité de chacun des 25 compteurs (« points verts », 14/12) est écrite dans l'analyse d'impact et ira dans la politique de confidentialité, pas à l'écran. À l'écran, il reste à dire à quoi servent les compteurs, avec un lien vers cette politique. L'état par défaut attend les avocats. Ma formule du 24/12 (« le texte avec une finalité par compteur ») était trompeuse ; elle est corrigée dans la conversation.
+
+### 24/12, nuit : PR-3.13, lot 8, statistiques et textes de CT-3.2
+
+- **Tes réponses** : « AJOUTE » (finalité et lien des statistiques) ; « pour l'instant laisser actif, à modifier sur réponse des avocats » ; « oui vas y » (reports de CT-3.2).
+- **Fait** : voir `A-FAIRE.md`, « 24/12, nuit ». 102 écrans touchés au total ; script en deux passes (tous les comptes vérifiés avant d'écrire ; jamais dans les réglages des planches) ; un libellé qui sert aussi de clé de table dans `EA-Verdict-Baume-Jaune` remplacé partout à la fois.
+- **Écarts dits** :
+  - rappel retiré du panneau sur les deux lignes (le relevé disait allaitement) ;
+  - « Zone de tétée évaluée en partie », forme nouvelle (Proposition).
+- **Questions** : « peau de bébé » ; le corps de la fiche « Toilette des seins ».

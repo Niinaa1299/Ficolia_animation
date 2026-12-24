@@ -463,7 +463,7 @@ class Component extends DCLogic {
     v.aideScan = on && aide === 'Premier lancement : le scanner (22/10)';
     v.aideHisto = on && aide === "Premier retour : l'historique";
     v.aideMenu = on && aide === 'Deuxième retour : le menu (29/10)';
-    v.texteHisto = this.props.texteHisto || "Retrouvez ici les derniers produits que vous avez consultés.";
+    v.texteHisto = this.props.texteHisto || "Retrouvez ici les produits que vous avez consultés.";
     v.texteMenu = this.props.texteMenu || "Bonnes pratiques, méthode et réglages : tout est ici.";
     v.aideStatut = this.props.statuts !== false;
     v.fermerAide = function () { self.setState({ aideVue: true }); };

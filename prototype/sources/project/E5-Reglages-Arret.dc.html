@@ -81,7 +81,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span id="e5-stats-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Envoyer des statistiques d'utilisation</span>
-<span id="e5-stats-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Ficolia reçoit des totaux : nombre de scans et niveaux affichés. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.</span>
+<span id="e5-stats-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Ficolia reçoit des totaux, comme le nombre de scans et les niveaux affichés. Ils servent à mesurer le bon fonctionnement de l'application et à repérer les difficultés d'usage. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.</span>
 </div>
 <button type="button" role="switch" aria-checked="{{statsChecked}}" aria-labelledby="e5-stats-nom" aria-describedby="e5-stats-aide" sc-camel-on-click="{{toggleStats}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{ssBorder}}; border-radius: 999px; background: {{ssBg}}">
@@ -89,8 +89,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </span>
 </button>
 </div>
+<!-- Finalité des totaux et lien vers la politique de confidentialité (JU-7.2 suite, recommandation 9 ; « points verts », décisions 1 à 4, 14/12 ; porteuse, 24/12 : « AJOUTE »). La liste des 25 compteurs, avec la raison de chacun, va dans la politique. -->
+<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; padding: 0 4px; margin: -6px 0 -4px 0; font-size: 15px; line-height: 1.3; font-weight: 600; color: #4C2944; text-decoration: underline; text-underline-offset: 3px">Le détail des totaux, dans la politique de confidentialité</a>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · actif par défaut si les avocats le confirment</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · actif par défaut pour l'instant, à modifier selon la réponse des avocats</span>
 </sc-if>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Liste des totaux à relire (25 compteurs, 14/12)</span>
