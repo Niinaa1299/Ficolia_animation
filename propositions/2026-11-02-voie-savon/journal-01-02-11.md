@@ -1008,7 +1008,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 ### 24/12, nuit : PR-3.13, lot 8, statistiques et textes de CT-3.2
 
 - **Tes réponses** : « AJOUTE » (finalité et lien des statistiques) ; « pour l'instant laisser actif, à modifier sur réponse des avocats » ; « oui vas y » (reports de CT-3.2).
-- **Fait** : voir `A-FAIRE.md`, « 24/12, nuit ». 102 écrans touchés au total ; script en deux passes (tous les comptes vérifiés avant d'écrire ; jamais dans les réglages des planches) ; un libellé qui sert aussi de clé de table dans `EA-Verdict-Baume-Jaune` remplacé partout à la fois.
+- **Fait** : voir `A-FAIRE.md`, « 24/12, nuit ». 98 écrans touchés au total ; script en deux passes (tous les comptes vérifiés avant d'écrire ; jamais dans les réglages des planches) ; un libellé qui sert aussi de clé de table dans `EA-Verdict-Baume-Jaune` remplacé partout à la fois.
 - **Écarts dits** :
   - rappel retiré du panneau sur les deux lignes (le relevé disait allaitement) ;
   - « Zone de tétée évaluée en partie », forme nouvelle (Proposition).
