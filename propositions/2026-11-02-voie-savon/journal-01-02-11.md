@@ -1022,3 +1022,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - « peau du bébé » dans les 16 copies, case et explication ;
   - tâche ajoutée à `A-FAIRE.md` ;
   - tâche planifiée le samedi 26/12 à 10 h, heure de Paris (`trig_01TBUTqwXv28ZhqAqe6W4tmh`). L'heure est un choix de Claude, à déplacer si elle ne convient pas.
+- **La séance de samedi correspond à `PR-3.7`** (24/12 : « correspondra à PR3 .7 ») : le contrôle final de la tâche 3.25 s'ajoute à la relecture des textes ; la tâche planifiée est renommée et son déroulé complété (`trig_01TBUTqwXv28ZhqAqe6W4tmh`, samedi 26/12, 10 h, heure de Paris).
