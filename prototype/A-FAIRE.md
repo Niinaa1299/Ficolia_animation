@@ -14,6 +14,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   4. tracer, puis appliquer selon R2.
 - **Rappel retiré du panneau d'un ingrédient sur les deux lignes** : confirmé (« ok »).
 - **« Dépôt du produit sur la peau du bébé »** (au lieu de « de bébé ») : fait dans les 16 copies du verdict allaitement, avec son explication (« … du produit déposé sur la peau du bébé. »), pour qu'une seule forme reste à l'écran. Rendu sans erreur ; capture regardée.
+- **Sur le canevas** : version `1798100281-2ec7` (R3 avant : version inchangée depuis la mienne) ; les 16 copies relues en ligne sont identiques au dépôt.
 
 **Mise à jour du 24/12, nuit : PR-3.13, lot 8 — statistiques et textes de CT-3.2** (tes réponses : « AJOUTE » ; « pour l'instant laisser actif, à modifier sur réponse des avocats » ; « oui vas y »)
 - **Statistiques** (`E5-Reglages` et ses trois copies) :
