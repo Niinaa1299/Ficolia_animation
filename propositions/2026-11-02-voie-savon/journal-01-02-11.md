@@ -1014,3 +1014,11 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - « Zone de tétée évaluée en partie », forme nouvelle (Proposition).
 - **Questions** : « peau de bébé » ; le corps de la fiche « Toilette des seins ».
 - **Lot 8 sur le canevas** (« Mettre le lot 8 ») : R3 (version inchangée) ; 98 écrans envoyés ; version `1798099937-d135` ; 98 fichiers relus, identiques.
+
+### 24/12, matin : séance de relecture planifiée ; « peau du bébé »
+
+- **Tes réponses** : « ok » au rappel retiré sur les deux lignes ; « ok » à « peau du bébé » ; « tous le slots que tuas déposé seront relus et valider lors d'une séance dédiée (je penses en fin de semaine) : ajoute le en tant que tache à faire + tache planifiée ».
+- **Fait** :
+  - « peau du bébé » dans les 16 copies, case et explication ;
+  - tâche ajoutée à `A-FAIRE.md` ;
+  - tâche planifiée le samedi 26/12 à 10 h, heure de Paris (`trig_01TBUTqwXv28ZhqAqe6W4tmh`). L'heure est un choix de Claude, à déplacer si elle ne convient pas.

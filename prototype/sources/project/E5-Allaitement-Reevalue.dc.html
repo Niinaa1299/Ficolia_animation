@@ -677,8 +677,8 @@ class Component extends DCLogic {
     if (d.hors) els.push({ rang: 1, titre: 'Inhalation du produit par le bébé non évaluée', sujet: 'Inhalation du produit par le bébé', etat: 'non évaluée', sujetA: 'Inhalation du produit par le bébé', etatA: "n'est pas prise en compte", texte: "Ce verdict ne tient pas compte de ce qu'un bébé tout proche peut respirer de ce produit.", ic: 'Air' });
     // « Contact avec la peau du bébé non évalué » (porteuse, 30/10) ; au registre : « Contact rapproché non évalué » (D-259) ;
     // même champ, M3 : le produit resté sur la peau de la mère passe sur celle du bébé.
-    if (d.contact) els.push({ rang: 2, titre: 'Contact avec la peau du bébé non évalué', sujet: 'Contact avec la peau du bébé', etat: 'non évalué', sujetA: 'Dépôt du produit sur la peau de bébé', etatA: "n'est pas pris en compte", ic: 'Contact',
-      texte: 'Ce verdict ne tient pas compte du produit déposé sur la peau de bébé.' });
+    if (d.contact) els.push({ rang: 2, titre: 'Contact avec la peau du bébé non évalué', sujet: 'Contact avec la peau du bébé', etat: 'non évalué', sujetA: 'Dépôt du produit sur la peau du bébé', etatA: "n'est pas pris en compte", ic: 'Contact',
+      texte: 'Ce verdict ne tient pas compte du produit déposé sur la peau du bébé.' });
     if (vj && d.parfum) els.push({ rang: 3, titre: 'Produit parfumé', sujet: 'Parfum', etat: 'produit parfumé', sujetA: 'Produit parfumé', etatA: '',
       // Texte de la porteuse (04/11, 15:00, fil 8b340b1d), en version neutre (15:31 : « OK ») ; il remplace sa forme de 14:11
       // (« Des études sur les nouveau-nés montrent que… c'est pour cela que… »). Reste à relire : que le parfum « couvre »

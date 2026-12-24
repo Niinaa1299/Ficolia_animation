@@ -6,6 +6,15 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 24/12, matin : la séance de relecture des textes, planifiée ; PR-3.13 au complet côté prototype** (tes réponses : « ok » au rappel retiré sur les deux lignes ; « ok » à « peau du bébé » ; « tous le slots que tuas déposé seront relus et valider lors d'une séance dédiée (je penses en fin de semaine) : ajoute le en tant que tache à faire + tache planifiée »)
+- **À faire : séance dédiée de relecture et de validation de tous les textes déposés pendant PR-3.13** (lots 1 à 8). Prévue en fin de semaine ; **tâche planifiée samedi 26/12 à 10 h (heure de Paris)**, qui rouvre cette conversation (`trig_01TBUTqwXv28ZhqAqe6W4tmh`). Déroulé prévu :
+  1. R1 et R3 ;
+  2. dresser la liste de chaque texte marqué « Proposition », « Textes provisoires » ou « Durée provisoire », avec l'écran, le texte exact et sa source ; dont « Zone de tétée évaluée en partie », la finalité des statistiques, l'avis de service, le produit suspendu, les 6 mois, le renvoi « détresse », la phrase sur le changement de téléphone, les écrans Android, « Photos à reprendre », « Annuler l'avertissement » ;
+  3. te la présenter par écran : tu valides, corriges ou écartes ;
+  4. tracer, puis appliquer selon R2.
+- **Rappel retiré du panneau d'un ingrédient sur les deux lignes** : confirmé (« ok »).
+- **« Dépôt du produit sur la peau du bébé »** (au lieu de « de bébé ») : fait dans les 16 copies du verdict allaitement, avec son explication (« … du produit déposé sur la peau du bébé. »), pour qu'une seule forme reste à l'écran. Rendu sans erreur ; capture regardée.
+
 **Mise à jour du 24/12, nuit : PR-3.13, lot 8 — statistiques et textes de CT-3.2** (tes réponses : « AJOUTE » ; « pour l'instant laisser actif, à modifier sur réponse des avocats » ; « oui vas y »)
 - **Statistiques** (`E5-Reglages` et ses trois copies) :
   - à quoi servent les totaux : « … Ils servent à mesurer le bon fonctionnement de l'application et à repérer les difficultés d'usage. » ;
@@ -13,7 +22,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - actif par défaut, avec la mention « actif par défaut pour l'instant, à modifier selon la réponse des avocats » ;
   - dans les six pages légales, la vue « Politique de confidentialité » réserve la place de la liste des 25 compteurs (texte à rédiger).
 - **CT-3.2, reportés** :
-  - D32 : « Ce n'est pas un avis médical. » seul au volet « i » (54 écrans) ; rappel retiré du panneau d'un ingrédient (18 écrans, **les deux lignes** : le relevé de CT-3.1 ne parlait que de l'allaitement, mais le panneau est le même sur les deux lignes et C8 l'exclut partout ; à confirmer) ; accueil, pages légales, fiches et « Nous écrire » gardent le rappel ;
+  - D32 : « Ce n'est pas un avis médical. » seul au volet « i » (54 écrans) ; rappel retiré du panneau d'un ingrédient (18 écrans, **les deux lignes** : le relevé de CT-3.1 ne parlait que de l'allaitement, mais le panneau est le même sur les deux lignes et C8 l'exclut partout ; confirmé le 24/12, « ok ») ; accueil, pages légales, fiches et « Nous écrire » gardent le rappel ;
   - D20 : « Un geste recommandé », « Pourquoi ce geste est recommandé » ;
   - D33 : « Contient du parfum » au lexique (même définition ; « Produit parfumé » y est déjà défini à part), à la page « Traçabilité 5 » et dans `EA-Ingredients-Spray-Mention` ;
   - D34 : « … car ce produit se rince. » (« Traçabilité 5 ») ;
