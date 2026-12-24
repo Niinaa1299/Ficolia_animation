@@ -162,7 +162,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   4. rapport d'erreur « sur option » : **à changer**, si « sur option » veut dire « si l'utilisatrice le choisit » (ma lecture). Aujourd'hui il partage l'interrupteur des compteurs, actif par défaut sous réserve des avocats (21/11, `D-438`, `D-439`) ;
   5. adresse rappelée et « Corriger l'adresse » : **faits sur « Message envoyé »** (« Nous écrire », 21/11), **pas sur « C'est noté »** (contribution photo) ;
   6. interrupteur des compteurs dans « Réglages » : **fait** (21/11, décision 285, publié le 22/11) ;
-  7. aucun retour quand une correction ne change pas le niveau : **aucune trace** ; il n'y a peut-être rien à dessiner, à confirmer ;
+  7. aucun retour quand une correction ne change pas le niveau : **aucune trace** ; il n'y a peut-être rien à dessiner, à confirmer ; **confirmé le 24/12 : rien à dessiner** (« oui ok ») : le verdict ne change pas et aucun message ne s'affiche ;
   8. photos inutilisables sans courriel : **absent** ;
   9. réévaluation vers un niveau 3 ou 4 (`T-404`) : **le niveau 3 existe** (`E5-Verdict-Reevalue-N3`, 04/11) ; **le niveau 4 construit le 23/12** (`E5-Verdict-Reevalue-N4`, PR-3.13, lot 3) ; `T-404` attend la phase 2 de l'avocat retenu.
 - **Où sont les décisions** : à l'archive Drive, `a_inscrire_registre_JU7-2_suite_03-12_2026.md`, `…_JU7-2_deux_colonnes_10-12_2026.md`, `…_JU7-2_points_verts_10-14_12_2026.md`. Le fichier de `PU-1` n'est pas trouvé par son titre. Aucun n'est au dépôt ni dans le registre v7.1 (25/11). Non lus à ce jour : à lire avant de construire.
