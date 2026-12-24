@@ -12,7 +12,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - « Information sur un incident de sécurité » : ce qui s'est passé, données concernées, conséquences possibles, ce que Ficolia a fait, ce que vous pouvez faire, contact (adresse en texte, aucun lien), « J'ai lu » ;
   - deux modèles au réglage (adresses de l'avertissement ; messages envoyés à Ficolia) ;
   - pas de figue : le récit de la figue s'arrête aux six états du brief ;
-  - textes : Proposition, à écrire avec les avocats (2 à 4 modèles). Pas sur le canevas sans ton accord (planche nouvelle).
+  - textes : Proposition, à écrire avec les avocats (2 à 4 modèles).
+  - **Sur le canevas** (ta réponse : « Ajouter l'avis ») : version `1798074118-622e`, 256 fichiers. R3 avant : version inchangée depuis la mienne. Envoyés : la planche, `canvas.json` et `E0-Plan` (« Lancements suivants » · 12 ; 217 écrans). Empreintes en ligne identiques au dépôt.
 - **Trois brouillons**, hors sources, rien sur le canevas (`propositions/2026-12-24-brouillons/`, avec son `LISEZ-MOI.md`) :
   - liste collée sans signal : pas de verdict rassurant (option CA2-O6) ;
   - produit suspendu pour vérification ;

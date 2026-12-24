@@ -992,3 +992,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - la durée de 6 mois n'a pas de source ;
   - le brouillon du produit suspendu ne montre que l'écran produit ;
   - la ligne allaitement de la liste collée n'est pas dessinée.
+- **Avis de service sur le canevas** (ta réponse : « Ajouter l'avis ») :
+  - R3 (version inchangée) ;
+  - `E3-AvisService`, `canvas.json` et `E0-Plan` envoyés (le plan compte 217 écrans, tous les compteurs justes) ;
+  - version `1798074118-622e` ; empreintes vérifiées.
