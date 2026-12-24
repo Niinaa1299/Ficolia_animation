@@ -6,6 +6,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 24/12, fin de soirée : brouillons tranchés** (tes réponses : sur la liste collée sans signal, « j'aime pas du tout » ; « ok pour les 3 autres tu peux publier »)
+- **Liste collée sans signal : brouillon écarté.** Le cas reste ouvert (CA2-O6, CA2-D5) : sans signal relevé, pas de verdict rassurant possible ; la forme est à trouver, ou la liste collée sort du lancement (CA-6.2, `T-640`). La liste collée avec un signal est déjà le comportement du prototype : rien à changer.
+- **Produit suspendu** : planche nouvelle `E3-Produit-Suspendu` (page « Étape 3 », x 4700, y 964), avec la mention « Proposition ». `E0-Plan` à 218 écrans.
+- **Durée provisoire** sur « Recevoir un e-mail » (13 copies du parcours photo) : « … au plus tard au bout de 6 mois si le produit n'est pas publié. », avec la mention « Durée provisoire : 6 mois, à fixer (`T-159`, JU-7.4) ».
+- **Vérifié** : rendus sans erreur. Au pixel près, seule `E4-Photo-Courriel` change ; deux écarts tiennent à l'animation ou à un aléa du rendu, levé par un second rendu.
+- **Sur le canevas** : version `1798074614-9b17`, 257 fichiers. R3 avant : version inchangée depuis la mienne. 16 fichiers envoyés et relus, identiques octet par octet.
+
 **Mise à jour du 24/12, suite : PR-3.13, lot 7 — avis de service, et trois brouillons** (tes réponses : « ok » ; « au moins montre moi un brouillon » ; « avoir un brouillon avec une durée inscrite marquée comme provisoire »)
 - **Avis de service, planche nouvelle `E3-AvisService`** (recommandation 14 du 03/12 ; LT-O9 ; `T-478`) :
   - placée sur la page « Étape 3 », à côté de la mise à jour obligatoire ;

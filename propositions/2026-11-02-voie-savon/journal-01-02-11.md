@@ -996,3 +996,9 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - R3 (version inchangée) ;
   - `E3-AvisService`, `canvas.json` et `E0-Plan` envoyés (le plan compte 217 écrans, tous les compteurs justes) ;
   - version `1798074118-622e` ; empreintes vérifiées.
+- **Brouillons tranchés** (tes réponses : « j'aime pas du tout » pour la liste collée sans signal ; « ok pour les 3 autres tu peux publier ») :
+  - liste collée sans signal écartée, cas ouvert ;
+  - produit suspendu devenu planche (`E3-Produit-Suspendu`) ;
+  - durée provisoire de 6 mois dans les 13 copies du parcours photo ;
+  - `E0-Plan` à 218 écrans ;
+  - canevas en version `1798074614-9b17`, 16 fichiers relus, identiques.
