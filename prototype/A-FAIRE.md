@@ -6,6 +6,19 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 24/12, suite : PR-3.13, lot 7 — avis de service, et trois brouillons** (tes réponses : « ok » ; « au moins montre moi un brouillon » ; « avoir un brouillon avec une durée inscrite marquée comme provisoire »)
+- **Avis de service, planche nouvelle `E3-AvisService`** (recommandation 14 du 03/12 ; LT-O9 ; `T-478`) :
+  - placée sur la page « Étape 3 », à côté de la mise à jour obligatoire ;
+  - « Information sur un incident de sécurité » : ce qui s'est passé, données concernées, conséquences possibles, ce que Ficolia a fait, ce que vous pouvez faire, contact (adresse en texte, aucun lien), « J'ai lu » ;
+  - deux modèles au réglage (adresses de l'avertissement ; messages envoyés à Ficolia) ;
+  - pas de figue : le récit de la figue s'arrête aux six états du brief ;
+  - textes : Proposition, à écrire avec les avocats (2 à 4 modèles). Pas sur le canevas sans ton accord (planche nouvelle).
+- **Trois brouillons**, hors sources, rien sur le canevas (`propositions/2026-12-24-brouillons/`, avec son `LISEZ-MOI.md`) :
+  - liste collée sans signal : pas de verdict rassurant (option CA2-O6) ;
+  - produit suspendu pour vérification ;
+  - « Recevoir un e-mail » avec une durée de 6 mois, marquée provisoire. Aucune source ne la fixe.
+- **Vérifié** : rendus sans erreur. Captures : `propositions/2026-12-24-brouillons/planche-H-avis-et-brouillons.png`.
+
 **Mise à jour du 24/12, suite : PR-3.13, lot 6 — changement de téléphone (LT-J5) et renvoi « détresse » (LT-K6), en captures** (ta réponse : « Enchaîner »)
 - **Aide de l'historique** (bulle du premier retour, 3 copies `E1-Aide-*`) : « L'historique et ses alertes ne suivent pas toujours un changement de téléphone. » (décision 9 du 10/12 ; place : CT-3.4, §5.3).
   - Plus haute, la bulle masquait le bas de « Saisir le code-barres » (34 px, mesuré). Elle est élargie (358 px, flèche toujours sur l'onglet) et resserrée : le bouton est entièrement visible, à 5 px.

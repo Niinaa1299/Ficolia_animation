@@ -979,3 +979,16 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - comparaison au pixel près sur 28 planches, avec seconds rendus pour départager l'aléa du rendu ;
   - mesure de la bulle par le navigateur.
 - **Lot 6 sur le canevas** (ta réponse : « Mettre le lot 6 ») : R3 (version inchangée depuis la mienne) ; 28 planches envoyées ; version `1798072169-604e` ; relecture des 28 fichiers, identiques octet par octet.
+
+### 24/12, suite : PR-3.13, lot 7, l'avis de service ; trois brouillons
+
+- **Tes réponses** : « ok » (avis de service) ; « au moins montre moi un brouillon » (liste collée, produit suspendu) ; « avoir un brouillon avec une durée inscrite marquée comme provisoire ».
+- **`E3-AvisService`** :
+  - planche nouvelle, construite à partir de la mise à jour obligatoire, sans la figue ;
+  - contenu de l'article 34, deux modèles au réglage, aucun lien ;
+  - « prévenu » remplacé par une tournure sans genre.
+- **Brouillons** : copies modifiées de `E2-Liste-Verdict`, `E1-Produit` et `E4-Photo-Courriel`, dans `propositions/2026-12-24-brouillons/`, hors sources. Rendues depuis une copie de travail reliée aux ressources.
+- **Limites** :
+  - la durée de 6 mois n'a pas de source ;
+  - le brouillon du produit suspendu ne montre que l'écran produit ;
+  - la ligne allaitement de la liste collée n'est pas dessinée.
