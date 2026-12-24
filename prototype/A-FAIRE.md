@@ -6,6 +6,23 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 24/12, suite : PR-3.13, lot 6 — changement de téléphone (LT-J5) et renvoi « détresse » (LT-K6), en captures** (ta réponse : « Enchaîner »)
+- **Aide de l'historique** (bulle du premier retour, 3 copies `E1-Aide-*`) : « L'historique et ses alertes ne suivent pas toujours un changement de téléphone. » (décision 9 du 10/12 ; place : CT-3.4, §5.3).
+  - Plus haute, la bulle masquait le bas de « Saisir le code-barres » (34 px, mesuré). Elle est élargie (358 px, flèche toujours sur l'onglet) et resserrée : le bouton est entièrement visible, à 5 px.
+- **Renvoi « détresse »**, avant d'écrire, en tête des deux formulaires (19 copies du signalement, 4 de « Nous écrire ») : « Ficolia ne peut pas répondre à une urgence. Si vous ou un proche avez besoin d'aide tout de suite, le 15 et le 112 répondent à toute heure. »
+  - Renvoi général, sans parler d'un produit déjà utilisé (CT33-D11, règle (i)).
+  - Recours repris de la branche « réaction à un produit » : aucun recours nouveau nommé (`T-115`).
+  - Sous réserve des avocats (`T-404`) ; relecture par une sage-femme prévue (CT33-D10).
+- **Oubli du lot 5, corrigé** : cinq copies n'avaient pas reçu les changements de JU-7.2. Ce sont les trois aides du scanner (`E1-Aide-Historique`, `-Menu`, `-Scan`) pour l'alerte « Photos à reprendre », et `E5-Produit`, `E5-Produit-Reevalue` (gabarit de l'historique). Toutes les copies des gabarits touchés sont maintenant vérifiées par script.
+- **Vérifié** :
+  - 28 planches rendues sans erreur ;
+  - avant et après au pixel près : 6 changements voulus ; 22 inchangées, dont 3 confirmées au second rendu, le premier ayant varié seul, et une animation.
+  - Captures : `propositions/2026-12-23-pr-3-13-lot-1/planche-G-telephone-detresse.png`.
+- **Limites** :
+  - textes de premier jet, à relire (porteuse, avocats, sage-femme pour le renvoi) ;
+  - la bulle d'aide ne s'affiche qu'une fois, au premier retour : la phrase ne se relit pas ensuite, sauf dans les réglages (texte de la copie dans la sauvegarde, lot 1) ;
+  - pas sur le canevas sans ton accord (28 planches modifiées, aucune nouvelle).
+
 **Mise à jour du 24/12, fin : lots 4 et 5 sur le canevas** (ta réponse : « Mettre les lots 4 et 5 ») — version `1798069106-5e42`, 255 fichiers
 - **R3 avant** : le canevas était encore à la version `1798067238-326c`, celle de mon envoi précédent, vérifiée alors. Aucune version nouvelle, donc aucune retouche entre-temps.
 - **Envoyés** : 110 fichiers (107 planches modifiées depuis `35d81e4`, 3 nouvelles, `canvas.json`). Les 13 planches du parcours photo sont passées par `outils/preparer-publication.py`.

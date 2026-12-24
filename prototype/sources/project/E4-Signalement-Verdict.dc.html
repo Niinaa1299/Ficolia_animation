@@ -53,7 +53,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">{{prodLigne}}</span>
 </div>
 </div>
-<div style="margin: 26px 20px 0 20px; display: flex; flex-direction: column; gap: 12px">
+<!-- JU-7.2 suite, recommandation 3 (03/12), L40 (09/12) ; LT-K6 ; CT33-D11 (16/12) : renvoi général, avant d'écrire, sans parler d'un produit déjà utilisé (règle (i)). Recours repris de la branche « réaction à un produit » ; aucun autre recours nommé (T-115). Texte : premier jet, Proposition, sous réserve des avocats (T-404) et de la relecture par une sage-femme (CT33-D10). -->
+<div role="note" aria-label="Aide en cas d'urgence" style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1px solid #E7E1DA; border-radius: 14px; background: #FAF8F4; color: #321C31; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 15px; line-height: 1.45; text-wrap: pretty">Ficolia ne peut pas répondre à une urgence. Si vous ou un proche avez besoin d'aide tout de suite, le 15 et le 112 répondent à toute heure.</p>
+<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · sous réserve des avocats (LT-K6)</span>
+</sc-if>
+</div>
+<div style="margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">Que voulez-vous signaler ?</h2>
 <div style="border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; flex-direction: column; overflow: hidden">
 <button type="button" sc-camel-on-click="{{pickProduit}}" style="width: 100%; box-sizing: border-box; min-height: 60px; padding: 0 12px 0 16px; border: 0; background: transparent; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">

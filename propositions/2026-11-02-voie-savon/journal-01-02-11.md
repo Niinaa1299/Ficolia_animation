@@ -963,3 +963,18 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - titre de l'écran Android aligné ;
   - rendu sans erreur ;
   - canevas en version `1798070712-866c`, plan relu, identique au dépôt.
+
+### 24/12, suite : PR-3.13, lot 6, changement de téléphone et renvoi « détresse »
+
+- **Sources** :
+  - pour la phrase : « deux colonnes », décision 9 ; LT-J5 ; CT-3.4, §5.3 ;
+  - pour le renvoi : JU-7.2 suite, recommandation 3 et L40 ; LT-K6 ; CT-3.3, CT33-D3, CT33-D10, CT33-D11 ;
+  - formule existante de la branche « réaction à un produit ».
+- **Construit** :
+  - phrase dans la bulle de l'historique (3 copies), avec une mise en page refaite après mesure du recouvrement ;
+  - renvoi en tête des deux formulaires (23 copies).
+- **Oubli du lot 5 corrigé** : cinq copies de gabarits (trois aides du scanner, deux écrans produit de l'historique). Le premier script sur `E5-Produit` s'est arrêté avant d'écrire (ancre différente) ; relancé avec l'ancre relâchée.
+- **Contrôles** :
+  - rendus sans erreur ;
+  - comparaison au pixel près sur 28 planches, avec seconds rendus pour départager l'aléa du rendu ;
+  - mesure de la bulle par le navigateur.
