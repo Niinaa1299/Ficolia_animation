@@ -1953,6 +1953,15 @@
       "w": 390,
       "x": 3760,
       "y": 5784
+    },
+    "E3-Produit-Suspendu.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Écran produit · évaluation suspendue pour vérification (TE23-R6 ; LT-Q17 ; PR-3.13)",
+      "w": 390,
+      "x": 4700,
+      "y": 964
     }
   },
   "createdOnFiles": {
@@ -2195,7 +2204,8 @@
     "E5-Scan-PhotosAReprendre.dc.html",
     "E5-Historique-PhotosAReprendre.dc.html",
     "E5-Historique-Avertissement.dc.html",
-    "E3-AvisService.dc.html"
+    "E3-AvisService.dc.html",
+    "E3-Produit-Suspendu.dc.html"
   ],
   "pages": [
     {

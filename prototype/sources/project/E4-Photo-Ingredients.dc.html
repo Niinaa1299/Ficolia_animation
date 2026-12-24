@@ -367,7 +367,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 15px; line-height: 1.4">Votre adresse ne sert qu'à ce message. Elle est effacée ensuite.</p>
+<!-- Durée maximale de T-159 écrite à l'écran (JU-7.2 suite, L16 et L42) ; brouillon du 24/12 retenu par la porteuse. 6 mois : valeur provisoire, sans source, à fixer (T-159, JU-7.4). -->
+<p style="margin: 0; font-size: 15px; line-height: 1.4">Votre adresse ne sert qu'à ce message. Elle est effacée dès son envoi, et au plus tard au bout de 6 mois si le produit n'est pas publié.</p>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #9F3542; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #9F3542">Durée provisoire : 6 mois, à fixer (T-159, JU-7.4)</span>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
 </sc-if>
