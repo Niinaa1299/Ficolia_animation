@@ -957,3 +957,9 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - R3 : canevas toujours à `1798067238-326c`, ma version précédente, aucune version intermédiaire ;
   - 110 fichiers envoyés en un appel ; nouvelle version `1798069106-5e42`, 255 fichiers ;
   - relecture des 110 fichiers depuis le canevas : identiques octet par octet au dépôt et aux copies préparées.
+- **`E0-Plan`** (ta réponse : « Mettre à jour E0-Plan ») :
+  - 7 planches ajoutées, dont deux oubliées depuis plus longtemps (`E3-Produit-Actualiser`, `E3-Verdict-Actualiser`), que le compteur de leur section comptait déjà ;
+  - compteurs et total (216) vérifiés par script ;
+  - titre de l'écran Android aligné ;
+  - rendu sans erreur ;
+  - canevas en version `1798070712-866c`, plan relu, identique au dépôt.

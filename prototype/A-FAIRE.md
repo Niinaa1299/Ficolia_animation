@@ -10,7 +10,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **R3 avant** : le canevas était encore à la version `1798067238-326c`, celle de mon envoi précédent, vérifiée alors. Aucune version nouvelle, donc aucune retouche entre-temps.
 - **Envoyés** : 110 fichiers (107 planches modifiées depuis `35d81e4`, 3 nouvelles, `canvas.json`). Les 13 planches du parcours photo sont passées par `outils/preparer-publication.py`.
 - **Vérifié après** : les 110 fichiers relus depuis le canevas (`read_file`, quatre lots) sont identiques, octet par octet, au dépôt et aux copies préparées.
-- **Reste** : `E0-Plan` (écran des deux produits, niveau 4, trois planches de JU-7.2) ; la version de test (`docs/`) n'est pas touchée.
+- **`E0-Plan` à jour** (ta réponse : « Mettre à jour E0-Plan ») : 7 planches ajoutées. Ce sont les 5 de PR-3.13, plus `E3-Produit-Actualiser` et `E3-Verdict-Actualiser`, absentes du plan alors que le compteur de leur section les comptait déjà (12 annoncés, 10 liens). Compteurs à 11 et 19, total à 216 ; titre de l'écran Android aligné sur `canvas.json`. Plus aucune planche du canevas absente du plan, chaque compteur égal au nombre de liens (vérifié par script). Sur le canevas : version `1798070712-866c`, empreinte identique au dépôt.
+- **Reste** : la version de test (`docs/`) n'est pas touchée.
 
 **Mise à jour du 24/12, suite : PR-3.13, lot 5 — « Photos à reprendre » et « Annuler l'avertissement » (JU-7.2), en captures** (ta réponse : « on le fait maintenant »)
 - **Écran 1, « Photos à reprendre »** (décision 6 du 09/12 ; décisions 10 et 11 du 16/12) :
