@@ -21,7 +21,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - état « incomplet » de la zone de tétée : « Zone de tétée : évaluation incomplète » et « Tétée : évaluation incomplète » deviennent **« Zone de tétée évaluée en partie »** (Proposition : il fallait une forme sans deux-points ; à valider). Ces titres ne paraissent pas dans les vues par défaut.
 - **Vérifié** : 98 écrans rendus avant et après, sans erreur ; 87 identiques au pixel près ; les 11 autres changent là où le texte change. Captures : `propositions/2026-12-23-pr-3-13-lot-1/planche-I-statistiques-ct32.png`.
 - **Pas touché** : les planches « pour mémoire » `E1-Ingredients-Idee*` ; la version de test (`docs/`) ; « Dépôt du produit sur la peau de bébé » (sans article, hors décision : question posée) ; le corps de la fiche « Toilette des seins » (« Ce conseil porte sur un geste… »), la décision ne visant que les titres.
-- **Pas encore sur le canevas** : ton accord d'abord.
+- **Sur le canevas** (ta réponse : « Mettre le lot 8 ») : version `1798099937-d135`. R3 avant : version inchangée depuis la mienne. 98 écrans envoyés depuis les sources (aucun n'utilise `assets/`), relus en ligne : identiques octet par octet.
 
 **Mise à jour du 24/12, fin de soirée : brouillons tranchés** (tes réponses : sur la liste collée sans signal, « j'aime pas du tout » ; « ok pour les 3 autres tu peux publier »)
 - **Liste collée sans signal : brouillon écarté.** Le cas reste ouvert (CA2-O6, CA2-D5) : sans signal relevé, pas de verdict rassurant possible ; la forme est à trouver, ou la liste collée sort du lancement (CA-6.2, `T-640`). La liste collée avec un signal est déjà le comportement du prototype : rien à changer.

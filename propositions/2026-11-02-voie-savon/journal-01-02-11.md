@@ -1013,3 +1013,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - rappel retiré du panneau sur les deux lignes (le relevé disait allaitement) ;
   - « Zone de tétée évaluée en partie », forme nouvelle (Proposition).
 - **Questions** : « peau de bébé » ; le corps de la fiche « Toilette des seins ».
+- **Lot 8 sur le canevas** (« Mettre le lot 8 ») : R3 (version inchangée) ; 98 écrans envoyés ; version `1798099937-d135` ; 98 fichiers relus, identiques.
