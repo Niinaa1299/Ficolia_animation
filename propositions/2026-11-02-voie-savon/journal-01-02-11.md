@@ -978,3 +978,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - rendus sans erreur ;
   - comparaison au pixel près sur 28 planches, avec seconds rendus pour départager l'aléa du rendu ;
   - mesure de la bulle par le navigateur.
+- **Lot 6 sur le canevas** (ta réponse : « Mettre le lot 6 ») : R3 (version inchangée depuis la mienne) ; 28 planches envoyées ; version `1798072169-604e` ; relecture des 28 fichiers, identiques octet par octet.

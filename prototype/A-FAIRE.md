@@ -21,7 +21,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Limites** :
   - textes de premier jet, à relire (porteuse, avocats, sage-femme pour le renvoi) ;
   - la bulle d'aide ne s'affiche qu'une fois, au premier retour : la phrase ne se relit pas ensuite, sauf dans les réglages (texte de la copie dans la sauvegarde, lot 1) ;
-  - pas sur le canevas sans ton accord (28 planches modifiées, aucune nouvelle).
+- **Sur le canevas** (ta réponse : « Mettre le lot 6 ») : version `1798072169-604e`. R3 avant : canevas encore à `1798070712-866c`, ma version précédente. 28 planches envoyées, dont 23 préparées pour leurs ressources ; relues depuis le canevas, identiques octet par octet.
 
 **Mise à jour du 24/12, fin : lots 4 et 5 sur le canevas** (ta réponse : « Mettre les lots 4 et 5 ») — version `1798069106-5e42`, 255 fichiers
 - **R3 avant** : le canevas était encore à la version `1798067238-326c`, celle de mon envoi précédent, vérifiée alors. Aucune version nouvelle, donc aucune retouche entre-temps.
