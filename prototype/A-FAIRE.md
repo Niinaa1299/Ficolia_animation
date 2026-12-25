@@ -14,6 +14,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - « Adresser une plainte à la CNIL » (« Si vous estimez que vos droits sur vos données ne sont pas respectés. »), qui ouvre le site de la CNIL, non simulé dans le prototype ;
   - mentions « Proposition » et « Textes provisoires ».
 - **Vérifié** : rendus sans erreur ; le haut de l'écran est inchangé au pixel près. Capture : `propositions/2026-12-23-pr-3-13-lot-1/capture-J-vos-donnees.png`.
+- **Sur le canevas** : version `1798224199-d18f` (R3 avant : version inchangée depuis la mienne) ; les 4 copies relues en ligne sont identiques au dépôt.
 - **À relire samedi** avec les autres textes déposés (`PR-3.7`).
 
 **Mise à jour du 24/12, matin : la séance de relecture des textes, planifiée ; PR-3.13 au complet côté prototype** (tes réponses : « ok » au rappel retiré sur les deux lignes ; « ok » à « peau du bébé » ; « tous le slots que tuas déposé seront relus et valider lors d'une séance dédiée (je penses en fin de semaine) : ajoute le en tant que tache à faire + tache planifiée »)
