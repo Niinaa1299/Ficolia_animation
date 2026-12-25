@@ -15,7 +15,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - **pas d'animation de figue** : le récit s'arrête aux six états du brief (§2). Si tu veux la figue ici, c'est un écart à tracer ;
   - textes : Proposition, à écrire en séance (le fichier de TE-2.12 le prévoit).
 - **Vérifié** : rendus sans erreur. Six copies sont identiques au pixel près ; les trois autres ne diffèrent que par l'image de la vidéo, vérifié par de nouveaux rendus. `canvas.json` et `E0-Plan` sont à jour (« Après un scan · sans verdict » · 11 ; 220 écrans). Captures : `propositions/2026-12-23-pr-3-13-lot-1/capture-K-attente-catalogue.png`.
-- **Pas sur le canevas** : planches nouvelles, ton accord d'abord (R6).
+- **Sur le canevas** (ta réponse : « Ajouter au canevas ») : version `1798243042-e0a4`, 259 fichiers. R3 avant : version inchangée depuis la mienne. Envoyés : les 11 planches du gabarit, préparées par `outils/preparer-publication.py` (elles utilisent les vidéos de la réserve), `canvas.json` et `E0-Plan`. Relus en ligne : identiques.
 - **Ouverts** : le délai avant « en attente » (`TE212-O3`, `T-130`). Les six autres états (`TE212-E2` à `TE212-E7`) sont des propositions de la conversation de TE-2.12 ; E5 et E7 attendent ses points 12 et 11, et E6 l'ouverture d'iOS. Aucun n'est dessiné.
 
 **Mise à jour du 25/12 : bloc « Vos données » dans les réglages** (ta demande : « Je propose un petit bloc « Vos données » dans Réglages : politique de confidentialité, retirer un envoi, demander ses droits, se plaindre à la CNIL » ; « avant la relecture totale du prototype : ajouter cette modification »)

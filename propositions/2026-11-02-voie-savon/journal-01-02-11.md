@@ -1045,3 +1045,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **Fait** : deux états du gabarit « sans verdict », dans ses 9 copies, et deux planches nouvelles (voir `A-FAIRE.md`, « 25/12, nuit »). Textes : Proposition, à écrire en séance. Pas d'animation de figue (brief §2).
 - **Vérifié** : rendus et comparaison au pixel. Les écarts sur les trois copies animées viennent de la vidéo, chacun confirmé par un nouveau rendu.
 - **Non fait** : le canevas, sans ton accord (R6) ; les états E2 à E7.
+- **`TE212-E1` sur le canevas** (« Ajouter au canevas ») : R3 (version inchangée) ; 13 fichiers envoyés ; version `1798243042-e0a4` ; relus, identiques.
