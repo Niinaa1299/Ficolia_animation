@@ -1033,3 +1033,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - le lien vers le site de la CNIL n'est pas simulé ;
   - le prototype n'a pas de réglage de taille de texte sur cette planche : l'affichage en texte agrandi sera vu au contrôle de samedi.
 - **Skills de design** (25/12) : ta question, « as tu utilisés les skills de design que j'avais importé ? ». Réponse : non, dans cette conversation. La note de reprise garde ta demande du 05/10 et l'installation partielle de ui-ux-pro-max (enregistrement `a2bf6c5`, 10/10, sur une autre branche). Rien ne dit si ces skills ont servi aux séances d'octobre et de novembre. Ta réponse : « Oui samedi ». Ils sont ajoutés à la séance de `PR-3.7`, pour vérifier et critiquer, et à la tâche planifiée.
+- **Zones à toucher : 48 × 48 px au moins** (ta décision du 25/12, 19 h 42).
+  - La consigne du contrôle programmé (`trig_01TBUTqwXv28ZhqAqe6W4tmh`) est corrigée sur ce seul point : « cibles de 44 px » devient « zones à toucher d'au moins 48 × 48 px, planche des règles comprise ». Une comparaison complète de l'ancienne et de la nouvelle consigne confirme que rien d'autre n'a changé.
+  - Notée à la tâche 3.25 de `A-FAIRE.md`.
+  - Restent à 44 px, et non modifiés : la planche des règles `E0-Fondations` (« Au moins 44 × 44 px. »), que le contrôle relèvera, et le brief (`FICOLIA_DESIGN.md` §4, « cibles tactiles d'au moins 44 px »), qui ne se change pas sans ton accord.
