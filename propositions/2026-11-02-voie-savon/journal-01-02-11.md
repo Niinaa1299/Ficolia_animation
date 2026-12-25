@@ -1038,3 +1038,10 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - Notée à la tâche 3.25 de `A-FAIRE.md`.
   - Restent à 44 px, et non modifiés : la planche des règles `E0-Fondations` (« Au moins 44 × 44 px. »), que le contrôle relèvera, et le brief (`FICOLIA_DESIGN.md` §4, « cibles tactiles d'au moins 44 px »), qui ne se change pas sans ton accord.
 - **Brief passé à 48 × 48 px** (ta réponse : « Passer le brief ») : `FICOLIA_DESIGN.md` §4, « zones à toucher d'au moins 48 × 48 px (porteuse, 25/12/2026, 19 h 42 ; 44 px auparavant) ». La planche des règles `E0-Fondations` dit encore 44 px : le contrôle du 26/12 la relèvera.
+
+### 25/12, nuit : l'attente du premier catalogue (`TE212-E1`)
+
+- **Ton message** : l'écran manquant `TE212-E1`, ses six exigences et la proposition « sous une seconde, pas d'écran ». Le fichier de travail de TE-2.12 (version 2, §3) a été lu à l'archive : il dit la même chose, et ajoute que seul E1 t'avait été nommé avant ton « ok ».
+- **Fait** : deux états du gabarit « sans verdict », dans ses 9 copies, et deux planches nouvelles (voir `A-FAIRE.md`, « 25/12, nuit »). Textes : Proposition, à écrire en séance. Pas d'animation de figue (brief §2).
+- **Vérifié** : rendus et comparaison au pixel. Les écarts sur les trois copies animées viennent de la vidéo, chacun confirmé par un nouveau rendu.
+- **Non fait** : le canevas, sans ton accord (R6) ; les états E2 à E7.
