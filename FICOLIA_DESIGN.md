@@ -68,7 +68,7 @@ Ce ne sont pas des consignes de style. Ce sont des règles qui valent pour tout 
 
 **Accessibilité**
 - L'état se dit en texte, jamais par la seule allure de la figue. C'est la règle du projet pour les verdicts, étendue ici à la figue : le libellé porte le sens, la couleur le renforce (`T-219`) ; aucune information n'est codée par la seule couleur (`T-220`).
-- Libellés alternatifs pour les lecteurs d'écran, cibles tactiles d'au moins 44 px, structure sémantique (`D-58`, `T-388`). Une figue décorative est masquée aux lecteurs d'écran ; une figue qui porte un sens a son libellé.
+- Libellés alternatifs pour les lecteurs d'écran, zones à toucher d'au moins 48 × 48 px (porteuse, 25/12/2026, 19 h 42 ; 44 px auparavant), structure sémantique (`D-58`, `T-388`). Une figue décorative est masquée aux lecteurs d'écran ; une figue qui porte un sens a son libellé.
 - Texte d'au moins 4,5:1 de contraste (`T-388`, référence WCAG 2.1 AA). Le texte s'agrandit sans casser l'écran (`T-220`, `T-559`).
 - Une animation de plus de 5 secondes, affichée avec d'autres contenus, doit pouvoir être mise en pause, arrêtée ou masquée (WCAG 2.1, critère 2.2.2). Seule à l'écran, elle n'y est pas tenue. Rien ne clignote plus de trois fois par seconde (critère 2.3.1).
 - Le réglage « réduire les animations » du téléphone est respecté (choix de l'étape 1 du prototype, confirmé par la porteuse le 09/10). En Flutter, Android le signale par `MediaQueryData.disableAnimations` ; la réduction des animations d'iOS ne l'active pas et passe par `AccessibilityFeatures.reduceMotion` (documentation Flutter, à revérifier dans la version du projet).

@@ -1037,3 +1037,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - La consigne du contrôle programmé (`trig_01TBUTqwXv28ZhqAqe6W4tmh`) est corrigée sur ce seul point : « cibles de 44 px » devient « zones à toucher d'au moins 48 × 48 px, planche des règles comprise ». Une comparaison complète de l'ancienne et de la nouvelle consigne confirme que rien d'autre n'a changé.
   - Notée à la tâche 3.25 de `A-FAIRE.md`.
   - Restent à 44 px, et non modifiés : la planche des règles `E0-Fondations` (« Au moins 44 × 44 px. »), que le contrôle relèvera, et le brief (`FICOLIA_DESIGN.md` §4, « cibles tactiles d'au moins 44 px »), qui ne se change pas sans ton accord.
+- **Brief passé à 48 × 48 px** (ta réponse : « Passer le brief ») : `FICOLIA_DESIGN.md` §4, « zones à toucher d'au moins 48 × 48 px (porteuse, 25/12/2026, 19 h 42 ; 44 px auparavant) ». La planche des règles `E0-Fondations` dit encore 44 px : le contrôle du 26/12 la relèvera.
