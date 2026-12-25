@@ -1032,3 +1032,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - l'adresse des demandes de droits est à fixer ;
   - le lien vers le site de la CNIL n'est pas simulé ;
   - le prototype n'a pas de réglage de taille de texte sur cette planche : l'affichage en texte agrandi sera vu au contrôle de samedi.
+- **Skills de design** (25/12) : ta question, « as tu utilisés les skills de design que j'avais importé ? ». Réponse : non, dans cette conversation. La note de reprise garde ta demande du 05/10 et l'installation partielle de ui-ux-pro-max (enregistrement `a2bf6c5`, 10/10, sur une autre branche). Rien ne dit si ces skills ont servi aux séances d'octobre et de novembre. Ta réponse : « Oui samedi ». Ils sont ajoutés à la séance de `PR-3.7`, pour vérifier et critiquer, et à la tâche planifiée.
