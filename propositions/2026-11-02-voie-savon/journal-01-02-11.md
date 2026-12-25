@@ -1023,3 +1023,12 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - tâche ajoutée à `A-FAIRE.md` ;
   - tâche planifiée le samedi 26/12 à 10 h, heure de Paris (`trig_01TBUTqwXv28ZhqAqe6W4tmh`). L'heure est un choix de Claude, à déplacer si elle ne convient pas.
 - **La séance de samedi correspond à `PR-3.7`** (24/12 : « correspondra à PR3 .7 ») : le contrôle final de la tâche 3.25 s'ajoute à la relecture des textes ; la tâche planifiée est renommée et son déroulé complété (`trig_01TBUTqwXv28ZhqAqe6W4tmh`, samedi 26/12, 10 h, heure de Paris).
+
+### 25/12 : bloc « Vos données » dans les réglages
+
+- **Ta demande** : « Je propose un petit bloc « Vos données » dans Réglages : politique de confidentialité, retirer un envoi, demander ses droits, se plaindre à la CNIL » ; « avant la relecture totale du prototype : ajouter cette modification ».
+- **Fait** : bloc en fin de page dans les 4 copies des réglages (voir `A-FAIRE.md`, « 25/12 »). « Retirer un envoi » reste une place réservée : la fonction dépend des avocats (LT-Q4).
+- **Limites** :
+  - l'adresse des demandes de droits est à fixer ;
+  - le lien vers le site de la CNIL n'est pas simulé ;
+  - le prototype n'a pas de réglage de taille de texte sur cette planche : l'affichage en texte agrandi sera vu au contrôle de samedi.

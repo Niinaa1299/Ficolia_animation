@@ -6,11 +6,21 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 25/12 : bloc « Vos données » dans les réglages** (ta demande : « Je propose un petit bloc « Vos données » dans Réglages : politique de confidentialité, retirer un envoi, demander ses droits, se plaindre à la CNIL » ; « avant la relecture totale du prototype : ajouter cette modification »)
+- **Fait** dans `E5-Reglages` et ses trois copies, à la fin de la page, après « Caméra » :
+  - « Politique de confidentialité » (« Ce que Ficolia reçoit, pourquoi et combien de temps. »), lien vers `E6-Confidentialite` ;
+  - « Retirer un envoi » : place réservée entre crochets, selon la réponse des avocats (LT-Q4 ; JU-7.2 « deux colonnes », point d ; `T-209`) ;
+  - « Exercer vos droits » : « Pour obtenir une copie de ce que Ficolia a reçu de vous, le faire corriger ou effacer, écrivez à [adresse dédiée]. » (vérification d'identité à écrire à JU-7.3) ;
+  - « Adresser une plainte à la CNIL » (« Si vous estimez que vos droits sur vos données ne sont pas respectés. »), qui ouvre le site de la CNIL, non simulé dans le prototype ;
+  - mentions « Proposition » et « Textes provisoires ».
+- **Vérifié** : rendus sans erreur ; le haut de l'écran est inchangé au pixel près. Capture : `propositions/2026-12-23-pr-3-13-lot-1/capture-J-vos-donnees.png`.
+- **À relire samedi** avec les autres textes déposés (`PR-3.7`).
+
 **Mise à jour du 24/12, matin : la séance de relecture des textes, planifiée ; PR-3.13 au complet côté prototype** (tes réponses : « ok » au rappel retiré sur les deux lignes ; « ok » à « peau du bébé » ; « tous le slots que tuas déposé seront relus et valider lors d'une séance dédiée (je penses en fin de semaine) : ajoute le en tant que tache à faire + tache planifiée »)
 - **À faire : séance dédiée de relecture et de validation de tous les textes déposés pendant PR-3.13** (lots 1 à 8). **Elle correspond à `PR-3.7`** (24/12 : « correspondra à PR3 .7 ») : le contrôle final du plan (tâche 3.25) s'y ajoute, Claude le fait en début de séance. Prévue en fin de semaine ; **tâche planifiée samedi 26/12 à 10 h (heure de Paris)**, qui rouvre cette conversation (`trig_01TBUTqwXv28ZhqAqe6W4tmh`). Déroulé prévu :
   1. R1 et R3 ;
   2. le contrôle final de `PR-3.7` (tâche 3.25 : mots interdits, contrastes, cibles de 44 px, texte agrandi, mouvement réduit, liens et boutons, cohérence des copies), sur toutes les planches ;
-  3. dresser la liste de chaque texte marqué « Proposition », « Textes provisoires » ou « Durée provisoire », avec l'écran, le texte exact et sa source ; dont « Zone de tétée évaluée en partie », la finalité des statistiques, l'avis de service, le produit suspendu, les 6 mois, le renvoi « détresse », la phrase sur le changement de téléphone, les écrans Android, « Photos à reprendre », « Annuler l'avertissement » ;
+  3. dresser la liste de chaque texte marqué « Proposition », « Textes provisoires » ou « Durée provisoire », avec l'écran, le texte exact et sa source ; dont « Zone de tétée évaluée en partie », le bloc « Vos données », la finalité des statistiques, l'avis de service, le produit suspendu, les 6 mois, le renvoi « détresse », la phrase sur le changement de téléphone, les écrans Android, « Photos à reprendre », « Annuler l'avertissement » ;
   4. te présenter le contrôle et la liste, par écran : tu valides, corriges ou écartes ;
   5. tracer, puis appliquer selon R2. La validation du contrôle (`PR-3.8`) et les coches restent à toi.
 - **Rappel retiré du panneau d'un ingrédient sur les deux lignes** : confirmé (« ok »).
