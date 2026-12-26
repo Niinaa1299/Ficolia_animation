@@ -51,3 +51,12 @@ Ta demande : « non j'aime pas le mélange : fais 6, 7 9 pour les 3 écrans à p
 ## Correction du 26/12 (planche des 11)
 
 La première version de `planche-11-styles.png` disait « aucune règle heurtée parmi celles testées » pour les styles 6 et 10. Seul le contraste des textes avait été mesuré, pas celui des bords. Mesuré depuis, pour les éléments à toucher (WCAG 1.4.11, 3:1) : seuls les styles 2 (12:1) et 5 (15:1) l'atteignent. Valeurs des autres : 1 : 1,6:1 ; 3 : 1,2:1 ; 4 : 1,5:1 ; 6 : 1,7:1 ; 7 : 1,4:1 ; 8 : 1,3:1 ; 9 : 1,1:1 ; 10 : 1,1:1 ; 11 : 1,3:1. Le prototype actuel non plus n'atteint pas 3:1 (`#E7E1DA` sur blanc : 1,3:1). La planche est refaite avec ces valeurs.
+
+## Les styles 6, 7 et 9, aux couleurs du prototype (26/12)
+
+Ta réponse : « non reprend les couleurs du prototype ».
+
+- `style-6-skeuomorphisme-prototype-…`, `style-7-neumorphisme-prototype-…`, `style-9-claymorphisme-prototype-…` (`-rechercher`, `-reglages`, `-verdict`), produits par `generer-trois-styles-prototype.py` ; `planche-styles-6-7-9-couleurs-prototype.png`.
+- Couleurs : `#FFFFFF`, `#FAF8F4`, `#E7E1DA`, aubergine `#4C2944`, textes `#321C31` et `#6E5A6B` ; `#FFF7F0` seulement pour le texte sur aubergine (le brief le réserve au hors-interface en surface). Ombres et dégradés tirés de ces couleurs. Carte du verdict : couleur exacte.
+- Bords des éléments à toucher (WCAG 1.4.11, 3:1) : 6, contour `#9A8C96`, 3,0:1 sur `#FAF8F4` et 3,2:1 sur blanc ; 7, 1,3:1 ; 9, 1,1:1.
+- Les versions aux couleurs propres à chaque style restent dans le dossier (`style-6-skeuomorphisme-…` sans « prototype »).
