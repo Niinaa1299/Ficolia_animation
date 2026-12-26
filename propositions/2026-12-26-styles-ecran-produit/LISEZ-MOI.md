@@ -27,3 +27,13 @@ Ta demande : « dans la 6 j'aime bien : les boutons et leurs contours / dans le 
 - Zones à toucher de 52 px au moins.
 - Avec « réduire les animations », l'enfoncement reste visible par l'ombre, sans déplacement.
 - Limites : l'icône « Menu » est une figue simplifiée, pas celle du prototype ; l'effet enfoncé reste discret et peut être accentué ; rien n'est sur le canevas (refonte, R6).
+
+## Le mélange sur trois écrans (26/12)
+
+Ta demande : « ecran rechercher (avec des résultats) , réglages et verdict ».
+
+- `melange-rechercher.html`, `melange-reglages.html`, `melange-verdict.html`, produits par `generer-melange.py` ; `planche-melange-trois-ecrans.png` : chaque écran d'aujourd'hui, puis son mélange.
+- Rechercher : champ creusé dans le bandeau aubergine, bouton d'effacement en relief, résultats en cartes en relief, vignettes creusées.
+- Réglages : cartes moelleuses ; interrupteurs à rail creusé (aubergine quand ils sont actifs) et bouton bombé ; rail éteint à 3,0:1.
+- Verdict : la carte garde sa couleur de verdict exacte (`#E7B93F`, texte noir à 11,4:1). Seuls changent l'arrondi, le contour (`#8A6A12`, 5,1:1) et la lèvre, dans un ton plus sombre de la même couleur. Photo creusée, jauge aux quatre couleurs de verdict, lignes en relief.
+- Limites : les mentions de statut des textes sont omises ; dans les réglages, deux descriptions sont raccourcies pour la maquette, sans valeur de proposition (les textes du prototype font foi) ; l'icône « Menu » est simplifiée ; rien n'est sur le canevas (refonte, R6).
