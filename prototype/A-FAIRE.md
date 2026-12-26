@@ -24,6 +24,15 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   - des propositions de textes, marquées « Proposition », au §3 du document.
 - **À toi** : les 9 points du §4 du document (48 px, contenances, « Type », texte agrandi, 15 et 112, figue du Menu, « interdit », titre, textes). Ensuite : je trace et j'applique selon R2. La validation du contrôle (`PR-3.8`, tâche 3.26) et les coches restent à toi.
 - **Rien n'est modifié** dans les planches, et rien n'est mis sur le canevas.
+- **Style graphique choisi** (ta réponse du 26/12 : « version 8.9 choisie. à appliquer à tout les écrans une fois la relecture globale faite ») :
+  - **lu comme** la rangée 8 de la planche de comparaison, « 9 · Claymorphisme, couleurs du prototype » (`propositions/2026-12-26-styles-ecran-produit/planche-toutes-les-versions.png` ; maquettes `style-9-claymorphisme-prototype-*.html`) ;
+  - cartes blanches moelleuses sur `#FAF8F4`, bandeau aubergine arrondi pour Rechercher, onglet actif en pastille aubergine, carte du verdict à sa couleur exacte ;
+  - **à faire après la relecture globale** (les choix de `PR-3.7`) : l'appliquer à tous les écrans. C'est une refonte : je montre d'abord un premier lot en captures (R6), puis j'applique selon R2.
+- **À régler au moment d'appliquer le style** :
+  - le faire **en même temps que le passage à 48 px** (point 1 du §4), puisque les deux touchent toutes les planches ;
+  - bords des cartes à 1,1:1 : les cartes se détachent par leur ombre, pas par un contour. WCAG 1.4.11 ne l'exige pas quand le texte désigne le contrôle ; à regarder aux tests ;
+  - l'onglet actif aubergine près d'un verdict reste l'écart admis par la décision 79 ;
+  - la planche des règles (`E0-Fondations`) devra décrire le nouveau style.
 
 **Mise à jour du 25/12, nuit : l'attente du premier catalogue (`TE212-E1`)** (ton message, d'après le fichier de travail `a_inscrire_registre_TE2-12_25_12_2026.md`, version 2, §3, lu à l'archive ; décision `TE28-D16` : le premier catalogue est téléchargé au premier lancement)
 - **Fait, en deux états nouveaux du gabarit « sans verdict »**, ajoutés à l'identique dans ses 9 copies, et **deux planches nouvelles** (page « Étape 3 », à droite de « Scan en attente ») :

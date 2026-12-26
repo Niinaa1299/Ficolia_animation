@@ -1076,3 +1076,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - interrupteurs des réglages : ils sont nommés par `aria-labelledby` ;
   - « , un changement à voir » : texte réservé aux lecteurs d'écran.
 - **Rien n'est modifié** dans les planches ni sur le canevas : 9 choix attendent la porteuse.
+- **Style choisi** (« version 8.9 choisie. à appliquer à tout les écrans une fois la relecture globale faite ») : lu comme la rangée 8 de la planche de comparaison, « 9 · Claymorphisme, couleurs du prototype ». À appliquer après la relecture globale, en même temps que le passage à 48 px (proposition), avec un premier lot montré d'abord en captures. Rien n'est modifié pour l'instant.

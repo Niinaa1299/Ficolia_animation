@@ -76,3 +76,10 @@ Ta demande : « fais une version avec renforcer les bords je les comparerais tou
 - `style-7-neumorphisme-prune-bords-…` (`-rechercher`, `-reglages`, `-verdict`), produits par `generer-neumorphisme-prune-bords.py` ; `planche-neumorphisme-prune-bords.png`.
 - Contour fin `#9A8C96` (1,5 px) sur chaque élément à toucher : cartes, résultats, lignes, boutons, retour, barre d'onglets, rail des interrupteurs. 3,0:1 sur `#FAF8F4` (WCAG 1.4.11). Relief doux, prune et couleur du verdict inchangés.
 - `planche-toutes-les-versions.png` : les trois écrans dans toutes les versions, une rangée par version (aujourd'hui ; mélange ; 6, 7 et 9 en couleurs propres ; 6, 7 et 9 aux couleurs du prototype ; 7 prune ; 7 prune et bords renforcés).
+
+## Choix de la porteuse (26/12)
+
+« version 8.9 choisie. à appliquer à tout les écrans une fois la relecture globale faite »
+
+- **Lu comme** la rangée 8 de `planche-toutes-les-versions.png` : « 9 · Claymorphisme, couleurs du prototype » (`style-9-claymorphisme-prototype-{rechercher,reglages,verdict}.html`, générateur `generer-trois-styles-prototype.py`).
+- **À appliquer à tous les écrans après la relecture globale** (`PR-3.7`). Un premier lot sera d'abord montré en captures (R6). Suivi : `prototype/A-FAIRE.md`, bloc du 26/12.
