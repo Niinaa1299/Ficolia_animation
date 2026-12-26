@@ -1,0 +1,7869 @@
+[
+ {
+  "planche": "E0-Fondations",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Ajouter aux favoris",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Retirer des favoris",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 144,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Plan",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 220,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Polices",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en largeur",
+    "texte": "Grossesse Lait corps nourrissant Marque exemple · 250 ml Com",
+    "de": 10
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Trace-1",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Trace-2",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Trace-3",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Trace-4",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Trace-5",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Trace-6",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Trace-7",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E0-Trace-8",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Accueil-Bienvenue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 1,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "mouvement = Réduit",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Accueil-Conditions",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Lire les conditions d'utilisation",
+    "l": 231,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Politique de confidentialité",
+    "l": 205,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "mouvement = Réduit",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Echelle",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Compris",
+    "l": 97,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Historique",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Compris",
+    "l": 97,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Info",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Compris",
+    "l": 97,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Menu",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Compris",
+    "l": 97,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en largeur",
+    "texte": "Scanner un produit Visez le code-barres Saisir le code-barre",
+    "de": 5
+   },
+   {
+    "type": "sort de l'écran",
+    "texte": "Compris"
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Scan",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Compris",
+    "l": 97,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Allaitement-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Toilette des seins : fiche de bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Code",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 3,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 15,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Allaitement-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Idee1",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 213,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 15,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Idee2",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 178,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 15,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Idee4",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 180,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 16,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Idee5",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 15,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ouverture-Arbre",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Ficolia",
+    "de": 54
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [
+    {
+     "nom": "fxo-descend",
+     "props": "transform",
+     "bouge": true
+    },
+    {
+     "nom": "fxo-part",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-monte",
+     "props": "transform,visibility,opacity",
+     "bouge": true
+    },
+    {
+     "nom": "fxo-monte",
+     "props": "transform,visibility,opacity",
+     "bouge": true
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-monte",
+     "props": "transform,visibility,opacity",
+     "bouge": true
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    }
+   ],
+   "videos": [
+    "c75203b214e2.mp4"
+   ],
+   "ecranChange": true
+  },
+  "mouvementReglage": {
+   "reglage": "mouvement = Réduit",
+   "anim": [
+    {
+     "nom": "fxo-part",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-part",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    }
+   ],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Ouverture-Arbre-Reduit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 0,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Ficolia",
+    "de": 54
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [
+    {
+     "nom": "fxo-part",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-part",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    }
+   ],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "mouvement = Réduit",
+   "anim": [
+    {
+     "nom": "fxo-part",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-part",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    },
+    {
+     "nom": "fxo-parait",
+     "props": "visibility,opacity",
+     "bouge": false
+    }
+   ],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Produit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Produit-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Scan",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Verdict",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E1-Verdict-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Allaitement-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Toilette des seins : fiche de bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Ingredients",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 15,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Ingredients-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Ingredients-Allaitement-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Ingredients-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Coller",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Par nom",
+    "l": 165,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Coller une liste",
+    "l": 165,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "span"
+   },
+   {
+    "libelle": "Coller",
+    "l": 83,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 11,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Produit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Type",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à la liste",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 14,
+  "coupeA": [
+   {
+    "type": "sort de l'écran",
+    "texte": "De quel type de produit s'agit-il ?"
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Verdict",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Produit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour aux résultats",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Produit-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour aux résultats",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Recherche",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-Aucun",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Effacer la recherche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-HorsLigne",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-HorsLigneCatalogue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-ListeA",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Effacer la recherche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Coller la liste des ingrédients",
+    "l": 358,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-ListeC",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Par nom",
+    "l": 165,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "span"
+   },
+   {
+    "libelle": "Coller une liste",
+    "l": 165,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-Resultats",
+  "contraste": [
+   {
+    "texte": "4 produits",
+    "fg": "#321C31",
+    "bg": "#4C2944",
+    "ratio": 1.27,
+    "px": 16,
+    "poids": 400,
+    "grand": false,
+    "desactive": false
+   }
+  ],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Effacer la recherche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "4 produits",
+    "de": 57
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Verdict",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-N1",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-N2",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-N3",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-N4",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-AvisService",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 1,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Code-DeuxProduits",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à la saisie du code",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Choisir le produit Le code 04120179 correspond à deux produi",
+    "de": 484
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Ingredients-Actualiser",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 15,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Ingredients-Incomplet",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 16,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Ingredients-TypeNonPrecise",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 15,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-MiseAJour",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 1,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-MiseAJour-Faite",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 1,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Actualiser",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-ActualiserHorsLigne",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-AutreVersion",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Coffret",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Incomplet",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Rappel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Voir l'avis officiel",
+    "l": 118,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Suspendu",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Type",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Modifier le type de produit",
+    "l": 71,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-TypeAPreciser",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Indiquer le type",
+    "l": 158,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Produit-TypeAutre",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Modifier le type de produit",
+    "l": 71,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Question",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Question-Recherche",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à la recherche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 14,
+  "coupeA": [
+   {
+    "type": "sort de l'écran",
+    "texte": "De quel type de produit s'agit-il ?"
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-QuestionSuggeree",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 3,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-QuestionSuggeree-Recherche",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à la recherche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Attente",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Catalogue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-CatalogueAttente",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Frontiere",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Inconnu",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-ListeAbsente",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-NonEvalue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-PasCosmetique",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Service",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 3,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Scan-Demande",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 6,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit Autoriser Ficolia à utiliser la caméra ? ",
+    "de": 84
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Scan-InfoAndroid",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 6,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Scan-Refus",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 6,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Scan-Reglages",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 6,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit La caméra se réactive dans les réglages d",
+    "de": 160
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-Actualiser",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "[Prototype : les données sont mises à jour]",
+    "l": 334,
+    "h": 47,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-ActualiserHorsLigne",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-Incomplet",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-Rappel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-TypeNonPrecise",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-TypeNonPrisEnCharge",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 2,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Ajouter ce produit Le code-barres lu 0 000000 000000 1 La fa",
+    "de": 418
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-CameraRefusee",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 3,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Ajouter ce produit Ficolia n'a pas accès à la caméra Vous po",
+    "de": 280
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Courriel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Recevoir un e-mail Ficolia vous préviendra si ce produit est",
+    "de": 439
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-CourrielOk",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Corriger l'adresse",
+    "l": 171,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Annuler l'avertissement",
+    "l": 213,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "C'est noté Ficolia vous préviendra si ce produit est publié.",
+    "de": 301
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Echec",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à la prise de vue",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Reprendre",
+    "l": 106,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Reprendre",
+    "l": 106,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Envoyees",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Photos envoyées Merci pour votre aide. Si le produit est pub",
+    "de": 226
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Face",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Flash",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 3,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Ingredients",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Flash",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Liste",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 2,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Photographier la liste 1 La liste d'ingrédients, en entier P",
+    "de": 207
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Relecture",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à la prise de vue",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Reprendre",
+    "l": 106,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Reprendre",
+    "l": 106,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Signalement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au signalement",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 2,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-SignalementIngredient",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au signalement",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 2,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Photo-SignalementProduit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au signalement",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 2,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Ajouter des photos Le code-barres lu 0 000000 000000 1 La fa",
+    "de": 202
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Signaler une erreur Lait corps nourrissant Marque exemple · ",
+    "de": 735
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Signaler une erreur Lait corps nourrissant Marque exemple · ",
+    "de": 735
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Echec",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Envoye",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Signalement envoyé Merci pour votre aide. Textes provisoires",
+    "de": 46
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Ingredient",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au signalement",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 11,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-IngredientAbsent",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à la liste",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-IngredientChoisi",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-IngredientEcrit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-IngredientJointes",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Reprendre les photos",
+    "l": 106,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Liste",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-ListeJointes",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Reprendre les photos",
+    "l": 106,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Message",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Produit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-ProduitJointes",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Reprendre les photos",
+    "l": 106,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Reaction",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "15",
+    "l": 18,
+    "h": 22,
+    "dansTexte": true,
+    "balise": "a"
+   },
+   {
+    "libelle": "112",
+    "l": 25,
+    "h": 22,
+    "dansTexte": true,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Réaction à un produit Merci de nous le dire. Nous sommes dés",
+    "de": 757
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Type",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-TypeChoisi",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Types",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au signalement",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Verdict",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au choix",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Modifier",
+    "l": 93,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Allaitement-Reevalue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Barre",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Lait corps nourrissant Marque exemple · 250 ml",
+    "de": 11
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Cercles",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Lait corps nourrissant Marque exemple · 250 ml",
+    "de": 11
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Curseur",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Lait corps nourrissant Marque exemple · 250 ml",
+    "de": 11
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Jauge",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Paliers",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Lait corps nourrissant Marque exemple · 250 ml",
+    "de": 11
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Attente",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Avertissement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Evalue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique-PhotosAReprendre",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Reevalue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Reevalues",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique-TypeAPreciser",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Vide",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Info-Bas-N1",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Info-Bas-N4",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Info-Entete-N3",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Info-Libelle-N1",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Info-Volet-N1",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Méthode",
+    "l": 66,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 11,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Ingredients",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 15,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Ingredients-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Produit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à l'historique",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Produit-Reevalue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à l'historique",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Recherche-HorsLigne",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Reglages",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Le détail des totaux, dans la politique de confide",
+    "l": 350,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 14,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Reglages-Arret",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Le détail des totaux, dans la politique de confide",
+    "l": 350,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 14,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Reglages-Confirmer",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Le détail des totaux, dans la politique de confide",
+    "l": 350,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 17,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Reglages-Efface",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Le détail des totaux, dans la politique de confide",
+    "l": 350,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "BUTTON",
+    "l": 60,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 14,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-SansVerdict-Faible",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-SansVerdict-Recherche",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 7,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Scan-Alerte",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   },
+   {
+    "type": "coupé en hauteur",
+    "texte": ", un changement à voir",
+    "de": 79
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Scan-Alertes",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   },
+   {
+    "type": "coupé en hauteur",
+    "texte": ", un changement à voir",
+    "de": 79
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Scan-AlertesArretees",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Scan-Evalue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   },
+   {
+    "type": "coupé en hauteur",
+    "texte": ", un changement à voir",
+    "de": 79
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Scan-PhotosAReprendre",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   },
+   {
+    "type": "coupé en hauteur",
+    "texte": ", un changement à voir",
+    "de": 79
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Scan-Repere",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Son de confirmation du scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Lampe torche",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Saisir le code-barres",
+    "l": 192,
+    "h": 46,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Scanner un produit",
+    "de": 122
+   },
+   {
+    "type": "coupé en hauteur",
+    "texte": ", un changement à voir",
+    "de": 79
+   }
+  ],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Verdict",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Verdict-Reevalue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Verdict-Reevalue-N3",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "J'ai déjà utilisé ce produit",
+    "l": 312,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E5-Verdict-Reevalue-N4",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "J'ai déjà utilisé ce produit",
+    "l": 312,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-BonnesPratiques-Themes",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-CGU",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-CGU-Accueil",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 1,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Confidentialite",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Confidentialite-Accueil",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 1,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Ecrire",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Ecrire-Echec",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Ecrire-Envoye",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Corriger l'adresse",
+    "l": 171,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Message envoyé Ficolia vous répondra à cette adresse : nom@e",
+    "de": 158
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Ecrire-Limite",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 4,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  },
+  "mouvementReglage": {
+   "reglage": "animation = Image fixe (réduire les animations)",
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Fiche-Crevasses",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour aux bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Fiche-DejaUtilise",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour aux bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "15",
+    "l": 17,
+    "h": 22,
+    "dansTexte": true,
+    "balise": "a"
+   },
+   {
+    "libelle": "112",
+    "l": 23,
+    "h": 22,
+    "dansTexte": true,
+    "balise": "a"
+   },
+   {
+    "libelle": "Signaler une réaction",
+    "l": 159,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Fiche-ToiletteSeins",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour aux bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-MentionsLegales",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Menu",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [],
+  "nbCibles": 12,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Methode",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au menu",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E6-Methode-Lexique",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour à la méthode",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E7-Allaitement",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Allaitement Huile essentielle de lavande vraie Lavandula ang",
+    "de": 6
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E7-Fiche",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 5,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E7-NonEvalue",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 6,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E7-Produit",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "E7-Verdict",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Huile essentielle de lavande vraie Lavandula angustifolia Ma",
+    "de": 92
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Baume",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 11,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Lait",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Contient du parfum",
+    "l": 208,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Spray",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Spray-Mention",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au verdict",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Produit-Baume",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Produit-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Produit-Lait",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Produit-Spray",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au scan",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "simulation (polices doublées)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-Incomplet",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Crevasses : fiche de bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 8,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Baume apaisant mamelons Marque essai · 15 ml",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-Jaune",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Crevasses : fiche de bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Compris",
+    "l": 97,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 11,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Touchez ce rond pour lire la fiche « Crevasses ». Texte prov",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-RenvoiLien",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Crevasses : fiche de bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Zone de tétée évaluée",
+    "l": 242,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Baume apaisant mamelons Marque essai · 15 ml",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-Vert",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Baume apaisant mamelons Marque essai · 15 ml",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-ZoneIncomplete",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Crevasses : fiche de bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Baume apaisant mamelons Marque essai · 15 ml",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Gel",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Toilette des seins : fiche de bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Gel-Icones",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Zone de tétée évaluée",
+    "l": 242,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Baume apaisant mamelons Marque essai · 15 ml",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Gel-Source",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 12,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Lait-Drapeau",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Zone de tétée non évaluée",
+    "l": 272,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Produit parfumé",
+    "l": 200,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Lait-Orange",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 9,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Lait-Sous",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Renvoi-Panneau",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Zone de tétée évaluée",
+    "l": 242,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Fermer",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   }
+  ],
+  "nbCibles": 13,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Baume apaisant mamelons Marque essai · 15 ml",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Renvoi-Photo",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Crevasses : fiche de bonnes pratiques",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Zone de tétée évaluée",
+    "l": 242,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Baume apaisant mamelons Marque essai · 15 ml",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Renvoi-Rond",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Zone de tétée évaluée",
+    "l": 242,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 10,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [
+   {
+    "type": "coupé en hauteur",
+    "texte": "Baume apaisant mamelons Marque essai · 15 ml",
+    "de": 37
+   }
+  ],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Spray",
+  "contraste": [],
+  "nonMesure": [],
+  "cibles": [
+   {
+    "libelle": "Retour au produit",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   },
+   {
+    "libelle": "Information sur ce niveau",
+    "l": 44,
+    "h": 44,
+    "dansTexte": false,
+    "desactive": false,
+    "balise": "button"
+   },
+   {
+    "libelle": "Signaler une erreur",
+    "l": 156,
+    "h": 44,
+    "dansTexte": false,
+    "balise": "a"
+   }
+  ],
+  "nbCibles": 11,
+  "coupeA": [],
+  "erreurs": [],
+  "grandMode": "réglage de la planche (200 %)",
+  "coupeB": [],
+  "erreursB": [],
+  "mouvementReduit": {
+   "anim": [],
+   "videos": [],
+   "ecranChange": false
+  }
+ }
+]

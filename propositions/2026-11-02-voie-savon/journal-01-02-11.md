@@ -1059,3 +1059,20 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **Styles 6, 7 et 9 aux couleurs du prototype** (« non reprend les couleurs du prototype ») : 9 maquettes et une planche. Bords : 3,0:1 (6), 1,3:1 (7), 1,1:1 (9). Deux valeurs de la planche, mal recopiées (1,2 et 1,05), ont été corrigées avant l'envoi. Rien sur le canevas.
 - **Neumorphisme avec le prune** (ta demande du 26/12) : prune pour le haut de Rechercher et l'onglet sélectionné, sur les trois écrans ; 3 maquettes et une planche. Bords toujours à 1,3:1. Rien sur le canevas.
 - **Neumorphisme, prune, bords renforcés** et **planche de toutes les versions** (« fais une version avec renforcer les bords je les comparerais toutes ») : contour `#9A8C96` à 3,0:1 sur les éléments à toucher ; planche de comparaison à 10 rangées. Rien sur le canevas.
+
+**26/12, 10 h : séance PR-3.7** (tâche planifiée ; document `propositions/2026-12-26-pr-3-7-controle-final/controle-final.md`)
+- **R1 et R3** : le canevas se lit, en version `1798272815-bd1c`, changée sans qu'aucun fichier change. Les 259 fichiers sont identiques au dépôt par empreinte, et aucun commentaire n'est nouveau.
+- **Contrôle final** : outil `outils/verification/controle-final.mjs`, 221 planches, trois rendus chacune (normal, texte à 200 %, mouvement réduit), plus une passe d'accessibilité.
+  - Mots interdits, contrastes, mouvement réduit, liens : rien à corriger.
+  - Zones à toucher : 401 sous 48 px.
+  - Texte agrandi : 3.6d toujours là, et la carte du produit coupe sa dernière ligne sur 13 planches.
+  - Copies : « Type à préciser » est resté dans 11 planches et le lexique. **C'est un oubli de ma part au lot 8 : je n'avais vérifié par script que les copies du gabarit de l'écran produit, pas celles de l'historique.**
+- **Skills de design** :
+  - cas limites : une contenance longue écrase le nom dans les listes (21 planches) ;
+  - critique : la figue de l'onglet « Menu » est visible près des verdicts, sans décision qui la couvre ;
+  - textes : 7 propositions.
+- **Fausses alertes écartées en route**, dites pour mémoire :
+  - « 4 produits » : message réservé aux lecteurs d'écran ;
+  - interrupteurs des réglages : ils sont nommés par `aria-labelledby` ;
+  - « , un changement à voir » : texte réservé aux lecteurs d'écran.
+- **Rien n'est modifié** dans les planches ni sur le canevas : 9 choix attendent la porteuse.

@@ -1,0 +1,3644 @@
+[
+ {
+  "planche": "E0-Fondations",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ce qui est figé pour la suite du prototype"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Plan",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Plan du prototype"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Polices",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Police d'interface — trois candidates"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Trace-1",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Fondations visuelles"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Trace-2",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Structure et mots"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Trace-3",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Entrée dans l'application"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Trace-4",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Le verdict"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Trace-5",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "La composition"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Trace-6",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Sans verdict, contribution, signalement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Trace-7",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Après le verdict"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E0-Trace-8",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Hors champ et bilan"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Accueil-Bienvenue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": false,
+    "autoplay": false
+   },
+   {
+    "cache": true,
+    "boucle": false,
+    "autoplay": false
+   }
+  ],
+  "h1": [
+   "Bienvenue sur Ficolia"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Accueil-Conditions",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": false,
+    "autoplay": false
+   },
+   {
+    "cache": true,
+    "boucle": false,
+    "autoplay": false
+   }
+  ],
+  "h1": [
+   "Conditions d'utilisation"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Echelle",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Historique",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Info",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Menu",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Aide-Scan",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Allaitement-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Code",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Saisir le code-barres"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Allaitement-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Idee1",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Idee2",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Idee4",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ingredients-Idee5",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ouverture-Arbre",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": false,
+    "autoplay": false
+   },
+   {
+    "cache": true,
+    "boucle": false,
+    "autoplay": false
+   }
+  ],
+  "h1": [],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Ouverture-Arbre-Reduit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": false,
+    "autoplay": false
+   },
+   {
+    "cache": true,
+    "boucle": false,
+    "autoplay": false
+   }
+  ],
+  "h1": [],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Produit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Produit-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Gel douche surgras"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Scan",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Verdict",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E1-Verdict-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Allaitement-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Ingredients",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Ingredients-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Ingredients-Allaitement-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Ingredients-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Coller",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Produit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Nom indiqué : Lait corps douceur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Type",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "De quel type de produit s'agit-il ?"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Liste-Verdict",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Produit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Produit-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Gel douche surgras"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Recherche",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-Aucun",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-HorsLigne",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-HorsLigneCatalogue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-ListeA",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-ListeC",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Recherche-Resultats",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Verdict",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-N1",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-N2",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-N3",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E2-Verdict-N4",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-AvisService",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Information sur un incident de sécurité"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Code-DeuxProduits",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Choisir le produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Ingredients-Actualiser",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Ingredients-Incomplet",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Ingredients-TypeNonPrecise",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-MiseAJour",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Une nouvelle version vous attend."
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-MiseAJour-Faite",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "[Titre à écrire]"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Actualiser",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-ActualiserHorsLigne",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-AutreVersion",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Coffret",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Coffret découverte"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Incomplet",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Rappel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Suspendu",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-Type",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps hydratant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-TypeAPreciser",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps hydratant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Produit-TypeAutre",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps hydratant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Question",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "De quel type de produit s'agit-il ?"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Question-Recherche",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "De quel type de produit s'agit-il ?"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-QuestionSuggeree",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ce produit est-il un lait corps ?"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-QuestionSuggeree-Recherche",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ce produit est-il un lait corps ?"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Attente",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Pas de connexion"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Catalogue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ficolia installe son catalogue"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-CatalogueAttente",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ficolia installe son catalogue"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Frontiere",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Produit d'exemple"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Inconnu",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Nous ne connaissons pas ce produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-ListeAbsente",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-NonEvalue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Crème mains réparatrice"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-PasCosmetique",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Gel hydroalcoolique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-SansVerdict-Service",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Ficolia fait une pause."
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Scan-Demande",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Scan-InfoAndroid",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Scan-Refus",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Scan-Reglages",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-Actualiser",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-ActualiserHorsLigne",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-Incomplet",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-Rappel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-TypeNonPrecise",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E3-Verdict-TypeNonPrisEnCharge",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ajouter ce produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-CameraRefusee",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ajouter ce produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Courriel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Recevoir un e-mail"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-CourrielOk",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "C'est noté"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Echec",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Vos photos"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Envoyees",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Photos envoyées"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Face",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Face avant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Ingredients",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Liste d'ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Liste",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Photographier la liste"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Relecture",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Vos photos"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-Signalement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Photographier la liste"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-SignalementIngredient",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Photographier la liste"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Photo-SignalementProduit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ajouter des photos"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Echec",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Envoye",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Signalement envoyé"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Ingredient",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédient concerné"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-IngredientAbsent",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédient absent"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-IngredientChoisi",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-IngredientEcrit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-IngredientJointes",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Liste",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-ListeJointes",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Message",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Produit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-ProduitJointes",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Reaction",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Réaction à un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Type",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-TypeChoisi",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Types",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Type de produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E4-Signalement-Verdict",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Signaler une erreur"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Allaitement-Reevalue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Barre",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Cercles",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Curseur",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Jauge",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Echelle-Paliers",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Attente",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Avertissement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Evalue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique-PhotosAReprendre",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Reevalue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Reevalues",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique-TypeAPreciser",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Historique-Vide",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Historique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Info-Bas-N1",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Info-Bas-N4",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Info-Entete-N3",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Info-Libelle-N1",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Info-Volet-N1",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Ingredients",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Ingredients-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Produit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Produit-Reevalue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Recherche-HorsLigne",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Rechercher"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Reglages",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Réglages"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Reglages-Arret",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Réglages"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Reglages-Confirmer",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Réglages"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Reglages-Efface",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Réglages"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-SansVerdict-Faible",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Connexion insuffisante"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-SansVerdict-Recherche",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Recherche du produit…"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Scan-Alerte",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Scan-Alertes",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Scan-AlertesArretees",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Scan-Evalue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Scan-PhotosAReprendre",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Scan-Repere",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Scanner un produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Verdict",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Verdict-Reevalue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Verdict-Reevalue-N3",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E5-Verdict-Reevalue-N4",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-BonnesPratiques-Themes",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Bonnes pratiques"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-CGU",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Conditions d'utilisation"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-CGU-Accueil",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Conditions d'utilisation"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Confidentialite",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Politique de confidentialité"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Confidentialite-Accueil",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Politique de confidentialité"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Ecrire",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Nous écrire"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Ecrire-Echec",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Nous écrire"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Ecrire-Envoye",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [
+   {
+    "cache": true,
+    "boucle": true,
+    "autoplay": true
+   }
+  ],
+  "h1": [
+   "Message envoyé"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Ecrire-Limite",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Nous écrire"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": false,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Fiche-Crevasses",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Crevasses"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Fiche-DejaUtilise",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "J'ai déjà utilisé ce produit"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Fiche-ToiletteSeins",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Toilette des seins"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-MentionsLegales",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Mentions légales"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Menu",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Menu"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Methode",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "À propos et méthode"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E6-Methode-Lexique",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lexique"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E7-Allaitement",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E7-Fiche",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Liste d'ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E7-NonEvalue",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Huile essentielle de lavande vraie"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E7-Produit",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Huile essentielle de lavande vraie"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "E7-Verdict",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Grossesse"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Baume",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Lait",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Spray",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Ingredients-Spray-Mention",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Ingrédients"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Produit-Baume",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Baume apaisant mamelons"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Produit-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Gel douche surgras"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Produit-Lait",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Lait corps nourrissant"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Produit-Spray",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Spray solaire corps"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-Incomplet",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-Jaune",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-RenvoiLien",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-Vert",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Baume-ZoneIncomplete",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Gel",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Gel-Icones",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Gel-Source",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Lait-Drapeau",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Lait-Orange",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Lait-Sous",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Renvoi-Panneau",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Renvoi-Photo",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Renvoi-Rond",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ },
+ {
+  "planche": "EA-Verdict-Spray",
+  "lang": "fr",
+  "sansNom": [],
+  "imgs": [],
+  "svgsNonMasques": 0,
+  "videos": [],
+  "h1": [
+   "Allaitement"
+  ],
+  "saut": false,
+  "roles": {
+   "nav": true,
+   "main": false
+  }
+ }
+]

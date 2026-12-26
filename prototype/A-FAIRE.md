@@ -6,6 +6,25 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 26/12 : séance `PR-3.7`, contrôle final et relecture des textes déposés, présentés, en attente de tes choix** (tâche planifiée `trig_01TBUTqwXv28ZhqAqe6W4tmh` ; document : `propositions/2026-12-26-pr-3-7-controle-final/controle-final.md`)
+- **R1 et R3** : le canevas se lit (version `1798272815-bd1c`). Les 259 fichiers sont identiques au dépôt par empreinte, et aucun commentaire n'est nouveau : rien à rapatrier.
+- **Contrôle final (tâche 3.25), fait** sur les 221 planches avec un outil nouveau, `outils/verification/controle-final.mjs` :
+  - aucune erreur au rendu ;
+  - aucun mot interdit, aucune promesse et aucune supposition dans les textes affichés ; « interdit dans les cosmétiques » reste à confirmer (CT32-D13) ;
+  - aucun échec de contraste sur le texte visible ;
+  - mouvement réduit respecté ;
+  - liens et boutons sains.
+- **Défauts trouvés** :
+  - **401 zones à toucher sous 48 × 48 px**, presque toutes à 44 px. La planche des règles dit encore 44 ;
+  - **texte agrandi** : la bulle de l'échelle (3.6d) et la carte du produit sur 13 planches ; les écrans de confirmation ne défilent pas ;
+  - **copies** : « Type à préciser » est resté dans 11 planches et le lexique, un oubli du lot 8 (D35) ; le titre de la question du type a une largeur forcée dans 2 copies.
+- **Skills de design** (accessibilité, cas limites, critique, textes), pour vérifier et critiquer seulement :
+  - dans les listes, une contenance longue écrase le nom (21 planches) ;
+  - la figue de l'onglet « Menu » est visible près des verdicts, et aucune décision ne la couvre (la décision 79 ne vise que l'onglet actif) ;
+  - des propositions de textes, marquées « Proposition », au §3 du document.
+- **À toi** : les 9 points du §4 du document (48 px, contenances, « Type », texte agrandi, 15 et 112, figue du Menu, « interdit », titre, textes). Ensuite : je trace et j'applique selon R2. La validation du contrôle (`PR-3.8`, tâche 3.26) et les coches restent à toi.
+- **Rien n'est modifié** dans les planches, et rien n'est mis sur le canevas.
+
 **Mise à jour du 25/12, nuit : l'attente du premier catalogue (`TE212-E1`)** (ton message, d'après le fichier de travail `a_inscrire_registre_TE2-12_25_12_2026.md`, version 2, §3, lu à l'archive ; décision `TE28-D16` : le premier catalogue est téléchargé au premier lancement)
 - **Fait, en deux états nouveaux du gabarit « sans verdict »**, ajoutés à l'identique dans ses 9 copies, et **deux planches nouvelles** (page « Étape 3 », à droite de « Scan en attente ») :
   - `E3-SansVerdict-Catalogue` : « Ficolia installe son catalogue » ; « Votre scan est bien enregistré : le résultat s'affichera ici dès que le catalogue sera installé. » ; code lu ;
@@ -547,7 +566,7 @@ Elles débloquent des modifications de planches. Pour chacune, tu peux répondre
 | N° | Tâche | Qui | Durée | Dépend de | État |
 | --- | --- | --- | --- | --- | --- |
 | 3.24 | La séance de design dédiée (`PR-3.6`, `T-373` : « le design est jugé moche, une session dédiée est prévue ») | toi | 4 h | 3.13 à 3.15 | **`PR-3.6` coché par toi le 24/11** |
-| 3.25 | Le contrôle final (`PR-3.7`) : mots interdits, contrastes (4,5:1), cibles de 44 px, texte agrandi, mouvement réduit, liens et boutons, cohérence entre les copies d'un même gabarit, sur les 189 planches ; dont la bulle de l'échelle en texte agrandi (3.6d) | Claude | 2 h | 3.24 | **Zones à toucher : au moins 48 × 48 px** (ta décision du 25/12, 19 h 42 ; remplace « cibles de 44 px » dans la consigne du contrôle), planche des règles `E0-Fondations` comprise, qui dit encore « Au moins 44 × 44 px. ». **séance du samedi 26/12, avec la relecture des textes déposés pendant PR-3.13** (24/12 : « correspondra à PR3 .7 » ; tâche planifiée `trig_01TBUTqwXv28ZhqAqe6W4tmh`) ; à faire sur les 218 planches du dépôt (10/12 : 212). La relecture du 09/12 en couvre une partie : les textes des 180 planches de la version de test (mots interdits, règles du brief, fautes ; `propositions/2026-12-09-relecture-version-de-test/relecture.md`). Restent, sur toutes les planches : contrastes, cibles, texte agrandi, mouvement réduit, liens et boutons, cohérence des copies |
+| 3.25 | Le contrôle final (`PR-3.7`) : mots interdits, contrastes (4,5:1), cibles de 44 px, texte agrandi, mouvement réduit, liens et boutons, cohérence entre les copies d'un même gabarit, sur les 189 planches ; dont la bulle de l'échelle en texte agrandi (3.6d) | Claude | 2 h | 3.24 | **Zones à toucher : au moins 48 × 48 px** (ta décision du 25/12, 19 h 42 ; remplace « cibles de 44 px » dans la consigne du contrôle), planche des règles `E0-Fondations` comprise, qui dit encore « Au moins 44 × 44 px. ». **fait le 26/12** (`propositions/2026-12-26-pr-3-7-controle-final/controle-final.md`, outil `outils/verification/controle-final.mjs` ; défauts et choix à faire : §4 du document) ; **séance du samedi 26/12, avec la relecture des textes déposés pendant PR-3.13** (24/12 : « correspondra à PR3 .7 » ; tâche planifiée `trig_01TBUTqwXv28ZhqAqe6W4tmh`) ; à faire sur les 218 planches du dépôt (10/12 : 212). La relecture du 09/12 en couvre une partie : les textes des 180 planches de la version de test (mots interdits, règles du brief, fautes ; `propositions/2026-12-09-relecture-version-de-test/relecture.md`). Restent, sur toutes les planches : contrastes, cibles, texte agrandi, mouvement réduit, liens et boutons, cohérence des copies |
 | 3.26 | Valider le contrôle final (`PR-3.8`) | toi | 2 h | 3.25 | à faire |
 
 ---
