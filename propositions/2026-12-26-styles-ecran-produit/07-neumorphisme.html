@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Écran produit — Neumorphisme</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box} html,body{margin:0}
+body{font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.ecran{position:relative;width:390px;height:844px;overflow:hidden;display:flex;flex-direction:column;padding:50px 20px 0 20px}
+.retour{width:48px;height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;border:1px solid transparent;flex-shrink:0;font:inherit}
+.photo{margin-top:14px;height:270px;border-radius:24px;position:relative;display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden}
+.nom{margin:22px 0 0 0;text-align:center;font-size:28px;line-height:1.15;font-weight:700}
+.marque{margin:8px 0 0 0;text-align:center;font-size:17px}
+.etiquette{margin:24px 0 8px 0;font-size:15px;font-weight:700}
+.lignes{display:flex;flex-direction:column;border-radius:16px;overflow:hidden}
+.ligne{min-height:60px;padding:0 18px 0 22px;display:flex;align-items:center;justify-content:space-between;font-size:19px;font-weight:500;text-decoration:none}
+.bouton{margin-top:26px;min-height:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;text-decoration:none}
+.onglets{position:absolute;left:16px;right:16px;bottom:26px;padding:8px;border-radius:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.onglets a{min-height:56px;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;text-decoration:none}
+
+body{background:#E6E9EF}.ecran{background:#E6E9EF;color:#2E2A36}
+.retour{background:#E6E9EF;color:#2E2A36;box-shadow:6px 6px 12px #C5C9D1,-6px -6px 12px #FFFFFF}
+.photo{background:#E6E9EF;box-shadow:inset 8px 8px 16px #C8CCD4,inset -8px -8px 16px #FFFFFF}
+.marque{color:#5C5868}.etiquette{color:#5C5868}
+.lignes{gap:14px;overflow:visible}
+.ligne{border-radius:18px;background:#E6E9EF;color:#2E2A36;box-shadow:7px 7px 14px #C5C9D1,-7px -7px 14px #FFFFFF}
+.bouton{background:#E6E9EF;color:#2E2A36;box-shadow:7px 7px 14px #C5C9D1,-7px -7px 14px #FFFFFF}
+.onglets{background:#E6E9EF;box-shadow:8px 8px 18px #C5C9D1,-8px -8px 18px #FFFFFF}.onglets a{color:#5C5868}.onglets a.actif{color:#4C2944;box-shadow:inset 5px 5px 10px #C5C9D1,inset -5px -5px 10px #FFFFFF}
+</style></head><body><div class="ecran">
+<button class="retour" type="button" aria-label="Retour"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="photo" role="img" aria-label="Photo du produit"><svg width="200" height="240" viewBox="0 0 200 240" aria-hidden="true"><defs><filter id="nm" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="7" dy="7" stdDeviation="6" flood-color="#C2C6CE"/><feDropShadow dx="-7" dy="-7" stdDeviation="6" flood-color="#FFFFFF"/></filter></defs><g filter="url(#nm)">
+<rect x="92" y="18" width="62" height="11" rx="5" fill="#E6E9EF" stroke="none" stroke-width="0"/>
+<rect x="90" y="20" width="16" height="30" rx="3" fill="#E6E9EF" stroke="none" stroke-width="0"/>
+<rect x="76" y="46" width="44" height="22" rx="8" fill="#E6E9EF" stroke="none" stroke-width="0"/>
+<rect x="52" y="64" width="92" height="160" rx="26" fill="#E6E9EF" stroke="none" stroke-width="0"/>
+<rect x="66" y="112" width="64" height="64" rx="10" fill="#E6E9EF" stroke="none" stroke-width="0.0"/>
+<rect x="76" y="128" width="44" height="6" rx="3" fill="rgba(0,0,0,0.25)"/><rect x="76" y="142" width="30" height="4" rx="2" fill="rgba(0,0,0,0.18)" opacity="0.7"/>
+</g></svg></div>
+<h1 class="nom">Lait corps nourrissant</h1><p class="marque">Marque exemple · 250 ml</p>
+<p class="etiquette">Voir le verdict</p>
+<div class="lignes"><a class="ligne" href="#">Grossesse <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="ligne" href="#">Allaitement <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+<a class="bouton" href="#">Ce n'est pas ce produit</a>
+<nav class="onglets" aria-label="Navigation principale"><a href="#" aria-current="true" class="actif"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"/></svg><span>Scanner</span></a><a href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg><span>Rechercher</span></a><a href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/><path d="M12 8v4l3 2"/></svg><span>Historique</span></a><a href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 2 4 4 5.5 7.5A6 6 0 0 1 12 20a6 6 0 0 1-5.5-9.5C8 7 11 5 12 3z"/><path d="M12 11v5M10 13.5l2 1.5 2-1.5"/></svg><span>Menu</span></a></nav></div></body></html>

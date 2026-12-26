@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Écran produit — 3D hyperréaliste</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box} html,body{margin:0}
+body{font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.ecran{position:relative;width:390px;height:844px;overflow:hidden;display:flex;flex-direction:column;padding:50px 20px 0 20px}
+.retour{width:48px;height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;border:1px solid transparent;flex-shrink:0;font:inherit}
+.photo{margin-top:14px;height:270px;border-radius:24px;position:relative;display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden}
+.nom{margin:22px 0 0 0;text-align:center;font-size:28px;line-height:1.15;font-weight:700}
+.marque{margin:8px 0 0 0;text-align:center;font-size:17px}
+.etiquette{margin:24px 0 8px 0;font-size:15px;font-weight:700}
+.lignes{display:flex;flex-direction:column;border-radius:16px;overflow:hidden}
+.ligne{min-height:60px;padding:0 18px 0 22px;display:flex;align-items:center;justify-content:space-between;font-size:19px;font-weight:500;text-decoration:none}
+.bouton{margin-top:26px;min-height:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;text-decoration:none}
+.onglets{position:absolute;left:16px;right:16px;bottom:26px;padding:8px;border-radius:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.onglets a{min-height:56px;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;text-decoration:none}
+
+body{background:#1C1A1E}.ecran{background:radial-gradient(120% 70% at 50% 18%,#3A3438 0%,#1C1A1E 70%);color:#F4EEF0}
+.retour{background:linear-gradient(160deg,#4A4448,#2A2629);color:#F4EEF0;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 6px 14px rgba(0,0,0,.5)}
+.photo{background:radial-gradient(90% 80% at 50% 30%,#5B5458 0%,#2B272A 75%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 20px 40px rgba(0,0,0,.55)}
+.marque{color:#C9BFC4}.etiquette{color:#C9BFC4}
+.lignes{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.ligne{color:#F4EEF0}.ligne+.ligne{border-top:1px solid rgba(255,255,255,.12)}
+.bouton{color:#F4EEF0;border:1.5px solid rgba(244,238,240,.55)}
+.onglets{background:rgba(40,36,39,.85);border:1px solid rgba(255,255,255,.12);box-shadow:0 12px 30px rgba(0,0,0,.6)}
+.onglets a{color:#C9BFC4}.onglets a.actif{background:linear-gradient(160deg,#6A4A63,#4C2944);color:#FFF7F0;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+</style></head><body><div class="ecran">
+<button class="retour" type="button" aria-label="Retour"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="photo" role="img" aria-label="Photo du produit"><svg width="200" height="240" viewBox="0 0 200 240" aria-hidden="true"><defs>
+<linearGradient id="c1" x1="0" x2="1"><stop offset="0" stop-color="#BDB6B9"/><stop offset=".22" stop-color="#FBF8F9"/><stop offset=".45" stop-color="#E9E3E6"/><stop offset=".8" stop-color="#9C9497"/><stop offset="1" stop-color="#6F686B"/></linearGradient>
+<linearGradient id="b1" x1="0" x2="1"><stop offset="0" stop-color="#2A2628"/><stop offset=".3" stop-color="#8C8487"/><stop offset=".55" stop-color="#3E393C"/><stop offset="1" stop-color="#151314"/></linearGradient>
+<linearGradient id="e1" x1="0" x2="1"><stop offset="0" stop-color="#D8CFD3"/><stop offset=".4" stop-color="#F6F1F3"/><stop offset="1" stop-color="#B7AEB2"/></linearGradient>
+<radialGradient id="o1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="rgba(0,0,0,.55)"/><stop offset="1" stop-color="rgba(0,0,0,0)"/></radialGradient></defs><g>
+<rect x="92" y="18" width="62" height="11" rx="5" fill="url(#b1)" stroke="none" stroke-width="0"/>
+<rect x="90" y="20" width="16" height="30" rx="3" fill="url(#b1)" stroke="none" stroke-width="0"/>
+<rect x="76" y="46" width="44" height="22" rx="8" fill="url(#b1)" stroke="none" stroke-width="0"/>
+<rect x="52" y="64" width="92" height="160" rx="26" fill="url(#c1)" stroke="none" stroke-width="0"/>
+<rect x="66" y="112" width="64" height="64" rx="10" fill="url(#e1)" stroke="none" stroke-width="0.0"/>
+<rect x="76" y="128" width="44" height="6" rx="3" fill="rgba(0,0,0,0.25)"/><rect x="76" y="142" width="30" height="4" rx="2" fill="rgba(0,0,0,0.18)" opacity="0.7"/>
+<ellipse cx="98" cy="230" rx="62" ry="8" fill="url(#o1)"/><rect x="60" y="74" width="10" height="140" rx="5" fill="rgba(255,255,255,.75)"/></g></svg></div>
+<h1 class="nom">Lait corps nourrissant</h1><p class="marque">Marque exemple · 250 ml</p>
+<p class="etiquette">Voir le verdict</p>
+<div class="lignes"><a class="ligne" href="#">Grossesse <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="ligne" href="#">Allaitement <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></div>
+<a class="bouton" href="#">Ce n'est pas ce produit</a>
+<nav class="onglets" aria-label="Navigation principale"><a href="#" aria-current="true" class="actif"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"/></svg><span>Scanner</span></a><a href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg><span>Rechercher</span></a><a href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/><path d="M12 8v4l3 2"/></svg><span>Historique</span></a><a href="#"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 2 4 4 5.5 7.5A6 6 0 0 1 12 20a6 6 0 0 1-5.5-9.5C8 7 11 5 12 3z"/><path d="M12 11v5M10 13.5l2 1.5 2-1.5"/></svg><span>Menu</span></a></nav></div></body></html>

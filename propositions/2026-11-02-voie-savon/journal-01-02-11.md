@@ -1046,3 +1046,9 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **Vérifié** : rendus et comparaison au pixel. Les écarts sur les trois copies animées viennent de la vidéo, chacun confirmé par un nouveau rendu.
 - **Non fait** : le canevas, sans ton accord (R6) ; les états E2 à E7.
 - **`TE212-E1` sur le canevas** (« Ajouter au canevas ») : R3 (version inchangée) ; 13 fichiers envoyés ; version `1798243042-e0a4` ; relus, identiques.
+
+### 26/12 : l'écran produit dans 11 styles
+
+- **Ta demande** : « choisis un écran du prototype et décline le moi dans chaque style », avec 10 images de référence et une vidéo.
+- **Fait** : 11 maquettes de l'écran produit et une planche de comparaison (`propositions/2026-12-26-styles-ecran-produit/`). Pour chaque style, ce qu'il heurte : thème sombre (1) ; polices hors marque pour le titre (2, 3, 5, 8, 11) ; décor dans la photo (2, 4, 10, 11) ; titre trop pâle, 2,7:1 (3) ; bords des cartes invisibles, 1,4:1 et 1,1:1 (7, 9) ; teintes voisines des couleurs de verdict (2, 4, 11).
+- **Non fait** : le canevas (refonte, R6) ; la vidéo, hors des 11 styles.
