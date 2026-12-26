@@ -60,3 +60,11 @@ Ta réponse : « non reprend les couleurs du prototype ».
 - Couleurs : `#FFFFFF`, `#FAF8F4`, `#E7E1DA`, aubergine `#4C2944`, textes `#321C31` et `#6E5A6B` ; `#FFF7F0` seulement pour le texte sur aubergine (le brief le réserve au hors-interface en surface). Ombres et dégradés tirés de ces couleurs. Carte du verdict : couleur exacte.
 - Bords des éléments à toucher (WCAG 1.4.11, 3:1) : 6, contour `#9A8C96`, 3,0:1 sur `#FAF8F4` et 3,2:1 sur blanc ; 7, 1,3:1 ; 9, 1,1:1.
 - Les versions aux couleurs propres à chaque style restent dans le dossier (`style-6-skeuomorphisme-…` sans « prototype »).
+
+## Neumorphisme avec le prune (26/12)
+
+Ta demande : « fais une version neumorphism avec le prune pour la partie haute de l'acran rechercher et la selction de l'onglet en bas de l'écran ».
+
+- `style-7-neumorphisme-prune-…` (`-rechercher`, `-reglages`, `-verdict`), produits par `generer-neumorphisme-prune.py` ; `planche-neumorphisme-prune.png`.
+- Prune `#4C2944` : le haut de Rechercher (champ blanc creusé, 12,3:1 contre le bandeau ; liste en feuille arrondie qui remonte sur le bandeau) et l'onglet sélectionné, enfoncé, libellé `#FFF7F0` à 11,6:1.
+- Le reste est inchangé : relief et creux doux, bords à 1,3:1 (sous 3:1, WCAG 1.4.11) ; carte du verdict à sa couleur exacte.
