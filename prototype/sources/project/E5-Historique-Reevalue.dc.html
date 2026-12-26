@@ -142,7 +142,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 3px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Produit inconnu</span>
 <span style="font-size: 15px; line-height: 1.3; color: #6E5A6B">Code lu : 0 000000 000000</span>
-<span style="align-self: flex-start; margin-top: 3px; padding: 2px 10px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #6E5A6B; font-size: 14px; line-height: 1.3">Avertissement par e-mail</span>
+<span style="align-self: flex-start; margin-top: 3px; padding: 2px 10px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #6E5A6B; font-size: 14px; line-height: 1.3">E-mail prévu</span>
 </span>
 </button>
 </li>
@@ -275,7 +275,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <span style="align-self: flex-start; margin-top: 3px; padding: 2px 10px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #6E5A6B; font-size: 14px; line-height: 1.3">Pas encore évalué</span>
 </sc-if>
 <sc-if value="{{item.isTypeAP}}" hint-placeholder-val="{{ false }}">
-<span style="align-self: flex-start; margin-top: 3px; padding: 2px 10px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #6E5A6B; font-size: 14px; line-height: 1.3">Type à préciser</span>
+<span style="align-self: flex-start; margin-top: 3px; padding: 2px 10px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #6E5A6B; font-size: 14px; line-height: 1.3">Type de produit à préciser</span>
 </sc-if>
 </span>
 <span style="flex-shrink: 0; font-size: 17px; font-weight: 700; line-height: 1.3; white-space: nowrap">{{item.contenance}}</span>
@@ -317,7 +317,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <span style="align-self: flex-start; margin-top: 3px; padding: 2px 10px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #6E5A6B; font-size: 14px; line-height: 1.3">Pas encore évalué</span>
 </sc-if>
 <sc-if value="{{item.isTypeAP}}" hint-placeholder-val="{{ false }}">
-<span style="align-self: flex-start; margin-top: 3px; padding: 2px 10px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #6E5A6B; font-size: 14px; line-height: 1.3">Type à préciser</span>
+<span style="align-self: flex-start; margin-top: 3px; padding: 2px 10px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #6E5A6B; font-size: 14px; line-height: 1.3">Type de produit à préciser</span>
 </sc-if>
 </span>
 <span style="flex-shrink: 0; font-size: 17px; font-weight: 700; line-height: 1.3; white-space: nowrap">{{item.contenance}}</span>
@@ -388,12 +388,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <sc-if value="{{vAvert}}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia vous préviendra si ce produit est publié.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre adresse n'est pas gardée sur ce téléphone.</p>
-<button type="button" sc-camel-on-click="{{demanderAnnulation}}" style="margin-top: 6px; min-height: 52px; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Annuler l'avertissement</button>
+<button type="button" sc-camel-on-click="{{demanderAnnulation}}" style="margin-top: 6px; min-height: 52px; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Annuler l'e-mail</button>
 </sc-if>
 <sc-if value="{{vConfirm}}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia ne vous écrira pas au sujet de ce produit, et votre adresse sera effacée.</p>
-<button type="button" sc-camel-on-click="{{confirmerAnnulation}}" style="margin-top: 6px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Annuler l'avertissement</button>
-<button type="button" sc-camel-on-click="{{garderAvert}}" style="min-height: 52px; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Garder l'avertissement</button>
+<button type="button" sc-camel-on-click="{{confirmerAnnulation}}" style="margin-top: 6px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Annuler l'e-mail</button>
+<button type="button" sc-camel-on-click="{{garderAvert}}" style="min-height: 52px; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Garder l'e-mail</button>
 </sc-if>
 <sc-if value="{{vFait}}" hint-placeholder-val="{{ false }}">
 <p role="status" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">{{messageFait}}</p>
@@ -716,7 +716,7 @@ class Component extends DCLogic {
     var volet = st.volet || null;
     var retire = !!st.retire, annule = !!st.annule;
     var plusRien = this.props.annulation === 'Plus rien à annuler';
-    var TITRES = { reprise: 'Photos à reprendre', avert: 'Avertissement par e-mail', confirm: 'Annuler l\'avertissement ?', fait: 'Avertissement par e-mail' };
+    var TITRES = { reprise: 'Photos à reprendre', avert: 'E-mail prévu', confirm: 'Annuler l\'e-mail prévu ?', fait: 'E-mail prévu' };
     return {
       isList: view !== 'product',
       isProduct: view === 'product',
@@ -728,7 +728,7 @@ class Component extends DCLogic {
       repriseFin: d === 9 && retire,
       avertActif: d === 10 && !annule,
       avertFin: d === 10 && annule,
-      finTexte: d === 9 ? 'Rappel retiré.' : (plusRien ? 'Plus d\'avertissement en attente.' : 'Avertissement annulé.'),
+      finTexte: d === 9 ? 'Rappel retiré.' : (plusRien ? 'Plus d\'e-mail prévu.' : 'E-mail annulé.'),
       ouvrirReprise: function () { self.setState({ volet: 'reprise', touched: true }); },
       ouvrirAvert: function () { self.setState({ volet: 'avert', touched: true }); },
       voletOn: !!volet && view !== 'product',

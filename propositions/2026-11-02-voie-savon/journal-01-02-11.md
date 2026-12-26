@@ -1066,7 +1066,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - Mots interdits, contrastes, mouvement réduit, liens : rien à corriger.
   - Zones à toucher : 401 sous 48 px.
   - Texte agrandi : 3.6d toujours là, et la carte du produit coupe sa dernière ligne sur 13 planches.
-  - Copies : « Type à préciser » est resté dans 11 planches et le lexique. **L'écart précédait le lot 8** (vérifié dans l'historique git) : `E5-Historique-TypeAPreciser` portait déjà « Type du produit à préciser », les autres copies « Type à préciser » (décision 156). Le lot 8 a corrigé la forme relevée par CT-3.2 là où elle était, sans voir que les autres copies disaient autre chose. Une première explication, écrite trop vite dans ce journal, a été corrigée avant l'envoi.
+  - Copies : « Type à préciser » est resté dans 11 planches, lexique compris. **L'écart précédait le lot 8** (vérifié dans l'historique git) : `E5-Historique-TypeAPreciser` portait déjà « Type du produit à préciser », les autres copies « Type à préciser » (décision 156). Le lot 8 a corrigé la forme relevée par CT-3.2 là où elle était, sans voir que les autres copies disaient autre chose. Une première explication, écrite trop vite dans ce journal, a été corrigée avant l'envoi.
 - **Skills de design** :
   - cas limites : une contenance longue écrase le nom dans les listes (21 planches) ;
   - critique : la figue de l'onglet « Menu » est visible près des verdicts, sans décision qui la couvre ;
@@ -1077,3 +1077,9 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - « , un changement à voir » : texte réservé aux lecteurs d'écran.
 - **Rien n'est modifié** dans les planches ni sur le canevas : 9 choix attendent la porteuse.
 - **Style choisi** (« version 8.9 choisie. à appliquer à tout les écrans une fois la relecture globale faite ») : lu comme la rangée 8 de la planche de comparaison, « 9 · Claymorphisme, couleurs du prototype ». À appliquer après la relecture globale, en même temps que le passage à 48 px (proposition), avec un premier lot montré d'abord en captures. Rien n'est modifié pour l'instant.
+- **Tes choix sur les 9 points** (questions de la séance) :
+  - **faits** : « Type de produit à préciser » partout, le titre de la question du type, et les textes validés (47 planches) ;
+  - **avec le style** : 48 px, contenance sous la marque, texte agrandi, 15 et 112 ;
+  - **gardés et tracés** : la figue du Menu (écart à D-115, à inscrire au registre) et « interdit » (avocats) ;
+  - « Voir l'historique » est posé au lieu de « Voir dans l'historique », pour s'aligner sur les trois autres alertes : à inverser si tu le veux ;
+  - **deux erreurs d'application, corrigées avant l'enregistrement** : bouton Android non remplacé ; deux planches sans verdict abîmées par une fausse correction, revenues à l'identique.

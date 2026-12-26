@@ -409,7 +409,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <p style="margin: 0; max-width: 100%; font-size: 19px; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere">{{emailAffiche}}</p>
 <button type="button" sc-camel-on-click="{{corrigerMail}}" style="min-height: 44px; box-sizing: border-box; padding: 0 18px; border: 1px solid #4C2944; border-radius: 999px; background: #FFFFFF; color: #4C2944; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer">Corriger l'adresse</button>
 <!-- JU-7.2, écran 2 (03/12, option B ; 16/12, décision 13) : annuler l'avertissement sur l'écran qui suit l'envoi, par un geste et une confirmation. Textes : Proposition, sauf le message de fin (analyse d'impact, 16/12). -->
-<button type="button" sc-camel-on-click="{{demanderAnnul}}" style="min-height: 44px; box-sizing: border-box; padding: 0 18px; border: 0; background: transparent; color: #4C2944; font-family: inherit; font-size: 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Annuler l'avertissement</button>
+<button type="button" sc-camel-on-click="{{demanderAnnul}}" style="min-height: 44px; box-sizing: border-box; padding: 0 18px; border: 0; background: transparent; color: #4C2944; font-family: inherit; font-size: 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Annuler l'e-mail</button>
 </sc-if>
 <sc-if value="{{avertAnnule}}" hint-placeholder-val="{{ false }}">
 <p role="status" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">C'est fait : votre adresse est effacée.</p>
@@ -462,13 +462,13 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <button type="button" class="e4-voile" sc-camel-on-click="{{garderAvert}}" aria-label="Fermer" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(30,26,30,0.38); cursor: pointer; transform: none"></button>
 <div role="dialog" aria-modal="true" aria-labelledby="e4-annul-titre" class="e4-volet" style="position: relative; box-sizing: border-box; max-height: 92%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column; gap: 12px">
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
-<h2 id="e4-annul-titre" style="margin: 8px 0 0 0; font-size: 22px; font-weight: 700; line-height: 1.25">Annuler l'avertissement ?</h2>
+<h2 id="e4-annul-titre" style="margin: 8px 0 0 0; font-size: 22px; font-weight: 700; line-height: 1.25">Annuler l'e-mail prévu ?</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia ne vous écrira pas au sujet de ce produit, et votre adresse sera effacée.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · textes à relire (JU-7.2)</span>
 </sc-if>
-<button type="button" sc-camel-on-click="{{confirmerAnnul}}" style="margin-top: 6px; min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Annuler l'avertissement</button>
-<button type="button" sc-camel-on-click="{{garderAvert}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Garder l'avertissement</button>
+<button type="button" sc-camel-on-click="{{confirmerAnnul}}" style="margin-top: 6px; min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Annuler l'e-mail</button>
+<button type="button" sc-camel-on-click="{{garderAvert}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; cursor: pointer">Garder l'e-mail</button>
 </div>
 </div>
 </sc-if>

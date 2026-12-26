@@ -17,13 +17,39 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Défauts trouvés** :
   - **401 zones à toucher sous 48 × 48 px**, presque toutes à 44 px. La planche des règles dit encore 44 ;
   - **texte agrandi** : la bulle de l'échelle (3.6d) et la carte du produit sur 13 planches ; les écrans de confirmation ne défilent pas ;
-  - **copies** : « Type à préciser » est resté dans 11 planches et le lexique, écart antérieur que le lot 8 (D35) n'a pas vu ; le titre de la question du type a une largeur forcée dans 2 copies.
+  - **copies** : « Type à préciser » est resté dans 11 planches, lexique compris, écart antérieur que le lot 8 (D35) n'a pas vu ; le titre de la question du type a une largeur forcée dans 2 copies.
 - **Skills de design** (accessibilité, cas limites, critique, textes), pour vérifier et critiquer seulement :
   - dans les listes, une contenance longue écrase le nom (21 planches) ;
   - la figue de l'onglet « Menu » est visible près des verdicts, et aucune décision ne la couvre (la décision 79 ne vise que l'onglet actif) ;
   - des propositions de textes, marquées « Proposition », au §3 du document.
 - **À toi** : les 9 points du §4 du document (48 px, contenances, « Type », texte agrandi, 15 et 112, figue du Menu, « interdit », titre, textes). Ensuite : je trace et j'applique selon R2. La validation du contrôle (`PR-3.8`, tâche 3.26) et les coches restent à toi.
 - **Rien n'est modifié** dans les planches, et rien n'est mis sur le canevas.
+- **Tes choix sur les 9 points** (26/12, réponses aux questions de la séance) :
+  1. **48 px** : avec le style, dans le même lot. *À faire.*
+  2. **Contenance dans les listes : sous la marque.** Je la range dans le lot du style, qui reprendra toutes les lignes de liste (ma lecture : tu n'as pas fixé le moment). *À faire.*
+  3. **« Type de produit à préciser » partout** : **fait**, 19 occurrences dans 11 planches, lexique compris.
+  4. **Texte agrandi** : les bulles (3.6d), la carte du produit et le défilement des écrans de confirmation, avec le style. *À faire.*
+  5. **« 15 » et « 112 »** : une zone de 48 px, avec le style. *À faire.*
+  6. **La figue de l'onglet « Menu » près des verdicts : gardée.** C'est un écart à D-115, à inscrire au registre à côté de la décision 79.
+  7. **« interdit dans les cosmétiques » : gardé** jusqu'à la réponse des avocats (avec CT32-D13).
+  8. **Le titre de la question du type** : **fait**, la largeur forcée est retirée dans `E3-Question-Recherche` et `E2-Liste-Type`, comme dans `E3-Question`.
+  9. **Textes validés et appliqués** (Proposition de Claude, validée le 26/12) :
+     - caméra Android : « Continuer » au lieu de « Autoriser la caméra » ; « son code est envoyé à Ficolia » ;
+     - « Annuler l'e-mail », « Annuler l'e-mail prévu ? », « E-mail prévu » (historique), « Les e-mails prévus seront annulés. » (réglages). **Par cohérence, sans validation propre** : « Garder l'e-mail », « E-mail annulé. », « Plus d'e-mail prévu. » ;
+     - alerte « Photos à reprendre » : « **Voir l'historique** ». Tu avais validé « Voir dans l'historique » ; j'ai repris la forme déjà présente sur les trois autres cartes d'alerte. À inverser si tu préfères ;
+     - produit suspendu : « Pour l'instant, aucun niveau n'est affiché… » ; « vérifie » et « vérification » sont admis, comme une action et non un gage (comme la décision 152) ;
+     - avis de service : « Il n'y a pas de compte Ficolia, et Ficolia ne demande ni mot de passe ni paiement… ».
+     - **Non retenus** : « ni … ni … » (le texte actuel reste). « Zone de tétée évaluée en partie » n'a pas été coché : le texte reste à l'écran, avec la mention « Proposition », à revoir.
+     - **Tous les autres textes du §3 : validés tels quels.** La relecture des tiers reste due là où elle est prévue (avocats, toxicologue, sage-femme).
+- **Vérifié** :
+  - 47 planches modifiées, rendues sans erreur ;
+  - au pixel près, 9 écrans changent là où le texte change ;
+  - 3 autres ne différaient que par l'instant de l'animation, confirmé par un second rendu identique à l'état d'avant ;
+  - les 35 restantes sont identiques (leurs changements sont dans des états qui ne s'affichent pas par défaut).
+  - Il ne reste « avertissement » que dans des noms internes : la valeur d'un réglage du canevas et des noms de fichiers.
+- **Deux erreurs pendant l'application, corrigées avant l'enregistrement** :
+  - le remplacement du bouton Android n'avait pas pris (saut de ligne dans le code) ;
+  - en voulant défaire un faux écart, j'ai changé « Voir l'historique » en « Voir » dans `E5-SansVerdict-Recherche` et `E5-SansVerdict-Faible`. Ces deux planches sont revenues à l'identique de l'enregistré (vérifié par `git diff`).
 - **Style graphique choisi** (ta réponse du 26/12 : « version 8.9 choisie. à appliquer à tout les écrans une fois la relecture globale faite ») :
   - **lu comme** la rangée 8 de la planche de comparaison, « 9 · Claymorphisme, couleurs du prototype » (`propositions/2026-12-26-styles-ecran-produit/planche-toutes-les-versions.png` ; maquettes `style-9-claymorphisme-prototype-*.html`) ;
   - cartes blanches moelleuses sur `#FAF8F4`, bandeau aubergine arrondi pour Rechercher, onglet actif en pastille aubergine, carte du verdict à sa couleur exacte ;

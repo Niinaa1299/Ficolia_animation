@@ -293,7 +293,7 @@ Les numéros suivent l'ordre d'importance.
    - (a) sous la marque, sur sa propre ligne ;
    - (b) à droite, avec retour à la ligne dans une largeur maximale.
    - Je recommande (a) : le nom garde toute la largeur et la contenance ne se coupe jamais.
-3. **« Type de produit à préciser » partout** : l'écart que le lot 8 n'a pas vu (11 planches et le lexique).
+3. **« Type de produit à préciser » partout** : l'écart que le lot 8 n'a pas vu (11 planches, lexique compris).
 4. **Texte agrandi** : faire grandir les bulles d'aide (3.6d) et la carte du produit (13 planches), et donner un défilement aux écrans de confirmation.
 5. **« 15 » et « 112 »** : une zone de 48 px.
 6. **La figue de l'onglet « Menu » près des verdicts** : écart à tracer, ou icône neutre.
@@ -321,3 +321,19 @@ Ensuite, je trace tes choix (`A-FAIRE.md`, journal) et je les applique selon R2 
 - **Mouvement** : seules les animations du navigateur sont analysées. Les clignotements ne sont pas mesurés.
 - **Pas d'essai** au clavier ni avec un lecteur d'écran réel, à 320 px de large, ni au double geste.
 - **Les avis de goût** (G) sont les miens et ceux des skills : ils n'engagent que toi.
+
+## 6. Tes choix (26/12)
+
+| Point | Ton choix | Suite |
+| --- | --- | --- |
+| 1. 48 px | avec le style | lot du style |
+| 2. Contenance | sous la marque | lot du style (ma lecture du moment) |
+| 3. « Type de produit à préciser » | partout | **fait** (11 planches, lexique compris) |
+| 4. Texte agrandi | les trois corrections, avec le style | lot du style |
+| 5. 15 et 112 | zone de 48 px | lot du style |
+| 6. Figue du Menu | gardée, écart à tracer | à inscrire au registre (D-115, à côté de la décision 79) |
+| 7. « interdit » | gardé jusqu'aux avocats | avec CT32-D13 |
+| 8. Titre de la question du type | comme `E3-Question` | **fait** (2 planches) |
+| 9. Textes | validés : « Continuer », « envoyé à Ficolia », « e-mail » au lieu d'« avertissement », « Voir dans l'historique » (posé « Voir l'historique », comme les trois autres alertes), « Pour l'instant… », « Il n'y a pas de compte Ficolia… » ; « vérifie » admis ; autres textes validés tels quels. Non retenus : « ni … ni … » ; « évaluée en partie » non coché, reste en Proposition | **faits** (47 planches au total) |
+
+Le détail et les vérifications sont dans `prototype/A-FAIRE.md`, au bloc du 26/12.

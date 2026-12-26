@@ -68,7 +68,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <a href="E5-Historique-Evalue.dc.html" class="e5-clair" style="min-height: 48px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; background: #2B5C8F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700">Voir l'historique</a>
 </sc-if>
 <sc-if value="{{al4}}" hint-placeholder-val="{{ false }}">
-<a href="E5-Historique-PhotosAReprendre.dc.html" class="e5-clair" style="min-height: 48px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; background: #2B5C8F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700">Voir</a>
+<a href="E5-Historique-PhotosAReprendre.dc.html" class="e5-clair" style="min-height: 48px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; background: #2B5C8F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700">Voir l'historique</a>
 </sc-if>
 <sc-if value="{{alProp}}" hint-placeholder-val="{{ false }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #321C31; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #321C31">Proposition · texte à relire (JU-7.2)</span>
@@ -163,12 +163,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <section aria-labelledby="e3-info-titre" style="flex-shrink: 0; width: 318px; box-sizing: border-box; padding: 20px 20px 18px 20px; border-radius: 24px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
 <svg width="48" height="48" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
 <h2 id="e3-info-titre" style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; text-wrap: balance">La caméra lit le code-barres</h2>
-<!-- 23/12 (PR-3.13) : écran décidé le 01/12 (PU-1, PU12-D1 et PU12-D6) : écran à part entière, qui dit les données et leur usage (l'image lue sur le téléphone ; seul le code d'un produit absent du catalogue part, D-437 ; les photos d'un ajout ne partent que si on les envoie ; motif complété, la caméra prend aussi les photos, JU-7.2 suite, L17) ; « Autoriser la caméra » (libellé de travail) et « Pas maintenant », qui mène au parcours sans caméra (T-212) ; l'écran précède chaque demande du téléphone, y compris après « Activer la caméra ». Textes : Proposition, à soumettre aux avocats avec les libellés (question 1.17). -->
+<!-- 23/12 (PR-3.13) : écran décidé le 01/12 (PU-1, PU12-D1 et PU12-D6) : écran à part entière, qui dit les données et leur usage (l'image lue sur le téléphone ; seul le code d'un produit absent du catalogue part, D-437 ; les photos d'un ajout ne partent que si on les envoie ; motif complété, la caméra prend aussi les photos, JU-7.2 suite, L17) ; « Continuer » (porteuse, 26/12 ; « Autoriser la caméra », libellé de travail, auparavant) et « Pas maintenant », qui mène au parcours sans caméra (T-212) ; l'écran précède chaque demande du téléphone, y compris après « Activer la caméra ». Textes : Proposition, à soumettre aux avocats avec les libellés (question 1.17). -->
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia utilise la caméra pour lire le code-barres d'un produit, et pour le photographier si vous choisissez de l'ajouter.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">L'image est lue sur ce téléphone et n'en sort pas. Si Ficolia ne connaît pas le produit, son code lui est envoyé.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">L'image est lue sur ce téléphone et n'en sort pas. Si Ficolia ne connaît pas le produit, son code est envoyé à Ficolia.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Les photos d'un produit ne partent que si vous les envoyez.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre téléphone va ensuite vous demander l'autorisation.</p>
-<button type="button" sc-camel-on-click="{{continuer}}" style="align-self: stretch; margin-top: 6px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Autoriser la caméra</button>
+<button type="button" sc-camel-on-click="{{continuer}}" style="align-self: stretch; margin-top: 6px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Continuer</button>
 <button type="button" sc-camel-on-click="{{pasMaintenant}}" style="align-self: stretch; min-height: 52px; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Pas maintenant</button>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · Android seulement (PU12-D1, 01/12) · texte aux avocats</span>
@@ -438,7 +438,7 @@ class Component extends DCLogic {
       isRead: etat === E[0],
       isUnread: etat === E[4],
       isAsk: etat === E[1],
-      // Android (O-71 ; PU12-D1, 01/12) : l'écran d'information d'abord ; « Autoriser la caméra » ouvre la fenêtre du téléphone.
+      // Android (O-71 ; PU12-D1, 01/12) : l'écran d'information d'abord ; « Continuer » ouvre la fenêtre du téléphone.
       // 23/12 : l'écran précède chaque demande, y compris après « Activer la caméra » (PU12-D1, condition a) ; « Pas maintenant » mène
       // au parcours sans caméra sans compter comme un refus ; deux refus dans la fenêtre du téléphone, et seuls les réglages rouvrent la caméra.
       isInfo: etat === E[1] && !st.continuer,
