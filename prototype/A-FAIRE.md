@@ -17,7 +17,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Défauts trouvés** :
   - **401 zones à toucher sous 48 × 48 px**, presque toutes à 44 px. La planche des règles dit encore 44 ;
   - **texte agrandi** : la bulle de l'échelle (3.6d) et la carte du produit sur 13 planches ; les écrans de confirmation ne défilent pas ;
-  - **copies** : « Type à préciser » est resté dans 11 planches et le lexique, un oubli du lot 8 (D35) ; le titre de la question du type a une largeur forcée dans 2 copies.
+  - **copies** : « Type à préciser » est resté dans 11 planches et le lexique, écart antérieur que le lot 8 (D35) n'a pas vu ; le titre de la question du type a une largeur forcée dans 2 copies.
 - **Skills de design** (accessibilité, cas limites, critique, textes), pour vérifier et critiquer seulement :
   - dans les listes, une contenance longue écrase le nom (21 planches) ;
   - la figue de l'onglet « Menu » est visible près des verdicts, et aucune décision ne la couvre (la décision 79 ne vise que l'onglet actif) ;

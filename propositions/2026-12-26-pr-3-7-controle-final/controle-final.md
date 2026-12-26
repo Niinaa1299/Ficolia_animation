@@ -29,7 +29,7 @@ Outil écrit pour la séance : `outils/verification/controle-final.mjs`, passé 
 | Texte agrandi (200 %) | **la bulle de l'échelle couvre toujours l'arc et le nom (3.6d)** ; la carte du produit coupe sa dernière ligne sur 13 planches ; les écrans de confirmation ne défilent pas |
 | Mouvement réduit | respecté : rien ne bouge, sauf l'ouverture, réglée exprès sur « Normal » pour le canevas |
 | Liens et boutons | aucun lien vers une planche absente, aucun gestionnaire introuvable ; les boutons sans action sont attendus |
-| Cohérence des copies d'un gabarit | **deux écarts réels**, dont un oubli de ma part au lot 8 |
+| Cohérence des copies d'un gabarit | **deux écarts réels**, dont un que le lot 8 n'a pas vu |
 
 ### 1.1 Mots interdits, promesses, neutralité
 
@@ -95,7 +95,8 @@ La recherche porte sur les sources, tous états compris, et pas seulement sur l'
   - les noms de fichier ;
   - l'onglet actif selon le parcours ;
   - les clés de mémoire.
-- **Écart 1, un oubli de ma part au lot 8 (D35)** : « Type de produit à préciser » n'a été posé que dans `E5-Historique-TypeAPreciser` et les trois `E3-Produit-Type*`.
+- **Écart 1, antérieur au lot 8 et que le lot 8 n'a pas vu (D35)** : « Type de produit à préciser » n'est que dans `E5-Historique-TypeAPreciser` et les trois `E3-Produit-Type*`.
+  - Avant le lot 8, `E5-Historique-TypeAPreciser` portait déjà « Type du produit à préciser », et les autres copies « Type à préciser » (décision 156). Le lot 8 a corrigé la forme relevée par CT-3.2 là où elle était (vérifié dans l'historique git).
   - « Type à préciser » reste dans les 8 autres copies de l'historique, dans `E5-Produit`, `E5-Produit-Reevalue` et dans le lexique (`E6-Methode-Lexique`).
 - **Écart 2, mineur** : le titre « De quel type de produit s'agit-il ? » a une largeur forcée à 368 px dans `E3-Question-Recherche` et `E2-Liste-Type`.
   - Il y tient sur une ligne, collé au bord droit, sans marge.
@@ -292,7 +293,7 @@ Les numéros suivent l'ordre d'importance.
    - (a) sous la marque, sur sa propre ligne ;
    - (b) à droite, avec retour à la ligne dans une largeur maximale.
    - Je recommande (a) : le nom garde toute la largeur et la contenance ne se coupe jamais.
-3. **« Type de produit à préciser » partout** : c'est l'oubli du lot 8 (11 planches et le lexique).
+3. **« Type de produit à préciser » partout** : l'écart que le lot 8 n'a pas vu (11 planches et le lexique).
 4. **Texte agrandi** : faire grandir les bulles d'aide (3.6d) et la carte du produit (13 planches), et donner un défilement aux écrans de confirmation.
 5. **« 15 » et « 112 »** : une zone de 48 px.
 6. **La figue de l'onglet « Menu » près des verdicts** : écart à tracer, ou icône neutre.

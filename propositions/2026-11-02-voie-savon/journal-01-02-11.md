@@ -1066,7 +1066,7 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - Mots interdits, contrastes, mouvement réduit, liens : rien à corriger.
   - Zones à toucher : 401 sous 48 px.
   - Texte agrandi : 3.6d toujours là, et la carte du produit coupe sa dernière ligne sur 13 planches.
-  - Copies : « Type à préciser » est resté dans 11 planches et le lexique. **C'est un oubli de ma part au lot 8 : je n'avais vérifié par script que les copies du gabarit de l'écran produit, pas celles de l'historique.**
+  - Copies : « Type à préciser » est resté dans 11 planches et le lexique. **L'écart précédait le lot 8** (vérifié dans l'historique git) : `E5-Historique-TypeAPreciser` portait déjà « Type du produit à préciser », les autres copies « Type à préciser » (décision 156). Le lot 8 a corrigé la forme relevée par CT-3.2 là où elle était, sans voir que les autres copies disaient autre chose. Une première explication, écrite trop vite dans ce journal, a été corrigée avant l'envoi.
 - **Skills de design** :
   - cas limites : une contenance longue écrase le nom dans les listes (21 planches) ;
   - critique : la figue de l'onglet « Menu » est visible près des verdicts, sans décision qui la couvre ;
