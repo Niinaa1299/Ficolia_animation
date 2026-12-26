@@ -37,3 +37,17 @@ Ta demande : « ecran rechercher (avec des résultats) , réglages et verdict »
 - Réglages : cartes moelleuses ; interrupteurs à rail creusé (aubergine quand ils sont actifs) et bouton bombé ; rail éteint à 3,0:1.
 - Verdict : la carte garde sa couleur de verdict exacte (`#E7B93F`, texte noir à 11,4:1). Seuls changent l'arrondi, le contour (`#8A6A12`, 5,1:1) et la lèvre, dans un ton plus sombre de la même couleur. Photo creusée, jauge aux quatre couleurs de verdict, lignes en relief.
 - Limites : les mentions de statut des textes sont omises ; dans les réglages, deux descriptions sont raccourcies pour la maquette, sans valeur de proposition (les textes du prototype font foi) ; l'icône « Menu » est simplifiée ; rien n'est sur le canevas (refonte, R6).
+
+## Les styles 6, 7 et 9, chacun seul, sur trois écrans (26/12)
+
+Ta demande : « non j'aime pas le mélange : fais 6, 7 9 pour les 3 écrans à part ».
+
+- `style-6-skeuomorphisme-…`, `style-7-neumorphisme-…`, `style-9-claymorphisme-…` (`-rechercher`, `-reglages`, `-verdict`), produits par `generer-trois-styles.py` ; `planche-styles-6-7-9-trois-ecrans.png` : une rangée par style.
+- Chaque style garde ses couleurs de la planche des 11 ; les textes sont complets, ceux du prototype ; la carte du verdict garde partout sa couleur exacte (`#E7B93F`, texte noir à 11,4:1).
+- 6 : contour foncé à `#7E7973` (3,0:1 sur le fond) pour qu'on voie où toucher.
+- 7 et 9, fidèles à leur style : bords à 1,4:1 et 1,1:1, sous 3:1 (WCAG 1.4.11).
+- Les réglages défilent sous l'en-tête et s'arrêtent au-dessus de la barre d'onglets, comme dans le prototype.
+
+## Correction du 26/12 (planche des 11)
+
+La première version de `planche-11-styles.png` disait « aucune règle heurtée parmi celles testées » pour les styles 6 et 10. Seul le contraste des textes avait été mesuré, pas celui des bords. Mesuré depuis, pour les éléments à toucher (WCAG 1.4.11, 3:1) : seuls les styles 2 (12:1) et 5 (15:1) l'atteignent. Valeurs des autres : 1 : 1,6:1 ; 3 : 1,2:1 ; 4 : 1,5:1 ; 6 : 1,7:1 ; 7 : 1,4:1 ; 8 : 1,3:1 ; 9 : 1,1:1 ; 10 : 1,1:1 ; 11 : 1,3:1. Le prototype actuel non plus n'atteint pas 3:1 (`#E7E1DA` sur blanc : 1,3:1). La planche est refaite avec ces valeurs.
