@@ -1083,3 +1083,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - **gardés et tracés** : la figue du Menu (écart à D-115, à inscrire au registre) et « interdit » (avocats) ;
   - « Voir l'historique » est posé au lieu de « Voir dans l'historique », pour s'aligner sur les trois autres alertes : à inverser si tu le veux ;
   - **deux erreurs d'application, corrigées avant l'enregistrement** : bouton Android non remplacé ; deux planches sans verdict abîmées par une fausse correction, revenues à l'identique.
+- **Sur le canevas** : version `1798282405-5b2f` ; 47 planches envoyées (13 préparées) ; vérifié par empreinte, les 259 fichiers sont identiques au dépôt.

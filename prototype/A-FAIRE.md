@@ -50,6 +50,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Deux erreurs pendant l'application, corrigées avant l'enregistrement** :
   - le remplacement du bouton Android n'avait pas pris (saut de ligne dans le code) ;
   - en voulant défaire un faux écart, j'ai changé « Voir l'historique » en « Voir » dans `E5-SansVerdict-Recherche` et `E5-SansVerdict-Faible`. Ces deux planches sont revenues à l'identique de l'enregistré (vérifié par `git diff`).
+- **Sur le canevas** : version `1798282405-5b2f`. R3 avant : version inchangée depuis ce matin, fichiers alors identiques. 47 planches envoyées, dont 13 préparées pour leurs ressources. Vérifié après, par empreinte : les 47 sont identiques aux fichiers envoyés, et les 259 fichiers du canevas sont identiques au dépôt.
 - **Style graphique choisi** (ta réponse du 26/12 : « version 8.9 choisie. à appliquer à tout les écrans une fois la relecture globale faite ») :
   - **lu comme** la rangée 8 de la planche de comparaison, « 9 · Claymorphisme, couleurs du prototype » (`propositions/2026-12-26-styles-ecran-produit/planche-toutes-les-versions.png` ; maquettes `style-9-claymorphisme-prototype-*.html`) ;
   - cartes blanches moelleuses sur `#FAF8F4`, bandeau aubergine arrondi pour Rechercher, onglet actif en pastille aubergine, carte du verdict à sa couleur exacte ;
