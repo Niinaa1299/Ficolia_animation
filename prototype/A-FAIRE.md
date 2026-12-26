@@ -36,7 +36,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   9. **Textes validés et appliqués** (Proposition de Claude, validée le 26/12) :
      - caméra Android : « Continuer » au lieu de « Autoriser la caméra » ; « son code est envoyé à Ficolia » ;
      - « Annuler l'e-mail », « Annuler l'e-mail prévu ? », « E-mail prévu » (historique), « Les e-mails prévus seront annulés. » (réglages). **Par cohérence, sans validation propre** : « Garder l'e-mail », « E-mail annulé. », « Plus d'e-mail prévu. » ;
-     - alerte « Photos à reprendre » : « **Voir l'historique** ». Tu avais validé « Voir dans l'historique » ; j'ai repris la forme déjà présente sur les trois autres cartes d'alerte. À inverser si tu préfères ;
+     - alerte « Photos à reprendre » : « **Voir l'historique** », la forme déjà présente sur les trois autres cartes d'alerte (tu avais d'abord validé « Voir dans l'historique »). **Confirmé le 26/12 : « Garder Voir l'historique »** ;
      - produit suspendu : « Pour l'instant, aucun niveau n'est affiché… » ; « vérifie » et « vérification » sont admis, comme une action et non un gage (comme la décision 152) ;
      - avis de service : « Il n'y a pas de compte Ficolia, et Ficolia ne demande ni mot de passe ni paiement… ».
      - **Non retenus** : « ni … ni … » (le texte actuel reste). « Zone de tétée évaluée en partie » n'a pas été coché : le texte reste à l'écran, avec la mention « Proposition », à revoir.

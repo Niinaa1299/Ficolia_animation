@@ -334,6 +334,6 @@ Ensuite, je trace tes choix (`A-FAIRE.md`, journal) et je les applique selon R2 
 | 6. Figue du Menu | gardée, écart à tracer | à inscrire au registre (D-115, à côté de la décision 79) |
 | 7. « interdit » | gardé jusqu'aux avocats | avec CT32-D13 |
 | 8. Titre de la question du type | comme `E3-Question` | **fait** (2 planches) |
-| 9. Textes | validés : « Continuer », « envoyé à Ficolia », « e-mail » au lieu d'« avertissement », « Voir dans l'historique » (posé « Voir l'historique », comme les trois autres alertes), « Pour l'instant… », « Il n'y a pas de compte Ficolia… » ; « vérifie » admis ; autres textes validés tels quels. Non retenus : « ni … ni … » ; « évaluée en partie » non coché, reste en Proposition | **faits** (47 planches au total) |
+| 9. Textes | validés : « Continuer », « envoyé à Ficolia », « e-mail » au lieu d'« avertissement », « Voir l'historique » (comme les trois autres alertes ; confirmé : « Garder Voir l'historique »), « Pour l'instant… », « Il n'y a pas de compte Ficolia… » ; « vérifie » admis ; autres textes validés tels quels. Non retenus : « ni … ni … » ; « évaluée en partie » non coché, reste en Proposition | **faits** (47 planches au total) |
 
 Le détail et les vérifications sont dans `prototype/A-FAIRE.md`, au bloc du 26/12.
