@@ -68,3 +68,11 @@ Ta demande : « fais une version neumorphism avec le prune pour la partie haute 
 - `style-7-neumorphisme-prune-…` (`-rechercher`, `-reglages`, `-verdict`), produits par `generer-neumorphisme-prune.py` ; `planche-neumorphisme-prune.png`.
 - Prune `#4C2944` : le haut de Rechercher (champ blanc creusé, 12,3:1 contre le bandeau ; liste en feuille arrondie qui remonte sur le bandeau) et l'onglet sélectionné, enfoncé, libellé `#FFF7F0` à 11,6:1.
 - Le reste est inchangé : relief et creux doux, bords à 1,3:1 (sous 3:1, WCAG 1.4.11) ; carte du verdict à sa couleur exacte.
+
+## Neumorphisme avec le prune et des bords renforcés, et la planche de toutes les versions (26/12)
+
+Ta demande : « fais une version avec renforcer les bords je les comparerais toutes ».
+
+- `style-7-neumorphisme-prune-bords-…` (`-rechercher`, `-reglages`, `-verdict`), produits par `generer-neumorphisme-prune-bords.py` ; `planche-neumorphisme-prune-bords.png`.
+- Contour fin `#9A8C96` (1,5 px) sur chaque élément à toucher : cartes, résultats, lignes, boutons, retour, barre d'onglets, rail des interrupteurs. 3,0:1 sur `#FAF8F4` (WCAG 1.4.11). Relief doux, prune et couleur du verdict inchangés.
+- `planche-toutes-les-versions.png` : les trois écrans dans toutes les versions, une rangée par version (aujourd'hui ; mélange ; 6, 7 et 9 en couleurs propres ; 6, 7 et 9 aux couleurs du prototype ; 7 prune ; 7 prune et bords renforcés).
