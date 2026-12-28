@@ -1085,3 +1085,5 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
   - **deux erreurs d'application, corrigées avant l'enregistrement** : bouton Android non remplacé ; deux planches sans verdict abîmées par une fausse correction, revenues à l'identique.
 - **Sur le canevas** : version `1798282405-5b2f` ; 47 planches envoyées (13 préparées) ; vérifié par empreinte, les 259 fichiers sont identiques au dépôt.
 - **« Voir l'historique » confirmé** (« Garder Voir l'historique ») : rien ne change, ni dans le dépôt ni sur le canevas.
+- **28/12 : tes avis sur les 11 styles de référence (26/12, 02 h 05), retrouvés en préparant la passation**, consignés dans `propositions/2026-12-26-styles-ecran-produit/LISEZ-MOI.md`. Ils n'avaient pas été relevés : le message suivant, sans avis, avait servi.
+- **28/12 : note de passation** `prototype/Ficolia_Note_Passation_Prototype_28_12_2026.md` (conversation du 03 au 28/12), deux relectures faites. `CLAUDE.md` et le §0 de `A-FAIRE.md` y renvoient. Une erreur de chiffre corrigée au passage dans `controle-final.md` : « Zone de tétée évaluée en partie » est dans 32 planches (49 occurrences), et non dans 49 planches.

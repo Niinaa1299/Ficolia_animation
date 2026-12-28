@@ -83,3 +83,11 @@ Ta demande : « fais une version avec renforcer les bords je les comparerais tou
 
 - **Lu comme** la rangée 8 de `planche-toutes-les-versions.png` : « 9 · Claymorphisme, couleurs du prototype » (`style-9-claymorphisme-prototype-{rechercher,reglages,verdict}.html`, générateur `generer-trois-styles-prototype.py`).
 - **À appliquer à tous les écrans après la relecture globale** (`PR-3.7`). Un premier lot sera d'abord montré en captures (R6). Suivi : `prototype/A-FAIRE.md`, bloc du 26/12.
+
+## Tes avis sur les 11 styles de référence (26/12, 02 h 05, retrouvés le 28/12)
+
+Ton premier envoi de la liste portait un avis par style, sur les images de référence. Le message suivant, sans avis, a servi à faire la planche des 11. Ces avis n'avaient pas été consignés ; les voici mot pour mot :
+
+« 1. 3D hyperréaliste (le code-barres) : aimé ; 2. Rétro : non ; 3. Lettres en 3D, gomme ou eau : aimé, pas en ouverture ; 4. Vector art : non ; 5. Imparfait, dessiné à la main : pas d'avis ; 6. Skeuomorphisme (l'objet réel) : non ; 7. Neumorphisme (relief doux) : mitigé, boutons aimés ; 8. Lettres dessinées : non ; 9. Claymorphisme (argile) : mitigé, boutons aimés ; 10. Réalisme doux : mitigé ; 11. Organique : non »
+
+Lecture de Claude : ces avis portent sur les images de référence, avant les maquettes. Ils ne contredisent pas le choix final (le 9, aux couleurs du prototype). Ils disent aussi deux pistes que rien n'a encore exploitées : le code-barres en 3D hyperréaliste, et les lettres en 3D (« pas en ouverture »).

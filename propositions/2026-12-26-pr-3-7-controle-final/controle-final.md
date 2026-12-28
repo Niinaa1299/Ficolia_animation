@@ -253,7 +253,7 @@ Statut de tous : provisoire, sauf mention contraire. Sources : `prototype/A-FAIR
 
 | Texte exact | Source | Avis |
 | --- | --- | --- |
-| « Zone de tétée évaluée en partie » (49 planches, Proposition) ; « Inhalation du produit par le bébé non évaluée » ; « Dépôt du produit sur la peau du bébé » | lot 8 ; D35 ; ta réponse du 24/12 | le trio « évaluée », « évaluée en partie », « non évaluée » se lit bien : je te propose de valider « évaluée en partie » |
+| « Zone de tétée évaluée en partie » (49 occurrences dans 32 planches, Proposition ; « 49 planches » écrit d'abord ici était faux, corrigé le 28/12) ; « Inhalation du produit par le bébé non évaluée » ; « Dépôt du produit sur la peau du bébé » | lot 8 ; D35 ; ta réponse du 24/12 | le trio « évaluée », « évaluée en partie », « non évaluée » se lit bien : je te propose de valider « évaluée en partie » |
 
 ### Produit suspendu (`E3-Produit-Suspendu`)
 

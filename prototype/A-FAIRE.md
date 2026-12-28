@@ -4,6 +4,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 ## 0. Reprendre ici (note de passation, fin de la séance du 04-05/11)
 
+**Passation du 28/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_28_12_2026.md`** (la conversation du 03 au 28/12 : ce qui est fait, tes choix, ce qui reste ouvert, qui attend quoi). Avant elle :
+
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
 **Mise à jour du 26/12 : séance `PR-3.7`, contrôle final et relecture des textes déposés, présentés, en attente de tes choix** (tâche planifiée `trig_01TBUTqwXv28ZhqAqe6W4tmh` ; document : `propositions/2026-12-26-pr-3-7-controle-final/controle-final.md`)
