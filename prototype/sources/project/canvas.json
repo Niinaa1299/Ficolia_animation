@@ -1918,15 +1918,6 @@
       "x": 940,
       "y": 3856
     },
-    "E5-Historique-Avertissement.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Historique · avertissement par e-mail en attente, « Annuler l'avertissement » (JU-7.2, écran 2 ; PR-3.13)",
-      "w": 390,
-      "x": 1410,
-      "y": 3856
-    },
     "E3-AvisService.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -2201,7 +2192,6 @@
     "E5-Verdict-Reevalue-N4.dc.html",
     "E5-Scan-PhotosAReprendre.dc.html",
     "E5-Historique-PhotosAReprendre.dc.html",
-    "E5-Historique-Avertissement.dc.html",
     "E3-AvisService.dc.html",
     "E3-Produit-Suspendu.dc.html",
     "E3-SansVerdict-Catalogue.dc.html",
