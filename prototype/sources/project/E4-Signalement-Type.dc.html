@@ -258,12 +258,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 15px; line-height: 1.4">Votre signalement sert à corriger la fiche. Il est conservé [durée à fixer avec la juriste].</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.4">{{texteDuree}}</p>
 <sc-if value="{{showMsg}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: 15px; line-height: 1.4">Vous ne recevrez pas de réponse.</p>
 </sc-if>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
 </sc-if>
 </div>
 </div>
@@ -277,6 +277,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </sc-if>
 </div>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Réessayer</button>
+</sc-if>
+<!-- Avant l'envoi, piste B (porteuse, 28/12 : « ok ») : l'usage et la durée au départ ; l'autorisation et le retrait au-dessus d'« Envoyer », au moment du geste (T-5). Durées entre crochets : à fixer à JU-7.4. Textes : Proposition, à relire par l'avocat. -->
+<sc-if value="{{avecPhotos}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant ces photos, vous autorisez Ficolia à les utiliser pour corriger la fiche.</p>
 </sc-if>
 <sc-if value="{{ready}}" hint-placeholder-val="{{ true }}">
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Envoyer</button>
@@ -633,6 +637,8 @@ class Component extends DCLogic {
     // Photos jointes (décision 116) : au retour du parcours de photo, la ligne des photos remplace le bouton. Changer d'objet les retire.
     // Le prototype ne transmet rien d'une planche à l'autre : le nombre de photos affiché est un exemple.
     var jointes = typeof st.jointes === 'boolean' ? st.jointes : this.props.jointes === true;
+    // Des photos partent avec le signalement : jointes, ou la liste photographiée d'un ingrédient absent.
+    var avecPhotos = jointes || (needIngr && ingr === ABSENT);
     function go(v, extra) {
       var s = { view: v, touched: true };
       if (extra) { for (var k in extra) { s[k] = extra[k]; } }
@@ -674,6 +680,8 @@ class Component extends DCLogic {
       ingrSet: ingr !== '' && ingr !== ABSENT,
       ingrAbsent: ingr === ABSENT,
       jointesOn: jointes,
+      avecPhotos: avecPhotos,
+      texteDuree: avecPhotos ? 'Votre signalement et vos photos servent à corriger la fiche. Ils sont effacés au plus tard au bout de [90] jours.' : 'Votre signalement sert à corriger la fiche. Il est effacé au plus tard au bout de [90] jours.',
       jointesOff: !jointes,
       ingrName: ingr === ABSENT ? '' : ingr,
       showMsg: this.props.message === true,

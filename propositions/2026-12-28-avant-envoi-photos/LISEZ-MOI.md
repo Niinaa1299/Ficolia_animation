@@ -1,6 +1,8 @@
 # L'écran d'avant l'envoi des photos : deux pistes en captures (28/12)
 
-**Ta demande** (28/12) : « Montrer les captures ». Ce sont des brouillons : rien n'est changé dans `prototype/sources/` ni sur le canevas. Tous les textes sont des **Propositions**.
+**Ton choix** (28/12) : « ok », à « Je te conseille la B ». **La piste B est dans les planches du dépôt** (13 `E4-Photo*`, 19 `E4-Signalement*`), pas encore sur le canevas. Ces captures restent la trace de ce qui a été montré.
+
+**Ta demande** (28/12) : « Montrer les captures ». À ce moment, rien n'était changé dans `prototype/sources/` ni sur le canevas. Tous les textes sont des **Propositions**.
 
 **Pourquoi** : l'avocat demande que la personne soit informée au moment où elle envoie, et qu'elle autorise l'usage de ses photos (`T-5`). L'écran d'aujourd'hui ne dit ni l'un ni l'autre en entier.
 
@@ -17,6 +19,16 @@
 - « effacées une fois le produit ajouté » n'est pas repris : cela laisse croire que le produit sera ajouté (`T-81`). Reste « au plus tard au bout de [60] jours ».
 - « jamais montrées à d'autres utilisatrices » devient « pas montrées dans l'application » (A), et passe derrière « En savoir plus » (B).
 
+## Ce que les captures ne montraient pas
+
+- Un signalement **sans photo** affiche aussi la durée : « Il est effacé au plus tard au bout de [90] jours. », à la place de « [durée à fixer avec la juriste] ».
+- L'autorisation s'affiche aussi pour l'ingrédient absent, dont la liste est photographiée. Elle disparaît si on change l'objet du signalement, avec les photos.
+- Après un échec d'envoi, « Réessayer » ne la répète pas : elle a été donnée au premier « Envoyer ».
+- « Photographier la liste » (produit connu, sans liste) garde « servent à ajouter ce produit », comme avant. À revoir : le produit est déjà là.
+- `E6-Ecrire*` garde « [durée à fixer avec la juriste] » : ce n'est pas un envoi de photos.
+
+**Contrôles** : 32 rendus sans erreur, 16 parcours joués, aucun lien ni bouton cassé.
+
 ## Ouvert
 
 - **[60] et [90] jours** sont des hypothèses, à fixer avec les durées de conservation (`JU-7.4`). C'est pourquoi ils restent entre crochets.
@@ -27,5 +39,7 @@
 - Non vérifié : petit téléphone, texte agrandi, lecteur d'écran.
 
 ## Refaire
+
+Le script part des planches du commit `d521a84` : sur celles d'aujourd'hui, il s'arrête.
 
 `python3 -I propositions/2026-12-28-avant-envoi-photos/generer.py <dossier-temporaire>`, puis `node outils/rendre.mjs <sortie> <dossier-temporaire>/*.dc.html`.
