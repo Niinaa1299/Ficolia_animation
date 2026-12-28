@@ -61,6 +61,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </sc-if>
 <span></span>
 </div>
+<!-- En texte agrandi, le contenu défile et « Commencer » reste en bas (T-220 ; contrôle du 28/12). -->
+<div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column">
 <sc-if value="{{entier}}" hint-placeholder-val="{{ true }}">
 <div style="flex-shrink: 0; margin: 22px 20px 0 20px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; flex-direction: column; overflow: hidden">
 <div style="min-height: 56px; box-sizing: border-box; padding: 8px 16px; display: flex; align-items: center; gap: 12px">
@@ -116,6 +118,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </div>
 </div>
 </sc-if>
+</div>
 <div style="flex-shrink: 0; margin-top: auto; padding: 12px 20px 34px 20px; display: flex; flex-direction: column">
 <button type="button" sc-camel-on-click="{{start}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Commencer</button>
 </div>
