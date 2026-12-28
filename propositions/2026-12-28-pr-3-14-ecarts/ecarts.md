@@ -44,7 +44,7 @@ Le dépôt ne citait `TE24-D1` nulle part : je t'ai fait valider le 26/12 des te
 
 ## 3. Décidé par toi, à faire
 
-**28/12 : les points 1 à 5 sont faits dans le dépôt** (ta réponse aux captures : « Ok pour le reste. »). Ils ne sont pas encore sur le canevas. **Le point 6 est abandonné** (« c'est pas important. oublie. »).
+**28/12 : les points 1 à 5 sont faits**, dans le dépôt (« Ok pour le reste. ») puis sur le canevas (« met à jour le canevas ») : version `1798449210-6d84`, 87 planches et `canvas.json` envoyés, rien de supprimé, 262 fichiers identiques au dépôt par empreinte. **Le point 6 est abandonné** (« c'est pas important. oublie. »).
 
 **Ta question** (« À la liste d'ingrédients déjà recopiés, ça veut dire quoi? ») : la phrase « La liste d'ingrédients déjà recopiée est gardée : elle ne dit rien de vous. » n'était pas claire. Récrite, puis **retirée** : « on garde que ca », sur « Vos photos seront effacées. » La confirmation ne dit donc plus que la liste lue reste au catalogue. Le sens de `TE24-D5` ne change pas ; il reste à l'écrire dans la politique de confidentialité.
 
