@@ -49,11 +49,28 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 
 **Limites** : rendu local, animation figée ; texte agrandi et lecteur d'écran non essayés ; le bouton « Retour » du gabarit reste à 44 px (lot des 48 px).
 
-## 2. Repéré le 28/12 au soir, pas encore traité
+## 2. `TE212-E11` et `TE212-E5` : la recherche par nom — montré, en attente du choix de la porteuse
+
+**Décidé** (`TE28-D36`, porteuse, 28/12, 21 h 53 : « ok b » ; hors registre) : la recherche se fait sur le téléphone, dans le catalogue, avec ou sans connexion. Rien ne part. Elle ne trouve que les produits du catalogue.
+
+**Sans connexion** (`recherche-1-sans-connexion.png`)
+- **A, conseillée** : le même écran qu'avec connexion, sans message. Les résultats sont les mêmes.
+- **B** : le message de `E2-Recherche-HorsLigneCatalogue`, « Sans connexion : la recherche porte sur les produits enregistrés dans l'application. » Il laisse croire qu'une connexion donnerait plus de résultats, ce qui n'est plus vrai.
+- Dans les deux cas, `E2-Recherche-HorsLigne` et `E5-Recherche-HorsLigne` ne correspondent plus à la décision (113 du prototype, à réviser). Avec A, `E2-Recherche-HorsLigneCatalogue` non plus. Aucun lien n'y mène, sauf depuis le plan. Les retirer demande l'accord de la porteuse (R6).
+
+**Aucun résultat** : rien à changer. `E2-Recherche-Aucun` invite déjà à scanner (`TE212-P16`), et sa phrase reste vraie sans connexion.
+
+**Sans catalogue** (`recherche-2-sans-catalogue.png`), PROPOSITION : trois causes, un message chacune (`T-512`). La barre reste et le message est en bas, comme elle l'a demandé le 02/11. Trois phrases nouvelles, PROPOSITIONS :
+- « Ficolia installe son catalogue. La recherche par nom sera possible dès qu'il sera installé. »
+- « Pas de connexion. Ficolia doit encore installer son catalogue : la recherche par nom sera possible ensuite. »
+- « Ficolia fait une pause. Son catalogue doit encore être installé : la recherche par nom sera possible ensuite. »
+
+**Accord de la porteuse** : aucun à ce jour.
+
+## 3. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
-- **La recherche par nom sur le téléphone** (`TE28-D36`, `TE212-E11`) : `E2-Recherche-HorsLigneCatalogue` montre déjà ce comportement ; `E2-Recherche-HorsLigne` et `E5-Recherche-HorsLigne` seraient à reprendre. La recherche sans catalogue (`TE212-E5`) peut être dessinée.
 - **Le coffret** (`TE28-D34`, `TE212-E10`) : `E3-Produit-Coffret` suit la règle pour un coffret. Il montre aussi la coloration avec un verdict par élément, alors qu'un kit dont les éléments s'emploient ensemble suit désormais la règle de la palette : la couleur la plus défavorable, puis le détail.
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.
 
-Captures refaites par `generer-pause.py`.
+Captures refaites par `generer-pause.py` et `generer-recherche.py`.
