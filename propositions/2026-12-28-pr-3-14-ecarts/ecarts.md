@@ -44,6 +44,8 @@ Le dépôt ne citait `TE24-D1` nulle part : je t'ai fait valider le 26/12 des te
 
 ## 3. Décidé par toi, à faire
 
+**28/12 : les points 1 à 5 sont montrés en captures** (`propositions/2026-12-28-pr-3-14-maquettes/`), en attente de ta réponse. **Le point 6 est abandonné** (« c'est pas important. oublie. »).
+
 | # | Quoi | Décision | Portée |
 | --- | --- | --- | --- |
 | 1 | **« Contenance non indiquée »** à la place de la contenance, quand elle manque | `TE24-D9`, 24/12, « oui » | écran produit, résultats de recherche, historique ; absente partout. À faire avec la contenance sous la marque (lot du style) |
