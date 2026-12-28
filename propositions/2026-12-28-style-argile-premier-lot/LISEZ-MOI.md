@@ -21,3 +21,18 @@
 - **Bords peu marqués** : les cartes et les boutons blancs se détachent du fond à 1,1:1, sous le repère de 3:1 (WCAG 1.4.11), comme signalé le 26/12. Les champs à remplir sont les plus concernés. Un contour fin `#9A8C96` y répondrait.
 - Pas encore vus : texte agrandi, volets ouverts, accueil, écrans sans verdict, pages longues.
 - Non mesuré : le coût de ces ombres sur un téléphone modeste.
+
+---
+
+# Deuxième essai (28/12) : plus calme
+
+**Ton retour** : « mieux, mais j'aime pas, c'est trop bombé, trop d'ombre » ; l'encadré du nom « n'est pas homogène avec le haut de l'encadré où il y a l'image » ; « mettre ce style que sur la carte verdict, la carte du résultat, et diminuer l'ombre sur le reste ? […] Propose. » Le premier essai ci-dessus est donc **écarté** ; ses images restent pour mémoire.
+
+Dossier `deuxieme-essai/` (`relief.js`, quatre captures) :
+- **A (conseillée)** : relief sur la carte du verdict seulement. Tout le reste est à plat, avec un trait fin ; l'historique garde ses lignes.
+- **B** : relief sur la carte du verdict, ombre très légère sur le reste ; dans l'historique et la recherche, une carte par produit.
+- **C** : aucun relief, ombre très légère partout, verdict compris.
+
+**Dans les trois** : la carte du produit est d'une seule surface blanche, photo et nom ensemble, sans trait ni changement de fond ; les champs et les boutons bordés ont un contour `#9A8C96` qui les rend visibles (environ 3:1, à la différence du premier essai) ; zones de 48 px.
+
+**À savoir** : le relief éclaircit et fonce légèrement les bords de la carte du verdict ; le centre, sous le texte, garde la couleur exacte. Le style choisi le 26/12 est donc revu à la baisse : à confirmer par ton choix.
