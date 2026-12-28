@@ -1,6 +1,6 @@
 # L'écran d'avant l'envoi des photos : deux pistes en captures (28/12)
 
-**Ton choix** (28/12) : « ok », à « Je te conseille la B ». **La piste B est dans les planches du dépôt** (13 `E4-Photo*`, 19 `E4-Signalement*`), pas encore sur le canevas. Ces captures restent la trace de ce qui a été montré.
+**Ton choix** (28/12) : « ok », à « Je te conseille la B ». **La piste B est dans les planches du dépôt** (13 `E4-Photo*`, 19 `E4-Signalement*`) et sur le canevas, version `1798487111-2236`. Ces captures restent la trace de ce qui a été montré.
 
 **Ta demande** (28/12) : « Montrer les captures ». À ce moment, rien n'était changé dans `prototype/sources/` ni sur le canevas. Tous les textes sont des **Propositions**.
 
