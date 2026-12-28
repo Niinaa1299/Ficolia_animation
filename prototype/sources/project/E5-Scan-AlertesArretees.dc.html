@@ -25,22 +25,25 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <div style="height: 96px; box-sizing: border-box; padding: 52px 16px 0 16px">
 <sc-if value="{{camOn}}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; align-items: center; justify-content: space-between">
-<button type="button" sc-camel-on-click="{{toggleSound}}" aria-pressed="{{soundPressed}}" aria-label="Son de confirmation du scan" style="width: 44px; height: 44px; box-sizing: border-box; padding: 0; border-radius: 999px; border: none; background: rgba(255,247,240,0.16); display: flex; align-items: center; justify-content: center; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toggleSound}}" aria-pressed="{{soundPressed}}" aria-label="Son de confirmation du scan" style="height: 48px; box-sizing: border-box; padding: 0 16px 0 12px; border-radius: 999px; border: none; background: rgba(255,247,240,0.16); color: #FFF7F0; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">
 <sc-if value="{{soundOn}}" hint-placeholder-val="{{ true }}">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg>
 </sc-if>
 <sc-if value="{{soundOff}}" hint-placeholder-val="{{ false }}">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M3 3l18 18"></path></svg>
 </sc-if>
+<span>Son</span>
 </button>
-<button type="button" sc-camel-on-click="{{toggleTorch}}" aria-pressed="{{torchPressed}}" aria-label="Lampe torche" style="width: 44px; height: 44px; box-sizing: border-box; padding: 0; border-radius: 999px; border: none; background: {{torchBg}}; display: flex; align-items: center; justify-content: center; cursor: pointer">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="{{torchFill}}" stroke="{{torchFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8v4l-2 3v10a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V10L8 7z"></path><path d="M8 7h8"></path><path d="M12 13v2" stroke="{{torchSwitch}}"></path></svg>
+<button type="button" sc-camel-on-click="{{toggleTorch}}" aria-pressed="{{torchPressed}}" aria-label="Lampe torche" style="height: 48px; box-sizing: border-box; padding: 0 16px 0 12px; border-radius: 999px; border: none; background: {{torchBg}}; color: {{torchFg}}; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">
+<!-- Icône redessinée et nommée (porteuse, 28/12 : « 7. ok », après les tests) ; 48 px (25/12). -->
+<svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{torchFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="{{torchFill}}" d="M4.2 17.4l7-7 2.4 2.4-7 7a1.7 1.7 0 0 1-2.4-2.4z"></path><path fill="{{torchFill}}" d="M10.4 9.6l1.2-3.4 6.2 6.2-3.4 1.2z"></path><path d="M15 5.4l.8-2.4"></path><path d="M17.4 6.6l2.4-2.4"></path><path d="M18.6 9l2.4-.8"></path></svg>
+<span>Lampe</span>
 </button>
 </div>
 </sc-if>
 </div>
 <sc-if value="{{alertOn}}" hint-placeholder-val="{{ false }}">
-<div role="status" style="position: absolute; z-index: 2; top: 104px; left: 16px; right: 16px; box-sizing: border-box; padding: 12px 6px 14px 13px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; align-items: flex-start; gap: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.25)">
+<div role="status" style="position: absolute; z-index: 2; top: 108px; left: 16px; right: 16px; box-sizing: border-box; padding: 12px 6px 14px 13px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; align-items: flex-start; gap: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.25)">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
 <div style="flex: 1 1 auto; min-width: 0; padding-top: 1px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
 <sc-if value="{{al1}}" hint-placeholder-val="{{ true }}">

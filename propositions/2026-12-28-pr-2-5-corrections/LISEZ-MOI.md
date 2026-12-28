@@ -1,6 +1,29 @@
 # PR-2.5 : les sept corrections, en captures (28/12)
 
-**Ta réponse** (28/12) : « ok », à « Je te montre en captures ces sept corrections ? ». Ce sont des brouillons : rien n'est changé dans les planches ni sur le canevas. Tous les textes nouveaux sont des **Propositions**. Le constat : `propositions/2026-12-28-pr-2-5-analyse-tests/analyse.md`, §2. Chaque point vient d'une seule personne.
+**Tes choix** (28/12) : « 1. phrase à réecrire / 2. ok / 3. ok / 4. toute la phrase à changer / 5. ok / 6. ok / 7. ok ». **Les points 2, 3, 5, 6 et 7 sont dans les planches du dépôt** (74 planches), pas encore sur le canevas.
+
+- **2** : `E1-Aide-Historique` et `E1-Aide-Menu` sont désormais l'historique et le menu, grisés sous leur bulle. « Compris », ou un toucher à côté, ferme la bulle et laisse la personne sur l'écran demandé. Révise la décision 279.
+- **3** : `E1-Aide-Scan` reste accessible par le premier lancement, plus par le menu.
+- **5** : 19 planches. **6** : 41 planches. **7** : 12 planches du scanner ; le bandeau d'alerte descend de 4 px.
+- **Contrôles** : 74 rendus sans erreur, aucun lien ni bouton cassé, 21 vérifications jouées.
+
+## Les phrases à choisir (Propositions)
+
+**1, la raison du verdict.** La phrase d'aujourd'hui sert à neuf types de produits très exposants : lait corps, après-soleil, solaires du corps, anti-vergetures, amincissant, jambes lourdes, sprays (chemin G2a de CT-1.1 v2). « Il reste sur la peau », ma première idée, est vrai mais ne dit pas toute la raison : une crème pour le visage reste aussi sur la peau, sans monter de niveau. Ce qui compte est la **quantité appliquée**.
+- **1A** (conseillée) : « Ce produit contient du parfum, dont le détail n'est pas donné. Or il s'applique en grande quantité et reste sur la peau. »
+- **1B** : « Ce produit contient du parfum, dont le détail n'est pas donné, et on en applique beaucoup sur le corps. » (fausse pour un spray du visage)
+- **1C** : « Le parfum de ce produit n'est pas détaillé, et ce type de produit s'applique largement sur la peau. »
+
+La même idée se trouve dans la ligne allaitement (22 planches) et au niveau 3, « … en accentue les effets » (52 planches) : à aligner ensuite sur la formule choisie. À relire par la toxicologue.
+
+**4, l'accroche** (deux lignes, lues en 2 s ; ni promesse, ni supposition sur la personne)
+- **4A** (conseillée) : « Vos cosmétiques, / ingrédient par ingrédient. »
+- **4B** : « Scannez un cosmétique, / lisez sa composition. »
+- **4C** : « Ce qu'il y a / dans vos cosmétiques. »
+
+---
+
+**Ta réponse précédente** (28/12) : « ok », à « Je te montre en captures ces sept corrections ? ». C'étaient des brouillons : à ce moment, rien n'était changé dans les planches ni sur le canevas. Tous les textes nouveaux sont des **Propositions**. Le constat : `propositions/2026-12-28-pr-2-5-analyse-tests/analyse.md`, §2. Chaque point vient d'une seule personne.
 
 | # | Capture | Proposition | À savoir |
 | --- | --- | --- | --- |

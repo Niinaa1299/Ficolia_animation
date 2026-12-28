@@ -128,8 +128,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 </div>
 <div style="flex-shrink: 0; margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
-<h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Votre signalement</h2>
-<div style="min-height: 60px; box-sizing: border-box; padding: 8px 8px 8px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; justify-content: space-between; gap: 8px">
+<h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Que voulez-vous signaler ?</h2>
+<!-- Toute la ligne se touche, comme les autres choix (porteuse, 28/12 : « 5. ok », après les tests). -->
+<button type="button" sc-camel-on-click="{{toMenu}}" style="width: 100%; min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer">
 <sc-if value="{{oProduit}}" hint-placeholder-val="{{ false }}">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Ce n'est pas le bon produit</span>
 </sc-if>
@@ -145,8 +146,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{oVerdict}}" hint-placeholder-val="{{ false }}">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Le verdict me semble faux</span>
 </sc-if>
-<button type="button" sc-camel-on-click="{{toMenu}}" style="flex-shrink: 0; min-height: 44px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Modifier</button>
-</div>
+<span style="flex-shrink: 0; display: flex; align-items: center; gap: 2px; font-size: 15px; font-weight: 700"><span style="text-decoration: underline; text-underline-offset: 3px">Changer</span><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></span>
+</button>
 </div>
 <sc-if value="{{showIngr}}" hint-placeholder-val="{{ true }}">
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
