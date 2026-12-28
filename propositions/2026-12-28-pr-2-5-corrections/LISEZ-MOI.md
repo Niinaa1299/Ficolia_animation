@@ -7,7 +7,14 @@
 - **5** : 19 planches. **6** : 41 planches. **7** : 12 planches du scanner ; le bandeau d'alerte descend de 4 px.
 - **Contrôles** : 74 rendus sans erreur, aucun lien ni bouton cassé, 21 vérifications jouées.
 
-## Les phrases à choisir (Propositions)
+## Les phrases 1 et 4 : mises de côté (28/12)
+
+« non toujours pas, on Laisse de côté, on continuera plus tard. » Les phrases actuelles restent donc en place. À ne pas reproposer telles quelles :
+
+- **La raison du verdict.** Écartées : 1A à 1C (« il manque la partie "et donc ?" ») ; 1D « … cela suffit pour un signal modéré » et 1E (« trop jargon ») ; 1F « Ce produit est parfumé, mais sa liste d'ingrédients ne dit pas avec quoi. Comme on en met beaucoup, ça compte davantage. » et 1G. Ce qu'il faut : dire la conséquence, sans jargon.
+- **L'accroche.** Écartées : 4A à 4C (« basique », « une vérité générale ») ; 4D « Du temps pour soi, / pas pour les petites lignes. », 4E, 4F, 4G (« pas naturel », « trop fake ») ; 4H « Se faire plaisir, / en faisant quand même attention. », 4I, 4J. Son idée : garder ses habitudes, son moment à soi, ses petits plaisirs de maquillage, tout en faisant attention. Limite : aucun texte ne suppose une grossesse en cours (`D-114`).
+
+## Les premières phrases proposées (écartées)
 
 **1, la raison du verdict.** La phrase d'aujourd'hui sert à neuf types de produits très exposants : lait corps, après-soleil, solaires du corps, anti-vergetures, amincissant, jambes lourdes, sprays (chemin G2a de CT-1.1 v2). « Il reste sur la peau », ma première idée, est vrai mais ne dit pas toute la raison : une crème pour le visage reste aussi sur la peau, sans monter de niveau. Ce qui compte est la **quantité appliquée**.
 - **1A** (conseillée) : « Ce produit contient du parfum, dont le détail n'est pas donné. Or il s'applique en grande quantité et reste sur la peau. »

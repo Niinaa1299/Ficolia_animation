@@ -82,6 +82,8 @@ Le dépôt ne citait `TE24-D1` nulle part : je t'ai fait valider le 26/12 des te
   - catalogue absent, `TE212-E2` à `TE212-E7` ;
   - mise à jour obligatoire : une sortie en mode réduit (`TE-2.5`) ; la phrase « à actualiser », à rendre juste dans tous les cas.
 
+**28/12 : six textes des §4 et §5 sont montrés en captures** (`propositions/2026-12-28-textes-restants/`), en attente de ton choix.
+
 ## 5. Les réponses de l'avocat du 27/12 qui touchent un écran
 
 Aucune n'est tranchée par toi dans ce que j'ai lu.
