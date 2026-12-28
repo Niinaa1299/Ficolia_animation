@@ -72,7 +72,7 @@ Le dépôt ne citait `TE24-D1` nulle part : je t'ai fait valider le 26/12 des te
 
 ## 4. Proposé, pas décidé : à dessiner seulement si tu le veux
 
-- **L'écran avant l'envoi des photos**, à récrire : code-barres envoyé, durée, autorisation d'utiliser les photos, retrait, « En savoir plus ». L'avocat demande cette information : **je le ferais maintenant**, avec les points 2 et 3.
+- **L'écran avant l'envoi des photos**, à récrire : code-barres envoyé, durée, autorisation d'utiliser les photos, retrait, « En savoir plus ». L'avocat demande cette information : **je le ferais maintenant**, avec les points 2 et 3. **28/12 : deux pistes montrées en captures** (`propositions/2026-12-28-avant-envoi-photos/`), en attente de ton choix.
 - **La phrase « sans parler de vous »** dans le signalement : tu l'as retirée le 08/10 (décision 119) ; deux conversations te conseillent de la remettre. Je suis du même avis.
 - **Le motif de la caméra sur iPhone** ne parle que du code-barres. Phrase proposée : « Ficolia utilise la caméra pour lire le code-barres d'un produit et pour photographier un produit que vous ajoutez. »
 - **À valider avec l'architecture (`TE-2.6`)** ; je les laisserais pour plus tard :
