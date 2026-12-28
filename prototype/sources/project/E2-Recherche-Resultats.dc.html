@@ -98,8 +98,8 @@ input::placeholder{color:#80707D;opacity:1}
 <span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 3px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere">{{item.nom}}</span>
 <span style="font-size: 15px; line-height: 1.3; color: #6E5A6B">{{item.marque}}</span>
+<span style="font-size: 15px; font-weight: {{item.contPoids}}; line-height: 1.3; color: {{item.contCouleur}}">{{item.contenance}}</span>
 </span>
-<span style="flex-shrink: 0; font-size: 17px; font-weight: 700; line-height: 1.3; white-space: nowrap">{{item.contenance}}</span>
 </a>
 </sc-if>
 <sc-if value="{{item.isButton}}" hint-placeholder-val="{{ true }}">
@@ -122,14 +122,14 @@ input::placeholder{color:#80707D;opacity:1}
 </sc-if>
 <sc-if value="{{item.thumbAbsent}}" hint-placeholder-val="{{ false }}">
 <span aria-hidden="true" style="flex-shrink: 0; width: 52px; height: 52px; box-sizing: border-box; border-radius: 12px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"></rect><path d="M3.5 16l4.5-4.5 4 4 2.5-2.5 6 6"></path><path d="M3 3l18 18"></path></svg>
+<svg width="29" height="30" sc-camel-view-box="0 0 48 50" fill="none" stroke="#6E5A6B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4l19 10v22L24 46 5 36V14z" fill="#FFFFFF"></path><path d="M5 14l19 10 19-10"></path><path d="M24 24v22"></path></svg>
 </span>
 </sc-if>
 <span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 3px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere">{{item.nom}}</span>
 <span style="font-size: 15px; line-height: 1.3; color: #6E5A6B">{{item.marque}}</span>
+<span style="font-size: 15px; font-weight: {{item.contPoids}}; line-height: 1.3; color: {{item.contCouleur}}">{{item.contenance}}</span>
 </span>
-<span style="flex-shrink: 0; font-size: 17px; font-weight: 700; line-height: 1.3; white-space: nowrap">{{item.contenance}}</span>
 </button>
 </sc-if>
 </li>
@@ -248,14 +248,21 @@ input::placeholder{color:#80707D;opacity:1}
 </div>
 </sc-if>
 <sc-if value="{{selNoPhoto}}" hint-placeholder-val="{{ false }}">
-<div style="margin: 12px 20px 0 20px; height: 132px; border-radius: 28px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px">
-<svg width="36" height="36" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5"></rect><path d="M3.5 16l4.5-4.5 4 4 2.5-2.5 6 6"></path><path d="M3 3l18 18"></path></svg>
-<span style="font-size: 16px; color: #6E5A6B">Photo indisponible</span>
+<div style="margin: 12px 20px 0 20px; min-height: 132px; box-sizing: border-box; padding: 16px 0; flex-shrink: 0; border-radius: 28px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px">
+<svg width="54" height="56" sc-camel-view-box="0 0 48 50" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4l19 10v22L24 46 5 36V14z" fill="#FFFFFF"></path><path d="M5 14l19 10 19-10"></path><path d="M24 24v22"></path></svg>
+<!-- Repère neutre, le même pour tous les produits (TE24-D7, porteuse, 24/12 ; dessin et texte : 28/12). -->
+<span style="font-size: 16px; color: #6E5A6B">Pas de photo de ce produit</span>
+<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
+<span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
+</sc-if>
 </div>
 </sc-if>
 <div style="padding: 22px 24px 0 24px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center">
 <h1 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2; text-wrap: balance">{{selNom}}</h1>
-<p style="margin: 0; font-size: 16px; color: #6E5A6B">{{selLigne}}</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.4; color: #6E5A6B">{{selMarque}}<br>{{selCont}}</p>
+<sc-if value="{{selContManque}}" hint-placeholder-val="{{ false }}">
+<span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
+</sc-if>
 </div>
 <sc-if value="{{selLinked}}" hint-placeholder-val="{{ true }}">
 <div style="margin: 24px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
@@ -542,7 +549,7 @@ class Component extends DCLogic {
       var forme = 'aucune', sv = [].slice.call(document.querySelectorAll('svg[aria-label^="Photo du produit"]')).filter(vis)[0];
       if (sv && sv.firstElementChild) { var c = sv.firstElementChild, xy = c.getAttribute('x') + ',' + c.getAttribute('y');
         forme = { '86,14': 'pompe', '74,16': 'flacon', '52,12': 'tube', '32,86': 'pot', '88,10': 'gouttes' }[xy] || 'pompe'; }
-      sessionStorage.setItem('ficolia-produit-id', JSON.stringify({ nom: h.innerText.trim(), ligne: lignes.length ? lignes[lignes.length - 1].trim() : '', forme: forme }));
+      sessionStorage.setItem('ficolia-produit-id', JSON.stringify({ nom: h.innerText.trim(), ligne: lignes.slice(-2).map(function (x) { return x.trim(); }).join(' · '), forme: forme }));
       if (window.__fxpSel) sessionStorage.setItem('ficolia-produit-sel', window.__fxpSel); else sessionStorage.removeItem('ficolia-produit-sel');
     } catch (e) {} };
       window.addEventListener('pointerdown', fxiNote, true); window.addEventListener('keydown', fxiNote, true); } } catch (e) {}
@@ -556,7 +563,7 @@ class Component extends DCLogic {
     // Gel douche du parcours principal (D-354 ; porteuse, 04/11) : p9 mène aussi à un verdict, par ses propres planches.
     var GEL = 'p9';
     var CAT = [
-      { id: 'p5', nom: 'Baume lèvres', marque: 'Marque essai', contenance: '4,8 g', forme: 'tube', photo: true, ev: true },
+      { id: 'p5', nom: 'Baume lèvres', marque: 'Marque essai', contenance: '', forme: 'tube', photo: true, ev: true },
       { id: 'p6', nom: 'Crème mains nourrissante', marque: 'Marque exemple', contenance: '75 ml', forme: 'tube', photo: true, ev: true },
       { id: 'r2', nom: 'Crème mains réparatrice', marque: 'Marque essai', contenance: '50 ml', forme: 'tube', photo: true, ev: false },
       { id: 'p7', nom: 'Crème visage hydratante', marque: 'Marque témoin', contenance: '50 ml', forme: 'pot', photo: true, ev: true },
@@ -569,7 +576,7 @@ class Component extends DCLogic {
       { id: 'r3', nom: 'Lait corps hydratant', marque: 'Marque essai', contenance: '200 ml', forme: 'pompe', photo: true, ev: false },
       { id: 'p1', nom: 'Lait corps nourrissant', marque: 'Marque exemple', contenance: '250 ml', forme: 'pompe', photo: true, ev: true },
       { id: 'p2', nom: 'Lait corps nourrissant', marque: 'Marque exemple', contenance: '400 ml', forme: 'pompe', photo: true, ev: true },
-      { id: 'p4', nom: 'Lait corps nourrissant', marque: 'Marque témoin', contenance: '250 ml', forme: 'pompe', photo: true, ev: true },
+      { id: 'p4', nom: 'Lait corps nourrissant', marque: 'Marque témoin', contenance: '', forme: 'pompe', photo: true, ev: true },
       { id: 'p3', nom: 'Lait corps nourrissant peaux très sèches', marque: 'Marque exemple', contenance: '250 ml', forme: 'pompe', photo: true, ev: true },
       { id: 'r1', nom: 'Lait démaquillant doux', marque: 'Marque témoin', contenance: '200 ml', forme: 'flacon', photo: true, ev: false },
       { id: 'p11', nom: 'Shampooing doux', marque: 'Marque exemple', contenance: '250 ml', forme: 'flacon', photo: true, ev: true },
@@ -623,7 +630,8 @@ class Component extends DCLogic {
       return {
         nom: p.nom,
         marque: p.marque,
-        contenance: p.contenance,
+        // Contenance sous la marque (porteuse, 26/12) ; « Contenance non indiquée » quand elle manque (TE24-D9, porteuse, 24/12). Mention : Proposition.
+        contenance: p.contenance || 'Contenance non indiquée', contPoids: p.contenance ? 700 : 400, contCouleur: p.contenance ? '#321C31' : '#6E5A6B',
         thumbPhoto: hasPhoto,
         thumbAbsent: photos && !p.photo,
         isPompe: hasPhoto && p.forme === 'pompe',
@@ -699,7 +707,7 @@ class Component extends DCLogic {
       },
       back: function () { self.setState({ view: 'search', note: false, touched: true }); },
       selNom: sel.nom,
-      selLigne: sel.marque + ' · ' + sel.contenance,
+      selMarque: sel.marque, selCont: sel.contenance || 'Contenance non indiquée', selContManque: !sel.contenance && this.props.statuts !== false,
       selHasPhoto: selPhoto,
       selNoPhoto: !selPhoto,
       selPompe: selPhoto && sel.forme === 'pompe',

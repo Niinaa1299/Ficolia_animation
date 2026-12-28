@@ -197,6 +197,33 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </div>
 </div>
 </sc-if>
+<!-- Le code-barres aussi, s'il ne se voit sur aucune photo ; il est comparé au code scanné (TE24-D3, porteuse, 23/12 ; remplace la décision 101). Textes : Proposition (28/12). -->
+<sc-if value="{{isCode}}" hint-placeholder-val="{{ false }}">
+<div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column; background: #1E1A1E; color: #FFF7F0">
+<div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
+<button type="button" sc-camel-on-click="{{toIntro}}" aria-label="Fermer" style="width: 44px; height: 44px; box-sizing: border-box; padding: 0; border-radius: 999px; border: 1px solid rgba(255,247,240,0.45); background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+<h1 style="margin: 0; text-align: center; font-size: 17px; font-weight: 700; color: #FFF7F0">Code-barres</h1>
+<button type="button" sc-camel-on-click="{{toggleFlash}}" aria-pressed="{{flashPressed}}" aria-label="Flash" style="width: 44px; height: 44px; box-sizing: border-box; padding: 0; border-radius: 999px; border: none; background: {{flashBg}}; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="{{flashFill}}" stroke="{{flashFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L5 14h6l-1 8 8-12h-6z"></path></svg>
+</button>
+</div>
+<div style="flex: 1 1 auto; min-height: 0; margin: 20px 24px 0 24px; border: 2px solid #FFF7F0; border-radius: 28px; background: #2B262B; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<svg role="img" aria-label="Code-barres sur l'emballage (illustration du prototype)" width="250" height="165" sc-camel-view-box="0 0 158 104"><rect x="1" y="1" width="156" height="102" rx="8" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5"></rect><g fill="#4A4D4F" transform="translate(20 14)"><rect x="0" y="0" width="3" height="60"></rect><rect x="6" y="0" width="2" height="60"></rect><rect x="11" y="0" width="5" height="60"></rect><rect x="19" y="0" width="2" height="60"></rect><rect x="24" y="0" width="3" height="60"></rect><rect x="30" y="0" width="6" height="60"></rect><rect x="39" y="0" width="2" height="60"></rect><rect x="44" y="0" width="4" height="60"></rect><rect x="51" y="0" width="2" height="60"></rect><rect x="56" y="0" width="5" height="60"></rect><rect x="64" y="0" width="3" height="60"></rect><rect x="70" y="0" width="2" height="60"></rect><rect x="75" y="0" width="6" height="60"></rect><rect x="84" y="0" width="2" height="60"></rect><rect x="89" y="0" width="3" height="60"></rect><rect x="95" y="0" width="5" height="60"></rect><rect x="103" y="0" width="2" height="60"></rect><rect x="108" y="0" width="4" height="60"></rect><rect x="115" y="0" width="3" height="60"></rect></g><rect x="34" y="84" width="90" height="6" rx="3" fill="#AEB1B3"></rect></svg>
+</div>
+<p style="flex-shrink: 0; margin: 14px 24px 0 24px; font-size: 16px; line-height: 1.4; text-align: center; text-wrap: pretty">Photographiez aussi le code-barres. Il ne se voit pas sur vos photos.</p>
+<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
+<span style="flex-shrink: 0; align-self: center; margin-top: 10px; padding: 3px 10px; border: 1px dashed #FFF7F0; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #FFF7F0">Proposition</span>
+</sc-if>
+<div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: grid; grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1fr); align-items: center; gap: 12px">
+<span></span>
+<button type="button" sc-camel-on-click="{{shootCode}}" aria-label="Prendre la photo" style="flex-shrink: 0; width: 72px; height: 72px; box-sizing: border-box; padding: 0; border-radius: 999px; border: 4px solid #FFF7F0; background: #FFF7F0; box-shadow: inset 0 0 0 3px #1E1A1E; cursor: pointer"></button>
+<div style="display: flex; justify-content: flex-end">
+</div>
+</div>
+</div>
+</sc-if>
 <sc-if value="{{isRelecture}}" hint-placeholder-val="{{ true }}">
 <div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
@@ -230,10 +257,31 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </div>
 <button type="button" sc-camel-on-click="{{redoListe}}" style="flex-shrink: 0; min-height: 44px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Reprendre</button>
 </div>
+<sc-if value="{{hasCode}}" hint-placeholder-val="{{ true }}">
+<div style="min-height: 84px; box-sizing: border-box; padding: 10px 10px 10px 12px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 12px">
+<button type="button" sc-camel-on-click="{{voirCode}}" aria-label="Voir en grand la photo du code-barres" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; padding: 0; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg aria-hidden="true" width="52" height="34" sc-camel-view-box="0 0 158 104"><rect x="1" y="1" width="156" height="102" rx="8" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5"></rect><g fill="#4A4D4F" transform="translate(20 14)"><rect x="0" y="0" width="3" height="60"></rect><rect x="6" y="0" width="2" height="60"></rect><rect x="11" y="0" width="5" height="60"></rect><rect x="19" y="0" width="2" height="60"></rect><rect x="24" y="0" width="3" height="60"></rect><rect x="30" y="0" width="6" height="60"></rect><rect x="39" y="0" width="2" height="60"></rect><rect x="44" y="0" width="4" height="60"></rect><rect x="51" y="0" width="2" height="60"></rect><rect x="56" y="0" width="5" height="60"></rect><rect x="64" y="0" width="3" height="60"></rect><rect x="70" y="0" width="2" height="60"></rect><rect x="75" y="0" width="6" height="60"></rect><rect x="84" y="0" width="2" height="60"></rect><rect x="89" y="0" width="3" height="60"></rect><rect x="95" y="0" width="5" height="60"></rect><rect x="103" y="0" width="2" height="60"></rect><rect x="108" y="0" width="4" height="60"></rect><rect x="115" y="0" width="3" height="60"></rect></g><rect x="34" y="84" width="90" height="6" rx="3" fill="#AEB1B3"></rect></svg>
+</button>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Code-barres</span>
+<span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">1 photo</span>
+</div>
+<button type="button" sc-camel-on-click="{{redoCode}}" style="flex-shrink: 0; min-height: 44px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Reprendre</button>
+</div>
+</sc-if>
 </div>
 <p style="flex-shrink: 0; margin: 18px 24px 0 24px; font-size: 16px; line-height: 1.45; text-wrap: pretty">Vérifiez que la liste se lit en entier, du premier au dernier ingrédient.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; margin: 12px 24px 0 24px; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
+</sc-if>
+<sc-if value="{{diffOn}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="flex-shrink: 0; margin: 16px 20px 0 20px; padding: 14px 16px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.35">Ce n'est pas le même code. Vérifiez le produit.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.45">Code scanné : 0 000000 000000<br>Code photographié : 0 111111 111111</p>
+<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
+</sc-if>
+</div>
 </sc-if>
 </div>
 <div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: flex; flex-direction: column; gap: 10px">
@@ -245,6 +293,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </sc-if>
 </div>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Réessayer</button>
+</sc-if>
+<sc-if value="{{diffOn}}" hint-placeholder-val="{{ false }}">
+<button type="button" sc-camel-on-click="{{redoCode}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Reprendre la photo du code-barres</button>
+<button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 1px solid #6E5A6B; width: 100%; font-family: inherit; cursor: pointer">Envoyer quand même</button>
 </sc-if>
 <sc-if value="{{readyAlone}}" hint-placeholder-val="{{ false }}">
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Envoyer</button>
@@ -272,6 +324,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </sc-if>
 <sc-if value="{{grandListe}}" hint-placeholder-val="{{ false }}">
 <svg role="img" aria-label="Photo de la liste d'ingrédients (illustration du prototype)" width="230" height="300" sc-camel-view-box="0 0 230 300"><rect x="1" y="1" width="228" height="298" rx="14" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="22" y="30" width="96" height="10" rx="5" fill="#7E8285"></rect><rect x="22" y="70" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="92" width="170" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="114" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="136" width="150" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="158" width="180" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="180" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="202" width="128" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="224" width="176" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="246" width="96" height="7" rx="3.5" fill="#C9CCCE"></rect></svg>
+</sc-if>
+<sc-if value="{{grandCode}}" hint-placeholder-val="{{ false }}">
+<svg role="img" aria-label="Photo du code-barres (illustration du prototype)" width="270" height="178" sc-camel-view-box="0 0 158 104"><rect x="1" y="1" width="156" height="102" rx="8" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5"></rect><g fill="#4A4D4F" transform="translate(20 14)"><rect x="0" y="0" width="3" height="60"></rect><rect x="6" y="0" width="2" height="60"></rect><rect x="11" y="0" width="5" height="60"></rect><rect x="19" y="0" width="2" height="60"></rect><rect x="24" y="0" width="3" height="60"></rect><rect x="30" y="0" width="6" height="60"></rect><rect x="39" y="0" width="2" height="60"></rect><rect x="44" y="0" width="4" height="60"></rect><rect x="51" y="0" width="2" height="60"></rect><rect x="56" y="0" width="5" height="60"></rect><rect x="64" y="0" width="3" height="60"></rect><rect x="70" y="0" width="2" height="60"></rect><rect x="75" y="0" width="6" height="60"></rect><rect x="84" y="0" width="2" height="60"></rect><rect x="89" y="0" width="3" height="60"></rect><rect x="95" y="0" width="5" height="60"></rect><rect x="103" y="0" width="2" height="60"></rect><rect x="108" y="0" width="4" height="60"></rect><rect x="115" y="0" width="3" height="60"></rect></g><rect x="34" y="84" width="90" height="6" rx="3" fill="#AEB1B3"></rect></svg>
 </sc-if>
 </div>
 <p id="e4-grand-texte" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Vérifiez qu'on ne voit que le produit.</p>
@@ -348,7 +403,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;etat&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Avant de commencer&quot;,&quot;Face avant&quot;,&quot;Liste des ingrédients&quot;,&quot;Relecture&quot;,&quot;Photos envoyées&quot;,&quot;Envoi impossible&quot;,&quot;Caméra refusée&quot;],&quot;default&quot;:&quot;Envoi impossible&quot;,&quot;section&quot;:&quot;État&quot;},&quot;origine&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Produit inconnu&quot;,&quot;Liste absente&quot;,&quot;Signalement · liste fausse&quot;,&quot;Signalement · mauvais produit&quot;,&quot;Signalement · ingrédient absent&quot;],&quot;default&quot;:&quot;Produit inconnu&quot;,&quot;section&quot;:&quot;Écran de départ&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;animation&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;En boucle&quot;,&quot;Lue une fois&quot;,&quot;Image fixe (réduire les animations)&quot;],&quot;default&quot;:&quot;En boucle&quot;,&quot;section&quot;:&quot;Animation&quot;},&quot;camera&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Autorisée&quot;,&quot;Refusée&quot;],&quot;default&quot;:&quot;Autorisée&quot;,&quot;section&quot;:&quot;Caméra du téléphone (prototype)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;etat&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Avant de commencer&quot;,&quot;Face avant&quot;,&quot;Liste des ingrédients&quot;,&quot;Relecture&quot;,&quot;Photos envoyées&quot;,&quot;Envoi impossible&quot;,&quot;Caméra refusée&quot;,&quot;Code-barres&quot;,&quot;Codes différents&quot;],&quot;default&quot;:&quot;Envoi impossible&quot;,&quot;section&quot;:&quot;État&quot;},&quot;origine&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Produit inconnu&quot;,&quot;Liste absente&quot;,&quot;Signalement · liste fausse&quot;,&quot;Signalement · mauvais produit&quot;,&quot;Signalement · ingrédient absent&quot;],&quot;default&quot;:&quot;Produit inconnu&quot;,&quot;section&quot;:&quot;Écran de départ&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;animation&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;En boucle&quot;,&quot;Lue une fois&quot;,&quot;Image fixe (réduire les animations)&quot;],&quot;default&quot;:&quot;En boucle&quot;,&quot;section&quot;:&quot;Animation&quot;},&quot;camera&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Autorisée&quot;,&quot;Refusée&quot;],&quot;default&quot;:&quot;Autorisée&quot;,&quot;section&quot;:&quot;Caméra du téléphone (prototype)&quot;},&quot;codebarres&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Ne se voit pas sur les photos&quot;,&quot;Se voit sur une photo&quot;],&quot;default&quot;:&quot;Ne se voit pas sur les photos&quot;,&quot;section&quot;:&quot;Code-barres (prototype)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidMount() { this.fxvJoue(); }
   // Animations (13/10) : lecture sans son, une fois ; rien n'est lu si le téléphone demande de réduire les animations.
@@ -427,15 +482,15 @@ class Component extends DCLogic {
   componentDidUpdate(prevProps) {
     this.fxvJoue();
     if (prevProps && (prevProps.etat !== this.props.etat || prevProps.origine !== this.props.origine) && this.state && this.state.touched) {
-      this.setState({ touched: false, view: null, shots: null, failed: null, flash: null, grand: null });
+      this.setState({ touched: false, view: null, shots: null, failed: null, flash: null, grand: null, codePris: false, diff: null, sansCode: false });
     }
   }
   __fxvVals() {
     // Contribution par photo, retenue pour le lancement (décision 86). Aucun verdict n'est donné à celle qui photographie (L-7) ;
     // la lecture et la vérification sont humaines (T-83). Pas d'e-mail au lancement (TE24-D1, porteuse, 23/12 et 28/12) : l'application l'annonce à l'ouverture.
-    var E = ['Avant de commencer', 'Face avant', 'Liste des ingrédients', 'Relecture', 'Photos envoyées', 'Envoi impossible', 'Caméra refusée'];
+    var E = ['Avant de commencer', 'Face avant', 'Liste des ingrédients', 'Relecture', 'Photos envoyées', 'Envoi impossible', 'Caméra refusée', 'Code-barres', 'Codes différents'];
     var O = ['Produit inconnu', 'Liste absente', 'Signalement · liste fausse', 'Signalement · mauvais produit', 'Signalement · ingrédient absent'];
-    var VIEWS = ['intro', 'face', 'liste', 'relecture', 'sent', 'relecture', 'refus'];
+    var VIEWS = ['intro', 'face', 'liste', 'relecture', 'sent', 'relecture', 'refus', 'code', 'relecture'];
     var st = this.state || {};
     var self = this;
     var ie = E.indexOf(this.props.etat) >= 0 ? E.indexOf(this.props.etat) : 0;
@@ -447,6 +502,10 @@ class Component extends DCLogic {
     var view = st.view || VIEWS[ie];
     var shots = typeof st.shots === 'number' ? st.shots : (ie === 2 ? 1 : (ie >= 3 ? 2 : 0));
     var failed = typeof st.failed === 'boolean' ? st.failed : ie === 5;
+    // Code-barres (TE24-D3) : dans une contribution seulement, pas dans un signalement ; l'étape s'ajoute s'il ne se voit sur aucune photo ; des codes différents préviennent sans bloquer.
+    var codeVu = this.props.codebarres === 'Se voit sur une photo';
+    var diff = typeof st.diff === 'boolean' ? st.diff : ie === 8;
+    var hasCode = !fromSignal && !st.sansCode && (!codeVu || diff);
     // Flash de la prise de vue : éteint au départ, même bouton que la lampe du scanner (porteuse, 07/10).
     var flash = st.flash === true;
     function go(v, extra) {
@@ -456,11 +515,14 @@ class Component extends DCLogic {
     }
     return {
       // Prototype : la planche garde son état ; ce bouton ramène au début du parcours (13/10).
-      restart: function () { self.setState({ touched: false, view: 'intro', shots: null, failed: null, flash: null }); },
+      restart: function () { self.setState({ touched: false, view: 'intro', shots: null, failed: null, flash: null, codePris: false, diff: false, sansCode: false }); },
       isIntro: view === 'intro',
       isRefus: view === 'refus',
       isFace: view === 'face',
       isListe: view === 'liste',
+      isCode: view === 'code',
+      hasCode: hasCode,
+      diffOn: diff && !failed && !fromSignal,
       isRelecture: view === 'relecture',
       isSent: view === 'sent',
       entier: entier,
@@ -477,7 +539,7 @@ class Component extends DCLogic {
       hasShots: shots > 0,
       shotsLabel: shots === 0 ? 'Aucune photo' : (shots === 1 ? '1 photo' : shots + ' photos'),
       failed: failed,
-      readyAlone: !failed && !fromSignal,
+      readyAlone: !failed && !fromSignal && !diff,
       joinListe: !failed && origine === O[2],
       joinProduit: !failed && origine === O[3],
       joinIngr: !failed && origine === O[4],
@@ -488,21 +550,25 @@ class Component extends DCLogic {
       flashFill: flash ? '#321C31' : 'none',
       toggleFlash: function () { self.setState({ flash: !flash, touched: true }); },
       // Caméra refusée (décision 159) : « Choisir dans vos photos », ou les réglages du téléphone.
-      start: function () { if (self.props.camera === 'Refusée') { go('refus'); } else { go(entier ? 'face' : 'liste', { shots: 0, failed: false }); } },
-      pickPhotos: function () { go('relecture', { shots: 1, failed: false }); },
+      start: function () { if (self.props.camera === 'Refusée') { go('refus'); } else { go(entier ? 'face' : 'liste', { shots: 0, failed: false, codePris: false, diff: false, sansCode: false }); } },
+      pickPhotos: function () { go('relecture', { shots: 1, failed: false, diff: false, sansCode: true }); },
       toIntro: function () { go('intro'); },
       shootFace: function () { go('liste', { shots: 0 }); },
       shootListe: function () { self.setState({ shots: shots + 1, touched: true }); },
-      finish: function () { go('relecture'); },
-      toListe: function () { go('liste'); },
+      finish: function () { go(hasCode && !st.codePris ? 'code' : 'relecture'); },
+      shootCode: function () { go('relecture', { codePris: true, diff: false }); },
+      redoCode: function () { go('code'); },
+      toListe: function () { go(hasCode ? 'code' : 'liste'); },
       redoFace: function () { go('face'); },
       redoListe: function () { go('liste', { shots: 0 }); },
       send: function () { go('sent', { failed: false }); },
       // Photo en grand (JU-7.2 « deux colonnes », point 7, 10/12) : PR-3.13, 23/12.
-      grandOn: view === 'relecture' && (st.grand === 'face' || st.grand === 'liste'),
+      grandOn: view === 'relecture' && (st.grand === 'face' || st.grand === 'liste' || st.grand === 'code'),
       grandFace: st.grand === 'face',
       grandListe: st.grand === 'liste',
-      grandTitre: st.grand === 'liste' ? "Liste d'ingrédients" : 'Face avant',
+      grandCode: st.grand === 'code',
+      voirCode: function () { self.setState({ grand: 'code', touched: true }); },
+      grandTitre: st.grand === 'liste' ? "Liste d'ingrédients" : (st.grand === 'code' ? 'Code-barres' : 'Face avant'),
       voirFace: function () { self.setState({ grand: 'face', touched: true }); },
       voirListe: function () { self.setState({ grand: 'liste', touched: true }); },
       fermerGrand: function () { self.setState({ grand: null }); }

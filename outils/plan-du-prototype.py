@@ -39,7 +39,7 @@ RUBRIQUES = [
     ("Parcours principal · gel douche", "Le nettoyant du parcours principal (D-354).",
      "E1-Produit-Gel E1-Verdict-Gel E1-Ingredients-Gel E1-Allaitement-Gel E1-Ingredients-Allaitement-Gel"),
     ("Après un scan · le produit a un écran", "Plusieurs versions, évaluation incomplète, verdict à actualiser, rappel de lot.",
-     "E3-Produit-AutreVersion E3-Produit-Coffret E3-Produit-Incomplet E3-Verdict-Incomplet E3-Ingredients-Incomplet "
+     "E3-Produit-AutreVersion E3-Produit-Coffret E3-Produit-Palette E3-Verdict-Palette E3-Verdict-PaletteListe E3-Produit-Incomplet E3-Verdict-Incomplet E3-Ingredients-Incomplet "
      "E3-Produit-Actualiser E3-Verdict-Actualiser E3-Ingredients-Actualiser E3-Produit-ActualiserHorsLigne "
      "E3-Verdict-ActualiserHorsLigne E3-Produit-Rappel E3-Verdict-Rappel"),
     ("Après un scan · le type de produit", "La question du type, et ce qu'elle change sur le produit et le verdict.",
@@ -63,7 +63,7 @@ RUBRIQUES = [
      "E2-Verdict-N1 E2-Verdict-N2 E2-Verdict-N3 E2-Verdict-N4"),
     ("Historique", "La liste, ses états, et les produits réévalués.",
      "E5-Historique E5-Historique-Vide E5-Historique-Attente E5-Historique-Reevalue E5-Historique-Reevalues "
-     "E5-Historique-Evalue E5-Historique-TypeAPreciser E5-Produit E5-Verdict E5-Ingredients E5-Allaitement "
+     "E5-Historique-Evalue E5-Historique-TypeAPreciser E5-Historique-PhotosEnvoyees E5-Produit E5-Verdict E5-Ingredients E5-Allaitement "
      "E5-Ingredients-Allaitement E5-Produit-Reevalue E5-Allaitement-Reevalue E5-Verdict-Reevalue "
      "E5-Verdict-Reevalue-N3"),
     ("Signaler une erreur", "Les trois départs, puis les états du formulaire.",
@@ -75,7 +75,7 @@ RUBRIQUES = [
      "E4-Signalement-Envoye E4-Signalement-Echec"),
     ("Photos", "Contribuer un produit ou une liste, ou joindre des photos à un signalement.",
      "E4-Photo E4-Photo-Liste E4-Photo-Signalement E4-Photo-SignalementIngredient E4-Photo-SignalementProduit "
-     "E4-Photo-CameraRefusee E4-Photo-Face E4-Photo-Ingredients E4-Photo-Relecture "
+     "E4-Photo-CameraRefusee E4-Photo-Face E4-Photo-Ingredients E4-Photo-CodeBarres E4-Photo-Relecture E4-Photo-CodeDifferent "
      "E4-Photo-Envoyees E4-Photo-Echec"),
     ("Menu", "Réglages, bonnes pratiques, méthode, « Nous écrire », pages juridiques.",
      "E6-Menu E5-Reglages E5-Reglages-Arret E5-Reglages-Confirmer E5-Reglages-Efface E6-BonnesPratiques-Themes "

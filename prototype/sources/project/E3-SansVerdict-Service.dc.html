@@ -51,7 +51,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </div>
 <div style="padding: 20px 24px 0 24px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center">
 <h1 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2; text-wrap: balance">{{nom}}</h1>
-<p style="margin: 0; font-size: 16px; color: #6E5A6B">{{ligne}}</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.4; color: #6E5A6B">{{ligneMarque}}<br>{{ligneCont}}</p>
 </div>
 </div>
 </sc-if>
@@ -541,7 +541,7 @@ class Component extends DCLogic {
       isFlacon: !!id && id.forme === 'flacon',
       isTube: !!id && id.forme === 'tube',
       nom: id ? id.nom : '',
-      ligne: id ? id.ligne : '',
+      ligneMarque: id ? id.ligne.split(' · ')[0] : '', ligneCont: id ? (id.ligne.split(' · ')[1] || 'Contenance non indiquée') : '',
       frameTop: id ? '22px' : '48px',
       hasCode: i === 0 || i === 6 || i === 7,
       showStatus: statuts,

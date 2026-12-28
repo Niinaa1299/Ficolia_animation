@@ -44,7 +44,20 @@ Le dépôt ne citait `TE24-D1` nulle part : je t'ai fait valider le 26/12 des te
 
 ## 3. Décidé par toi, à faire
 
-**28/12 : les points 1 à 5 sont montrés en captures** (`propositions/2026-12-28-pr-3-14-maquettes/`), en attente de ta réponse. **Le point 6 est abandonné** (« c'est pas important. oublie. »).
+**28/12 : les points 1 à 5 sont faits dans le dépôt** (ta réponse aux captures : « Ok pour le reste. »). Ils ne sont pas encore sur le canevas. **Le point 6 est abandonné** (« c'est pas important. oublie. »).
+
+**Ta question** (« À la liste d'ingrédients déjà recopiés, ça veut dire quoi? ») : la phrase « La liste d'ingrédients déjà recopiée est gardée : elle ne dit rien de vous. » n'était pas claire. Elle devient « Si Ficolia y a déjà lu la liste d'ingrédients, cette liste reste : elle décrit le produit, pas vous. » (Proposition). Le sens de `TE24-D5` ne change pas.
+
+**Ce qui est fait** : 81 planches modifiées, 6 nouvelles (224 planches, 223 écrans au plan).
+- **Contenance** : sous la marque, sur l'écran produit, dans les listes et dans l'historique. « Contenance non indiquée » se voit sur « Baume lèvres » (recherche et historique), sur le lait corps de « Marque témoin » (recherche) et par le réglage « Contenance connue » de `E1-Produit`. Le coffret garde « 2 produits » : ce n'est pas une contenance. Le verdict garde « marque · contenance » sur une ligne.
+- **Code-barres** : `E4-Photo-CodeBarres` et `E4-Photo-CodeDifferent`. L'étape ne vient que dans une contribution : `TE24-D3` ne parle pas des photos jointes à un signalement.
+- **Retirer un envoi** : `E5-Historique-PhotosEnvoyees`.
+- **Repère sans image** : partout où l'image barrée se trouvait, trait `#6E5A6B` (et non `#8C8F91` comme en capture), pour rester lisible.
+- **Palette** : `E3-Produit-Palette`, `E3-Verdict-Palette`, `E3-Verdict-PaletteListe`.
+
+**Contrôles** : 87 rendus sans erreur ; comparaison au pixel avec l'état d'avant (40 planches identiques à l'ouverture, 41 changées comme voulu) ; aucun lien ni bouton cassé ; 25 parcours joués, tous bons.
+
+**Limites** : l'écran « Vérifiez vos photos » ne dit pas encore que le code-barres est envoyé (à voir avec l'écran d'avant l'envoi, §5) ; les ingrédients d'une liste de la palette sont ceux du produit d'exemple ; signaler la palette montre le repère sans image, faute de dessin ; rien n'est essayé avec un vrai lecteur d'écran.
 
 | # | Quoi | Décision | Portée |
 | --- | --- | --- | --- |

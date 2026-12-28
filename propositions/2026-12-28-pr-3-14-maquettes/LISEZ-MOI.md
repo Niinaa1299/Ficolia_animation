@@ -2,7 +2,9 @@
 
 **Ta demande** (28/12) : « montre en capture », sur « Contenance non indiquée », la photo du code-barres, « Retirer cet envoi », le repère des produits sans image et l'écran des palettes. Sur « la juriste » à remplacer : « c'est pas important. oublie. » : abandonné.
 
-**Ce sont des brouillons** : seize écrans, copies modifiées des planches. Rien n'est changé dans `prototype/sources/`, rien n'est sur le canevas. Tous les textes nouveaux sont des **Propositions**.
+**Suite (28/12)** : « Ok pour le reste. » Les cinq points sont dans les planches ; la phrase sur la liste recopiée de la capture 3 est récrite. Ces captures restent la trace de ce qui a été montré ; ce qui fait foi est dans `prototype/sources/project/`. Écarts entre les captures et les planches : §3 du relevé.
+
+**C'étaient des brouillons** : seize écrans, copies modifiées des planches. À ce moment, rien n'était changé dans `prototype/sources/` ni sur le canevas. Tous les textes nouveaux sont des **Propositions**.
 
 | Capture | Décision | Mes choix, à valider |
 | --- | --- | --- |
@@ -27,4 +29,4 @@
 
 ## Refaire les captures
 
-`python3 -I propositions/2026-12-28-pr-3-14-maquettes/generer.py <dossier-temporaire>`, puis `node outils/rendre.mjs <sortie> <dossier-temporaire>/*.dc.html`. Le script part des planches du jour : si elles changent, il s'arrête au lieu de produire un écran faux.
+`python3 -I propositions/2026-12-28-pr-3-14-maquettes/generer.py <dossier-temporaire>`, puis `node outils/rendre.mjs <sortie> <dossier-temporaire>/*.dc.html`. Le script part des planches du commit `a24e374` : sur les planches d'aujourd'hui, il s'arrête au lieu de produire un écran faux.
