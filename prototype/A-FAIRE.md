@@ -8,6 +8,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 28/12, séance d'ouverture après la passation : R1 et R3, `PR-3.14` relevée, `PR-2.5` commencée** (ta demande : « Commencer PR-3.14 », puis « on fait PR 2.5 en même temps que ma passe et ma relecture sur tout le protoype »)
+- **R1 et R3** : canevas lisible, version `1798282405-5b2f` inchangée ; 259 fichiers identiques au dépôt par empreinte ; aucun commentaire nouveau. Le fil `47b39099` reste ouvert, sa demande est traitée.
+- **Planning régénéré le 28/12** (version `1798444807-4842`) : tâche `PR-3.14` (reporter ce qui est décidé depuis le 14/12), puis une seconde passe de `PR-3.7`, avant `PR-3.8` ; `PR-6` (nouveau nom) la semaine du 18/01. Le registre est en v7.2 (26/12), absente du dépôt.
+- **`PR-3.14`, relevé des écarts** : `propositions/2026-12-28-pr-3-14-ecarts/ecarts.md`. **À trancher d'abord : l'e-mail de la contribution.** Tu l'as retiré du lancement le 23/12 (`TE24-D1`), et le prototype lui a donné ensuite des écrans (lot 5, textes validés le 26/12). Six autres points décidés sont à faire.
+- **`PR-2.5`** : `propositions/2026-12-28-pr-2-5-analyse-tests/analyse.md`. 16 commentaires de 3 personnes, anonymisés et reformulés ; l'export n'est pas au dépôt. Sept points à corriger ou trancher. **Il manque les grilles de séance** pour mesurer la compréhension.
+- **Pendant ta relecture, rien n'est mis sur le canevas** (R5). Rien n'est modifié dans les planches.
+
 **Mise à jour du 26/12 : séance `PR-3.7`, contrôle final et relecture des textes déposés, présentés, en attente de tes choix** (tâche planifiée `trig_01TBUTqwXv28ZhqAqe6W4tmh` ; document : `propositions/2026-12-26-pr-3-7-controle-final/controle-final.md`)
 - **R1 et R3** : le canevas se lit (version `1798272815-bd1c`). Les 259 fichiers sont identiques au dépôt par empreinte, et aucun commentaire n'est nouveau : rien à rapatrier.
 - **Contrôle final (tâche 3.25), fait** sur les 221 planches avec un outil nouveau, `outils/verification/controle-final.mjs` :
@@ -546,7 +553,7 @@ Régler tout de suite les quelques points qui bloquent ou qui pressent (§1). Pu
 | 2.10 | Préparer les tâches et les critères, selon le protocole du 20/10, dont une tâche sur le lien de la troisième voie du savon (`PR-2.1`) ; ce lien est celui de la fiche « Toilette des seins », validé le 02/11 sous réserve du test (2.7) | Claude | 1 h | 2.5 | **fait le 09/12** : `propositions/2026-12-03-test-hors-cible/guide-de-seance.md`, validé le même jour (326) |
 | 2.11 | Valider la préparation (`PR-2.3`) | toi | 2 h | 2.8, 2.10 | **guide validé le 09/12** (326, « ok »), `PR-2.3` coché le 09/12 ; ~~la version de test se revoit à la relecture finale, avant les séances~~ relue le 09/12, corrigée (336, 337), validée le 10/12 (`PR-2.8`) |
 | 2.12 | Passer les cinq tests (`PR-2.4`) | toi | 5 h | 2.9, 2.11 | ~~samedi 12 et dimanche 13/12~~ **pas faites à ces dates** (toi, 14/12 : « Pas encore faites ») ; **faites avant le 21/12** (toi, 21/12, conversation de JU-7.7) ; page de test à dépublier (JU-7.8, décision 1, 22/12 ; encore en ligne le 23/12) ; contrôle « économie d'énergie » avant chaque séance (318) ; guide : `propositions/2026-12-03-test-hors-cible/guide-de-seance.md` |
-| 2.13 | Analyser les résultats (`PR-2.5`) | Claude | 1 h | 2.12 | à faire |
+| 2.13 | Analyser les résultats (`PR-2.5`) | Claude | 1 h | 2.12 | **commencé le 28/12** : commentaires analysés (`propositions/2026-12-28-pr-2-5-analyse-tests/analyse.md`) ; manquent les cinq grilles de séance |
 | 2.14 | Lire l'analyse ; corriger les phrases et les repères (`PR-2.6`), puis les reporter dans les planches (Claude) | toi, Claude | 3 h + ? | 2.13 | à faire |
 
 ---
@@ -605,7 +612,8 @@ Elles débloquent des modifications de planches. Pour chacune, tu peux répondre
 | --- | --- | --- | --- | --- | --- |
 | 3.24 | La séance de design dédiée (`PR-3.6`, `T-373` : « le design est jugé moche, une session dédiée est prévue ») | toi | 4 h | 3.13 à 3.15 | **`PR-3.6` coché par toi le 24/11** |
 | 3.25 | Le contrôle final (`PR-3.7`) : mots interdits, contrastes (4,5:1), cibles de 44 px, texte agrandi, mouvement réduit, liens et boutons, cohérence entre les copies d'un même gabarit, sur les 189 planches ; dont la bulle de l'échelle en texte agrandi (3.6d) | Claude | 2 h | 3.24 | **Zones à toucher : au moins 48 × 48 px** (ta décision du 25/12, 19 h 42 ; remplace « cibles de 44 px » dans la consigne du contrôle), planche des règles `E0-Fondations` comprise, qui dit encore « Au moins 44 × 44 px. ». **fait le 26/12** (`propositions/2026-12-26-pr-3-7-controle-final/controle-final.md`, outil `outils/verification/controle-final.mjs` ; défauts et choix à faire : §4 du document) ; **séance du samedi 26/12, avec la relecture des textes déposés pendant PR-3.13** (24/12 : « correspondra à PR3 .7 » ; tâche planifiée `trig_01TBUTqwXv28ZhqAqe6W4tmh`) ; à faire sur les 218 planches du dépôt (10/12 : 212). La relecture du 09/12 en couvre une partie : les textes des 180 planches de la version de test (mots interdits, règles du brief, fautes ; `propositions/2026-12-09-relecture-version-de-test/relecture.md`). Restent, sur toutes les planches : contrastes, cibles, texte agrandi, mouvement réduit, liens et boutons, cohérence des copies |
-| 3.26 | Valider le contrôle final (`PR-3.8`) | toi | 2 h | 3.25 | à faire |
+| 3.25a | **Nouveau (planning du 28/12).** Reporter au prototype ce qui est décidé depuis le 14/12 (`PR-3.14`), puis seconde passe du contrôle (`PR-3.7`) | Claude, toi | 4 h | tes réponses | **relevé fait le 28/12** (`propositions/2026-12-28-pr-3-14-ecarts/ecarts.md`) ; e-mail à trancher ; rien d'appliqué |
+| 3.26 | Valider le contrôle final (`PR-3.8`) | toi | 2 h | 3.25, 3.25a | à faire |
 
 ---
 

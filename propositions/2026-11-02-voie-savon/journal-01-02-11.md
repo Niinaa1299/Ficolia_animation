@@ -1087,3 +1087,10 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **« Voir l'historique » confirmé** (« Garder Voir l'historique ») : rien ne change, ni dans le dépôt ni sur le canevas.
 - **28/12 : tes avis sur les 11 styles de référence (26/12, 02 h 05), retrouvés en préparant la passation**, consignés dans `propositions/2026-12-26-styles-ecran-produit/LISEZ-MOI.md`. Ils n'avaient pas été relevés : le message suivant, sans avis, avait servi.
 - **28/12 : note de passation** `prototype/Ficolia_Note_Passation_Prototype_28_12_2026.md` (conversation du 03 au 28/12), deux relectures faites. `CLAUDE.md` et le §0 de `A-FAIRE.md` y renvoient. Une erreur de chiffre corrigée au passage dans `controle-final.md` : « Zone de tétée évaluée en partie » est dans 32 planches (49 occurrences), et non dans 49 planches.
+
+## 28/12, séance suivante : ouverture, relevé de `PR-3.14`, commentaires du test (`PR-2.5`)
+
+- **R1, R3** : version `1798282405-5b2f`, 259 fichiers identiques par empreinte. Sept ressources du dépôt ne sont pas dans les fichiers du canevas : elles sont dans sa réserve (`blobs.json`), comme prévu.
+- **`PR-3.14`** : fichiers de travail lus à l'archive Drive ; relevé dans `propositions/2026-12-28-pr-3-14-ecarts/ecarts.md`. Trouvé : `TE24-D1` (23/12, pas d'e-mail d'avertissement au lancement) n'était connue d'aucun fichier du dépôt, et le lot 5 comme les textes du 26/12 la contredisent. Typologie : décision prise dans une autre conversation, non relue avant de dessiner.
+- **`PR-2.5`** : export anonymisé hors du dépôt par script (identifiants, heures, noms). Aucun testeur n'avait mis son code T1 à T5. Cause trouvée pour l'onglet qui « ramène au scanner » : les bulles d'aide de la décision 279 s'affichent sur l'écran du scanner.
+- **Rien n'est modifié** dans les planches ni sur le canevas.
