@@ -11,7 +11,7 @@
 | 3 | `#FF7A1A` | `#1A1A1A` | `#FFD0AF` |
 | 4 | `#C4002F` | `#FFFFFF` | `#EAA6B6` |
 
-**Appliquée dans le dépôt** à 71 planches de verdict et d'ingrédients, à `E0-Fondations` et à `E0-Polices` ; `E0-Trace-1` et `E0-Trace-8` portent le changement daté. L'ancienne palette reste au réglage « Palette de verdict » (« Précédente — 28/09 ») là où ce réglage existe (41 planches). Les sept planches « CADUC » gardent leurs couleurs d'époque. Contrôle : en remettant les anciennes valeurs, chaque planche redevient identique à celle d'avant.
+**Appliquée, dépôt et canevas (version `1798490651-67b9`)**, à 71 planches de verdict et d'ingrédients, à `E0-Fondations` et à `E0-Polices` ; `E0-Trace-1` et `E0-Trace-8` portent le changement daté. L'ancienne palette reste au réglage « Palette de verdict » (« Précédente — 28/09 ») là où ce réglage existe (41 planches). Les sept planches « CADUC » gardent leurs couleurs d'époque. Contrôle : en remettant les anciennes valeurs, chaque planche redevient identique à celle d'avant.
 
 **À faire hors des planches, avec ton accord** : corriger `D-107` au registre (étape 8), et la liste des couleurs réservées dans `design/tokens.json` (fichiers du brief), qui interdit encore les anciennes valeurs et pas les nouvelles. La version de test en ligne (`docs/`) garde l'ancienne palette.
 

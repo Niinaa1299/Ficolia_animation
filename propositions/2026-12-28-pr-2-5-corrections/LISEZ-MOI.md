@@ -1,6 +1,6 @@
 # PR-2.5 : les sept corrections, en captures (28/12)
 
-**Tes choix** (28/12) : « 1. phrase à réecrire / 2. ok / 3. ok / 4. toute la phrase à changer / 5. ok / 6. ok / 7. ok ». **Les points 2, 3, 5, 6 et 7 sont dans les planches du dépôt** (74 planches), pas encore sur le canevas.
+**Tes choix** (28/12) : « 1. phrase à réecrire / 2. ok / 3. ok / 4. toute la phrase à changer / 5. ok / 6. ok / 7. ok ». **Les points 2, 3, 5, 6 et 7 sont dans les planches** (74 planches), dépôt et canevas (version `1798490651-67b9`).
 
 - **2** : `E1-Aide-Historique` et `E1-Aide-Menu` sont désormais l'historique et le menu, grisés sous leur bulle. « Compris », ou un toucher à côté, ferme la bulle et laisse la personne sur l'écran demandé. Révise la décision 279.
 - **3** : `E1-Aide-Scan` reste accessible par le premier lancement, plus par le menu.
