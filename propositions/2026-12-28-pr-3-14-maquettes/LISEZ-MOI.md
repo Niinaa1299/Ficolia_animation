@@ -2,7 +2,7 @@
 
 **Ta demande** (28/12) : « montre en capture », sur « Contenance non indiquée », la photo du code-barres, « Retirer cet envoi », le repère des produits sans image et l'écran des palettes. Sur « la juriste » à remplacer : « c'est pas important. oublie. » : abandonné.
 
-**Suite (28/12)** : « Ok pour le reste. » Les cinq points sont dans les planches ; la phrase sur la liste recopiée de la capture 3 est récrite. Ces captures restent la trace de ce qui a été montré ; ce qui fait foi est dans `prototype/sources/project/`. Écarts entre les captures et les planches : §3 du relevé.
+**Suite (28/12)** : « Ok pour le reste. » Les cinq points sont dans les planches ; la phrase sur la liste recopiée de la capture 3 est retirée, il reste « Vos photos seront effacées. ». Ces captures restent la trace de ce qui a été montré ; ce qui fait foi est dans `prototype/sources/project/`. Écarts entre les captures et les planches : §3 du relevé.
 
 **C'étaient des brouillons** : seize écrans, copies modifiées des planches. À ce moment, rien n'était changé dans `prototype/sources/` ni sur le canevas. Tous les textes nouveaux sont des **Propositions**.
 
