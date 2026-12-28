@@ -8,10 +8,9 @@
 
 **Ta réponse du 28/12 : « ok »**, à « On retire l'e-mail de la contribution, comme décidé le 23/12 ? ». C'est l'option A ci-dessous.
 - **Fait dans le dépôt**, 26 planches modifiées : 11 du parcours photo, 8 de l'historique, 2 de l'écran produit, 4 des réglages, et `E3-AvisService`, que ce relevé avait manquée (elle citait les adresses laissées pour être prévenu).
-- **2 planches retirées** : `E4-Photo-Courriel` et `E4-Photo-CourrielOk`. `canvas.json`, `E0-Plan` (218 écrans) et `outils/plan-du-prototype.py` suivent.
-- **`E5-Historique-Avertissement` est encore là, intacte** : elle ne montre que l'e-mail, mais sa suppression ne t'avait pas été annoncée. À confirmer.
+- **3 planches retirées** : `E4-Photo-Courriel`, `E4-Photo-CourrielOk` et, après ton accord, `E5-Historique-Avertissement`. `canvas.json`, `E0-Plan` (217 écrans) et `outils/plan-du-prototype.py` suivent ; 218 planches.
 - **Vérifié** : 28 rendus sans erreur ; seuls 4 écrans changent, là où c'est voulu ; parcours photo joué jusqu'au bout, « Photos à reprendre » et son retrait aussi. Capture : `capture-retrait-email.png`.
-- **Pas encore sur le canevas.**
+- **Sur le canevas** (ta réponse : « Mettre à jour le canevas ») : version `1798447529-8a0a`. R3 avant : `1798446023-61f6`, 259 fichiers identiques au dépôt. 28 fichiers envoyés (dont 11 préparés pour leurs ressources), 3 supprimés ; 256 fichiers en ligne, tous identiques au dépôt par empreinte.
 
 Ce qui suit est l'état du matin, avant ta réponse.
 
@@ -77,7 +76,7 @@ Aucune n'est tranchée par toi dans ce que j'ai lu.
 
 ## 6. Pendant ta relecture
 
-- **À sauter sur le canevas** : `E4-Photo-Courriel`, `E4-Photo-CourrielOk` et `E5-Historique-Avertissement`, retirées ou à retirer (§1). L'écran de départ du parcours photo (`E4-Photo`) sera récrit (§4).
+- **Les écrans de l'e-mail ne sont plus sur le canevas** (§1). L'écran de départ du parcours photo (`E4-Photo`) sera récrit (§4).
 - **Je ne touche pas au canevas pendant ta passe** (R5). Tes retouches sur la page seront rapatriées avant tout changement (R3) ; tu peux aussi laisser des commentaires sur le canevas ou m'écrire ici.
 - L'ordre que je propose ensuite : ta relecture, ce relevé, le lot du style avec les 48 px, la seconde passe du contrôle (`PR-3.7`), puis ta validation (`PR-3.8`).
 
