@@ -865,24 +865,6 @@
       "x": 2350,
       "y": 0
     },
-    "E4-Photo-Courriel.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-4",
-      "title": "Photo · recevoir un e-mail",
-      "w": 390,
-      "x": 2820,
-      "y": 964
-    },
-    "E4-Photo-CourrielOk.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-4",
-      "title": "Photo · e-mail enregistré",
-      "w": 390,
-      "x": 940,
-      "y": 4820
-    },
     "E4-Photo-Echec.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -2121,7 +2103,6 @@
     "E4-Photo-Face.dc.html",
     "E4-Photo-Ingredients.dc.html",
     "E4-Photo-Relecture.dc.html",
-    "E4-Photo-Courriel.dc.html",
     "E4-Photo-Echec.dc.html",
     "E4-Signalement.dc.html",
     "E4-Signalement-Allaitement.dc.html",
@@ -2140,7 +2121,6 @@
     "E4-Signalement-Types.dc.html",
     "E4-Signalement-Envoye.dc.html",
     "E4-Photo-Envoyees.dc.html",
-    "E4-Photo-CourrielOk.dc.html",
     "E5-SansVerdict-Recherche.dc.html",
     "E5-Recherche-HorsLigne.dc.html",
     "E5-SansVerdict-Faible.dc.html",

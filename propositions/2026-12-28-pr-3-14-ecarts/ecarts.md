@@ -4,7 +4,16 @@
 
 **Lu** à l'archive Drive, dans la version du 28/12 au matin : fichiers de travail de CT-3.1 à CT-3.4, TE-2.4 (et partie 9 de l'architecture), TE-2.5, TE-2.12 et sa suite (version 4, 9 h 16), TE-2.15, JU-1.9, JU-2.4, JU-7.2, PI-11.6, et les réponses de l'avocat du 27/12. **Comparé** aux 221 planches par script, sur leur texte. En partie seulement pour les plus longs (recherche par mots) : voir §7.
 
-## 1. À trancher d'abord : l'e-mail de la contribution
+## 1. L'e-mail de la contribution : tranché le 28/12, retiré
+
+**Ta réponse du 28/12 : « ok »**, à « On retire l'e-mail de la contribution, comme décidé le 23/12 ? ». C'est l'option A ci-dessous.
+- **Fait dans le dépôt**, 26 planches modifiées : 11 du parcours photo, 8 de l'historique, 2 de l'écran produit, 4 des réglages, et `E3-AvisService`, que ce relevé avait manquée (elle citait les adresses laissées pour être prévenu).
+- **2 planches retirées** : `E4-Photo-Courriel` et `E4-Photo-CourrielOk`. `canvas.json`, `E0-Plan` (218 écrans) et `outils/plan-du-prototype.py` suivent.
+- **`E5-Historique-Avertissement` est encore là, intacte** : elle ne montre que l'e-mail, mais sa suppression ne t'avait pas été annoncée. À confirmer.
+- **Vérifié** : 28 rendus sans erreur ; seuls 4 écrans changent, là où c'est voulu ; parcours photo joué jusqu'au bout, « Photos à reprendre » et son retrait aussi. Capture : `capture-retrait-email.png`.
+- **Pas encore sur le canevas.**
+
+Ce qui suit est l'état du matin, avant ta réponse.
 
 **Deux de tes décisions se contredisent, et le prototype suit la seconde sans connaître la première.**
 
@@ -68,7 +77,7 @@ Aucune n'est tranchée par toi dans ce que j'ai lu.
 
 ## 6. Pendant ta relecture
 
-- **Ne perds pas de temps sur ces textes**, ils vont changer : `E4-Photo-Courriel`, `E4-Photo-CourrielOk`, `E5-Historique-Avertissement`, et l'écran de départ du parcours photo (`E4-Photo`).
+- **À sauter sur le canevas** : `E4-Photo-Courriel`, `E4-Photo-CourrielOk` et `E5-Historique-Avertissement`, retirées ou à retirer (§1). L'écran de départ du parcours photo (`E4-Photo`) sera récrit (§4).
 - **Je ne touche pas au canevas pendant ta passe** (R5). Tes retouches sur la page seront rapatriées avant tout changement (R3) ; tu peux aussi laisser des commentaires sur le canevas ou m'écrire ici.
 - L'ordre que je propose ensuite : ta relecture, ce relevé, le lot du style avec les 48 px, la seconde passe du contrôle (`PR-3.7`), puis ta validation (`PR-3.8`).
 

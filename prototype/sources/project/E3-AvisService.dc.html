@@ -29,13 +29,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <h2 style="margin: 0; font-size: 15px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Ce qui s'est passé</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Le [date], [nature de l'incident, par exemple : un accès non autorisé à un serveur de Ficolia].</p>
 </section>
-<sc-if value="{{mAvert}}" hint-placeholder-val="{{ true }}">
-<section style="display: flex; flex-direction: column; gap: 4px">
-<h2 style="margin: 0; font-size: 15px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Données concernées</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Les adresses e-mail laissées pour recevoir un message si un produit est publié.</p>
-</section>
-</sc-if>
-<sc-if value="{{mMessages}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{mMessages}}" hint-placeholder-val="{{ true }}">
 <section style="display: flex; flex-direction: column; gap: 4px">
 <h2 style="margin: 0; font-size: 15px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Données concernées</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Les messages envoyés depuis « Nous écrire », avec leur adresse e-mail.</p>
@@ -68,7 +62,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;modele&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Adresses de l'avertissement&quot;,&quot;Messages envoyés à Ficolia&quot;],&quot;default&quot;:&quot;Adresses de l'avertissement&quot;,&quot;section&quot;:&quot;Modèle d'avis (2 à 4, à écrire avec les avocats)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Notes du prototype&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;modele&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Messages envoyés à Ficolia&quot;],&quot;default&quot;:&quot;Messages envoyés à Ficolia&quot;,&quot;section&quot;:&quot;Modèle d'avis (2 à 4, à écrire avec les avocats)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Notes du prototype&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidMount() { this.fxvJoue(); }
   componentDidUpdate() { this.fxvJoue(); }
@@ -137,7 +131,7 @@ class Component extends DCLogic {
   }
   __fxvVals() {
     var messages = this.props.modele === 'Messages envoyés à Ficolia';
-    return { showStatus: this.props.statuts !== false, mAvert: !messages, mMessages: messages };
+    return { showStatus: this.props.statuts !== false, mMessages: messages };
   }
 }
 </script>

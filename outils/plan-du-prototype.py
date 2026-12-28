@@ -75,8 +75,8 @@ RUBRIQUES = [
      "E4-Signalement-Envoye E4-Signalement-Echec"),
     ("Photos", "Contribuer un produit ou une liste, ou joindre des photos à un signalement.",
      "E4-Photo E4-Photo-Liste E4-Photo-Signalement E4-Photo-SignalementIngredient E4-Photo-SignalementProduit "
-     "E4-Photo-CameraRefusee E4-Photo-Face E4-Photo-Ingredients E4-Photo-Relecture E4-Photo-Courriel "
-     "E4-Photo-CourrielOk E4-Photo-Envoyees E4-Photo-Echec"),
+     "E4-Photo-CameraRefusee E4-Photo-Face E4-Photo-Ingredients E4-Photo-Relecture "
+     "E4-Photo-Envoyees E4-Photo-Echec"),
     ("Menu", "Réglages, bonnes pratiques, méthode, « Nous écrire », pages juridiques.",
      "E6-Menu E5-Reglages E5-Reglages-Arret E5-Reglages-Confirmer E5-Reglages-Efface E6-BonnesPratiques-Themes "
      "E6-Fiche-Crevasses E6-Fiche-ToiletteSeins E6-Fiche-DejaUtilise E6-Methode E6-Methode-Lexique E6-Ecrire "
