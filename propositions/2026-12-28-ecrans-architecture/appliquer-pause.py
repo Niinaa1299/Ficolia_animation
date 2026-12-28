@@ -27,6 +27,7 @@ def main():
     for p in sorted(glob.glob(os.path.join(sys.argv[1], '*.dc.html'))):
         s = open(p, encoding='utf-8', newline='').read()
         if 'Ficolia fait une pause.&nbsp;' not in s or '{{isService}}' not in s: continue
+        if 'showNav: true,' in s: print('déjà à jour :', os.path.basename(p)); continue
         try: neuf[p] = transformer(s)
         except ValueError as e: erreurs.append(f'{os.path.basename(p)} : {e}')
     print(len(neuf), 'planches prêtes ;', len(erreurs), 'refusées'); print('\n'.join(erreurs))

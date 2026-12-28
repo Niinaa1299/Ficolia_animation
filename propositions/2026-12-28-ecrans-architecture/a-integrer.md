@@ -1,8 +1,8 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 28/12/2026 : une modification prête à intégrer, le cas 2 du §1. Aucune planche n'est modifiée sur cette branche.**
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 28/12/2026 : au §1, une modification (cas 2) et deux planches nouvelles (cas 3) prêtes à intégrer. Aucune planche existante n'est modifiée sur cette branche.**
 
-## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — cas 2 prêt à intégrer ; cas 3 en attente de l'accord de la porteuse
+## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
 **Décidé** (`TE28-D35`, porteuse, 28/12, 21 h 48 : « ok a » ; hors registre) : quand le serveur est en pause, le téléphone répond toujours pour les produits de son catalogue. La pause ne touche que les codes absents du catalogue et les envois. À la première ouverture sans catalogue, l'écran de pause s'affiche et réessaie seul.
 
@@ -13,7 +13,7 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 | 3. Première ouverture sans catalogue | Deux états : à l'ouverture ; après un scan, qui est gardé. | `pause-cas-3-premiere-ouverture.png` |
 | 4. « Votre historique reste consultable. » | Retirée : l'onglet le montre (cas 2) ; elle peut être fausse (cas 3). | |
 
-**Accord de la porteuse** : « a » (28/12), à « Pour un produit absent du catalogue, tu préfères A ou B ? ». Il vaut pour le cas 2. Le cas 3 n'a pas encore sa réponse.
+**Accord de la porteuse** : « a » (28/12), à « Pour un produit absent du catalogue, tu préfères A ou B ? ». Il vaut pour le cas 2. « Créer les deux écrans » (28/12), à « Je crée ces deux écrans ? », pour le cas 3.
 
 **Vérifié** : l'écran de pause ne s'atteint que par la zone « service indisponible » des douze planches de scan (`E1-Scan`, `E1-Aide-Scan`, `E3-Scan-*`, `E5-Scan-*`), sans produit désigné. Aucun lien n'y mène depuis un produit du catalogue.
 
@@ -30,12 +30,22 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 - « Cause inconnue » (« Ficolia est indisponible ») reçoit la même disposition. **Elle ne l'a pas vue en capture.**
 - **Essayé sur une copie des planches** : les dix autres planches identiques au pixel ; rapport des liens inchangé ; parcours scan → pause → chacun des quatre onglets, et retour au scan, sans erreur. Rendu : `pause-cas-2-essai.png`.
 
-**Seulement si elle accepte le cas 3 (rien n'est fait)**
-- Deux planches nouvelles, noms proposés `E3-SansVerdict-PauseCatalogue` et `E3-SansVerdict-PauseCatalogueAttente`. Page Étape 3 ; titres « Pause · première ouverture » et « Pause · première ouverture, scan en attente ».
+**À intégrer aussi : le cas 3, deux planches nouvelles, créées sur cette branche**
+
+| Planche | Page du canevas | Titre proposé |
+| --- | --- | --- |
+| `E3-SansVerdict-PauseCatalogue` | Étape 3, avec les autres « sans verdict » | Pause · première ouverture sans catalogue |
+| `E3-SansVerdict-PauseCatalogueAttente` | Étape 3, à côté | Pause · première ouverture sans catalogue, scan en attente |
+
+- À ajouter à `canvas.json` (390 × 844, `is_interactive`, vidéo) et au plan (`E0-Plan`, `outils/plan-du-prototype.py`). Elles référencent `assets/`, sans ressource nouvelle : passer par `outils/preparer-publication.py`.
+- Elles portent déjà la variante A, et deux options de plus au réglage « État ». Ces options n'existent pas dans les onze autres planches du gabarit.
+- **Liens à poser dans les planches existantes (non faits ; sans eux, aucun écran n'y mène)** : sur `E1-Accueil-Conditions`, un réglage où « Accepter » mène à `E3-SansVerdict-PauseCatalogue` ; sur les planches de scan, une option de plus au réglage « Résultat du scan » vers `E3-SansVerdict-PauseCatalogueAttente`.
+- **Essayé** : rendu sans erreur (`pause-cas-3-planches.png`), rien ne dépasse de l'écran ; de l'ouverture au scan gardé et retour, retour du service, quatre onglets de chaque planche.
+- Pas de bouton « Retour » à l'ouverture : rien ne précède cet écran. Sur l'autre, il fait 48 px.
 
 **Textes** : repris mot pour mot, sauf une phrase nouvelle, PROPOSITION : « Ficolia doit encore installer son catalogue. L'installation se fera toute seule, dès que le service reviendra. »
 
-**Ouvert** : garder le scan du cas 3 (proposition, `TE212-P14`) ; les envois pendant une pause (`TE212-O23`, TE-2.13) ; ce que montre l'historique sans catalogue (`TE212-E4`).
+**Ouvert** : garder le scan du cas 3 (`TE212-P14`) : accepté à l'écran, à confirmer côté architecture (TE-2.13) ; les envois pendant une pause (`TE212-O23`, TE-2.13) ; ce que montre l'historique sans catalogue (`TE212-E4`).
 
 **Limites** : rendu local, animation figée ; texte agrandi et lecteur d'écran non essayés ; le bouton « Retour » du gabarit reste à 44 px (lot des 48 px).
 
