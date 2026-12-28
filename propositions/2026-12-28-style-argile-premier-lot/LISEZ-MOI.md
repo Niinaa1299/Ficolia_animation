@@ -48,3 +48,7 @@ Dossier `deuxieme-essai/` (`relief.js`, quatre captures) :
 - L'accueil ne change pas, sauf le bouton de retour.
 
 **Le lot, quand tu le diras** : les sources de toutes les planches (224, moins les traces), le passage des zones à toucher à 48 px, le texte agrandi, puis la seconde passe du contrôle (`PR-3.7`).
+
+## La version B, sur les mêmes écrans (28/12)
+
+« fais la version b ». `deuxieme-essai/capture-7-…` et `capture-8-…` : les mêmes écrans que les captures 5 et 6, en B. `capture-9-…` : A et B côte à côte, sur l'historique et la recherche, là où elles diffèrent le plus. **Le choix de la version A (« a ») est rouvert** jusqu'à ta réponse.

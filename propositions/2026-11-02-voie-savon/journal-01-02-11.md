@@ -1116,3 +1116,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **Relecture pas encore finie** ; le style argile montré sur douze écrans réels (« montre le rendu ») : `propositions/2026-12-28-style-argile-premier-lot/`. Rien dans les sources, rien sur le canevas.
 - **Style, deuxième essai** (« trop bombé, trop d'ombre […] Propose ») : trois versions plus calmes en captures, relief réservé à la carte du verdict (A et B) ou absent (C), carte du produit d'un seul tenant. Rien dans les sources.
 - **Style retenu : version A** (« a ») : relief sur la carte du verdict seulement, le reste à plat avec un trait fin. Remplace « version 8.9 » du 26/12. Vérifiée sur 22 écrans en captures ; à appliquer après la relecture. À numéroter à l'étape 8.
+- **Version B rendue sur les mêmes écrans** (« fais la version b »), avec une comparaison A / B. Choix du style rouvert jusqu'à la réponse de la porteuse.
