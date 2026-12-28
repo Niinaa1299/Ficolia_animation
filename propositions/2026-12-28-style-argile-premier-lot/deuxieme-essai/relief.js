@@ -9,15 +9,19 @@
   const met = (e, o) => { for (const k in o) e.style.setProperty(k, o[k], 'important'); }, cs = e => getComputedStyle(e);
   const infos = [...document.querySelectorAll('body *')].filter(e => (!e.closest('svg') || e.tagName === 'svg') && e.getBoundingClientRect().width > 0 && e.getBoundingClientRect().height > 0).map(e => { const s = cs(e), r = e.getBoundingClientRect(); return { e, w: r.width, h: r.height, bg: s.backgroundColor, bt: parseFloat(s.borderTopWidth), bb: parseFloat(s.borderBottomWidth), bl: parseFloat(s.borderLeftWidth), cT: s.borderTopColor, cB: s.borderBottomColor, ray: parseFloat(s.borderTopLeftRadius) || 0, touche: /^(A|BUTTON)$/.test(e.tagName), nav: !!e.closest('nav'), verdict: !!e.closest('section[aria-label="Verdict"]') }; });
   const racine = infos.find(i => i.w === 390 && i.h === 844), cartes = new Set();
-  if (racine && racine.bg === B) met(racine.e, { background: '#FAF8F4' });
+  // les animations et images de la figue ont un fond blanc : ces écrans restent blancs, sinon un rectangle se voit
+  const figue = [...document.querySelectorAll('video, img')].some(m => { let e = m, r = m.getBoundingClientRect(); while (e && !r.width && e.parentElement) { e = e.parentElement; r = e.getBoundingClientRect(); } return r.width > 150 && r.width <= 390 && r.height > 100 && cs(e).display !== 'none' && r.height < 844; });
+  if (racine && racine.bg === B && !figue) met(racine.e, { background: '#FAF8F4' });
   for (const i of infos) {
     const { e } = i; if (i === racine) continue;
     if (e.tagName === 'NAV') { met(e, { background: '#FFFFFF', border: V.bord, 'box-shadow': V.nav }); continue; }
     if (i.nav) continue;
+    // « Évaluation incomplète » n'est pas un résultat : ni couleur, ni relief
+    if (e.matches('section[aria-label="Verdict"]') && (i.bg === B || i.bg === C || i.bg === 'rgba(0, 0, 0, 0)')) { met(e, { background: '#FFFFFF', border: '1px solid #9A8C96', 'border-radius': '28px', 'box-shadow': 'none' }); continue; }
     if (e.matches('section[aria-label="Verdict"]')) { met(e, { border: '0', 'border-radius': '28px', 'box-shadow': V.relief ? '0 8px 18px rgba(50,28,49,.12), inset 0 -5px 10px rgba(50,28,49,.10), inset 0 4px 8px rgba(255,255,255,' + (cs(e).color === B ? '.16' : '.32') + ')' : '0 2px 8px rgba(50,28,49,.08)' }); continue; }
     if (i.verdict) continue;
     if (/^(INPUT|TEXTAREA)$/.test(e.tagName)) { met(e, { border: '1px solid #9A8C96', 'border-radius': '18px', background: '#FFFFFF' }); continue; }
-    if (i.bg === B && i.w >= 380) { met(e, { background: '#FAF8F4' }); continue; }
+    if (i.bg === B && i.w >= 380) { if (!figue) met(e, { background: '#FAF8F4' }); continue; }
     const contour = i.bt > 0 && i.bl > 0 && (i.cT === L || i.cT === T), clair = i.bg === B || i.bg === C;
     if (contour && clair && i.w <= 52 && i.h <= 52 && i.touche) { met(e, { width: '48px', height: '48px', margin: (48 - i.w) / -2 + 'px', border: V.bord, background: '#FFFFFF', 'box-shadow': V.petit }); continue; }
     if (contour && clair && i.w <= 70 && i.h <= 70) { met(e, { border: '0', background: VIG }); continue; }

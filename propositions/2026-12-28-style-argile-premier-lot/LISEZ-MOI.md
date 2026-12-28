@@ -36,3 +36,15 @@ Dossier `deuxieme-essai/` (`relief.js`, quatre captures) :
 **Dans les trois** : la carte du produit est d'une seule surface blanche, photo et nom ensemble, sans trait ni changement de fond ; les champs et les boutons bordés ont un contour `#9A8C96` qui les rend visibles (environ 3:1, à la différence du premier essai) ; zones de 48 px.
 
 **À savoir** : le relief éclaircit et fonce légèrement les bords de la carte du verdict ; le centre, sous le texte, garde la couleur exacte. Le style choisi le 26/12 est donc revu à la baisse : à confirmer par ton choix.
+
+## Ton choix (28/12) : la version A
+
+« a ». **Le style retenu** : relief sur la carte du verdict seulement ; tout le reste à plat, avec un trait fin ; l'historique garde ses lignes. Il remplace le choix du 26/12 (« version 8.9 », argile partout). À appliquer après ta relecture complète, pas encore finie le 28/12.
+
+`deuxieme-essai/capture-5-…` et `capture-6-…` : la version A sur les écrans pas encore vus. Vérifié sur 22 écrans ; ce que cela a appris, à reprendre dans le lot :
+- **Les écrans avec la figue gardent un fond blanc** : ses images et ses vidéos sont sur du blanc, un fond crème ferait voir un rectangle.
+- **« Évaluation incomplète » reste à plat**, avec un contour : ce n'est pas un résultat.
+- **Texte très grand** : la photo du produit devient minuscule ; mieux vaut la masquer à cette taille.
+- L'accueil ne change pas, sauf le bouton de retour.
+
+**Le lot, quand tu le diras** : les sources de toutes les planches (224, moins les traces), le passage des zones à toucher à 48 px, le texte agrandi, puis la seconde passe du contrôle (`PR-3.7`).
