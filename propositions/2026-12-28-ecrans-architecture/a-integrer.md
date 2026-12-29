@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 28/12/2026 : au §1, une modification (cas 2) et deux planches nouvelles (cas 3) prêtes à intégrer. Aucune planche existante n'est modifiée sur cette branche.**
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : à intégrer, §1 (une modification, deux planches) et §2 (une planche). Le §3 attend les réponses de la porteuse. Aucune planche existante n'est modifiée sur cette branche.**
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -49,7 +49,7 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 
 **Limites** : rendu local, animation figée ; texte agrandi et lecteur d'écran non essayés ; le bouton « Retour » du gabarit reste à 44 px (lot des 48 px).
 
-## 2. `TE212-E11` et `TE212-E5` : la recherche par nom — A choisie sans connexion ; sans catalogue, en attente
+## 2. `TE212-E11` et `TE212-E5` : la recherche par nom — A choisie sans connexion ; sans catalogue, une planche prête à intégrer
 
 **Décidé** (`TE28-D36`, porteuse, 28/12, 21 h 53 : « ok b » ; hors registre) : la recherche se fait sur le téléphone, dans le catalogue, avec ou sans connexion. Rien ne part. Elle ne trouve que les produits du catalogue.
 
@@ -65,9 +65,43 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 - « Pas de connexion. Ficolia doit encore installer son catalogue : la recherche par nom sera possible ensuite. »
 - « Ficolia fait une pause. Son catalogue doit encore être installé : la recherche par nom sera possible ensuite. »
 
-**Accord de la porteuse** : « A », à « Pour la recherche sans connexion, tu préfères A ou B ? ». Il n'y a donc rien à dessiner sans connexion : `E2-Recherche`, `E2-Recherche-Resultats` et `E2-Recherche-Aucun` valent dans les deux cas. **Ne pas encore retirer** les trois planches « sans connexion » : la question ne lui a pas été posée. Les écrans sans catalogue attendent aussi sa réponse.
+**Accord de la porteuse** : « A », à « Pour la recherche sans connexion, tu préfères A ou B ? ». Il n'y a donc rien à dessiner sans connexion : `E2-Recherche`, `E2-Recherche-Resultats` et `E2-Recherche-Aucun` valent dans les deux cas. **Ne pas encore retirer** les trois planches « sans connexion » : la question ne lui a pas été posée. « Créer la planche » (29/12), pour la recherche sans catalogue.
 
-## 3. Repéré le 28/12 au soir, pas encore traité
+**À intégrer : `E2-Recherche-SansCatalogue`**, créée sur cette branche. Page Étape 2, à côté des autres recherches ; titre proposé « Rechercher · avant l'installation du catalogue ». Un réglage, « Sans catalogue : la raison », ouvre les trois cas. À ajouter à `canvas.json` et au plan ; ressources existantes. Aucun écran n'y mène encore. Rendu vérifié pour les trois cas.
+
+## 3. « Retirer cet envoi » (`JU79-D8`, `D-1075`) — construit, montré ; **ne pas intégrer avant ses réponses**
+
+**Sa demande** (29/12) : un texte complet, écran par écran, préparé à JU-7.9 (fichier de travail à l'archive, version 3, §17 et §18). Elle demande de voir les écrans, puis de répondre à trois questions. Ses réponses iront ici et à l'archive, mot pour mot.
+
+**Planches nouvelles, créées sur cette branche** (page Étape 5) :
+
+| Planche | Titre proposé | Réglages |
+| --- | --- | --- |
+| `E5-Envois` | Vos envois | État de départ (liste, page vide, confirmation, après) ; envoi à retirer (cinq cas) ; réponse du serveur |
+| `E5-Envois-Confirmer` | Vos envois · « Retirer cet envoi ? » | les mêmes |
+| `E5-Envois-Retire` | Vos envois · envoi retiré | les mêmes |
+
+**Planches existantes : 48 à modifier, par script.** `python3 -I propositions/2026-12-28-ecrans-architecture/envois.py adapter prototype/sources/project` pour un essai, avec `--ecrire` pour modifier. Rien n'est écrit si une seule ne correspond pas.
+- **Historique** (12 planches) : l'entrée « Vos envois », en haut ; un réglage pour le nombre. Le volet « Photos envoyées » mène à la page, et ses anciens écrans de retrait partent : l'un disait « C'est fait. Vos photos sont effacées de nos serveurs. », sans parler de la preuve.
+- **Photos** (13) : le texte d'avant l'envoi ; la phrase de retrait à la fin. L'autorisation passe au départ : celle placée au-dessus d'« Envoyer » (piste B, 28/12) part, car elle annonçait le retrait sans l'exception.
+- **Signalement** (19) : le texte d'avant l'envoi, le lien « En savoir plus », la phrase de retrait à la fin. Avec des photos jointes, l'encadré ne parle plus que du signalement : les photos ont leur information avant d'être prises. L'autorisation au-dessus d'« Envoyer » y reste.
+- **Réglages** (4) : « Effacer l'historique ? », avec un réglage pour le cas où aucun envoi ne reste.
+- 25 des 48 planches sont identiques au pixel à l'ouverture.
+
+**Essayé sur une copie** : les cinq retraits, serveur présent puis absent ; « Garder cet envoi » ; page vide par le réglage ; liens de l'historique, du volet, des réglages et de « Nous écrire » ; fin d'un envoi de photos. Aucune erreur. Aucun lien cassé.
+
+**Écarts et manques, dits à la porteuse**
+- `D-52` interdit les dates hors du panneau d'un ingrédient : « envoyées le [date] » et « jusqu'au [date] » s'en écartent. À tracer.
+- « Signalement envoyé, photos en attente » n'a pas de texte de confirmation dans la demande. Repris : celui de « Signalement et photos », une partie des photos ayant pu arriver.
+- Le texte d'avant l'envoi des photos dépasse l'écran : « En savoir plus » passe sous « Commencer ». Une version courte est montrée à côté (`envois-4-avant-photos.png`), PROPOSITION.
+- Le nombre de l'historique ne suit pas les retraits faits sur la page : c'est un réglage.
+- Règle 4 du §17.4 (dire une fois qu'un retrait en attente a abouti) : pas dessinée.
+
+**Non essayé** : texte agrandi, petit téléphone, vrai lecteur d'écran.
+
+Captures : `envois-1` à `envois-5`, refaites par `generer-envois.py`.
+
+## 4. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
 - **Le coffret** (`TE28-D34`, `TE212-E10`) : `E3-Produit-Coffret` suit la règle pour un coffret. Il montre aussi la coloration avec un verdict par élément, alors qu'un kit dont les éléments s'emploient ensemble suit désormais la règle de la palette : la couleur la plus défavorable, puis le détail.
