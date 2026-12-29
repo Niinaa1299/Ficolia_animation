@@ -18,6 +18,7 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
 | 10 | Volet « i » du verdict, **tous les niveaux**, les deux lignes : bloc « Ce que ce verdict ne dit pas » et ligne « Ce n'est pas un avis médical. » | « Ce que ce verdict ne dit pas. Chaque produit est évalué seul. L'effet de plusieurs produits ensemble n'est pas évalué. Ce n'est pas un avis médical. » | (supprimés) | « il faut laisser l'écran verdict léger et ne pas l'alourdir. on deplace en methode » | la juriste et l'avocat : **révise CT34-D2 / CT34-P3** (limite demandée par l'avocat, au volet depuis le 24/12) **et CT32-D32** (« Ce n'est pas un avis médical. » au volet) |
 | 11 | Page « À propos et méthode » (`E6-Methode`) | (rien sur l'effet cumulé) | « Chaque produit est évalué seul. L'effet de plusieurs produits ensemble n'est pas évalué. » (« Ce n'est pas un avis médical. » y est déjà) | « on deplace en methode » | la juriste et l'avocat : cette place suffit-elle ? Endroit proposé : l'emplacement « [Rappel des limites de la méthode — à rédiger] », sous le lexique |
 | 12 | Allaitement, produit fait pour le mamelon dont un ingrédient n'est pas évalué pour la tétée : titre et explication (volet de la case sur les écrans de verdict, ligne sur les écrans « Ingrédients » ; 32 planches au 26/12) | « Zone de tétée évaluée en partie » ; « Ce produit s'applique aussi sur le mamelon. Au moins un de ses ingrédients n'a pas pu être évalué pour la tétée. » ou « Au moins un ingrédient n'a pas pu être évalué pour cette zone. » | **« Ingrédient non évalué »** ; « Pour au moins un ingrédient, notre verdict ne tient pas compte de ce qu'un bébé peut avaler en tétant. » | « ok » | la toxicologue. Vérifier que l'ingrédient en cause se repère dans la liste, et que le titre ne se confond pas avec « Évaluation incomplète » (aucun verdict). La case « Produit présent à la tétée, évaluation incomplète » ne change pas. **Code** : dans `EA-Verdict-Baume-Jaune`, l'ancien titre sert aussi de clé (`THEME`) |
+| 13 | Fiche de bonnes pratiques « Toilette des seins » (`E6-Fiche-ToiletteSeins`), toute la fiche | les quatre paragraphes actuels | voir « Fiches réécrites », plus bas | « oui, note-la » ; avant, sur « complique inutilement l'allaitement » : « on comprend pas en fait » | la toxicologue : choisir une source pour la phrase sur le savon, sinon la retirer |
 
 ### Questions pour la toxicologue
 
@@ -42,6 +43,28 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
   - 6, « Qui évalue » : **tranché, `D-83` est maintenue**. « On ne dit pas' qu'une ia produit les notes ». Le texte proposé est abandonné. Reste à écrire : qui établit les évaluations, sans rien affirmer d'inexact sur la part humaine ; à faire relire par la juriste.
 
 - **« Qui évalue »** (page Méthode) : rien d'écrit, l'emplacement « [Qui établit les évaluations — à rédiger] » reste. Il manque un fait : quelle part des notes la toxicologue relira avant la sortie. La porteuse, le 29/12 : « C'est pas du tout encore décidé » ; elle pense à une relecture des cas les plus douteux. À écrire une fois ce point décidé, vrai le jour de la sortie, sans parler d'intelligence artificielle (`D-83`) et sans « vérifié par un toxicologue » (formule interdite). **À décider avant la publication.**
+
+## Fiches réécrites
+
+### Toilette des seins (ligne 13)
+
+> **Toilette des seins**
+>
+> La douche habituelle suffit.
+>
+> Laver les mamelons avant ou après chaque tétée est inutile. Selon les recommandations françaises, cela semble même rendre les douleurs plus fréquentes.
+>
+> Le savon, lui, peut dessécher la peau du mamelon et la gercer.
+>
+> *Sources : ANAES, recommandations sur l'allaitement maternel, 2002 ; [source sur le savon, à choisir avec la toxicologue]*
+>
+> Ce conseil est le même pour tous les produits lavants.
+>
+> *Pour toute question de santé, adressez-vous à un professionnel de santé.*
+
+- **ANAES 2002, relu à l'original le 29/12** : « Une hygiène quotidienne (douche) est suffisante. Le nettoyage des mamelons avant et/ou après une tétée semble augmenter l'incidence des douleurs des mamelons et complique inutilement l'allaitement. » Le texte ne donne **aucun mécanisme** : ne pas écrire que les douleurs viennent du savon.
+- **Le savon** : deux pages publiques canadiennes (Île-du-Prince-Édouard, Alberta) disent qu'il dessèche les mamelons. Lues en extraits seulement, pas en entier.
+- La fiche actuelle reprend mot pour mot le texte de la condition savon validé le 17/10. **Ce texte sert aussi ailleurs** (condition savon des écrans de verdict) : la porteuse n'a parlé que de la fiche. Lui demander avant de changer l'autre.
 
 ## Formules écartées pour le texte 1 (ne pas reproposer)
 
