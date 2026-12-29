@@ -7,17 +7,20 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
 | # | Où | Ancien texte | Nouveau texte | Ce que la porteuse a dit | À faire relire |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Raison du verdict **grossesse**, sous « Composition à signal modéré », produit parfumé (chemin G2a) : `E1-Verdict` et les autres planches qui portent la phrase (30 au 29/12) | « Ce produit contient du parfum, dont la composition exacte n'est pas déclarée. De plus, ce type de produit augmente l'exposition aux ingrédients. » | « Ce produit contient du parfum, dont la composition exacte n'est pas déclarée. Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. » | Elle a donné l'idée et demandé d'améliorer la syntaxe, sans « nous » ; sur la phrase finale : « parfait » | la toxicologue (voir ci-dessous) |
+| 2 | Raison du verdict **allaitement**, signal modéré (chemin A2a, repère `A2a-2` dans le code des planches) : 22 planches au 29/12 | « Au moins un ingrédient de ce produit est peu étudié pour l'allaitement. De plus, ce type de produit augmente l'exposition aux ingrédients. » | « Au moins un ingrédient de ce produit est peu étudié pour l'allaitement. Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. » | « Oui ok », à « On met la même fin de phrase pour l'allaitement et le niveau 3 ? » | la toxicologue |
+| 3 | Raison du verdict au **niveau 3**, grossesse et allaitement (chemins G3a et A3a) : 53 planches au 29/12 | « Au moins un ingrédient de ce produit est signalé par précaution. De plus, ce type de produit en accentue les effets. » | « Au moins un ingrédient de ce produit est signalé par précaution. Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. » | la même réponse, « Oui ok » | la toxicologue |
 
-### Texte 1 : questions pour la toxicologue
+### Questions pour la toxicologue
 
 1. **La raison est vraie, mais incomplète.** Aucun des neuf types de produits du chemin G2a ne se rince : la phrase est donc vraie pour tous. Mais une crème visage parfumée ne se rince pas non plus, et reste « sans signal identifié ». Ce qui fait monter le niveau est le calcul propre au type de produit (quantité appliquée, part absorbée). La porteuse le sait et a choisi la phrase générique. Le complément peut aller dans le « i ».
 2. **Le motif du parfum.** « Dont la composition exacte n'est pas déclarée » est vrai, mais ce n'est pas le motif retenu pour la note du parfum (arbitrage 18 ; CT-1.1 v2, annexe A, point 3). À confirmer ou à corriger.
 
-### Texte 1 : à trancher avant de l'étendre
+### À vérifier au moment d'appliquer (textes 1 à 3)
 
-Pas encore demandé à la porteuse : la même fin (« Et comme ce produit ne se rince pas… ») dans la ligne **allaitement** (chemin A2a) et au **niveau 3** (« De plus, ce type de produit en accentue les effets. », chemins G3a et A3a). Les produits de ces chemins ne se rincent pas non plus. Ne pas l'y appliquer sans son accord.
-
-Autre planche avec la même fin : `E3-Verdict-PaletteListe`, dont le début est différent. À voir au moment d'appliquer.
+- **Jamais sur un produit rincé.** Les chemins G2a, A2a, G3a et A3a ne concernent que des produits sans rinçage. Mais plusieurs planches portent toutes les phrases possibles dans leur code, y compris des planches de gel douche (`EA-Verdict-Gel`, `E1-Allaitement-Gel`, `E2-Allaitement-Gel`…). Contrôler à l'écran qu'un produit rincé n'affiche jamais « ce produit ne se rince pas ».
+- **Dans le code**, les apostrophes sont parfois échappées (`l\'allaitement`) : chercher les deux formes.
+- **Deux formulations voisines, non tranchées avec la porteuse** : `E3-Verdict-PaletteListe` (« Cette liste contient du parfum… » et « Au moins un ingrédient de cette liste… ») et `E6-Methode-Lexique` (« … ou il est signalé par précaution dans un type de produit qui en accentue les effets. »).
+- La question 1 de la toxicologue vaut aussi pour les textes 2 et 3.
 
 ## En attente
 
