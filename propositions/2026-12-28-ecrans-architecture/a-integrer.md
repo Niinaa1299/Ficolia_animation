@@ -135,15 +135,26 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Écart à dire** : l'écran d'ouverture se place entre « Accepter » et le scanner, alors que le cap de l'accueil (§2, 17/10) dit que rien ne s'y intercale. L'écran de pause, déjà décidé, fait de même.
 - Non montré : le réseau trop faible.
 
-## 6. La copie de l'historique (JU-7.9, version 4, §19.8) — montré ; **ne pas intégrer avant sa réponse**
+## 6. La copie de l'historique (`PR-3.14`, tâche 17) — montré ; **ne pas intégrer avant ses réponses**
 
-**Ses textes** (29/12), donnés mot pour mot : le réglage « Garder une copie de l'historique », la ligne sous l'historique, l'historique vide. Repris tels quels, « Texte provisoire ». Capture : `copie-historique.png`.
+**Décidé** (porteuse, 29/12) : l'interrupteur ne commande que la copie sur le compte Google. L'historique peut toujours passer d'un téléphone à l'autre. Cela révise la règle du 10/12 (`D-780`).
 
-- **Script** : `copie.py adapter`, 12 planches de l'historique et 4 des réglages, essayé avant et après `envois.py`. Le lien « En garder une copie » mène aux réglages ; l'interrupteur et le retour marchent.
-- **À confirmer par la porteuse** : l'interrupteur est **éteint au départ** (`JU79-P1`) et ne coupe plus le transfert direct (`JU79-P2`). Ses textes le supposent, mais cela change sa décision du 03/12 (`D-627`, allumé par défaut) et celle du 10/12 (`D-780`).
-- **Ajouté, PROPOSITION** : quand la copie est activée, « La copie de cet historique est activée. » et « Modifier » (`SV-3`). Sans cela, la ligne de l'historique serait fausse.
-- **Pas repris** : « La copie s'efface à la prochaine sauvegarde du téléphone. » (`SV-5`), qu'elle n'a pas donné et qui attend un essai.
-- **Limites** : la ligne de l'historique ne suit pas l'interrupteur des réglages : c'est un réglage du prototype ; « votre compte Google » demande une variante pour l'iPhone ; si les alertes sont arrêtées, la dernière phrase de l'historique vide n'est plus vraie.
+**Pas décidé** : la position de départ de l'interrupteur. Les deux sont dessinées ; le prototype garde celle d'aujourd'hui, allumé (`D-627`).
+
+**Ses textes** (29/12) remplacent ceux de JU-7.9 (version 4, §19.8). Repris mot pour mot, « provisoires » :
+- **Réglages** (4 planches) : le nom et le texte de l'interrupteur ; « même par transfert direct » disparaît.
+- **Historique** (12) : une ligne sous la liste, « En garder une copie » ou « Modifier ce réglage », vers « Réglages » ; l'historique vide.
+- **« Effacer l'historique ? »** : « La copie s'efface à la prochaine sauvegarde du téléphone. », seulement si l'interrupteur est allumé. La phrase suit l'interrupteur touché.
+
+**Script** : `copie.py adapter`, essayé avant et après `envois.py`. Captures : `copie-1` à `copie-4`, par `generer-copie.py`. `copie-historique.png` montre les textes d'avant, remplacés.
+
+**Vérifié** : aucune fenêtre ne parle de la copie ; chaque état s'ouvre par un réglage ; liens, interrupteur et retour marchent.
+
+**À trancher avec elle**
+- « Elle est **gardée** sur votre compte Google » et « **La copie s'efface** » laissent croire que la copie existe, ce que l'application ne sait pas. Ma version, à côté (`copie-4-propositions.png`), PROPOSITION : « Elle va sur votre compte Google… » et « S'il existe une copie, elle s'efface… ».
+- « La copie s'efface à la prochaine sauvegarde » attend un essai sur un vrai téléphone (JU-7.9, §19.9).
+
+**Limites** : la ligne de l'historique ne suit pas l'interrupteur touché dans les réglages (c'est un réglage du prototype) ; « Google » : autre texte à prévoir sur iPhone ; si les alertes sont arrêtées, la dernière phrase de l'historique vide n'est plus vraie.
 
 ## 7. Repéré le 28/12 au soir, pas encore traité
 
