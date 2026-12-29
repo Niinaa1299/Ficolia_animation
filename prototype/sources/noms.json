@@ -200,6 +200,5 @@
   "Service indisponible": "E3-SansVerdict-Service",
   "Produit inconnu": "E3-SansVerdict-Inconnu",
   "Réseau faible, recherche du produit": "E5-SansVerdict-Recherche",
-  "Rechercher, sans connexion": "E5-Recherche-HorsLigne",
   "Réseau faible, scan mis en attente": "E5-SansVerdict-Faible"
 }

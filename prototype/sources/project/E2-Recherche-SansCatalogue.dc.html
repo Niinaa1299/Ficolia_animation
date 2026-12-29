@@ -578,6 +578,9 @@ class Component extends DCLogic {
       window.addEventListener('pointerdown', fxiNote, true); window.addEventListener('keydown', fxiNote, true); } } catch (e) {}
 
     // « Sans connexion » (étape 5) : hors réseau, la recherche par nom ne fonctionne pas (L-35) ; l'écran renvoie vers le code-barres.
+    // La raison : le réglage de la planche ; sinon, celle de l'écran d'où l'on vient (note de moins de 15 s, lue une fois).
+    if (window.__ficoliaRaison === undefined) { window.__ficoliaRaison = ''; try { var rn = JSON.parse(sessionStorage.getItem('ficolia-sans-catalogue') || 'null'); if (rn && Date.now() - rn.t < 15000) window.__ficoliaRaison = rn.r; sessionStorage.removeItem('ficolia-sans-catalogue'); } catch (e) {} }
+    var raison = this.props.cause && this.props.cause !== "Le catalogue s'installe" ? this.props.cause : (window.__ficoliaRaison || "Le catalogue s'installe");
     var D = ['Champ vide', 'Résultats', 'Aucun résultat', 'Écran produit', 'Sans catalogue'];
     var LARGE = 'Catalogue évalué et produits reconnus';
     // Option (b) (D-113, B1) : un produit reconnu ouvre la question du type, avec « Je n'ai pas le produit sous la main » (décision 156).
@@ -592,7 +595,7 @@ class Component extends DCLogic {
       { id: 'p7', nom: 'Crème visage hydratante', marque: 'Marque témoin', contenance: '50 ml', forme: 'pot', photo: true, ev: true },
       // Produits à plusieurs éléments (D-410 ; porteuse, 25/11) : ils mènent à E3-Produit-Coffret, ouvert sur leur exemple.
       { id: 'c1', nom: 'Coffret découverte', marque: 'Marque exemple', contenance: '2 produits', forme: 'coffret', photo: true, ev: true, href: 'E3-Produit-Coffret.dc.html', exemple: 'Coffret (2 produits)' },
-      { id: 'c2', nom: 'Coloration crème · nuance 5', marque: 'Marque exemple', contenance: '3 éléments', forme: 'coffret', photo: true, ev: true, href: 'E3-Produit-Coffret.dc.html', exemple: 'Boîte de coloration (3 éléments)' },
+      { id: 'c2', nom: 'Coloration crème · nuance 5', marque: 'Marque exemple', contenance: '3 éléments', forme: 'coffret', photo: true, ev: true, href: 'E3-Produit-Kit.dc.html', exemple: '' },
       { id: 'p8', nom: 'Déodorant bille', marque: 'Marque essai', contenance: '50 ml', forme: 'flacon', photo: true, ev: true },
       { id: 'p9', nom: 'Gel douche surgras', marque: 'Marque essai', contenance: '500 ml', forme: 'flacon', photo: true, ev: true },
       { id: 'p10', nom: 'Huile corps nourrissante', marque: 'Marque exemple', contenance: '100 ml', forme: 'flacon', photo: true, ev: true },
@@ -694,10 +697,10 @@ class Component extends DCLogic {
       // décision 201 reste au réglage, pour mémoire.
       // Avant l'installation du premier catalogue (TE212-E5 ; TE28-D36 : la recherche se fait sur le téléphone ; porteuse, 29/12 : « Créer la
       // planche ») : la raison est dite (T-512). Textes : Proposition.
-      hlTexte: this.props.cause === 'Pas de connexion' ? "Pas de connexion. Ficolia doit encore installer son catalogue : la recherche par nom sera possible ensuite."
-        : (this.props.cause === 'Ficolia fait une pause' ? "Ficolia fait une pause. Son catalogue doit encore être installé : la recherche par nom sera possible ensuite."
+      hlTexte: raison === 'Pas de connexion' ? "Pas de connexion. Ficolia doit encore installer son catalogue : la recherche par nom sera possible ensuite."
+        : (raison === 'Ficolia fait une pause' ? "Ficolia fait une pause. Son catalogue doit encore être installé : la recherche par nom sera possible ensuite."
         : "Ficolia installe son catalogue. La recherche par nom sera possible dès qu'il sera installé."),
-      hlConn: this.props.cause === 'Pas de connexion', hlFigue: this.props.cause !== 'Pas de connexion',
+      hlConn: raison === 'Pas de connexion', hlFigue: raison !== 'Pas de connexion',
       hlScan: this.props.horsLigneScan === "Avec « En attendant, vous pouvez scanner… » (décision 201)",
       hlEffacer: this.props.horsLigneChamp === 'Actif' && q.length > 0,
       // Dans le canevas, l'animation tourne en boucle (porteuse, 13/10) ; « Lue une fois » reste la règle de l'application (décision 137).

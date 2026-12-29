@@ -442,15 +442,6 @@
       "x": 940,
       "y": 0
     },
-    "E2-Recherche-HorsLigne.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-2",
-      "title": "Rechercher · sans connexion",
-      "w": 390,
-      "x": 0,
-      "y": 1928
-    },
     "E2-Recherche-ListeA.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -1333,15 +1324,6 @@
       "x": 1410,
       "y": 0
     },
-    "E5-Recherche-HorsLigne.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Rechercher, sans connexion",
-      "w": 390,
-      "x": 0,
-      "y": 5784
-    },
     "E5-Reglages-Arret.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -1873,15 +1855,6 @@
       "x": 1410,
       "y": 964
     },
-    "E2-Recherche-HorsLigneCatalogue.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-2",
-      "title": "Rechercher · sans connexion, dans les produits enregistrés (décision 296)",
-      "w": 390,
-      "x": 470,
-      "y": 1928
-    },
     "E3-Code-DeuxProduits.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -2003,7 +1976,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-5",
-      "title": "Historique · ligne « Photos envoyées », volet et « Retirer cet envoi » (TE24-D5)",
+      "title": "Historique · ligne « Photos envoyées » et son volet, vers « Vos envois »",
       "w": 390,
       "x": 1410,
       "y": 3856
@@ -2025,6 +1998,87 @@
       "w": 390,
       "x": 3760,
       "y": 2892
+    },
+    "E2-Recherche-SansCatalogue.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-2",
+      "title": "Rechercher · avant l'installation du catalogue (TE212-E5)",
+      "w": 390,
+      "x": 0,
+      "y": 1928
+    },
+    "E3-SansVerdict-ReseauCatalogue.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Pas de connexion · première ouverture sans catalogue (TE212-E2)",
+      "w": 390,
+      "x": 4230,
+      "y": 2892
+    },
+    "E3-SansVerdict-ReseauCatalogueAttente.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Pas de connexion · première ouverture, scan en attente (TE212-E2)",
+      "w": 390,
+      "x": 4700,
+      "y": 2892
+    },
+    "E3-Produit-Kit.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Écran produit · coloration, un kit à plusieurs éléments (TE28-D34)",
+      "w": 390,
+      "x": 6580,
+      "y": 964
+    },
+    "E3-Verdict-Kit.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · coloration : l'élément le plus défavorable, puis le détail",
+      "w": 390,
+      "x": 7050,
+      "y": 964
+    },
+    "E3-Verdict-KitListe.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · un élément de la coloration",
+      "w": 390,
+      "x": 7520,
+      "y": 964
+    },
+    "E5-Envois.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Vos envois · photos et signalements, envoyés ou en attente (JU79-D8)",
+      "w": 390,
+      "x": 1880,
+      "y": 3856
+    },
+    "E5-Envois-Confirmer.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Vos envois · « Retirer cet envoi ? »",
+      "w": 390,
+      "x": 2350,
+      "y": 3856
+    },
+    "E5-Envois-Retire.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Vos envois · envoi retiré",
+      "w": 390,
+      "x": 2820,
+      "y": 3856
     }
   },
   "createdOnFiles": {
@@ -2075,6 +2129,7 @@
     "E2-Recherche.dc.html",
     "E2-Recherche-Resultats.dc.html",
     "E2-Recherche-Aucun.dc.html",
+    "E2-Recherche-SansCatalogue.dc.html",
     "E2-Produit.dc.html",
     "E2-Verdict.dc.html",
     "E2-Ingredients.dc.html",
@@ -2187,7 +2242,6 @@
     "E4-Signalement-Envoye.dc.html",
     "E4-Photo-Envoyees.dc.html",
     "E5-SansVerdict-Recherche.dc.html",
-    "E5-Recherche-HorsLigne.dc.html",
     "E5-SansVerdict-Faible.dc.html",
     "E3-Question-Recherche.dc.html",
     "E3-Produit-TypeAPreciser.dc.html",
@@ -2208,6 +2262,9 @@
     "E3-Produit-Palette.dc.html",
     "E3-Verdict-Palette.dc.html",
     "E3-Verdict-PaletteListe.dc.html",
+    "E3-Produit-Kit.dc.html",
+    "E3-Verdict-Kit.dc.html",
+    "E3-Verdict-KitListe.dc.html",
     "E3-Ingredients-TypeNonPrecise.dc.html",
     "E3-Scan-InfoAndroid.dc.html",
     "E3-Scan-Demande.dc.html",
@@ -2226,6 +2283,8 @@
     "E3-SansVerdict-Service.dc.html",
     "E3-SansVerdict-PauseCatalogue.dc.html",
     "E3-SansVerdict-PauseCatalogueAttente.dc.html",
+    "E3-SansVerdict-ReseauCatalogue.dc.html",
+    "E3-SansVerdict-ReseauCatalogueAttente.dc.html",
     "E3-SansVerdict-Inconnu.dc.html",
     "E3-MiseAJour.dc.html",
     "E3-MiseAJour-Faite.dc.html",
@@ -2233,8 +2292,6 @@
     "E1-Ouverture-Arbre-Reduit.dc.html",
     "E1-Accueil-Bienvenue.dc.html",
     "E1-Accueil-Conditions.dc.html",
-    "E2-Recherche-HorsLigne.dc.html",
-    "E2-Recherche-HorsLigneCatalogue.dc.html",
     "E3-Verdict-TypeNonPrisEnCharge.dc.html",
     "E2-Recherche-ListeA.dc.html",
     "E2-Recherche-ListeC.dc.html",
@@ -2272,6 +2329,9 @@
     "E5-Scan-PhotosAReprendre.dc.html",
     "E5-Historique-PhotosAReprendre.dc.html",
     "E5-Historique-PhotosEnvoyees.dc.html",
+    "E5-Envois.dc.html",
+    "E5-Envois-Confirmer.dc.html",
+    "E5-Envois-Retire.dc.html",
     "E3-AvisService.dc.html",
     "E3-Produit-Suspendu.dc.html",
     "E3-SansVerdict-Catalogue.dc.html",

@@ -242,7 +242,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <div role="dialog" aria-modal="true" aria-labelledby="e5-effacer-titre" aria-describedby="e5-effacer-texte" class="e1-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column; gap: 12px">
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 id="e5-effacer-titre" style="margin: 8px 0 0 0; font-size: 22px; font-weight: 700; line-height: 1.25">Effacer l'historique ?</h2>
-<p id="e5-effacer-texte" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Les produits consultés, leurs verdicts et les scans en attente seront retirés de ce téléphone.</p>
+<p id="e5-effacer-texte" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Les produits consultés, leurs verdicts, les scans et les envois en attente seront retirés de ce téléphone.</p>
+<sc-if value="{{resteEnvoi}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Effacer l'historique n'efface pas vos envois de nos serveurs. Ensuite, vous ne pourrez plus les retirer depuis l'application : il faudra nous écrire.</p>
+<a href="E5-Envois.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 17px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px; margin: -6px 0">Voir vos envois</a>
+</sc-if>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
 </sc-if>
@@ -255,7 +259,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;depart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Alertes actives&quot;,&quot;Alertes arrêtées&quot;,&quot;Confirmation&quot;,&quot;Historique effacé&quot;],&quot;default&quot;:&quot;Alertes actives&quot;,&quot;section&quot;:&quot;État de départ&quot;},&quot;statistiques&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Activées&quot;,&quot;Désactivées&quot;],&quot;default&quot;:&quot;Activées&quot;,&quot;section&quot;:&quot;Statistiques d'utilisation (prototype)&quot;},&quot;copie&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Activée&quot;,&quot;Désactivée&quot;],&quot;default&quot;:&quot;Activée&quot;,&quot;section&quot;:&quot;Copie de l'historique dans la sauvegarde (prototype)&quot;},&quot;rapport&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Désactivé&quot;,&quot;Activé&quot;],&quot;default&quot;:&quot;Désactivé&quot;,&quot;section&quot;:&quot;Rapport d'erreur (prototype)&quot;},&quot;camera&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Autorisé&quot;,&quot;Refusé&quot;],&quot;default&quot;:&quot;Autorisé&quot;,&quot;section&quot;:&quot;Accès à la caméra (prototype)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;depart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Alertes actives&quot;,&quot;Alertes arrêtées&quot;,&quot;Confirmation&quot;,&quot;Historique effacé&quot;],&quot;default&quot;:&quot;Alertes actives&quot;,&quot;section&quot;:&quot;État de départ&quot;},&quot;statistiques&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Activées&quot;,&quot;Désactivées&quot;],&quot;default&quot;:&quot;Activées&quot;,&quot;section&quot;:&quot;Statistiques d'utilisation (prototype)&quot;},&quot;copie&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Activée&quot;,&quot;Désactivée&quot;],&quot;default&quot;:&quot;Activée&quot;,&quot;section&quot;:&quot;Copie de l'historique dans la sauvegarde (prototype)&quot;},&quot;rapport&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Désactivé&quot;,&quot;Activé&quot;],&quot;default&quot;:&quot;Désactivé&quot;,&quot;section&quot;:&quot;Rapport d'erreur (prototype)&quot;},&quot;camera&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Autorisé&quot;,&quot;Refusé&quot;],&quot;default&quot;:&quot;Autorisé&quot;,&quot;section&quot;:&quot;Accès à la caméra (prototype)&quot;},&quot;envois&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Il en reste&quot;,&quot;Aucun&quot;],&quot;default&quot;:&quot;Il en reste&quot;,&quot;section&quot;:&quot;Vos envois (prototype)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidUpdate(prevProps) {
     if (prevProps && prevProps.statistiques !== this.props.statistiques && this.state && typeof this.state.stats === 'boolean') { this.setState({ stats: null }); }
@@ -343,6 +347,7 @@ class Component extends DCLogic {
       swX: alertes ? '20px' : '0px',
       toggleAlertes: function () { self.setState({ alertes: !alertes, touched: true }); },
       confirmOn: confirm,
+      resteEnvoi: this.props.envois !== 'Aucun',
       erased: erased,
       notErased: !erased,
       askErase: function () { self.setState({ confirm: true, touched: true }); },

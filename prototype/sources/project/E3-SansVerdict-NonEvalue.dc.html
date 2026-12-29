@@ -408,7 +408,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
 <span>Scanner</span>
 </a>
-<a href="E2-Recherche.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px">
+<a href="{{lienRechercher}}" sc-camel-on-click="{{noteRaison}}" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>
 <span>Rechercher</span>
 </a>
@@ -530,6 +530,7 @@ class Component extends DCLogic {
       4: { nom: 'Lait corps nourrissant', ligne: 'Marque exemple · 250 ml', forme: 'pompe' }
     };
     var i = E.indexOf(this.props.etat);
+    var raisonCat = /^(Installation du catalogue|Catalogue ·)/.test(this.props.etat) ? "Le catalogue s'installe" : /^Pause ·/.test(this.props.etat) ? 'Ficolia fait une pause' : /^Pas de connexion · première/.test(this.props.etat) ? 'Pas de connexion' : '';
     if (i < 0) i = 0;
     var id = ID[i] || null;
     var statuts = this.props.statuts !== false;
@@ -549,6 +550,10 @@ class Component extends DCLogic {
       // Barre d'onglets partout, y compris pendant une pause (porteuse, 28/12, « a » ; TE212-E9) : le téléphone répond toujours
       // pour les produits de son catalogue (TE28-D35). Révise la décision 78 pour cet écran.
       showNav: true,
+      // Tant que le catalogue n'est pas installé, l'onglet « Rechercher » le dit, avec la même raison que cet écran (TE212-E5 ;
+      // porteuse, 29/12). La raison se note dans la mémoire de l'onglet du navigateur, lue par E2-Recherche-SansCatalogue.
+      lienRechercher: raisonCat ? 'E2-Recherche-SansCatalogue.dc.html' : 'E2-Recherche.dc.html',
+      noteRaison: function () { try { if (raisonCat) sessionStorage.setItem('ficolia-sans-catalogue', JSON.stringify({ r: raisonCat, t: Date.now() })); } catch (e) {} },
       sMaint: i === 5 && this.props.cause !== 'Cause inconnue',
       sInconnu: i === 5 && this.props.cause === 'Cause inconnue',
       isInconnu: i === 0,
