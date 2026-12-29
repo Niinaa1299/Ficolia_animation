@@ -27,7 +27,7 @@ for nom, g in G.items():
 # les propositions de Claude, à côté (« propose-moi la tienne à côté »)
 r = h(L(N, 'E5-Reglages'), 980); i = r.index('<div id="e5-copie-aide"'); j = r.index('</div>', i) + 6
 P = ["Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé.",
-     "Elle va sur votre compte Google, avec la sauvegarde du téléphone, si celle-ci est activée. Il faut un code de verrouillage : sans lui, la copie est illisible.",
+     "Elle va sur votre compte Google, avec la sauvegarde du téléphone, si celle-ci est activée. Il faut un code de verrouillage : lui seul permet de la lire.",
      "Sans copie, l'historique reste sur ce téléphone. Il peut passer sur le suivant si l'ancien marche encore."]
 r2 = r[:i] + '<div id="e5-copie-aide" style="display: flex; flex-direction: column; gap: 6px">' + ''.join('<span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">%s</span>' % x for x in P) + '</div>' + r[j:]
 e = reg(L(N, 'E5-Reglages-Confirmer'), envois='Aucun'); e2 = e.replace("La copie s'efface à la prochaine sauvegarde du téléphone.", "S'il existe une copie, elle s'efface à la prochaine sauvegarde du téléphone."); assert e2 != e
