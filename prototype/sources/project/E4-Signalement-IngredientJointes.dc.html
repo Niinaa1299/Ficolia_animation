@@ -257,7 +257,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{showMsg}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: 15px; line-height: 1.4">Vous ne recevrez pas de réponse.</p>
 </sc-if>
-<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: -6px 0; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus</a>
+<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: 0; text-wrap: balance; display: flex; align-items: center; font-size: 15px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus sur vos données et vos droits</a>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
 </sc-if>
@@ -687,7 +687,7 @@ class Component extends DCLogic {
       jointesOn: jointes,
       avecPhotos: avecPhotos,
       // Les photos jointes ont leur propre information, avant d'être prises (JU79-D8, porteuse, 29/12).
-      texteDuree: "Votre signalement sert à corriger la fiche. Il est effacé au bout de [durée à fixer] au plus. Vous pouvez le retirer avant, depuis l'historique.",
+      texteDuree: "Ficolia utilise votre signalement pour corriger la fiche, puis l'efface.",
       jointesOff: !jointes,
       ingrName: ingr === ABSENT ? '' : ingr,
       showMsg: this.props.message === true,

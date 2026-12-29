@@ -8,9 +8,17 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 29/12, 21 h 30 : dernier lot de l'architecture intégré** (« Intégrer ce lot » ; session de l'architecture, carnet §9 et §10, commit `4b8d176`)
+- **Le premier catalogue ne s'installe pas** (`TE212-E3`) : `E3-SansVerdict-CatalogueEchec` et `E3-SansVerdict-CatalogueEchecAttente`, deux raisons, la même dans la recherche ; liens depuis l'accueil et le scanner. **234 planches, 233 écrans au plan.**
+- **« En savoir plus sur vos données et vos droits »** : le même lien dans les réglages, avant les photos, « Nous écrire » et le signalement (40 planches) ; texte du signalement en court.
+- **Avocat** : avec ce lien, il n'a plus à relire les textes courts des photos et des réglages (porteuse, 29/12, 20 h 37 ; JU-7.9). L'interrupteur de la copie, allumé au départ, se règle avec la base légale, la semaine du 25/01 (JU-7.4).
+- **À montrer** : sur le signalement, le lien reste sous le pli, même avec le texte court ; une ou deux façons de le rendre visible. Aussi, « Réaction à un produit » en boutons d'appel, et la phrase d'une liste de palette.
+- **À essayer plus tard** : sur un téléphone plein, un scan peut-il encore s'enregistrer (`D-528`, TE-5.4) ?
+- **Écart au cap de l'accueil, §2** : comme la pause et l'absence de réseau, l'écran d'échec se place entre « Accepter » et le premier scan.
+
 **Mise à jour du 29/12 au soir : trois lots appliqués** (« Oui », à « J'applique ces trois lots au dépôt, puis je mets à jour le canevas ? »)
 - **Copie de l'historique et réglages en court** (16 planches ; session de l'architecture, §6), **écran d'avant les photos en court** (13 ; §8), **quinze textes choisis** (113 ; `propositions/2026-12-29-textes-choisis/`). 129 planches en tout. **Dépôt et canevas**, version `1798573085-f6bc` ; 270 fichiers relus, identiques au dépôt.
-- **Relectures à demander.** Toxicologue : raisons du verdict, « i », ingrédient non évalué, fiches « Crevasses » et « Toilette des seins » (et sa source sur le savon). Juriste et avocat : limites et « Ce n'est pas un avis médical. » passés du « i » à « Méthode » (révise CT34-D2/P3 et CT32-D32) ; phrases courtes des réglages et des photos (« comme indiqué avant de les prendre » renvoie à un écran qui ne dit plus la durée ni la preuve) ; « plusieurs versions » ; message du signalement.
+- **Relectures à demander.** Toxicologue : raisons du verdict, « i », ingrédient non évalué, fiches « Crevasses » et « Toilette des seins » (et sa source sur le savon). Juriste et avocat : limites et « Ce n'est pas un avis médical. » passés du « i » à « Méthode » (révise CT34-D2/P3 et CT32-D32) ; « plusieurs versions » ; message du signalement.
 - **À trancher** : une raison pour la coloration, qui se rince ; la même fin de phrase pour une liste de palette ; le lexique. Restent aussi l'accroche et « Qui évalue ».
 - **À écrire** : la politique de confidentialité, où passe tout le détail retiré des écrans (tâches 56 à 59 de `taches-transverses.md`, branche `claude/ecrans-architecture`).
 - **Règle de la porteuse** (29/12) : dans l'application, l'essentiel ; le détail sur les données va dans la politique de confidentialité.

@@ -2079,6 +2079,24 @@
       "w": 390,
       "x": 2820,
       "y": 3856
+    },
+    "E3-SansVerdict-CatalogueEchec.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Le catalogue ne s'installe pas · première ouverture (TE212-E3)",
+      "w": 390,
+      "x": 4230,
+      "y": 1928
+    },
+    "E3-SansVerdict-CatalogueEchecAttente.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Le catalogue ne s'installe pas · scan en attente (TE212-E3)",
+      "w": 390,
+      "x": 4700,
+      "y": 1928
     }
   },
   "createdOnFiles": {
@@ -2335,7 +2353,9 @@
     "E3-AvisService.dc.html",
     "E3-Produit-Suspendu.dc.html",
     "E3-SansVerdict-Catalogue.dc.html",
-    "E3-SansVerdict-CatalogueAttente.dc.html"
+    "E3-SansVerdict-CatalogueAttente.dc.html",
+    "E3-SansVerdict-CatalogueEchec.dc.html",
+    "E3-SansVerdict-CatalogueEchecAttente.dc.html"
   ],
   "pages": [
     {
