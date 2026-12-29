@@ -8,6 +8,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**En attente de ton accord, le 29/12 au soir** : trois lots prêts, essayés ensemble sur une copie, à passer dans cet ordre
+1. `copie.py` : la copie de l'historique et les réglages en court (16 planches ; session de l'architecture, §6).
+2. `photos-court.py` : l'écran d'avant les photos en court (13 planches ; même session, §8). À faire vérifier par l'avocat : « comme indiqué avant de les prendre » renvoie à un écran qui ne dit plus la durée ni la preuve.
+3. `propositions/2026-12-29-textes-choisis/appliquer-textes.py` : les quinze textes choisis (113 planches). Points à trancher : son `LISEZ-MOI.md`.
+
 **Mise à jour du 29/12, suite : cinq sujets de l'architecture intégrés, trois planches retirées** (« Intégrer et retirer »)
 - « Vos envois », numéros d'aide de « Nous écrire » et du signalement, recherche sans catalogue, coloration en kit, première ouverture sans réseau. 9 planches nouvelles, 3 retirées : **232 planches, 231 écrans au plan**. **Dépôt et canevas** (« Boutons puis canevas » ; version `1798557731-a6e1`, 100 fichiers envoyés, 3 planches retirées, écrans de pause compris ; tout relu identique au dépôt). Détail, écarts et limites : `propositions/2026-12-29-integration-architecture/LISEZ-MOI.md`.
 - **Numéros d'aide en boutons de 48 px, faits** (« Boutons puis canevas »). Reste l'écran « Réaction à un produit » (15 et 112 en petits liens) : à montrer.
