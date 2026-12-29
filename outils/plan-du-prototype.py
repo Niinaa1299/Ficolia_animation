@@ -47,7 +47,7 @@ RUBRIQUES = [
      "E3-Verdict-TypeNonPrecise E3-Ingredients-TypeNonPrecise E3-Verdict-TypeNonPrisEnCharge"),
     ("Après un scan · sans verdict", "Chaque écran dit sa cause.",
      "E3-SansVerdict-Inconnu E3-SansVerdict-NonEvalue E3-SansVerdict-PasCosmetique E3-SansVerdict-Frontiere "
-     "E3-SansVerdict-ListeAbsente E3-SansVerdict-Service E3-SansVerdict-Attente E5-SansVerdict-Recherche "
+     "E3-SansVerdict-ListeAbsente E3-SansVerdict-Service E3-SansVerdict-PauseCatalogue E3-SansVerdict-PauseCatalogueAttente E3-SansVerdict-Attente E5-SansVerdict-Recherche "
      "E5-SansVerdict-Faible"),
     ("Huile essentielle pure", "Au plancher et hors plancher (étape 7).",
      "E7-NonEvalue E7-Produit E7-Verdict E7-Allaitement E7-Fiche"),
