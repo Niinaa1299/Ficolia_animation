@@ -141,7 +141,7 @@ P_AJOUT = 'Vos photos et le code-barres servent à ajouter ce produit. Les photo
 P_FICHE = 'Vos photos servent à corriger la fiche. Elles' + FIN
 EXC = "Une exception : une photo où l'on ne voit que l'emballage peut être gardée comme preuve, sans lien avec vous. Elle ne peut plus être retirée, et peut être montrée à la marque."
 # porteuse, 29/12 : « pour ajouter ce produit » ne couvrait ni la photo gardée comme preuve, ni celle montrée à une marque, ni un signalement
-AUT = 'En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué ci-dessus.'
+AUT = 'En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué avant de les prendre.'
 RETRAIT = "Vous pouvez retirer cet envoi depuis l'historique."
 LIEN15 = '<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: -6px 0; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus</a>'
 def fin_ecran(s, titre):

@@ -21,6 +21,7 @@ def urgence(s, etats):
     return s
 def ecrire(s):
     s = urgence(s, ('failed', 'canSend', 'cantSend'))
+    s = un(s, '<p style="flex-shrink: 0; margin: 22px 24px 0 24px; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia vous répond par e-mail.</p>\n', '')  # déjà dit sous l'adresse (porteuse, 29/12)
     i = s.index('<input id="e6-mail"'); j = s.index('>', s.index('placeholder="nom@exemple.fr"', i)) + 1
     s = s[:j] + '\n<p id="e6-mail-aide" style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">Choisissez une adresse que personne d\'autre ne lit.</p>' + s[j:]
     s = un(s, '<input id="e6-mail" ', '<input id="e6-mail" aria-describedby="e6-mail-aide" ')

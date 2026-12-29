@@ -21,7 +21,7 @@ def historique(s):
     s = s[:j] + ('\n<!-- La copie de l\'historique (JU-7.9, §19.8 ; textes donnés par la porteuse, 29/12) : la ligne dit où est l\'historique, et mène au réglage. -->\n<div style="padding: 14px 8px 0 8px; display: flex; flex-direction: column">\n'
         '<sc-if value="{{copieOff}}" hint-placeholder-val="{{ false }}">\n' + ligne('Cet historique reste sur votre téléphone.', 'En garder une copie') + '\n</sc-if>\n'
         '<sc-if value="{{copieOn}}" hint-placeholder-val="{{ true }}">\n' + ligne('La copie de l\'historique est activée.', 'Modifier ce réglage') + '\n</sc-if>\n'
-        '<sc-if value="{{copieSansCode}}" hint-placeholder-val="{{ false }}">\n' + ligne(SANS, 'Modifier ce réglage') + '\n</sc-if>\n</div>') + s[j:]
+        '<sc-if value="{{copieSansCode}}" hint-placeholder-val="{{ false }}">\n' + ligne(SANS, 'Voir ce réglage') + '\n</sc-if>\n</div>') + s[j:]
     v = 'text-wrap: balance">Les produits consultés apparaîtront ici.</p>'
     s = un(s, v, v + '\n<p style="margin: 0; font-size: 15px; line-height: 1.45; text-align: center; text-wrap: pretty; color: #6E5A6B">Vous avez changé de téléphone ? Scannez à nouveau les produits que vous utilisez. À l\'ouverture, Ficolia signale ceux de l\'historique qui sont réévalués.</p>\n'
         '<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">\n<span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>\n</sc-if>')

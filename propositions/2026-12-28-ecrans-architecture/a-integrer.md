@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : le §1 est intégré au dépôt par la session principale (`propositions/2026-12-29-ecrans-de-pause/`). Reste à intégrer : §2 (une planche nouvelle, trois à retirer), §3 (trois planches nouvelles, 48 à modifier), §4 (trois planches nouvelles, 12 à modifier) et §5 (deux planches nouvelles). Les §6 et §7 attendent sa validation à l'écran. Aucune planche existante n'est modifiée par cette session.**
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : le §1 est intégré au dépôt par la session principale (`propositions/2026-12-29-ecrans-de-pause/`). Reste à intégrer : §2 (une planche nouvelle, trois à retirer), §3 (trois planches nouvelles, 48 à modifier), §4 (trois planches nouvelles, 12 à modifier) et §5 (deux planches nouvelles). Le §7 est validé ; le §6 attend encore ses réponses. Aucune planche existante n'est modifiée par cette session.**
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -85,7 +85,7 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 - (c) le texte d'avant l'envoi des photos : « oui ok version courte ».
 
 **La phrase d'autorisation, au-dessus d'« Envoyer »** (porteuse, 29/12), pour les photos d'un produit et d'un signalement : « En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué ci-dessus. » Sa raison : « pour ajouter ce produit » ne couvre ni la photo gardée comme preuve, ni celle montrée à une marque, ni un signalement. Appliquée dans `envois.py` (32 planches).
-- **Question posée, réponse attendue** : l'information sur les photos est sur l'écran d'avant, pas « ci-dessus » ; dans un signalement, ce qui est au-dessus ne parle que du signalement. Ma version, PROPOSITION : « … comme indiqué avant de les prendre. » (`envois-7-autorisation.png`). **Attendre sa réponse pour cette phrase.**
+- **Tranché le 29/12** (« ok ») : l'information sur les photos étant sur l'écran d'avant, la phrase devient « … comme indiqué avant de les prendre. » Appliquée dans `envois.py`. **Le §3 peut être intégré.** (`envois-7-autorisation.png` compare les deux versions.)
 
 **Planches nouvelles, créées sur cette branche** (page Étape 5) :
 
@@ -124,7 +124,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration** : `envois.py adapter`, puis `coloration.py adapter`, puis `copie.py adapter` et `ecrire.py adapter` quand les §6 et §7 sont acceptés. Essayés à la suite sur les planches du 29/12, écran de pause intégré : aucun refus, aucun lien cassé. Faire le retrait des trois planches de recherche (§2) avant ou après, sans importance.
+**Ordre d'intégration** : `envois.py adapter`, puis `coloration.py adapter`, puis `copie.py adapter` et `ecrire.py adapter` quand le §6 est accepté ; `ecrire.py adapter` (§7) est validé. Essayés à la suite sur les planches du 29/12, écran de pause intégré : aucun refus, aucun lien cassé. Faire le retrait des trois planches de recherche (§2) avant ou après, sans importance.
 
 ## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
@@ -144,7 +144,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 
 **Décidé** (porteuse, 29/12) : l'interrupteur est allumé au départ (`D-627` tient). Le dessin éteint reste, par le réglage du prototype.
 
-**Troisième cas, sans code de verrouillage** (sa demande, 29/12) : « Votre téléphone n'a pas de code de verrouillage : aucune copie n'est faite. », dans « Réglages » et sous l'historique (`copie-5-sans-code.png`). Un réglage de plus, « Code de verrouillage du téléphone ». Il ne se montre que si l'interrupteur est allumé. « La copie s'efface… » disparaît alors d'« Effacer l'historique ? ». À relever : « Modifier ce réglage » ne corrige pas ce cas ; ma proposition, « Voir ce réglage ».
+**Troisième cas, sans code de verrouillage** (sa demande, 29/12) : « Votre téléphone n'a pas de code de verrouillage : aucune copie n'est faite. », dans « Réglages » et sous l'historique (`copie-5-sans-code.png`). Un réglage de plus, « Code de verrouillage du téléphone ». Il ne se montre que si l'interrupteur est allumé. « La copie s'efface… » disparaît alors d'« Effacer l'historique ? ». Dans ce cas, le lien dit « Voir ce réglage » : le code se règle dans le téléphone (accord du 29/12).
 
 **Ses textes** (29/12) remplacent ceux de JU-7.9 (version 4, §19.8). Repris mot pour mot, « provisoires » :
 - **Réglages** (4 planches) : le nom et le texte de l'interrupteur ; « même par transfert direct » disparaît.
@@ -161,12 +161,13 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 
 **Limites** : la ligne de l'historique ne suit pas l'interrupteur touché dans les réglages (c'est un réglage du prototype) ; « Google » : autre texte à prévoir sur iPhone ; si les alertes sont arrêtées, la dernière phrase de l'historique vide n'est plus vraie.
 
-## 7. « Nous écrire », urgence et détresse — montré ; textes de « Nous écrire » à valider par la porteuse
+## 7. « Nous écrire », urgence et détresse — **validé le 29/12, peut être intégré**
 
 **Sa demande** (29/12), appliquée par `ecrire.py adapter` (4 planches `E6-Ecrire*`, 19 `E4-Signalement*`). Captures : `ecrire-1-nous-ecrire.png`, `ecrire-2-signalement.png`, par `generer-ecrire.py`.
 
 - **Urgence et détresse, DÉCIDÉ le 28/12** : l'encadré « Ficolia ne peut pas répondre à une urgence… » part des deux formulaires. Juste au-dessus du bouton d'envoi : « Les messages ne sont pas lus tout de suite. En cas d'urgence : 15 ou 112. En cas de détresse : 3114, gratuit, jour et nuit. » Il reste aussi au-dessus de « Réessayer ». Les trois numéros s'appellent d'un toucher.
 - **« Nous écrire », textes provisoires** : « Choisissez une adresse que personne d'autre ne lit. » ; « Votre adresse sert à vous répondre. Ficolia l'efface, avec votre message, 30 jours après le dernier échange. » (`D-795`) ; à la fin, « L'e-mail aura pour objet « Réponse à votre message ». »
+- **Retiré** : « Ficolia vous répond par e-mail. », en haut de « Nous écrire », déjà dit sous l'adresse (accord du 29/12).
 - **Essayé** : les deux formulaires, l'envoi, l'échec, « Corriger l'adresse ». Aucune erreur. Les scripts passent dans les deux ordres.
 - **Limites** : les numéros sont des liens dans une phrase, plus petits que 48 px ; avec des photos jointes, cinq lignes précèdent « Envoyer », et « En savoir plus » passe sous le pli.
 
