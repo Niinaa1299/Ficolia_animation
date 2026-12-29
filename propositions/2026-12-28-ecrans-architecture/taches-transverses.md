@@ -4,7 +4,7 @@
 
 **Transverse** : une tâche qui sort du dessin et revient à une autre conversation (textes, juridique, architecture, développement, registre, tests). Rien n'est porté au planning ni coché. Les numéros du planning viennent des fichiers de travail, le planning publié n'a pas été relu.
 
-**Écrans concernés** : « Ficolia fait une pause » (produit absent, première ouverture) ; la recherche par nom (sans connexion, sans catalogue) ; « Vos envois » et « Retirer cet envoi » ; la coloration, montrée, pas encore acceptée.
+**Écrans concernés** : « Ficolia fait une pause » (produit absent, première ouverture) ; la recherche par nom (sans connexion, sans catalogue) ; « Vos envois » et « Retirer cet envoi » ; la coloration.
 
 **Statut** : *à faire*, la règle est décidée ; *à trancher*, il faut ta réponse ; *à vérifier*, il faut un essai ou une relecture.
 
@@ -12,7 +12,7 @@
 
 | N° | Tâche | D'où elle vient | Où la traiter |
 | --- | --- | --- | --- |
-| 1 | Accepter la coloration traitée comme un kit : couleur la plus défavorable, puis le détail | `TE28-D34` | ici |
+| 1 | **Fait** : la coloration est acceptée, « Ok » (29/12). Reste à l'intégrer, avec la tâche 6 | `TE28-D34` | session principale |
 | 2 | « Garder l'historique » à la place d'« Annuler » dans « Effacer l'historique ? ». JU-7.9 jugeait « Annuler » juste à cet endroit (`JU79-K11`) : le confirmer | `EA-D6` | ici |
 | 3 | Un texte propre pour retirer « Signalement envoyé, photos en attente » ; en attendant, celui de « Signalement et photos » | « Retirer cet envoi » | séance des textes |
 | 4 | Garder le scan fait à la première ouverture pendant une pause (proposé ; accepté à l'écran) | `TE212-P14`, point d | TE-2.21, puis TE-2.6 |
@@ -22,9 +22,9 @@
 
 | N° | Tâche | Statut |
 | --- | --- | --- |
-| 6 | Intégrer et publier : la pause, la recherche sans catalogue, « Retirer cet envoi » ; détail dans `a-integrer.md` | à faire |
+| 6 | Intégrer la recherche sans catalogue, « Retirer cet envoi » et la coloration ; publier le tout sur le canevas. La pause est intégrée au dépôt depuis le 29/12. Détail dans `a-integrer.md` | à faire |
 | 7 | Retirer les trois planches de recherche « sans connexion », après lecture de leur version en ligne | à faire |
-| 8 | Poser les liens d'entrée : « Accepter » vers la pause de première ouverture ; un résultat de scan vers le scan gardé ; la recherche vers « sans catalogue » | à faire |
+| 8 | Poser le lien d'entrée de la recherche vers « sans catalogue ». Ceux de la pause sont faits | à faire |
 | 9 | Mettre à jour la version de test (`docs/`), qui garde les anciens écrans | à faire |
 | 10 | Appliquer aux nouveaux écrans le style retenu, puis le contrôle final : texte agrandi, petit téléphone, lecteur d'écran (`PR-3.7`) | à faire |
 
@@ -84,7 +84,7 @@
 
 | N° | À inscrire ou à annoter |
 | --- | --- |
-| 38 | Les décisions `EA-D1` à `EA-D8` (fichier de travail de cette session, à l'archive) |
+| 38 | Les décisions `EA-D1` à `EA-D9` (fichier de travail de cette session, à l'archive) |
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
@@ -100,7 +100,7 @@
 
 ## Par où commencer
 
-1. Les réponses 1 et 2, puis l'intégration (6 à 8).
+1. La réponse 2, puis l'intégration (6 à 8).
 2. Les tâches 4, 5, 31 et 34, à porter à la liste unique des décisions (`TE-2.21`, semaine du 11/01) avant la validation de l'architecture (`TE-2.6`, semaine du 18/01).
 3. Les durées (23) la semaine du 25/01, puis les textes (19, 20) et la politique de confidentialité (24).
 4. Avant le lancement, sans exception : 24, 26, 31 et 33. Sans elles, un écran dirait quelque chose de faux.

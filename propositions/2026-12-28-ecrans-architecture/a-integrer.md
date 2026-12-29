@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : tout est à intégrer, §1 (une modification, deux planches), §2 (une planche nouvelle, trois à retirer) et §3 (trois planches, 48 modifications par script). Aucune planche existante n'est modifiée sur cette branche.**
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : le §1 est intégré au dépôt par la session principale (`propositions/2026-12-29-ecrans-de-pause/`). Reste à intégrer : §2 (une planche nouvelle, trois à retirer), §3 (trois planches nouvelles, 48 à modifier) et §4 (trois planches nouvelles, 12 à modifier). Aucune planche existante n'est modifiée par cette session.**
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -112,10 +112,20 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 
 Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la comparaison montrée ; `envois-6` montre la version retenue.
 
-## 4. Repéré le 28/12 au soir, pas encore traité
+## 4. La coloration, un kit (`TE28-D34`, `TE212-E10`) — prête à intégrer
+
+**Décidé** : un kit dont les éléments s'emploient ensemble suit la règle de la palette (`TE28-D19`) : la couleur la plus défavorable, puis le détail. **Accord** : « Ok » (29/12), à « Je crée les trois planches de la coloration ? ».
+
+- **Planches nouvelles, créées sur cette branche**, copies des trois planches de la palette : `E3-Produit-Kit`, `E3-Verdict-Kit`, `E3-Verdict-KitListe`. Même page du canevas que la palette ; titres proposés « Coloration · produit », « Coloration · verdict grossesse », « Coloration · verdict d'un élément ». À ajouter à `canvas.json` et au plan.
+- **Planches existantes** : `python3 -I propositions/2026-12-28-ecrans-architecture/coloration.py adapter prototype/sources/project`, avec `--ecrire` pour modifier. Le coffret perd l'exemple « Boîte de coloration » ; la recherche mène à `E3-Produit-Kit`.
+- **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
+- **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
+
+**Ordre d'intégration** : `envois.py adapter`, puis `coloration.py adapter`. Essayés à la suite sur les planches du 29/12, écran de pause intégré : aucun refus, aucun lien cassé. Faire le retrait des trois planches de recherche (§2) avant ou après, sans importance.
+
+## 5. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
-- **Le coffret** (`TE28-D34`, `TE212-E10`) — la coloration est montrée en captures le 29/12 (`coloration-avant-apres.png`) ; planches et modifications prêtes dans `coloration.py`, essayées sur une copie, **non créées : son accord est attendu**. Le constat : `E3-Produit-Coffret` suit la règle pour un coffret. Il montre aussi la coloration avec un verdict par élément, alors qu'un kit dont les éléments s'emploient ensemble suit désormais la règle de la palette : la couleur la plus défavorable, puis le détail.
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.
 
 Captures refaites par `generer-pause.py` et `generer-recherche.py`.
