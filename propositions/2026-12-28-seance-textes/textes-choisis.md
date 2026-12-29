@@ -41,6 +41,8 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
   - 5, plusieurs versions : réécrit et accepté (ligne 7) ;
   - 6, « Qui évalue » : **tranché, `D-83` est maintenue**. « On ne dit pas' qu'une ia produit les notes ». Le texte proposé est abandonné. Reste à écrire : qui établit les évaluations, sans rien affirmer d'inexact sur la part humaine ; à faire relire par la juriste.
 
+- **« Qui évalue »** (page Méthode) : rien d'écrit, l'emplacement « [Qui établit les évaluations — à rédiger] » reste. Il manque un fait : quelle part des notes la toxicologue relira avant la sortie. La porteuse, le 29/12 : « C'est pas du tout encore décidé » ; elle pense à une relecture des cas les plus douteux. À écrire une fois ce point décidé, vrai le jour de la sortie, sans parler d'intelligence artificielle (`D-83`) et sans « vérifié par un toxicologue » (formule interdite). **À décider avant la publication.**
+
 ## Formules écartées pour le texte 1 (ne pas reproposer)
 
 - « C'est le parfum qui fait monter le niveau. On étale un lait sur tout le corps, bien plus qu'une crème visage. »
