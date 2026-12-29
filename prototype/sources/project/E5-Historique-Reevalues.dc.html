@@ -60,6 +60,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <path d="M67.61 159.969C71.8499 159.833 73.0638 160.447 76.6481 162.307C72.065 164.719 69.5942 165.815 65.0711 168.601C61.2142 170.804 59.7873 171.404 57.0466 167.949C58.6924 161.698 61.5325 160.644 67.61 159.969Z" fill="#E7E1DA"></path>
 </svg>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-align: center; text-wrap: balance">Les produits consultés apparaîtront ici.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.45; text-align: center; text-wrap: pretty; color: #6E5A6B">Vous avez changé de téléphone ? Scannez à nouveau les produits que vous utilisez. À l'ouverture, Ficolia signale ceux de l'historique qui sont réévalués.</p>
+<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
+<span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
+</sc-if>
 </div>
 </sc-if>
 <sc-if value="{{hasRows}}" hint-placeholder-val="{{ true }}">
@@ -307,6 +311,21 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </li>
 </sc-for>
 </ul>
+<!-- La copie de l'historique (JU-7.9, §19.8 ; textes donnés par la porteuse, 29/12) : la ligne dit où est l'historique, et mène au réglage. -->
+<div style="padding: 14px 8px 0 8px; display: flex; flex-direction: column">
+<sc-if value="{{copieOff}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">Cet historique reste sur votre téléphone.</p>
+<a href="E5-Reglages.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En garder une copie</a>
+</sc-if>
+<sc-if value="{{copieOn}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">La copie de l'historique est activée.</p>
+<a href="E5-Reglages.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Modifier ce réglage</a>
+</sc-if>
+<sc-if value="{{copieSansCode}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">Votre téléphone n'a pas de code de verrouillage : aucune copie n'est faite.</p>
+<a href="E5-Reglages.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Voir ce réglage</a>
+</sc-if>
+</div>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <div style="margin: 12px 8px 0 8px; display: flex; flex-direction: column; gap: 6px">
 <sc-if value="{{showProv}}" hint-placeholder-val="{{ true }}">
@@ -532,7 +551,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;depart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Liste&quot;,&quot;Vide&quot;,&quot;Un produit réévalué&quot;,&quot;Plusieurs produits réévalués&quot;,&quot;Un produit maintenant évalué&quot;,&quot;Scan en attente et produit inconnu&quot;,&quot;Écran produit&quot;,&quot;Écran produit réévalué&quot;,&quot;Un produit dont le type est à préciser&quot;,&quot;Photos à reprendre&quot;,&quot;Photos envoyées&quot;],&quot;default&quot;:&quot;Plusieurs produits réévalués&quot;,&quot;section&quot;:&quot;État de départ&quot;},&quot;ligne&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Allaitement&quot;,&quot;Grossesse&quot;],&quot;default&quot;:&quot;Allaitement&quot;,&quot;section&quot;:&quot;Ligne qui a changé (produit réévalué)&quot;},&quot;envois&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Aucun&quot;,&quot;1&quot;,&quot;6&quot;],&quot;default&quot;:&quot;Aucun&quot;,&quot;section&quot;:&quot;Vos envois (prototype)&quot;},&quot;photos&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Photos des produits&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;depart&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Liste&quot;,&quot;Vide&quot;,&quot;Un produit réévalué&quot;,&quot;Plusieurs produits réévalués&quot;,&quot;Un produit maintenant évalué&quot;,&quot;Scan en attente et produit inconnu&quot;,&quot;Écran produit&quot;,&quot;Écran produit réévalué&quot;,&quot;Un produit dont le type est à préciser&quot;,&quot;Photos à reprendre&quot;,&quot;Photos envoyées&quot;],&quot;default&quot;:&quot;Plusieurs produits réévalués&quot;,&quot;section&quot;:&quot;État de départ&quot;},&quot;ligne&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Allaitement&quot;,&quot;Grossesse&quot;],&quot;default&quot;:&quot;Allaitement&quot;,&quot;section&quot;:&quot;Ligne qui a changé (produit réévalué)&quot;},&quot;envois&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Aucun&quot;,&quot;1&quot;,&quot;6&quot;],&quot;default&quot;:&quot;Aucun&quot;,&quot;section&quot;:&quot;Vos envois (prototype)&quot;},&quot;copie&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Activée&quot;,&quot;Désactivée&quot;],&quot;default&quot;:&quot;Activée&quot;,&quot;section&quot;:&quot;Copie de l'historique (prototype)&quot;},&quot;verrou&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Avec un code&quot;,&quot;Sans code&quot;],&quot;default&quot;:&quot;Avec un code&quot;,&quot;section&quot;:&quot;Code de verrouillage du téléphone (prototype)&quot;},&quot;photos&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Photos des produits&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidUpdate(prevProps) {
     if (prevProps && prevProps.depart !== this.props.depart && this.state && this.state.touched) {
@@ -709,6 +728,7 @@ class Component extends DCLogic {
       aEnvois: this.props.envois !== 'Aucun', nbEnvois: this.props.envois || '6',
       ouvrirEnvoi: function () { self.setState({ volet: 'envoi', touched: true }); },
       ouvrirReprise: function () { self.setState({ volet: 'reprise', touched: true }); },
+      copieOff: this.props.copie === 'Désactivée', copieOn: this.props.copie !== 'Désactivée' && this.props.verrou !== 'Sans code', copieSansCode: this.props.copie !== 'Désactivée' && this.props.verrou === 'Sans code',
       voletOn: !!volet && view !== 'product',
       voletTitre: { reprise: 'Photos à reprendre', envoi: 'Photos envoyées' }[volet] || '',
       vReprise: volet === 'reprise',

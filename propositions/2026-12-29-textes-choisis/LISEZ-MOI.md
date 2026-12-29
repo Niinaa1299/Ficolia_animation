@@ -1,6 +1,6 @@
-# Les quinze textes choisis : prêts à appliquer (29/12/2026)
+# Les quinze textes choisis : appliqués (29/12/2026)
 
-Origine : la séance des textes, `propositions/2026-12-28-seance-textes/textes-choisis.md`, branche `claude/seance-textes`, avec tes mots pour chaque choix. **Rien n'est appliqué** : ni planches, ni canevas. Tous ces textes restent des Propositions jusqu'aux relectures (toxicologue, juriste, avocat).
+Origine : la séance des textes, `propositions/2026-12-28-seance-textes/textes-choisis.md`, branche `claude/seance-textes`, avec tes mots pour chaque choix. **Appliqués le 29/12** (« Oui »). Tous ces textes restent des Propositions jusqu'aux relectures (toxicologue, juriste, avocat).
 
 - **Script** : `appliquer-textes.py`, 113 planches, aucune refusée. À passer après `copie.py` et `photos-court.py` (session de l'architecture) : le texte 5 s'applique au nouvel encadré court des photos.
 - **Captures** : `capture-1-verdict-et-i.png`, `capture-2-autres-ecrans.png`.

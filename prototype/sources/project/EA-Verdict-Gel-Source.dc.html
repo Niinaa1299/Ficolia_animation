@@ -438,20 +438,14 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <div role="dialog" aria-modal="true" aria-label="Information sur ce niveau" class="e1-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column; gap: 12px">
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 style="margin: 8px 0 0 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.25">{{volet.titre}}</h2>
-<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Ce niveau porte sur la composition, dans ce type de produit.</p>
+<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">{{volet.intro}}</p>
 <sc-if value="{{volet.niveau}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty; color: {{volet.couleur}}">{{volet.niveau}}</p>
 </sc-if>
 <sc-if value="{{volet.liste}}" hint-placeholder-val="{{ true }}">
 <p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">La liste des ingrédients indique ce qui est en cause, avec la source de l'évaluation.</p>
 </sc-if>
-<!-- CT-3.4, CT34-D2 (23/12) : à l'ouverture du « i », sans ligne de plus sur l'écran du verdict. Texte CT34-P3 : Proposition, à arrêter. -->
-<h3 style="margin: 6px 0 0 0; font-size: {{fs.row}}; font-weight: 700; line-height: 1.3">Ce que ce verdict ne dit pas</h3>
-<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Chaque produit est évalué seul. L'effet de plusieurs produits ensemble n'est pas évalué.</p>
-<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · texte à arrêter (CT34-P3)</span>
-</sc-if>
-<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Ce n'est pas un avis médical.</p>
+<!-- « Ce que ce verdict ne dit pas » et « Ce n'est pas un avis médical. » : passés dans « À propos et méthode » (porteuse, 29/12). Révise CT34-D2/P3 et CT32-D32 : à relire par la juriste et l'avocat. -->
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
 </sc-if>
@@ -633,7 +627,7 @@ class Component extends DCLogic {
     // (table du 25/11, porteuse : « ok » ; décision 295). A1c renvoie à la phrase d'A1a. Gel douche rincé : aucun chemin aux niveaux 2 et 3.
     // Lait corps, niveau 2 : la phrase validée A2a-2 revient, au lieu de celle du seul parfum (porteuse, 09/12 : « afin de pouvoir tester
     // une autre phrase du niveau jaune », décision 328) ; la ligne grossesse garde la phrase du parfum (décision 308).
-    var PHR = [[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2a-2', t: 'Au moins un ingrédient de ce produit est peu étudié pour l\'allaitement. De plus, ce type de produit augmente l\'exposition aux ingrédients.'},{c: 'A3a', t: 'Au moins un ingrédient de ce produit est signalé par précaution. De plus, ce type de produit en accentue les effets.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2c', t: 'Pour ce type de produit, un ingrédient est signalé par précaution.'},{c: 'A3b', t: 'Un ingrédient dans ce type de produit a montré des effets nocifs durant l\'allaitement.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1b', t: 'Au moins un ingrédient de ce produit appelle l\'attention. Cependant, ce produit se rince, ce qui en atténue les effets.'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: 'A4a', t: 'Un ingrédient de ce produit est interdit dans les cosmétiques.'}],[{c: 'A1c', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2d', t: 'Un ingrédient de ce produit est signalé par précaution si un bébé l\'avale en tétant.'},{c: 'A3c', t: 'Un ingrédient de ce produit a montré des effets nocifs si un bébé l\'avale en tétant.'},{c: 'A4c', t: 'Un ingrédient de ce produit est officiellement déconseillé chez les bébés.'}]];
+    var PHR = [[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2a-2', t: 'Au moins un ingrédient de ce produit est peu étudié pour l\'allaitement. Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients.', s: 'Proposition, à relire par la toxicologue'},{c: 'A3a', t: 'Au moins un ingrédient de ce produit est signalé par précaution. Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients.', s: 'Proposition, à relire par la toxicologue'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1a', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2c', t: 'Pour ce type de produit, un ingrédient est signalé par précaution.'},{c: 'A3b', t: 'Un ingrédient dans ce type de produit a montré des effets nocifs durant l\'allaitement.'},{c: 'A4b', t: 'Un ingrédient de ce produit est officiellement déconseillé pendant l\'allaitement.'}],[{c: 'A1b', t: 'Au moins un ingrédient de ce produit appelle l\'attention. Cependant, ce produit se rince, ce qui en atténue les effets.'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: '', t: '[Aucun chemin ne mène à ce niveau pour un produit rincé]'},{c: 'A4a', t: 'Un ingrédient de ce produit est interdit dans les cosmétiques.'}],[{c: 'A1c', t: 'Les ingrédients de ce produit sont sans effet nocif connu pour l\'allaitement.'},{c: 'A2d', t: 'Un ingrédient de ce produit est signalé par précaution si un bébé l\'avale en tétant.'},{c: 'A3c', t: 'Un ingrédient de ce produit a montré des effets nocifs si un bébé l\'avale en tétant.'},{c: 'A4c', t: 'Un ingrédient de ce produit est officiellement déconseillé chez les bébés.'}]];
     var key = KEYS[ci], d = D[key];
     var lvl = N.indexOf(this.props.niveau);
     if (lvl < 0) lvl = 1;
@@ -658,7 +652,7 @@ class Component extends DCLogic {
     if (d.attribut) {
       // Préséance de l'attribut : jamais « mamelon et aréole non évalués » ni la consigne d'évitement (D-214, étape 6).
       if (!incomplet) els.push(zoneInc
-        ? { rang: 1, titre: 'Zone de tétée évaluée en partie', sujet: 'Tétée', etat: 'évaluation incomplète', sujetA: 'Produit présent à la tétée', etatA: 'évaluation incomplète', texte: "Ce produit s'applique aussi sur le mamelon. Au moins un de ses ingrédients n'a pas pu être évalué pour la tétée.", ligne: true, ic: 'Zone' }
+        ? { rang: 1, titre: 'Ingrédient non évalué', sujet: 'Tétée', etat: 'évaluation incomplète', sujetA: 'Produit présent à la tétée', etatA: 'évaluation incomplète', texte: "Pour au moins un ingrédient, notre verdict ne tient pas compte de ce qu'un bébé peut avaler en tétant.", ligne: true, ic: 'Zone' }
         : { rang: 1, titre: 'Tétée évaluée', sujet: 'Tétée', etat: 'évaluée', sujetA: 'Produit présent à la tétée', etatA: 'est pris en compte', texte: "Ce produit s'applique aussi sur le mamelon. Ce verdict tient compte de ce qui peut en rester au moment de la tétée.", ligne: true, ic: 'Zone', attribut: true });
     } else if (d.corps) {
       // L'évitement est fondu dans la ligne zone de tétée (G2.2) ; le même texte sur toutes les couleurs (D-257).
@@ -736,7 +730,7 @@ class Component extends DCLogic {
     var LABELS = ['Composition sans signal identifié', 'Composition à signal modéré', 'Composition préoccupante', 'Composition incompatible'];
     // Panneau « source » d'une condition (G2.5) : la source est nommée sous la condition, sans date ; la date n'est qu'ici (D-52).
     var SRC = {
-      anaes: { name: 'ANAES', about: "Selon les recommandations professionnelles, la douche habituelle suffit : nettoyer les mamelons avant ou après une tétée complique inutilement l'allaitement.",
+      anaes: { name: 'ANAES', about: "Selon les recommandations françaises, la douche habituelle suffit. Laver les mamelons avant ou après chaque tétée est inutile, et semble rendre les douleurs plus fréquentes.",
         nature: 'Recommandation professionnelle, accord professionnel (niveau de preuve P3)', ref: "ANAES (Agence nationale d'accréditation et d'évaluation en santé) — [titre exact à vérifier]",
         date: "2002 [vérifier qu'aucune version plus récente ne la remplace]",
         phrase: "Une recommandation professionnelle de l'ANAES, par accord professionnel, publiée en 2002 [vérifier qu'aucune version plus récente ne la remplace].", lien: true },
@@ -822,7 +816,7 @@ class Component extends DCLogic {
     var nCol = t[0] >= 2 ? 1 : (t[0] > 1 ? 2 : 3);
     if (this.props.cases !== 'Taille fixe (trois par rangée)') nCol = Math.max(1, Math.min(nCol, nCases));
     var renvoiOpen = renvoi && (st.renvoi !== undefined ? !!st.renvoi : !!this.props.renvoiOuvert);
-    var NIV = ['', '[Texte propre au niveau 2 — à rédiger avec la toxicologue]', '[Texte propre au niveau 3 — à rédiger avec la toxicologue]', '[Texte propre au niveau 4 — à rédiger avec la toxicologue]'];
+    var NIV = ['', '', '', '']; // plus de texte propre à un niveau (porteuse, 29/12 : « ca ne veut rien dire »)
     var vals = {
       isLevel: !incomplet, isIncomplet: incomplet,
       label: incomplet ? '' : LABELS[lvl],
@@ -859,7 +853,9 @@ class Component extends DCLogic {
       infoBas: infoOn && place === 0, infoLibelle: infoOn && place === 1, infoEntete: infoOn && place === 2,
       rangeeBas: this.props.statuts !== false || (infoOn && place === 0),
       openInfo: function () { self.setState({ info: true, closed: false }); },
-      volet: { titre: incomplet ? '' : LABELS[lvl], niveau: NIV[lvl] || '', couleur: (NIV[lvl] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: lvl >= 1 },
+      // La phrase du « i » (porteuse, 29/12 : « parfait »). Le niveau 4 garde l'ancienne : un ingrédient noté 4 donne 4 dans tous les produits.
+      volet: { intro: lvl === 3 ? "Ce niveau porte sur la composition, dans ce type de produit." : "Le niveau dépend des ingrédients, mais aussi du produit. Un même ingrédient compte moins dans un gel douche, qu'on rince, que dans un lait corps, qui reste sur la peau.",
+        titre: incomplet ? '' : LABELS[lvl], niveau: NIV[lvl] || '', couleur: (NIV[lvl] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: lvl >= 1 },
       srcOpen: !!srcKey,
       src: { about: src.about, nature: src.nature, ref: src.ref, date: src.date, refColor: muted(src.ref), dateColor: muted(src.date), phrase: src.phrase || '', lien: !!src.lien },
       // Panneau « source » (porteuse, 04/11 : « pas intuitif, pas joli » ; idée 1 retenue, à voir en capture) : les quatre informations

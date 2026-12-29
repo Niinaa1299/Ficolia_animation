@@ -8,15 +8,16 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
-**En attente de ton accord, le 29/12 au soir** : trois lots prêts, essayés ensemble sur une copie, à passer dans cet ordre
-1. `copie.py` : la copie de l'historique et les réglages en court (16 planches ; session de l'architecture, §6).
-2. `photos-court.py` : l'écran d'avant les photos en court (13 planches ; même session, §8). À faire vérifier par l'avocat : « comme indiqué avant de les prendre » renvoie à un écran qui ne dit plus la durée ni la preuve.
-3. `propositions/2026-12-29-textes-choisis/appliquer-textes.py` : les quinze textes choisis (113 planches). Points à trancher : son `LISEZ-MOI.md`.
+**Mise à jour du 29/12 au soir : trois lots appliqués** (« Oui », à « J'applique ces trois lots au dépôt, puis je mets à jour le canevas ? »)
+- **Copie de l'historique et réglages en court** (16 planches ; session de l'architecture, §6), **écran d'avant les photos en court** (13 ; §8), **quinze textes choisis** (113 ; `propositions/2026-12-29-textes-choisis/`). 129 planches en tout.
+- **Relectures à demander.** Toxicologue : raisons du verdict, « i », ingrédient non évalué, fiches « Crevasses » et « Toilette des seins » (et sa source sur le savon). Juriste et avocat : limites et « Ce n'est pas un avis médical. » passés du « i » à « Méthode » (révise CT34-D2/P3 et CT32-D32) ; phrases courtes des réglages et des photos (« comme indiqué avant de les prendre » renvoie à un écran qui ne dit plus la durée ni la preuve) ; « plusieurs versions » ; message du signalement.
+- **À trancher** : une raison pour la coloration, qui se rince ; la même fin de phrase pour une liste de palette ; le lexique. Restent aussi l'accroche et « Qui évalue ».
+- **À écrire** : la politique de confidentialité, où passe tout le détail retiré des écrans (tâches 56 à 59 de `taches-transverses.md`, branche `claude/ecrans-architecture`).
+- **Règle de la porteuse** (29/12) : dans l'application, l'essentiel ; le détail sur les données va dans la politique de confidentialité.
 
 **Mise à jour du 29/12, suite : cinq sujets de l'architecture intégrés, trois planches retirées** (« Intégrer et retirer »)
 - « Vos envois », numéros d'aide de « Nous écrire » et du signalement, recherche sans catalogue, coloration en kit, première ouverture sans réseau. 9 planches nouvelles, 3 retirées : **232 planches, 231 écrans au plan**. **Dépôt et canevas** (« Boutons puis canevas » ; version `1798557731-a6e1`, 100 fichiers envoyés, 3 planches retirées, écrans de pause compris ; tout relu identique au dépôt). Détail, écarts et limites : `propositions/2026-12-29-integration-architecture/LISEZ-MOI.md`.
 - **Numéros d'aide en boutons de 48 px, faits** (« Boutons puis canevas »). Reste l'écran « Réaction à un produit » (15 et 112 en petits liens) : à montrer.
-- **À intégrer plus tard** : la copie de l'historique, quand tes réponses seront complètes dans l'autre session.
 - **Pour le lot du style, en plus** : les écrans encore coupés à 200 % parmi ceux-ci.
 - **À tracer au registre** : `D-52` (dates de « Vos envois ») ; le cap de l'accueil §2 (écrans de pause et sans réseau entre « Accepter » et le scanner).
 
