@@ -140,7 +140,8 @@ FIN = " sont effacées au bout de [durée à fixer] au plus. Vous pouvez les ret
 P_AJOUT = 'Vos photos et le code-barres servent à ajouter ce produit. Les photos' + FIN
 P_FICHE = 'Vos photos servent à corriger la fiche. Elles' + FIN
 EXC = "Une exception : une photo où l'on ne voit que l'emballage peut être gardée comme preuve, sans lien avec vous. Elle ne peut plus être retirée, et peut être montrée à la marque."
-AUT = 'En envoyant vos photos, vous autorisez Ficolia à les utiliser pour ajouter ce produit.'
+# porteuse, 29/12 : « pour ajouter ce produit » ne couvrait ni la photo gardée comme preuve, ni celle montrée à une marque, ni un signalement
+AUT = 'En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué ci-dessus.'
 RETRAIT = "Vous pouvez retirer cet envoi depuis l'historique."
 LIEN15 = '<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: -6px 0; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus</a>'
 def fin_ecran(s, titre):
@@ -161,6 +162,7 @@ def photo(s, n):
     s = un(s, '<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant ces photos, vous autorisez Ficolia à les utiliser pour ajouter ce produit. Vous pouvez les retirer depuis l\'historique.</p>\n', '<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">' + AUT + '</p>\n', 2)
     return fin_ecran(s, 'Photos envoyées')
 def signal(s, n):
+    s = un(s, 'En envoyant ces photos, vous autorisez Ficolia à les utiliser pour corriger la fiche.', AUT)
     s = un(s, "texteDuree: avecPhotos ? 'Votre signalement et vos photos servent à corriger la fiche. Ils sont effacés au plus tard au bout de [90] jours.' : 'Votre signalement sert à corriger la fiche. Il est effacé au plus tard au bout de [90] jours.',",
       "// Les photos jointes ont leur propre information, avant d'être prises (JU79-D8, porteuse, 29/12).\n      texteDuree: \"Votre signalement sert à corriger la fiche. Il est effacé au bout de [durée à fixer] au plus. Vous pouvez le retirer avant, depuis l'historique.\",")
     i, j = bloc(s[s.index('{{texteDuree}}'):], '<sc-if value="{{showMsg}}" hint-placeholder-val="{{ true }}">' if '<sc-if value="{{showMsg}}" hint-placeholder-val="{{ true }}">' in s[s.index('{{texteDuree}}'):] else '<sc-if value="{{showMsg}}" hint-placeholder-val="{{ false }}">'); j += s.index('{{texteDuree}}')

@@ -84,6 +84,9 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 - (b) « Garder cet envoi » plutôt que « Annuler » : « ECRIS Laction en entier ». Lu : un bouton dit toujours son action entière. « Garder cet envoi » reste ; par extension, dans « Effacer l'historique ? », « Annuler » devient « Garder l'historique » (dit à la porteuse) ;
 - (c) le texte d'avant l'envoi des photos : « oui ok version courte ».
 
+**La phrase d'autorisation, au-dessus d'« Envoyer »** (porteuse, 29/12), pour les photos d'un produit et d'un signalement : « En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué ci-dessus. » Sa raison : « pour ajouter ce produit » ne couvre ni la photo gardée comme preuve, ni celle montrée à une marque, ni un signalement. Appliquée dans `envois.py` (32 planches).
+- **Question posée, réponse attendue** : l'information sur les photos est sur l'écran d'avant, pas « ci-dessus » ; dans un signalement, ce qui est au-dessus ne parle que du signalement. Ma version, PROPOSITION : « … comme indiqué avant de les prendre. » (`envois-7-autorisation.png`). **Attendre sa réponse pour cette phrase.**
+
 **Planches nouvelles, créées sur cette branche** (page Étape 5) :
 
 | Planche | Titre proposé | Réglages |
@@ -95,7 +98,7 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 **Planches existantes : 48 à modifier, par script.** `python3 -I propositions/2026-12-28-ecrans-architecture/envois.py adapter prototype/sources/project` pour un essai, avec `--ecrire` pour modifier. Rien n'est écrit si une seule ne correspond pas.
 - **Historique** (12 planches) : l'entrée « Vos envois », en haut ; un réglage pour le nombre. Le volet « Photos envoyées » mène à la page, et ses anciens écrans de retrait partent : l'un disait « C'est fait. Vos photos sont effacées de nos serveurs. », sans parler de la preuve.
 - **Photos** (13) : la version courte au départ ; l'autorisation au-dessus d'« Envoyer », sans la phrase sur le retrait, qui oubliait l'exception ; la phrase de retrait à la fin. Pour les photos d'un signalement, la même version courte, avec « servent à corriger la fiche ».
-- **Signalement** (19) : le texte d'avant l'envoi, le lien « En savoir plus », la phrase de retrait à la fin. Avec des photos jointes, l'encadré ne parle plus que du signalement : les photos ont leur information avant d'être prises. L'autorisation au-dessus d'« Envoyer » y reste.
+- **Signalement** (19) : le texte d'avant l'envoi, le lien « En savoir plus », la phrase de retrait à la fin. Avec des photos jointes, l'encadré ne parle plus que du signalement : les photos ont leur information avant d'être prises. L'autorisation au-dessus d'« Envoyer » y prend la nouvelle phrase.
 - **Réglages** (4) : « Effacer l'historique ? », avec un réglage pour le cas où aucun envoi ne reste, et « Garder l'historique » à la place d'« Annuler ».
 - 25 des 48 planches sont identiques au pixel à l'ouverture.
 
