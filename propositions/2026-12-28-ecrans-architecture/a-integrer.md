@@ -176,7 +176,17 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé** : les deux formulaires, l'envoi, l'échec, « Corriger l'adresse ». Aucune erreur. Les scripts passent dans les deux ordres.
 - **Limites** : les numéros sont des liens dans une phrase, plus petits que 48 px ; avec des photos jointes, cinq lignes précèdent « Envoyer », et « En savoir plus » passe sous le pli.
 
-## 8. Repéré le 28/12 au soir, pas encore traité
+## 8. L'écran d'avant les photos, en court — montré ; **ne pas intégrer avant sa réponse**
+
+Demande du 29/12 : « Dessiner plus court ». Suite de sa règle : trop d'informations, c'est lourd ; le détail va dans la politique de confidentialité.
+
+- **Produit**, PROPOSITION : « Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à ajouter ce produit, puis sont effacées. »
+- **Signalement**, PROPOSITION : « Vos photos servent à corriger la fiche, puis sont effacées. »
+- **Les deux**, PROPOSITION : « Une photo où l'on ne voit que l'emballage peut être gardée et montrée à la marque, même si vous retirez votre envoi. » Puis « En savoir plus ».
+- **Ce qui part** vers la politique de confidentialité : la durée ; « comme preuve, sans lien avec vous » ; la raison (la liste doit être lue et vérifiée) ; le code-barres, envoyé aussi. Le retrait depuis l'historique reste dit à la fin de l'envoi.
+- **Script** : `photos-court.py adapter`, 13 planches `E4-Photo*`, aucune refusée ; rendus sans erreur, liens identiques. Capture : `photos-court.png`.
+
+## 9. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.
