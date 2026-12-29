@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Un même lien, « En savoir plus sur vos données et vos droits », à trois endroits (porteuse, 29/12, 20 h 37 ; JU-7.9),
-puis sur le formulaire de signalement ; et le texte d'avant les photos d'un signalement nomme Ficolia (porteuse, 29/12 : « Faire les deux »). Depuis la racine du dépôt :
+puis sur le formulaire de signalement ; et le texte d'avant les photos d'un signalement nomme Ficolia (porteuse, 29/12 : « Faire les deux ») ;
+le formulaire de signalement dit son texte en court (« Raccourcir ce texte »). Depuis la racine du dépôt :
   python3 -I .../droits.py adapter <dossier> [--ecrire]    « Réglages » (4), avant les photos (13), « Nous écrire » (4), signalement (19)
   python3 -I .../droits.py captures <planches-adaptées> <dossier-temporaire>
 Il ouvre la politique de confidentialité, pas encore écrite (T-543). Rien n'est écrit si une seule planche ne correspond pas."""
@@ -12,11 +13,13 @@ def combien(s, a, n):
     if s.count(a) != n: raise ValueError(f'{s.count(a)} fois au lieu de {n} : {a[:60]}')
 ANCIEN = '<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: -6px 0; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus</a>'
 SIGNAL = ('Vos photos servent à corriger la fiche, puis sont effacées.', 'Ficolia utilise vos photos pour corriger la fiche, puis les efface.')
+DUREE = ("Votre signalement sert à corriger la fiche. Il est effacé au bout de [durée à fixer] au plus. Vous pouvez le retirer avant, depuis l'historique.", "Ficolia utilise votre signalement pour corriger la fiche, puis l'efface.")
+def signalement(s): combien(s, DUREE[0], 1); return liens(s, 1).replace(*DUREE)
 def liens(s, n): combien(s, ANCIEN, n); return s.replace(ANCIEN, LIEN)
 def photos(s): combien(s, SIGNAL[0], 1); return liens(s, 2).replace(*SIGNAL)
 def libelle(s, n): combien(s, '>En savoir plus</a>', n); return s.replace('>En savoir plus</a>', '>' + TEXTE + '</a>')
 def adapter(dossier, ecrire):
-    regles = [('E5-Reglages*', lambda s: libelle(s, 1)), ('E4-Photo*', photos), ('E4-Signalement*', lambda s: liens(s, 1)),
+    regles = [('E5-Reglages*', lambda s: libelle(s, 1)), ('E4-Photo*', photos), ('E4-Signalement*', signalement),
               ('E6-Ecrire*', lambda s: combien(s, ADRESSE, 1) or s.replace(ADRESSE, ADRESSE + '\n' + LIEN))]
     neuf, err = {}, []
     for motif, regle in regles:

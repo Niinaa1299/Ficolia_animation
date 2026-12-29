@@ -211,7 +211,7 @@ Un même lien, à trois endroits, vers la politique de confidentialité (pas enc
 
 - **Script** : `droits.py adapter`, 40 planches (4, 13, 4 et 19), aucune refusée. Captures : `droits.png`, `droits-signalement.png`. Liens hauts de 48 px, essayés à chaque endroit.
 - **Le signalement** (« Faire les deux », 29/12) : le même lien sur le formulaire (19 planches) ; avant les photos d'un signalement, « Ficolia utilise vos photos pour corriger la fiche, puis les efface. » remplace « Vos photos servent à corriger la fiche, puis sont effacées. », qui ne disait pas qui est responsable.
-- **Repéré, pas touché** : sur le formulaire, « Votre signalement sert à corriger la fiche… » ne nomme pas non plus Ficolia, et garde « [durée à fixer] ».
+- **Le formulaire en court** (« Raccourcir ce texte », 29/12) : « Ficolia utilise votre signalement pour corriger la fiche, puis l'efface. », puis « Vous ne recevrez pas de réponse. », inchangé. La durée part dans la politique de confidentialité ; le retrait reste dit à la fin de l'envoi.
 
 ## 11. Repéré le 28/12 au soir, pas encore traité
 

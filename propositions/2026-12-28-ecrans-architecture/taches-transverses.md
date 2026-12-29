@@ -84,7 +84,7 @@
 
 | N° | À inscrire ou à annoter |
 | --- | --- |
-| 38 | Les décisions `EA-D1` à `EA-D23` (fichier de travail de cette session, à l'archive) |
+| 38 | Les décisions `EA-D1` à `EA-D24` (fichier de travail de cette session, à l'archive) |
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
@@ -124,6 +124,7 @@
 | 60 | La politique de confidentialité doit exister avant le lancement : trois écrans y renvoient pour les droits de la personne. Y dire qui est responsable, les droits et comment les exercer | politique de confidentialité (`T-543`) |
 | 61 | Sur un téléphone plein, peut-on encore enregistrer un scan ? Sinon, « Votre scan est bien enregistré » serait faux (`D-528`) | essai, TE-5.4 |
 | 62 | Le lien du formulaire de signalement, aligné sur le nouveau : **décidé** (« Faire les deux », 29/12) | à intégrer par la session principale |
+| 63 | Écrire dans la politique de confidentialité ce que le formulaire de signalement ne dit plus : la durée avant l'effacement | avec la tâche 24 |
 
 ## Par où commencer
 
