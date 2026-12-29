@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : le §1 est intégré au dépôt par la session principale (`propositions/2026-12-29-ecrans-de-pause/`). Reste à intégrer : §2 (une planche nouvelle, trois à retirer), §3 (trois planches nouvelles, 48 à modifier) et §4 (trois planches nouvelles, 12 à modifier). Aucune planche existante n'est modifiée par cette session.**
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : le §1 est intégré au dépôt par la session principale (`propositions/2026-12-29-ecrans-de-pause/`). Reste à intégrer : §2 (une planche nouvelle, trois à retirer), §3 (trois planches nouvelles, 48 à modifier), §4 (trois planches nouvelles, 12 à modifier) et §5 (deux planches nouvelles). Le §6 attend la réponse de la porteuse. Aucune planche existante n'est modifiée par cette session.**
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -121,17 +121,31 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration** : `envois.py adapter`, puis `coloration.py adapter`. Essayés à la suite sur les planches du 29/12, écran de pause intégré : aucun refus, aucun lien cassé. Faire le retrait des trois planches de recherche (§2) avant ou après, sans importance.
+**Ordre d'intégration** : `envois.py adapter`, puis `coloration.py adapter`, puis `copie.py adapter` quand le §6 est accepté. Essayés à la suite sur les planches du 29/12, écran de pause intégré : aucun refus, aucun lien cassé. Faire le retrait des trois planches de recherche (§2) avant ou après, sans importance.
 
-## 5. La première ouverture sans réseau (`TE212-E2`) — montré, en attente de l'accord de la porteuse
+## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
-**Proposé** par l'architecture, pas décidé. Même modèle que la pause : un écran à l'ouverture, un autre après un scan, qui est gardé. Capture : `sans-reseau-premiere-ouverture.png`. Planches prêtes dans `sans-reseau.py`, **non créées**.
+**Proposé** par l'architecture, pas décidé. Même modèle que la pause : un écran à l'ouverture, un autre après un scan, qui est gardé. Capture : `sans-reseau-premiere-ouverture.png`. **Accord** : « Je crée les deux écrans : ok » (29/12).
+
+- **Planches nouvelles, créées sur cette branche** : `E3-SansVerdict-ReseauCatalogue` et `E3-SansVerdict-ReseauCatalogueAttente`, page Étape 3, à côté de celles de la pause. Titres proposés « Pas de connexion · première ouverture sans catalogue » et « … scan en attente ».
+- **Liens d'entrée à poser**, comme pour la pause : sur l'accueil, réglage « Serveur », un cas « Pas de connexion, sans catalogue » ; sur le scanner, un résultat de plus.
+- **Essayé** : de l'ouverture au scan gardé et retour, retour de la connexion, quatre onglets de chaque planche. Aucune erreur.
 
 - Phrase nouvelle, PROPOSITION : « Ficolia doit encore installer son catalogue. L'installation se fera toute seule, dès que la connexion reviendra. »
 - **Écart à dire** : l'écran d'ouverture se place entre « Accepter » et le scanner, alors que le cap de l'accueil (§2, 17/10) dit que rien ne s'y intercale. L'écran de pause, déjà décidé, fait de même.
 - Non montré : le réseau trop faible.
 
-## 6. Repéré le 28/12 au soir, pas encore traité
+## 6. La copie de l'historique (JU-7.9, version 4, §19.8) — montré ; **ne pas intégrer avant sa réponse**
+
+**Ses textes** (29/12), donnés mot pour mot : le réglage « Garder une copie de l'historique », la ligne sous l'historique, l'historique vide. Repris tels quels, « Texte provisoire ». Capture : `copie-historique.png`.
+
+- **Script** : `copie.py adapter`, 12 planches de l'historique et 4 des réglages, essayé avant et après `envois.py`. Le lien « En garder une copie » mène aux réglages ; l'interrupteur et le retour marchent.
+- **À confirmer par la porteuse** : l'interrupteur est **éteint au départ** (`JU79-P1`) et ne coupe plus le transfert direct (`JU79-P2`). Ses textes le supposent, mais cela change sa décision du 03/12 (`D-627`, allumé par défaut) et celle du 10/12 (`D-780`).
+- **Ajouté, PROPOSITION** : quand la copie est activée, « La copie de cet historique est activée. » et « Modifier » (`SV-3`). Sans cela, la ligne de l'historique serait fausse.
+- **Pas repris** : « La copie s'efface à la prochaine sauvegarde du téléphone. » (`SV-5`), qu'elle n'a pas donné et qui attend un essai.
+- **Limites** : la ligne de l'historique ne suit pas l'interrupteur des réglages : c'est un réglage du prototype ; « votre compte Google » demande une variante pour l'iPhone ; si les alertes sont arrêtées, la dernière phrase de l'historique vide n'est plus vraie.
+
+## 7. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.

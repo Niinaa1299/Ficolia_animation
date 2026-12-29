@@ -28,17 +28,17 @@
 | 9 | Mettre à jour la version de test (`docs/`), qui garde les anciens écrans | à faire |
 | 10 | Appliquer aux nouveaux écrans le style retenu, puis le contrôle final : texte agrandi, petit téléphone, lecteur d'écran (`PR-3.7`) | à faire |
 
-## 3. Écrans qui restent à dessiner
+## 3. Écrans qui restent à dessiner, ou à intégrer
 
 | N° | Écran | D'où il vient | Statut |
 | --- | --- | --- | --- |
-| 11 | Première ouverture sans réseau : dire qu'une connexion est nécessaire pour installer le catalogue | `TE212-E2` | proposé |
+| 11 | **Dessiné** : première ouverture sans réseau (29/12). Reste à l'intégrer | `TE212-E2` | session principale |
 | 12 | Le catalogue ne s'installe pas (fichier refusé, place insuffisante) | `TE212-E3` | proposé |
 | 13 | L'historique revenu par la sauvegarde, sans catalogue : aucun verdict en attendant | `TE212-E4`, `TE213-P11` | proposé |
 | 14 | « Nous écrire » pendant une pause : « En attente », jamais « Message envoyé » | `TE213-P5` | proposé |
 | 15 | Photos ou signalement en attente depuis sept jours : ils s'effacent, et l'écran le dit | architecture, §9.2.1 | proposé |
 | 16 | Dire une fois, dans « Vos envois », qu'un retrait en attente a abouti | JU-7.9, §17.4, règle 4 | proposé |
-| 17 | Les textes sur la copie de l'historique, dont un ajout à « Effacer l'historique ? » | JU-7.9, version 4, §19.8 | à valider par la porteuse |
+| 17 | Les textes sur la copie de l'historique, dont un ajout à « Effacer l'historique ? » | JU-7.9, version 4, §19.8 | montré le 29/12 ; à confirmer : interrupteur éteint au départ |
 | 18 | Le verdict allaitement d'une palette et d'un kit : il mène aujourd'hui à un exemple | `TE28-D19` | à faire |
 
 ## 4. Textes (séance des textes ; `CT-3.6`, liste des textes)
@@ -98,6 +98,15 @@
 | 43 | Trouve-t-on « Vos envois » sans aide, et comprend-on « Retrait en attente » ? | `PR-4` |
 | 44 | Pendant une pause, comprend-on que les produits du catalogue répondent toujours ? | `PR-4` |
 | 45 | Couper le serveur : première ouverture, scan, recherche, envoi et retrait se comportent-ils comme aux écrans ? | `TE-5.10` |
+
+## 10. Si la copie de l'historique est éteinte au départ
+
+| N° | Tâche | Où |
+| --- | --- | --- |
+| 47 | Réviser les décisions du 03/12 et du 10/12 (`D-627`, `D-780`) et l'architecture (§7.5.2, §10.5.1) | registre v7.3 ; TE-2.21, TE-2.6, TE-2.22 |
+| 48 | Séparer la copie en ligne du transfert direct, puis l'essayer sur un Android ancien et un récent | TE-5.4, `TE-5.10` |
+| 49 | Une variante de « votre compte Google » pour l'iPhone | à l'ouverture d'iOS |
+| 50 | L'historique vide parle des alertes : que dire si elles sont arrêtées ? | séance des textes |
 
 ## Par où commencer
 
