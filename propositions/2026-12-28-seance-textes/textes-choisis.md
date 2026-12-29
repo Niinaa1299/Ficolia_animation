@@ -19,6 +19,7 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
 | 11 | Page « À propos et méthode » (`E6-Methode`) | (rien sur l'effet cumulé) | « Chaque produit est évalué seul. L'effet de plusieurs produits ensemble n'est pas évalué. » (« Ce n'est pas un avis médical. » y est déjà) | « on deplace en methode » | la juriste et l'avocat : cette place suffit-elle ? Endroit proposé : l'emplacement « [Rappel des limites de la méthode — à rédiger] », sous le lexique |
 | 12 | Allaitement, produit fait pour le mamelon dont un ingrédient n'est pas évalué pour la tétée : titre et explication (volet de la case sur les écrans de verdict, ligne sur les écrans « Ingrédients » ; 32 planches au 26/12) | « Zone de tétée évaluée en partie » ; « Ce produit s'applique aussi sur le mamelon. Au moins un de ses ingrédients n'a pas pu être évalué pour la tétée. » ou « Au moins un ingrédient n'a pas pu être évalué pour cette zone. » | **« Ingrédient non évalué »** ; « Pour au moins un ingrédient, notre verdict ne tient pas compte de ce qu'un bébé peut avaler en tétant. » | « ok » | la toxicologue. Vérifier que l'ingrédient en cause se repère dans la liste, et que le titre ne se confond pas avec « Évaluation incomplète » (aucun verdict). La case « Produit présent à la tétée, évaluation incomplète » ne change pas. **Code** : dans `EA-Verdict-Baume-Jaune`, l'ancien titre sert aussi de clé (`THEME`) |
 | 13 | Fiche de bonnes pratiques « Toilette des seins » (`E6-Fiche-ToiletteSeins`), toute la fiche | les quatre paragraphes actuels | voir « Fiches réécrites », plus bas | « oui, note-la » ; avant, sur « complique inutilement l'allaitement » : « on comprend pas en fait » | la toxicologue : choisir une source pour la phrase sur le savon, sinon la retirer |
+| 14 | Fiche de bonnes pratiques « Crevasses » (`E6-Fiche-Crevasses`), toute la fiche | les paragraphes à sous-titres actuels | voir « Fiches réécrites », plus bas | « Ok. » ; en chemin : pas de sous-titres, « un texte unique avec des connecteurs logiques » ; pas de fin qui « sonne suspect » ; pas de langage « trop familier » | la toxicologue ; la juriste pour le rappel général retiré |
 
 ### Questions pour la toxicologue
 
@@ -65,6 +66,17 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
 - **ANAES 2002, relu à l'original le 29/12** : « Une hygiène quotidienne (douche) est suffisante. Le nettoyage des mamelons avant et/ou après une tétée semble augmenter l'incidence des douleurs des mamelons et complique inutilement l'allaitement. » Le texte ne donne **aucun mécanisme** : ne pas écrire que les douleurs viennent du savon.
 - **Le savon** : deux pages publiques canadiennes (Île-du-Prince-Édouard, Alberta) disent qu'il dessèche les mamelons. Lues en extraits seulement, pas en entier.
 - La fiche actuelle reprend mot pour mot le texte de la condition savon validé le 17/10. **Ce texte sert aussi ailleurs** (condition savon des écrans de verdict) : la porteuse n'a parlé que de la fiche. Lui demander avant de changer l'autre.
+
+### Crevasses (ligne 14)
+
+> **Crevasses**
+>
+> Une crevasse est une fissure du mamelon. Le plus souvent, elle vient de la façon dont un bébé prend le sein : le mamelon frotte contre sa langue, ses gencives ou son palais, et la peau finit par s'abîmer. Des crèmes, des pansements et même le lait maternel ont été étudiés, mais aucun n'a clairement montré qu'il soulageait la douleur. Les recommandations françaises conseillent donc de corriger la position du bébé pendant la tétée, avec l'aide d'un professionnel de santé.
+>
+> *Sources : ANAES, recommandations sur l'allaitement maternel, 2002 ; revue Cochrane sur les douleurs des mamelons, 2014*
+
+- **Pour la toxicologue** : le « donc » relie l'étude des crèmes au conseil sur la position, alors que l'ANAES conseille la position parce qu'elle est la cause. La revue Cochrane date de 2014 ; des revues plus récentes existent (journal du 09/12) : la phrase sur les crèmes tient-elle toujours ?
+- **Retirés** : « Un verdict de Ficolia porte sur la composition d'un produit. Il ne dit pas de renoncer à soigner une crevasse. » (« c'est comme si on voulait se dédouaner ») et « Pour toute question de santé, adressez-vous à un professionnel de santé. », prévu jusqu'ici sur toutes les fiches (D32) : à signaler à la juriste.
 
 ## Formules écartées pour le texte 1 (ne pas reproposer)
 
