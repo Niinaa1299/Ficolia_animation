@@ -9,6 +9,8 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
 | 1 | Raison du verdict **grossesse**, sous « Composition à signal modéré », produit parfumé (chemin G2a) : `E1-Verdict` et les autres planches qui portent la phrase (30 au 29/12) | « Ce produit contient du parfum, dont la composition exacte n'est pas déclarée. De plus, ce type de produit augmente l'exposition aux ingrédients. » | « Ce produit contient du parfum, dont la composition exacte n'est pas déclarée. Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. » | Elle a donné l'idée et demandé d'améliorer la syntaxe, sans « nous » ; sur la phrase finale : « parfait » | la toxicologue (voir ci-dessous) |
 | 2 | Raison du verdict **allaitement**, signal modéré (chemin A2a, repère `A2a-2` dans le code des planches) : 22 planches au 29/12 | « Au moins un ingrédient de ce produit est peu étudié pour l'allaitement. De plus, ce type de produit augmente l'exposition aux ingrédients. » | « Au moins un ingrédient de ce produit est peu étudié pour l'allaitement. Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. » | « Oui ok », à « On met la même fin de phrase pour l'allaitement et le niveau 3 ? » | la toxicologue |
 | 3 | Raison du verdict au **niveau 3**, grossesse et allaitement (chemins G3a et A3a) : 53 planches au 29/12 | « Au moins un ingrédient de ce produit est signalé par précaution. De plus, ce type de produit en accentue les effets. » | « Au moins un ingrédient de ce produit est signalé par précaution. Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. » | la même réponse, « Oui ok » | la toxicologue |
+| 4 | Demande de la caméra du téléphone (motif écrit par l'application) | « Ficolia utilise la caméra pour lire le code-barres d'un produit. » | « Ficolia utilise la caméra pour lire le code-barres d'un produit et pour photographier un produit que vous ajoutez. » | « Ok » (numéro 2 des six) | rien de signalé |
+| 5 | « Photographier la liste », encadré d'information (pas les écrans d'ajout d'un produit inconnu, où « ajouter » reste juste) | « Vos photos et le code-barres servent à ajouter ce produit. » | « Vos photos et le code-barres servent à compléter ce produit. » | « Ok » (numéro 3 des six) | rien de signalé |
 
 ### Questions pour la toxicologue
 
@@ -25,7 +27,12 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
 ## En attente
 
 - **L'accroche de l'ouverture** : pas de texte choisi. Celle des planches reste en place.
-- **Les six textes restants** (`propositions/2026-12-28-textes-restants/`) : pas encore vus dans cette séance.
+- **Les six textes restants** (`propositions/2026-12-28-textes-restants/`), réponses de la porteuse le 29/12 :
+  - 2 et 3 : acceptés (lignes 4 et 5 du tableau) ;
+  - 1, message d'un signalement : « C'est trop abrupte. » À réécrire ;
+  - 4, « i » du niveau 4 : « Non flou ». À réécrire ;
+  - 5, plusieurs versions : « Manque le but de l'action ? Afin de faire quoi ? » À réécrire ;
+  - 6, « Qui évalue » : **tranché, `D-83` est maintenue**. « On ne dit pas' qu'une ia produit les notes ». Le texte proposé est abandonné. Reste à écrire : qui établit les évaluations, sans rien affirmer d'inexact sur la part humaine ; à faire relire par la juriste.
 
 ## Formules écartées pour le texte 1 (ne pas reproposer)
 
