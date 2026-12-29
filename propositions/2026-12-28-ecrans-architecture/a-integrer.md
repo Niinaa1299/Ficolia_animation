@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : à intégrer, §1 (une modification, deux planches) et §2 (une planche). Le §3 attend les réponses de la porteuse. Aucune planche existante n'est modifiée sur cette branche.**
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : tout est à intégrer, §1 (une modification, deux planches), §2 (une planche) et §3 (trois planches, 48 modifications par script). Aucune planche existante n'est modifiée sur cette branche.**
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -69,9 +69,14 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 
 **À intégrer : `E2-Recherche-SansCatalogue`**, créée sur cette branche. Page Étape 2, à côté des autres recherches ; titre proposé « Rechercher · avant l'installation du catalogue ». Un réglage, « Sans catalogue : la raison », ouvre les trois cas. À ajouter à `canvas.json` et au plan ; ressources existantes. Aucun écran n'y mène encore. Rendu vérifié pour les trois cas.
 
-## 3. « Retirer cet envoi » (`JU79-D8`, `D-1075`) — construit, montré ; **ne pas intégrer avant ses réponses**
+## 3. « Retirer cet envoi » (`JU79-D8`, `D-1075`) — prêt à intégrer
 
-**Sa demande** (29/12) : un texte complet, écran par écran, préparé à JU-7.9 (fichier de travail à l'archive, version 3, §17 et §18). Elle demande de voir les écrans, puis de répondre à trois questions. Ses réponses iront ici et à l'archive, mot pour mot.
+**Sa demande** (29/12) : un texte complet, écran par écran, préparé à JU-7.9 (fichier de travail à l'archive, version 3, §17 et §18).
+
+**Ses réponses** (29/12), mot pour mot, aux trois questions posées :
+- (a) l'entrée « Vos envois » en haut de l'historique : « ok pour a » ;
+- (b) « Garder cet envoi » plutôt que « Annuler » : « ECRIS Laction en entier ». Lu : un bouton dit toujours son action entière. « Garder cet envoi » reste ; par extension, dans « Effacer l'historique ? », « Annuler » devient « Garder l'historique » (dit à la porteuse) ;
+- (c) le texte d'avant l'envoi des photos : « oui ok version courte ».
 
 **Planches nouvelles, créées sur cette branche** (page Étape 5) :
 
@@ -83,9 +88,9 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 
 **Planches existantes : 48 à modifier, par script.** `python3 -I propositions/2026-12-28-ecrans-architecture/envois.py adapter prototype/sources/project` pour un essai, avec `--ecrire` pour modifier. Rien n'est écrit si une seule ne correspond pas.
 - **Historique** (12 planches) : l'entrée « Vos envois », en haut ; un réglage pour le nombre. Le volet « Photos envoyées » mène à la page, et ses anciens écrans de retrait partent : l'un disait « C'est fait. Vos photos sont effacées de nos serveurs. », sans parler de la preuve.
-- **Photos** (13) : le texte d'avant l'envoi ; la phrase de retrait à la fin. L'autorisation passe au départ : celle placée au-dessus d'« Envoyer » (piste B, 28/12) part, car elle annonçait le retrait sans l'exception.
+- **Photos** (13) : la version courte au départ ; l'autorisation au-dessus d'« Envoyer », sans la phrase sur le retrait, qui oubliait l'exception ; la phrase de retrait à la fin. Pour les photos d'un signalement, la même version courte, avec « servent à corriger la fiche ».
 - **Signalement** (19) : le texte d'avant l'envoi, le lien « En savoir plus », la phrase de retrait à la fin. Avec des photos jointes, l'encadré ne parle plus que du signalement : les photos ont leur information avant d'être prises. L'autorisation au-dessus d'« Envoyer » y reste.
-- **Réglages** (4) : « Effacer l'historique ? », avec un réglage pour le cas où aucun envoi ne reste.
+- **Réglages** (4) : « Effacer l'historique ? », avec un réglage pour le cas où aucun envoi ne reste, et « Garder l'historique » à la place d'« Annuler ».
 - 25 des 48 planches sont identiques au pixel à l'ouverture.
 
 **Essayé sur une copie** : les cinq retraits, serveur présent puis absent ; « Garder cet envoi » ; page vide par le réglage ; liens de l'historique, du volet, des réglages et de « Nous écrire » ; fin d'un envoi de photos. Aucune erreur. Aucun lien cassé.
@@ -93,13 +98,13 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 **Écarts et manques, dits à la porteuse**
 - `D-52` interdit les dates hors du panneau d'un ingrédient : « envoyées le [date] » et « jusqu'au [date] » s'en écartent. À tracer.
 - « Signalement envoyé, photos en attente » n'a pas de texte de confirmation dans la demande. Repris : celui de « Signalement et photos », une partie des photos ayant pu arriver.
-- Le texte d'avant l'envoi des photos dépasse l'écran : « En savoir plus » passe sous « Commencer ». Une version courte est montrée à côté (`envois-4-avant-photos.png`), PROPOSITION.
+- **À écrire dans la politique de confidentialité**, derrière « En savoir plus » : la photo n'est montrée à la marque que si celle-ci conteste la liste d'ingrédients. La version courte ne le dit plus.
 - Le nombre de l'historique ne suit pas les retraits faits sur la page : c'est un réglage.
 - Règle 4 du §17.4 (dire une fois qu'un retrait en attente a abouti) : pas dessinée.
 
 **Non essayé** : texte agrandi, petit téléphone, vrai lecteur d'écran.
 
-Captures : `envois-1` à `envois-5`, refaites par `generer-envois.py`.
+Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la comparaison montrée ; `envois-6` montre la version retenue.
 
 ## 4. Repéré le 28/12 au soir, pas encore traité
 

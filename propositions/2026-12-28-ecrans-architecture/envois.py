@@ -135,9 +135,12 @@ def creer(dos):
         open(f'{dos}/{nom}.dc.html', 'w', encoding='utf-8').write(s); print('créée :', nom)
 
 # ---------- 2. planches existantes ----------
-DUREE = "Vos photos sont effacées au bout de [durée à fixer] au plus. Vous pouvez les retirer avant, depuis l'historique."
-EXC = "Une exception : une photo où l'on ne voit que l'emballage peut être gardée plus longtemps, pour prouver ce qui y est écrit. Rien ne la relie alors à vous : elle ne peut donc plus être retirée. Si la marque conteste la liste d'ingrédients, cette photo peut lui être montrée."
-AUT = 'En envoyant vos photos, vous autorisez Ficolia à les utiliser pour cela.'
+# version courte, choisie par la porteuse le 29/12 (« oui ok version courte ») ; le détail de l'exception va dans « En savoir plus »
+FIN = " sont effacées au bout de [durée à fixer] au plus. Vous pouvez les retirer avant, depuis l'historique."
+P_AJOUT = 'Vos photos et le code-barres servent à ajouter ce produit. Les photos' + FIN
+P_FICHE = 'Vos photos servent à corriger la fiche. Elles' + FIN
+EXC = "Une exception : une photo où l'on ne voit que l'emballage peut être gardée comme preuve, sans lien avec vous. Elle ne peut plus être retirée, et peut être montrée à la marque."
+AUT = 'En envoyant vos photos, vous autorisez Ficolia à les utiliser pour ajouter ce produit.'
 RETRAIT = "Vous pouvez retirer cet envoi depuis l'historique."
 LIEN15 = '<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: -6px 0; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus</a>'
 def fin_ecran(s, titre):
@@ -151,11 +154,11 @@ def etiquette(s, repere):
     if k - i > 2500: raise ValueError('étiquette loin de : ' + repere[:40])
     return s[:k] + CHIP_T + s[k + len(CHIP_P):]
 def photo(s, n):
-    s = un(s, p15('Vos photos et le code-barres servent à ajouter ce produit. Les photos sont effacées au plus tard au bout de [60] jours.'), '\n'.join(map(p15, ['Vos photos et le code-barres servent à ajouter ce produit.', DUREE, EXC, AUT])))
-    s = un(s, p15('Vos photos servent à corriger la fiche. Elles sont effacées au plus tard au bout de [60] jours.'), '\n'.join(map(p15, ['Vos photos servent à corriger la fiche.', DUREE, EXC, AUT])))
-    s = etiquette(s, p15('Vos photos et le code-barres servent à ajouter ce produit.')); s = etiquette(s, p15('Vos photos servent à corriger la fiche.'))
-    # l'ancienne autorisation, au-dessus d'« Envoyer », annonçait un retrait sans l'exception : la nouvelle est au départ
-    s = un(s, '<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant ces photos, vous autorisez Ficolia à les utiliser pour ajouter ce produit. Vous pouvez les retirer depuis l\'historique.</p>\n', '', 2)
+    s = un(s, p15('Vos photos et le code-barres servent à ajouter ce produit. Les photos sont effacées au plus tard au bout de [60] jours.'), p15(P_AJOUT) + '\n' + p15(EXC))
+    s = un(s, p15('Vos photos servent à corriger la fiche. Elles sont effacées au plus tard au bout de [60] jours.'), p15(P_FICHE) + '\n' + p15(EXC))
+    s = etiquette(s, p15(P_AJOUT)); s = etiquette(s, p15(P_FICHE))
+    # l'autorisation reste au-dessus d'« Envoyer » ; elle n'annonce plus un retrait sans dire l'exception
+    s = un(s, '<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant ces photos, vous autorisez Ficolia à les utiliser pour ajouter ce produit. Vous pouvez les retirer depuis l\'historique.</p>\n', '<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">' + AUT + '</p>\n', 2)
     return fin_ecran(s, 'Photos envoyées')
 def signal(s, n):
     s = un(s, "texteDuree: avecPhotos ? 'Votre signalement et vos photos servent à corriger la fiche. Ils sont effacés au plus tard au bout de [90] jours.' : 'Votre signalement sert à corriger la fiche. Il est effacé au plus tard au bout de [90] jours.',",
@@ -163,6 +166,9 @@ def signal(s, n):
     i, j = bloc(s[s.index('{{texteDuree}}'):], '<sc-if value="{{showMsg}}" hint-placeholder-val="{{ true }}">' if '<sc-if value="{{showMsg}}" hint-placeholder-val="{{ true }}">' in s[s.index('{{texteDuree}}'):] else '<sc-if value="{{showMsg}}" hint-placeholder-val="{{ false }}">'); j += s.index('{{texteDuree}}')
     return fin_ecran(etiquette(s[:j] + '\n' + LIEN15 + s[j:], '{{texteDuree}}'), 'Signalement envoyé')
 def reglages(s, n):
+    # « ECRIS Laction en entier » (porteuse, 29/12) : le bouton dit ce qu'il fait
+    s = un(s, 'cursor: pointer">Annuler</button>', 'cursor: pointer">Garder l\'historique</button>')
+    s = un(s, 'sc-camel-on-click="{{cancelErase}}" aria-label="Annuler"', 'sc-camel-on-click="{{cancelErase}}" aria-label="Garder l\'historique"')
     s = un(s, 'Les produits consultés, leurs verdicts et les scans en attente seront retirés de ce téléphone.</p>', 'Les produits consultés, leurs verdicts, les scans et les envois en attente seront retirés de ce téléphone.</p>\n' +
       si('resteEnvoi', p17("Effacer l'historique n'efface pas vos envois de nos serveurs. Ensuite, vous ne pourrez plus les retirer depuis l'application : il faudra nous écrire.") + '\n<a href="E5-Envois.dc.html" style="' + SOUL + '; margin: -6px 0">Voir vos envois</a>', 'true'))
     s = un(s, f'{Q}statuts{Q}:{{', f'{Q}envois{Q}:{{{Q}editor{Q}:{Q}enum{Q},{Q}options{Q}:[{Q}Il en reste{Q},{Q}Aucun{Q}],{Q}default{Q}:{Q}Il en reste{Q},{Q}section{Q}:{Q}Vos envois (prototype){Q}}},{Q}statuts{Q}:{{')
