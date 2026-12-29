@@ -88,6 +88,7 @@
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
+| 46 | L'écart au cap de l'accueil (« Rien ne s'intercale entre l'acceptation et le premier scan », 17/10) : l'écran de pause s'affiche après « Accepter » quand le catalogue manque |
 
 ## 9. À tester
 

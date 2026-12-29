@@ -123,7 +123,15 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 
 **Ordre d'intégration** : `envois.py adapter`, puis `coloration.py adapter`. Essayés à la suite sur les planches du 29/12, écran de pause intégré : aucun refus, aucun lien cassé. Faire le retrait des trois planches de recherche (§2) avant ou après, sans importance.
 
-## 5. Repéré le 28/12 au soir, pas encore traité
+## 5. La première ouverture sans réseau (`TE212-E2`) — montré, en attente de l'accord de la porteuse
+
+**Proposé** par l'architecture, pas décidé. Même modèle que la pause : un écran à l'ouverture, un autre après un scan, qui est gardé. Capture : `sans-reseau-premiere-ouverture.png`. Planches prêtes dans `sans-reseau.py`, **non créées**.
+
+- Phrase nouvelle, PROPOSITION : « Ficolia doit encore installer son catalogue. L'installation se fera toute seule, dès que la connexion reviendra. »
+- **Écart à dire** : l'écran d'ouverture se place entre « Accepter » et le scanner, alors que le cap de l'accueil (§2, 17/10) dit que rien ne s'y intercale. L'écran de pause, déjà décidé, fait de même.
+- Non montré : le réseau trop faible.
+
+## 6. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.
