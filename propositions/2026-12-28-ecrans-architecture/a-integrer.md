@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 au soir : les §1 à §5 et le §7 sont intégrés au dépôt par la session principale (`propositions/2026-12-29-integration-architecture/`). Reste à intégrer : le §6, la copie de l'historique, 16 planches, accepté par la porteuse.** Cette session ne modifie aucune planche existante.
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 au soir : les §1 à §5 et le §7 sont intégrés au dépôt par la session principale (`propositions/2026-12-29-integration-architecture/`). Reste à intégrer, acceptés par la porteuse : le §6, la copie de l'historique (16 planches), et le §8, l'écran d'avant les photos en court (13 planches).** Cette session ne modifie aucune planche existante.
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -124,7 +124,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration** : il ne reste que `copie.py adapter`. Essayé sur les planches du dépôt après l'intégration du 29/12 : 16 planches prêtes, aucune refusée.
+**Ordre d'intégration** : il reste `copie.py adapter` et `photos-court.py adapter`, dans l'ordre qu'on veut : ils ne touchent pas les mêmes planches. Essayé sur les planches du dépôt après l'intégration du 29/12 : 16 planches prêtes, aucune refusée.
 
 ## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
@@ -176,13 +176,13 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé** : les deux formulaires, l'envoi, l'échec, « Corriger l'adresse ». Aucune erreur. Les scripts passent dans les deux ordres.
 - **Limites** : les numéros sont des liens dans une phrase, plus petits que 48 px ; avec des photos jointes, cinq lignes précèdent « Envoyer », et « En savoir plus » passe sous le pli.
 
-## 8. L'écran d'avant les photos, en court — montré ; **ne pas intégrer avant sa réponse**
+## 8. L'écran d'avant les photos, en court — **validé le 29/12, peut être intégré**
 
-Demande du 29/12 : « Dessiner plus court ». Suite de sa règle : trop d'informations, c'est lourd ; le détail va dans la politique de confidentialité.
+Demande du 29/12 : « Dessiner plus court ». Sa réponse, devant les captures : « Prendre la courte ». Les textes restent provisoires, à relire par l'avocat. Suite de sa règle : trop d'informations, c'est lourd ; le détail va dans la politique de confidentialité.
 
-- **Produit**, PROPOSITION : « Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à ajouter ce produit, puis sont effacées. »
-- **Signalement**, PROPOSITION : « Vos photos servent à corriger la fiche, puis sont effacées. »
-- **Les deux**, PROPOSITION : « Une photo où l'on ne voit que l'emballage peut être gardée et montrée à la marque, même si vous retirez votre envoi. » Puis « En savoir plus ».
+- **Produit** : « Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à ajouter ce produit, puis sont effacées. »
+- **Signalement** : « Vos photos servent à corriger la fiche, puis sont effacées. »
+- **Les deux** : « Une photo où l'on ne voit que l'emballage peut être gardée et montrée à la marque, même si vous retirez votre envoi. » Puis « En savoir plus ».
 - **Ce qui part** vers la politique de confidentialité : la durée ; « comme preuve, sans lien avec vous » ; la raison (la liste doit être lue et vérifiée) ; le code-barres, envoyé aussi. Le retrait depuis l'historique reste dit à la fin de l'envoi.
 - **Script** : `photos-court.py adapter`, 13 planches `E4-Photo*`, aucune refusée ; rendus sans erreur, liens identiques. Capture : `photos-court.png`.
 
