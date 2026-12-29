@@ -32,7 +32,7 @@ Séance ouverte le 28/12/2026. Ce fichier est à appliquer aux planches par la s
 - **Les six textes restants** (`propositions/2026-12-28-textes-restants/`), réponses de la porteuse le 29/12 :
   - 2 et 3 : acceptés (lignes 4 et 5 du tableau) ;
   - 1, message d'un signalement : réécrit et accepté (ligne 6) ;
-  - 4, « i » du niveau 4 : deux versions refusées (« Non flou », puis « ça apporte encore plus de confusion »). Pas de texte choisi, le volet reste tel quel ;
+  - 4, « i » du niveau 4 : deux versions refusées (« Non flou », puis « ça apporte encore plus de confusion »). **Tranché** : « On n'ajoute rien pour le 4 ». À dire à la juriste, puisque la précision venait d'une demande juridique ;
   - 5, plusieurs versions : réécrit et accepté (ligne 7) ;
   - 6, « Qui évalue » : **tranché, `D-83` est maintenue**. « On ne dit pas' qu'une ia produit les notes ». Le texte proposé est abandonné. Reste à écrire : qui établit les évaluations, sans rien affirmer d'inexact sur la part humaine ; à faire relire par la juriste.
 
