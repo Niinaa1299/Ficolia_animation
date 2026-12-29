@@ -24,16 +24,24 @@ for nom, g in G.items():
     for k, (_, _, t) in enumerate(g): w.paste(I[k], (40 + 820 * k, 100)); d.text((40 + 820 * k, 34), t, fill='#321C31', font=f)
     w.save(f'{D}/{nom}.png', optimize=True)
 
-# les propositions de Claude, à côté (« propose-moi la tienne à côté »)
-r = h(L(N, 'E5-Reglages'), 980); i = r.index('<div id="e5-copie-aide"'); j = r.index('</div>', i) + 6
-P = ["Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé.",
-     "Elle va sur votre compte Google, avec la sauvegarde du téléphone, si celle-ci est activée. Il faut un code de verrouillage : lui seul permet de la lire.",
-     "Sans copie, l'historique reste sur ce téléphone. Il peut passer sur le suivant si l'ancien marche encore."]
-r2 = r[:i] + '<div id="e5-copie-aide" style="display: flex; flex-direction: column; gap: 6px">' + ''.join('<span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">%s</span>' % x for x in P) + '</div>' + r[j:]
-e = reg(L(N, 'E5-Reglages-Confirmer'), envois='Aucun'); e2 = e.replace("La copie s'efface à la prochaine sauvegarde du téléphone.", "S'il existe une copie, elle s'efface à la prochaine sauvegarde du téléphone."); assert e2 != e
-g = [('p1', r, 'Réglages : ton texte'), ('p2', r2.replace('Copie : texte provisoire', 'Copie : proposition'), 'Réglages : ma version'), ('p3', e2, 'Effacer : ma version')]
+# « Réglages » en court : avant, la copie seule, toute la page (étiquettes de travail masquées)
+LONG = ["Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé.",
+        "Elle est gardée sur votre compte Google, avec la sauvegarde de votre téléphone. Sans le code de votre téléphone, elle est illisible.",
+        "Il faut un code de verrouillage, et que la sauvegarde du téléphone soit activée.",
+        "Sans copie, l'historique reste sur ce téléphone. Si vous changez de téléphone, il peut suivre, à condition que l'ancien marche encore."]
+b = h(L(N, 'E5-Reglages'), 1560).replace('showStatus: ', 'showStatus: false && ', 1); assert 'false && ' in b
+def un(s, x, y): assert s.count(x) == 1, x; return s.replace(x, y)
+SP = '<span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">%s</span>'
+i = b.index('<div id="e5-copie-aide"'); i = b.index('<span', i); j = b.index('</span>', i) + 7
+avant = b[:i] + ''.join(SP % x for x in LONG) + b[j:]
+c = un(b, "Ficolia reçoit des totaux, comme le nombre de scans et les niveaux affichés. Ils servent à mesurer le bon fonctionnement de l'application et à repérer les difficultés d'usage. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.", "Des totaux, comme le nombre de scans. Jamais le nom d'un produit.")
+c = un(c, "Si l'application rencontre une erreur, Ficolia reçoit sa description technique, la version du système et le modèle du téléphone. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.", "Pour nous aider à la corriger. Jamais le nom d'un produit.")
+c = un(c, 'Le détail des totaux, dans la politique de confidentialité', 'En savoir plus')
+i = c.index('<a href="E6-Confidentialite.dc.html"'); j = c.index('</a>', i) + 4; lien = c[i:j]; c = c[:i] + c[j:]  # un seul lien, sous les deux réglages
+i = c.index('</button>\n</div>', c.index('id="e5-rapport-nom"')) + 16; c = c[:i] + lien + '\n' + c[i:]
+g = [('p1', avant, 'Avant'), ('p2', b, 'La copie en court'), ('p3', c, 'Toute la page en court')]
 for n, s, _ in g: open(f'{V}/{n}.dc.html', 'w', encoding='utf-8').write(s)
 print(subprocess.run(['node', 'outils/rendre.mjs', V + '/png'] + [f'{V}/{n}.dc.html' for n, _, _ in g], capture_output=True, text=True).stdout.count('erreurs : 0'), 'rendus sans erreur sur 3')
 I = [Image.open(f'{V}/png/{n}.png').convert('RGB') for n, _, _ in g]; w = Image.new('RGB', (40 + 820 * 3, 140 + max(x.height for x in I)), '#E9E4DE'); d = ImageDraw.Draw(w)
 for k, (_, _, t) in enumerate(g): w.paste(I[k], (40 + 820 * k, 100)); d.text((40 + 820 * k, 34), t, fill='#321C31', font=f)
-w.save(f'{D}/copie-4-propositions.png', optimize=True)
+w.save(f'{D}/copie-4-reglages-courts.png', optimize=True)

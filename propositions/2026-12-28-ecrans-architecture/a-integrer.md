@@ -157,8 +157,10 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 
 **La place de la ligne sous l'historique** : tranché le 29/12, « Garder sous la liste ».
 
+**Texte de « Réglages » raccourci** (sa règle, 29/12 : trop d'informations, c'est « suspect » et « lourd » ; le détail va dans la politique de confidentialité, pas dans les réglages). Il reste : « Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé. Elle va sur votre compte Google. » La deuxième phrase est une PROPOSITION. Appliqué dans `copie.py`.
+
 **À trancher avec elle**
-- « Elle est **gardée** sur votre compte Google » et « **La copie s'efface** » laissent croire que la copie existe, ce que l'application ne sait pas. Ma version, à côté (`copie-4-propositions.png`), PROPOSITION : « Elle va sur votre compte Google… » et « S'il existe une copie, elle s'efface… ».
+- Toute la page « Réglages » en court : statistiques et rapport d'erreur en une ligne chacun, un seul lien « En savoir plus » (`copie-4-reglages-courts.png`, troisième colonne). PROPOSITION : aucun script tant qu'elle n'a pas répondu.
 - « La copie s'efface à la prochaine sauvegarde » attend un essai sur un vrai téléphone (JU-7.9, §19.9).
 
 **Limites** : la ligne de l'historique ne suit pas l'interrupteur touché dans les réglages (c'est un réglage du prototype) ; « Google » : autre texte à prévoir sur iPhone ; si les alertes sont arrêtées, la dernière phrase de l'historique vide n'est plus vraie.

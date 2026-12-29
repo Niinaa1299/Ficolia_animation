@@ -8,10 +8,8 @@ def un(s, a, b, n=1):
     if s.count(a) != n: raise ValueError(f'{s.count(a)} fois au lieu de {n} : {a[:80]}')
     return s.replace(a, b)
 AIDE = '<span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">%s</span>'
-SV1 = ["Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé.",
-       "Elle est gardée sur votre compte Google, avec la sauvegarde de votre téléphone. Sans le code de votre téléphone, elle est illisible.",
-       "Il faut un code de verrouillage, et que la sauvegarde du téléphone soit activée.",
-       "Sans copie, l'historique reste sur ce téléphone. Si vous changez de téléphone, il peut suivre, à condition que l'ancien marche encore."]
+# court (porteuse, 29/12 : « donner trop d'informations, c'est suspect et c'est lourd ») ; le détail va dans la politique de confidentialité
+SV1 = ["Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé. Elle va sur votre compte Google."]
 LIEN = '<a href="E5-Reglages.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">%s</a>'
 def ligne(texte, lien): return '<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">%s</p>\n%s' % (texte, LIEN % lien)
 SANS = "Votre téléphone n'a pas de code de verrouillage : aucune copie n'est faite."
