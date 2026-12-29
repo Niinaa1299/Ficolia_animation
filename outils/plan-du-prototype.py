@@ -39,7 +39,7 @@ RUBRIQUES = [
     ("Parcours principal · gel douche", "Le nettoyant du parcours principal (D-354).",
      "E1-Produit-Gel E1-Verdict-Gel E1-Ingredients-Gel E1-Allaitement-Gel E1-Ingredients-Allaitement-Gel"),
     ("Après un scan · le produit a un écran", "Plusieurs versions, évaluation incomplète, verdict à actualiser, rappel de lot.",
-     "E3-Produit-AutreVersion E3-Produit-Coffret E3-Produit-Palette E3-Verdict-Palette E3-Verdict-PaletteListe E3-Produit-Incomplet E3-Verdict-Incomplet E3-Ingredients-Incomplet "
+     "E3-Produit-AutreVersion E3-Produit-Coffret E3-Produit-Palette E3-Verdict-Palette E3-Verdict-PaletteListe E3-Produit-Kit E3-Verdict-Kit E3-Verdict-KitListe E3-Produit-Incomplet E3-Verdict-Incomplet E3-Ingredients-Incomplet "
      "E3-Produit-Actualiser E3-Verdict-Actualiser E3-Ingredients-Actualiser E3-Produit-ActualiserHorsLigne "
      "E3-Verdict-ActualiserHorsLigne E3-Produit-Rappel E3-Verdict-Rappel"),
     ("Après un scan · le type de produit", "La question du type, et ce qu'elle change sur le produit et le verdict.",
@@ -47,12 +47,12 @@ RUBRIQUES = [
      "E3-Verdict-TypeNonPrecise E3-Ingredients-TypeNonPrecise E3-Verdict-TypeNonPrisEnCharge"),
     ("Après un scan · sans verdict", "Chaque écran dit sa cause.",
      "E3-SansVerdict-Inconnu E3-SansVerdict-NonEvalue E3-SansVerdict-PasCosmetique E3-SansVerdict-Frontiere "
-     "E3-SansVerdict-ListeAbsente E3-SansVerdict-Service E3-SansVerdict-PauseCatalogue E3-SansVerdict-PauseCatalogueAttente E3-SansVerdict-Attente E5-SansVerdict-Recherche "
+     "E3-SansVerdict-ListeAbsente E3-SansVerdict-Service E3-SansVerdict-PauseCatalogue E3-SansVerdict-PauseCatalogueAttente E3-SansVerdict-ReseauCatalogue E3-SansVerdict-ReseauCatalogueAttente E3-SansVerdict-Attente E5-SansVerdict-Recherche "
      "E5-SansVerdict-Faible"),
     ("Huile essentielle pure", "Au plancher et hors plancher (étape 7).",
      "E7-NonEvalue E7-Produit E7-Verdict E7-Allaitement E7-Fiche"),
     ("Rechercher", "Par nom, puis le produit trouvé ; les deux produits du parcours principal.",
-     "E2-Recherche E2-Recherche-Resultats E2-Recherche-Aucun E2-Recherche-HorsLigne E2-Recherche-HorsLigneCatalogue E5-Recherche-HorsLigne "
+     "E2-Recherche E2-Recherche-Resultats E2-Recherche-Aucun E2-Recherche-SansCatalogue "
      "E2-Produit E2-Verdict E2-Ingredients E2-Allaitement E2-Ingredients-Allaitement E2-Produit-Gel "
      "E2-Verdict-Gel E2-Ingredients-Gel E2-Allaitement-Gel E2-Ingredients-Allaitement-Gel "
      "E3-Question-Recherche E3-QuestionSuggeree-Recherche"),
@@ -63,7 +63,7 @@ RUBRIQUES = [
      "E2-Verdict-N1 E2-Verdict-N2 E2-Verdict-N3 E2-Verdict-N4"),
     ("Historique", "La liste, ses états, et les produits réévalués.",
      "E5-Historique E5-Historique-Vide E5-Historique-Attente E5-Historique-Reevalue E5-Historique-Reevalues "
-     "E5-Historique-Evalue E5-Historique-TypeAPreciser E5-Historique-PhotosEnvoyees E5-Produit E5-Verdict E5-Ingredients E5-Allaitement "
+     "E5-Historique-Evalue E5-Historique-TypeAPreciser E5-Historique-PhotosEnvoyees E5-Envois E5-Envois-Confirmer E5-Envois-Retire E5-Produit E5-Verdict E5-Ingredients E5-Allaitement "
      "E5-Ingredients-Allaitement E5-Produit-Reevalue E5-Allaitement-Reevalue E5-Verdict-Reevalue "
      "E5-Verdict-Reevalue-N3"),
     ("Signaler une erreur", "Les trois départs, puis les états du formulaire.",

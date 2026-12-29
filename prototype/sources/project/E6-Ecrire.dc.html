@@ -31,18 +31,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span></span>
 </div>
 <div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column">
-<p style="flex-shrink: 0; margin: 22px 24px 0 24px; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia vous répond par e-mail.</p>
-<!-- JU-7.2 suite, recommandation 3 (03/12), L40 (09/12) ; LT-K6 ; CT33-D11 (16/12) : renvoi général, avant d'écrire, sans parler d'un produit déjà utilisé (règle (i)). Recours repris de la branche « réaction à un produit » ; aucun autre recours nommé (T-115). Texte : premier jet, Proposition, sous réserve des avocats (T-404) et de la relecture par une sage-femme (CT33-D10). -->
-<div role="note" aria-label="Aide en cas d'urgence" style="flex-shrink: 0; margin: 16px 20px 0 20px; padding: 12px 14px; border: 1px solid #E7E1DA; border-radius: 14px; background: #FAF8F4; color: #321C31; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 15px; line-height: 1.45; text-wrap: pretty">Ficolia ne peut pas répondre à une urgence. Si vous ou un proche avez besoin d'aide tout de suite, le 15 et le 112 répondent à toute heure.</p>
-<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · sous réserve des avocats (LT-K6)</span>
-</sc-if>
-</div>
 
 <div style="flex-shrink: 0; margin: 20px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <label for="e6-mail" style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Votre adresse e-mail</label>
-<input id="e6-mail" type="email" inputmode="email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="120" value="{{email}}" sc-camel-on-change="{{onMail}}" placeholder="nom@exemple.fr" style="box-sizing: border-box; width: 100%; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; min-height: 56px; padding: 0 16px; font-size: 19px">
+<input id="e6-mail" aria-describedby="e6-mail-aide" type="email" inputmode="email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="120" value="{{email}}" sc-camel-on-change="{{onMail}}" placeholder="nom@exemple.fr" style="box-sizing: border-box; width: 100%; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; min-height: 56px; padding: 0 16px; font-size: 19px">
+<p id="e6-mail-aide" style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">Choisissez une adresse que personne d'autre ne lit.</p>
 </div>
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px">
@@ -58,7 +51,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px">
 <p style="margin: 0; font-size: 15px; line-height: 1.4">Pour comprendre un problème technique, Ficolia reçoit la version de l'application et le modèle du téléphone.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.4">Votre e-mail sert à vous répondre. Il est conservé [durée à fixer avec la juriste].</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.4">Votre adresse sert à vous répondre. Ficolia l'efface, avec votre message, 30 jours après le dernier échange.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
 </sc-if>
@@ -66,6 +59,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 </div>
 <div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: flex; flex-direction: column; gap: 10px">
+<!-- Urgence et détresse (T-404 ; LT-K6) : texte décidé par la porteuse le 28/12, juste au-dessus du bouton d'envoi, à la place de l'encadré. Relectures à venir : avocat, sage-femme. -->
 <sc-if value="{{failed}}" hint-placeholder-val="{{ false }}">
 <div role="alert" style="padding: 12px 15px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4">Pas de connexion. Message non envoyé.</p>
@@ -73,12 +67,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
 </sc-if>
 </div>
+<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite. En cas d'urgence : <a href="tel:15" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">15</a> ou <a href="tel:112" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">112</a>. En cas de détresse : <a href="tel:3114" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">3114</a>, gratuit, jour et nuit.</p>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Réessayer</button>
 </sc-if>
 <sc-if value="{{canSend}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite. En cas d'urgence : <a href="tel:15" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">15</a> ou <a href="tel:112" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">112</a>. En cas de détresse : <a href="tel:3114" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">3114</a>, gratuit, jour et nuit.</p>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Envoyer</button>
 </sc-if>
 <sc-if value="{{cantSend}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite. En cas d'urgence : <a href="tel:15" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">15</a> ou <a href="tel:112" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">112</a>. En cas de détresse : <a href="tel:3114" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">3114</a>, gratuit, jour et nuit.</p>
 <button type="button" aria-disabled="true" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; opacity: 0.45">Envoyer</button>
 </sc-if>
 </div>
@@ -103,6 +100,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <!-- Adresse rappelée (O-96 ; porteuse, 21/11 : « à faire ») : une adresse mal tapée perd la réponse sans que personne le sache (L-186). « Corriger l'adresse » revient au formulaire, message gardé. Textes : Proposition. -->
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ficolia vous répondra à cette adresse :</p>
 <p style="margin: 0; max-width: 100%; font-size: 19px; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere">{{emailEnvoye}}</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.45; color: #6E5A6B; text-wrap: pretty">L'e-mail aura pour objet « Réponse à votre message ».</p>
 <button type="button" sc-camel-on-click="{{corriger}}" style="min-height: 44px; box-sizing: border-box; padding: 0 18px; border: 1px solid #4C2944; border-radius: 999px; background: #FFFFFF; color: #4C2944; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer">Corriger l'adresse</button>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
