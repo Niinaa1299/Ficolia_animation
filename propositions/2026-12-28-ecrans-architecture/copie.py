@@ -32,6 +32,12 @@ def reglages(s):
     s = un(s, 'Proposition · copie : règle décidée le 03/12, texte à relire', 'Copie : texte provisoire')
     s = un(s, "cet interrupteur l'en retire tout à fait (dossier jamais sauvegardé), ce qui coupe aussi le transfert direct d'un téléphone à l'autre, et doit le dire. Activé par défaut. Textes : Proposition (PR-3.13, 23/12). -->",
       "cet interrupteur ne commande que cette copie : le transfert direct d'un téléphone à l'autre reste possible (porteuse, 29/12). Allumé au départ (porteuse, 29/12). L'application ne sait pas si la copie est faite : aucun écran ne le dit. « Google » : autre texte à prévoir sur iPhone. Textes de la porteuse (29/12), provisoires. -->")
+    # statistiques et rapport d'erreur en court (porteuse, 29/12 : « Toute la page en court ») ; un seul lien, sous les deux
+    s = un(s, "Ficolia reçoit des totaux, comme le nombre de scans et les niveaux affichés. Ils servent à mesurer le bon fonctionnement de l'application et à repérer les difficultés d'usage. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.", "Des totaux, comme le nombre de scans. Jamais le nom d'un produit.")
+    s = un(s, "Si l'application rencontre une erreur, Ficolia reçoit sa description technique, la version du système et le modèle du téléphone. Jamais le nom d'un produit, ce que vous écrivez ni votre historique.", "Pour nous aider à la corriger. Jamais le nom d'un produit.")
+    k = s.index('Le détail des totaux, dans la politique de confidentialité</a>'); i = s.rindex('<a ', 0, k); j = s.index('</a>', k) + 5
+    lien = s[i:j].replace('Le détail des totaux, dans la politique de confidentialité', 'En savoir plus').replace('min-height: 44px', 'min-height: 48px'); s = s[:i] + s[j:]
+    f = '</button>\n</div>\n'; i = s.index(f, s.index('id="e5-rapport-nom"')) + len(f); s = s[:i] + lien + s[i:]
     s = un(s, f'{Q}rapport{Q}:{{', VERROU + f'{Q}rapport{Q}:{{')
     # « Effacer l'historique ? » : la phrase ne vient que si l'interrupteur est allumé
     k = s.index('<p id="e5-effacer-texte"'); m = s.index('<sc-if value="{{showStatus}}"', k)

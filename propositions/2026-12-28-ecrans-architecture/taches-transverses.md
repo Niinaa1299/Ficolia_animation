@@ -84,7 +84,7 @@
 
 | N° | À inscrire ou à annoter |
 | --- | --- |
-| 38 | Les décisions `EA-D1` à `EA-D17` (fichier de travail de cette session, à l'archive) |
+| 38 | Les décisions `EA-D1` à `EA-D18` (fichier de travail de cette session, à l'archive) |
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
@@ -119,6 +119,7 @@
 | 55 | Si le code est retiré après une première copie, que devient l'ancienne copie ? | essai (`TE-5.10`) |
 | 56 | Écrire dans la politique de confidentialité ce que « Réglages » ne dit plus : la copie part avec la sauvegarde du téléphone, il faut un code, elle est illisible sans lui ; sans copie, le passage direct d'un téléphone à l'autre | avec la tâche 24 |
 | 57 | Faire confirmer par l'avocat que la phrase courte suffit dans « Réglages », l'interrupteur étant allumé au départ | avocat |
+| 58 | Écrire dans la politique de confidentialité ce que « Réglages » ne dit plus sur les statistiques et les erreurs : les niveaux affichés ; à quoi servent les totaux ; la description technique, la version du système, le modèle du téléphone ; jamais ce que la personne écrit ni son historique | avec la tâche 24 ; l'avocat confirme que la version courte suffit |
 
 ## Par où commencer
 

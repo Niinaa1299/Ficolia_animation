@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : le §1 est intégré au dépôt par la session principale (`propositions/2026-12-29-ecrans-de-pause/`). Reste à intégrer : §2 (une planche nouvelle, trois à retirer), §3 (trois planches nouvelles, 48 à modifier), §4 (trois planches nouvelles, 12 à modifier) et §5 (deux planches nouvelles). Le §7 est validé ; le §6 attend encore ses réponses. Aucune planche existante n'est modifiée par cette session.**
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 au soir : les §1 à §5 et le §7 sont intégrés au dépôt par la session principale (`propositions/2026-12-29-integration-architecture/`). Reste à intégrer : le §6, la copie de l'historique, 16 planches, accepté par la porteuse.** Cette session ne modifie aucune planche existante.
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -124,7 +124,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration** : `envois.py adapter`, puis `coloration.py adapter`, puis `copie.py adapter` et `ecrire.py adapter` quand le §6 est accepté ; `ecrire.py adapter` (§7) est validé. Essayés à la suite sur les planches du 29/12, écran de pause intégré : aucun refus, aucun lien cassé. Faire le retrait des trois planches de recherche (§2) avant ou après, sans importance.
+**Ordre d'intégration** : il ne reste que `copie.py adapter`. Essayé sur les planches du dépôt après l'intégration du 29/12 : 16 planches prêtes, aucune refusée.
 
 ## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
@@ -138,7 +138,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Écart à dire** : l'écran d'ouverture se place entre « Accepter » et le scanner, alors que le cap de l'accueil (§2, 17/10) dit que rien ne s'y intercale. L'écran de pause, déjà décidé, fait de même.
 - Non montré : le réseau trop faible.
 
-## 6. La copie de l'historique (`PR-3.14`, tâche 17) — montré ; **ne pas intégrer avant ses réponses**
+## 6. La copie de l'historique (`PR-3.14`, tâche 17) — **validé le 29/12, peut être intégré**
 
 **Décidé** (porteuse, 29/12) : l'interrupteur ne commande que la copie sur le compte Google. L'historique peut toujours passer d'un téléphone à l'autre. Cela révise la règle du 10/12 (`D-780`).
 
@@ -159,8 +159,9 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 
 **Texte de « Réglages » raccourci** (sa règle, 29/12 : trop d'informations, c'est « suspect » et « lourd » ; le détail va dans la politique de confidentialité, pas dans les réglages). Il reste : « Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé. Elle va sur votre compte Google. » La deuxième phrase est une PROPOSITION. Appliqué dans `copie.py`.
 
-**À trancher avec elle**
-- Toute la page « Réglages » en court : statistiques et rapport d'erreur en une ligne chacun, un seul lien « En savoir plus » (`copie-4-reglages-courts.png`, troisième colonne). PROPOSITION : aucun script tant qu'elle n'a pas répondu.
+**Toute la page « Réglages » en court** (« Toute la page en court », 29/12) : statistiques, « Des totaux, comme le nombre de scans. Jamais le nom d'un produit. » ; rapport d'erreur, « Pour nous aider à la corriger. Jamais le nom d'un produit. » ; un seul lien « En savoir plus », sous les deux, haut de 48 px. Dans `copie.py`. Captures : `copie-4-reglages-courts.png`, `copie-5-sans-code.png`.
+
+**À essayer**
 - « La copie s'efface à la prochaine sauvegarde » attend un essai sur un vrai téléphone (JU-7.9, §19.9).
 
 **Limites** : la ligne de l'historique ne suit pas l'interrupteur touché dans les réglages (c'est un réglage du prototype) ; « Google » : autre texte à prévoir sur iPhone ; si les alertes sont arrêtées, la dernière phrase de l'historique vide n'est plus vraie.
