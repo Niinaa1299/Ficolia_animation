@@ -337,7 +337,7 @@ class Component extends DCLogic {
     if (d.attribut) {
       // Préséance de l'attribut : jamais « zone de tétée non évaluée » ni la consigne d'évitement (D-214, étape 6).
       if (!incomplet) els.push(zoneInc
-        ? { rang: 1, lead: 'Zone de tétée évaluée en partie.', rest: " Au moins un ingrédient n'a pas pu être évalué pour cette zone.", ligne: true, titre: 'Zone de tétée évaluée en partie', expl: "Au moins un ingrédient n'a pas pu être évalué pour cette zone." }
+        ? { rang: 1, lead: 'Ingrédient non évalué.', rest: " Pour au moins un ingrédient, notre verdict ne tient pas compte de ce qu'un bébé peut avaler en tétant.", ligne: true, titre: 'Ingrédient non évalué', expl: "Pour au moins un ingrédient, notre verdict ne tient pas compte de ce qu'un bébé peut avaler en tétant." }
         : { rang: 1, lead: 'Zone de tétée évaluée :', rest: ' cette évaluation tient compte du produit présent au moment de la tétée.', ligne: true, attribut: true, titre: 'Zone de tétée évaluée', expl: 'Cette évaluation tient compte du produit présent au moment de la tétée.' });
     } else if (d.corps) {
       // L'évitement est fondu dans la ligne zone de tétée (G2.2) ; le même texte sur toutes les couleurs (D-257).

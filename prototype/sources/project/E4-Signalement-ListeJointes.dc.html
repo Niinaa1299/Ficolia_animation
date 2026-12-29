@@ -246,7 +246,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <label for="e4-msg" style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Message (facultatif)</label>
 <span style="font-size: 14px; line-height: 1.3; color: #6E5A6B">{{msgCount}}</span>
 </div>
-<textarea id="e4-msg" rows="2" maxlength="300" value="{{msg}}" sc-camel-on-change="{{onMsg}}" style="box-sizing: border-box; width: 100%; height: 68px; padding: 12px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.4; resize: none"></textarea>
+<p id="e4-msg-aide" style="margin: 0; font-size: 15px; line-height: 1.4">Dites-nous ce qui est faux sur cette fiche.</p>
+<textarea id="e4-msg" aria-describedby="e4-msg-aide" rows="2" maxlength="300" value="{{msg}}" sc-camel-on-change="{{onMsg}}" style="box-sizing: border-box; width: 100%; height: 68px; padding: 12px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.4; resize: none"></textarea>
 </div>
 </sc-if>
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
