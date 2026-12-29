@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026, 21 h : les §1 à §8 sont intégrés. Reste à intégrer, acceptés par la porteuse : le §9, deux planches nouvelles et la recherche sans catalogue ; le §10, le lien vers les données et les droits, 21 planches.** Cette session ne modifie aucune planche existante.
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026, 21 h : les §1 à §8 sont intégrés. Reste à intégrer, acceptés par la porteuse : le §9, deux planches nouvelles et la recherche sans catalogue ; le §10, le lien vers les données et les droits, 40 planches.** Cette session ne modifie aucune planche existante.
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -181,7 +181,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 Demande du 29/12 : « Dessiner plus court ». Sa réponse, devant les captures : « Prendre la courte ». Les textes restent provisoires, à relire par l'avocat. Suite de sa règle : trop d'informations, c'est lourd ; le détail va dans la politique de confidentialité.
 
 - **Produit** : « Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à ajouter ce produit, puis sont effacées. »
-- **Signalement** : « Vos photos servent à corriger la fiche, puis sont effacées. »
+- **Signalement** : « Vos photos servent à corriger la fiche, puis sont effacées. » (remplacé au §10)
 - **Les deux** : « Une photo où l'on ne voit que l'emballage peut être gardée et montrée à la marque, même si vous retirez votre envoi. » Puis « En savoir plus ».
 - **Ce qui part** vers la politique de confidentialité : la durée ; « comme preuve, sans lien avec vous » ; la raison (la liste doit être lue et vérifiée) ; le code-barres, envoyé aussi. Le retrait depuis l'historique reste dit à la fin de l'envoi.
 - **Script** : `photos-court.py adapter`, 13 planches `E4-Photo*`, aucune refusée ; rendus sans erreur, liens identiques. Capture : `photos-court.png`.
@@ -209,8 +209,9 @@ Demande du 29/12 : « Dessiner plus court ». Sa réponse, devant les captures :
 
 Un même lien, à trois endroits, vers la politique de confidentialité (pas encore écrite, `T-543`) : « Réglages » (il remplace « En savoir plus ») ; avant les photos, produit et signalement, sous le texte court ; « Nous écrire », sous la phrase sur l'adresse. Raison : un texte court suffit s'il dit à quoi servent les données, qui en est responsable et que la personne a des droits, le reste étant à un geste ; il ne manquait que les droits.
 
-- **Script** : `droits.py adapter`, 21 planches (4, 13 et 4), aucune refusée. Capture : `droits.png`. Liens hauts de 48 px, essayés aux quatre écrans.
-- **Pas touché** : le « En savoir plus » du formulaire de signalement (19 planches), hors de sa liste. Question posée (tâche 62).
+- **Script** : `droits.py adapter`, 40 planches (4, 13, 4 et 19), aucune refusée. Captures : `droits.png`, `droits-signalement.png`. Liens hauts de 48 px, essayés à chaque endroit.
+- **Le signalement** (« Faire les deux », 29/12) : le même lien sur le formulaire (19 planches) ; avant les photos d'un signalement, « Ficolia utilise vos photos pour corriger la fiche, puis les efface. » remplace « Vos photos servent à corriger la fiche, puis sont effacées. », qui ne disait pas qui est responsable.
+- **Repéré, pas touché** : sur le formulaire, « Votre signalement sert à corriger la fiche… » ne nomme pas non plus Ficolia, et garde « [durée à fixer] ».
 
 ## 11. Repéré le 28/12 au soir, pas encore traité
 
