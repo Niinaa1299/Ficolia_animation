@@ -84,7 +84,7 @@
 
 | N° | À inscrire ou à annoter |
 | --- | --- |
-| 38 | Les décisions `EA-D1` à `EA-D9` (fichier de travail de cette session, à l'archive) |
+| 38 | Les décisions `EA-D1` à `EA-D14` (fichier de travail de cette session, à l'archive) |
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
@@ -103,10 +103,20 @@
 
 | N° | Tâche | Où |
 | --- | --- | --- |
-| 47 | Réviser la décision du 10/12 (`D-780`) et l'architecture (§7.5.2, §10.5.1) : l'interrupteur ne coupe plus le transfert direct. Celle du 03/12 (`D-627`) aussi, si l'interrupteur est éteint au départ | registre v7.3 ; TE-2.21, TE-2.6, TE-2.22 |
+| 47 | Réviser la décision du 10/12 (`D-780`) et l'architecture (§7.5.2, §10.5.1) : l'interrupteur ne coupe plus le transfert direct. Celle du 03/12 (`D-627`) tient : allumé au départ | registre v7.3 ; TE-2.21, TE-2.6, TE-2.22 |
 | 48 | Séparer la copie en ligne du transfert direct, puis l'essayer sur un Android ancien et un récent | TE-5.4, `TE-5.10` |
 | 49 | Une variante de « votre compte Google » pour l'iPhone | à l'ouverture d'iOS |
 | 50 | L'historique vide parle des alertes : que dire si elles sont arrêtées ? | séance des textes |
+
+## 11. « Nous écrire », urgence et détresse
+
+| N° | Tâche | Où |
+| --- | --- | --- |
+| 51 | Faire relire le texte d'urgence et de détresse par l'avocat, puis par une sage-femme | déjà prévu (mars, puis juin) |
+| 52 | Répondre avec l'objet annoncé, « Réponse à votre message », sans rien dire de plus dans l'objet | exploitation du support |
+| 53 | Effacer vraiment l'adresse et le message 30 jours après le dernier échange, corbeille comprise | réglage de la messagerie (`JU-3.6`) |
+| 54 | Vérifier que l'application sait lire l'absence de code de verrouillage, sur Android et sur iPhone | TE-5.4 |
+| 55 | Si le code est retiré après une première copie, que devient l'ancienne copie ? | essai (`TE-5.10`) |
 
 ## Par où commencer
 
