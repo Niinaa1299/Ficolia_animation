@@ -186,7 +186,19 @@ Demande du 29/12 : « Dessiner plus court ». Sa réponse, devant les captures :
 - **Ce qui part** vers la politique de confidentialité : la durée ; « comme preuve, sans lien avec vous » ; la raison (la liste doit être lue et vérifiée) ; le code-barres, envoyé aussi. Le retrait depuis l'historique reste dit à la fin de l'envoi.
 - **Script** : `photos-court.py adapter`, 13 planches `E4-Photo*`, aucune refusée ; rendus sans erreur, liens identiques. Capture : `photos-court.png`.
 
-## 9. Repéré le 28/12 au soir, pas encore traité
+## 9. Le premier catalogue ne s'installe pas (`TE212-E3`) — montré ; **planches pas encore créées**
+
+**Proposé** par l'architecture, pas décidé. Deux raisons, dites chacune (`T-512`), à l'ouverture puis après un scan. Capture : `catalogue-echec.png`, par `catalogue-echec.py captures`. Textes, tous PROPOSITION :
+- **Pas assez de place** : « Ficolia ne peut pas installer son catalogue. Libérez un peu de place sur votre téléphone, puis réessayez. » Bouton « Réessayer l'installation ».
+- **Le catalogue n'est pas installé** : « Il est mal arrivé sur votre téléphone. Ficolia réessaie toute seule. » Pas de bouton, comme pour la pause.
+- Après un scan, le texte et la carte de `E3-SansVerdict-CatalogueAttente`, inchangés.
+
+**À savoir**
+- Pas de figue animée : le récit s'arrête à ses six écrans (brief, §2).
+- **`D-528` à essayer** : sur un téléphone plein, peut-on encore enregistrer un scan ? Sinon, « Votre scan est bien enregistré » serait faux (TE-5.4).
+- À la création : la recherche sans catalogue devra donner la même raison ; liens d'entrée depuis l'accueil et le scanner.
+
+## 10. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.
