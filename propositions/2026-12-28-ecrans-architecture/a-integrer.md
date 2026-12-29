@@ -49,7 +49,7 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 
 **Limites** : rendu local, animation figée ; texte agrandi et lecteur d'écran non essayés ; le bouton « Retour » du gabarit reste à 44 px (lot des 48 px).
 
-## 2. `TE212-E11` et `TE212-E5` : la recherche par nom — montré, en attente du choix de la porteuse
+## 2. `TE212-E11` et `TE212-E5` : la recherche par nom — A choisie sans connexion ; sans catalogue, en attente
 
 **Décidé** (`TE28-D36`, porteuse, 28/12, 21 h 53 : « ok b » ; hors registre) : la recherche se fait sur le téléphone, dans le catalogue, avec ou sans connexion. Rien ne part. Elle ne trouve que les produits du catalogue.
 
@@ -65,7 +65,7 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 - « Pas de connexion. Ficolia doit encore installer son catalogue : la recherche par nom sera possible ensuite. »
 - « Ficolia fait une pause. Son catalogue doit encore être installé : la recherche par nom sera possible ensuite. »
 
-**Accord de la porteuse** : aucun à ce jour.
+**Accord de la porteuse** : « A », à « Pour la recherche sans connexion, tu préfères A ou B ? ». Il n'y a donc rien à dessiner sans connexion : `E2-Recherche`, `E2-Recherche-Resultats` et `E2-Recherche-Aucun` valent dans les deux cas. **Ne pas encore retirer** les trois planches « sans connexion » : la question ne lui a pas été posée. Les écrans sans catalogue attendent aussi sa réponse.
 
 ## 3. Repéré le 28/12 au soir, pas encore traité
 
