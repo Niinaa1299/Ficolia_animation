@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Le premier catalogue ne s'installe pas (TE212-E3, proposé). Depuis la racine du dépôt :
   python3 -I .../catalogue-echec.py creer <dossier>       E3-SansVerdict-CatalogueEchec, E3-SansVerdict-CatalogueEchecAttente
+  python3 -I .../catalogue-echec.py recherche <dossier>   E2-Recherche-SansCatalogue dit la même raison (à passer par la session principale)
   python3 -I .../catalogue-echec.py captures <dossier-temporaire>
 Deux raisons, dites chacune (T-512) : pas assez de place, catalogue mal arrivé. Le scan est gardé (D-528). Pas de figue animée (brief, §2)."""
 import os, subprocess, sys
@@ -31,11 +32,20 @@ def planche(nom):
     b = b[:k] + si('ePlace', BOUTON, 'true') + b[k:m] + notes + b[fin:]
     s = s[:i] + b + s[j:]
     s = un(s, 'catAttente: i === 11,', "catAttente: i === 11 && %s,\n      // Le premier catalogue ne s'installe pas (TE212-E3) : la raison se dit ; le scan est gardé (D-528).\n      ePlace: this.props.raison !== 'Catalogue mal arrivé', eFichier: this.props.raison === 'Catalogue mal arrivé'," % ('true' if scan else 'false'))
+    # l'onglet « Rechercher » donne la même raison que cet écran
+    s = un(s, '''/^(Installation du catalogue|Catalogue ·)/.test(this.props.etat) ? "Le catalogue s'installe"''', "/^(Installation du catalogue|Catalogue ·)/.test(this.props.etat) ? (this.props.raison === 'Catalogue mal arrivé' ? 'Catalogue mal arrivé' : 'Pas assez de place')")
     a = f'{Q}cause{Q}:{{'
     return un(s, a, f'{Q}raison{Q}:{{{Q}editor{Q}:{Q}enum{Q},{Q}options{Q}:[{Q}Pas assez de place{Q},{Q}Catalogue mal arrivé{Q}],{Q}default{Q}:{Q}Pas assez de place{Q},{Q}section{Q}:{Q}Installation ratée : raison{Q}}},' + a)
+def recherche(s):
+    s = un(s, f"{Q}Le catalogue s'installe{Q},{Q}Pas de connexion{Q},{Q}Ficolia fait une pause{Q}]", f"{Q}Le catalogue s'installe{Q},{Q}Pas de connexion{Q},{Q}Ficolia fait une pause{Q},{Q}Pas assez de place{Q},{Q}Catalogue mal arrivé{Q}]")
+    return un(s, '''        : "Ficolia installe son catalogue. La recherche''', '''        : raison === 'Pas assez de place' ? "Pas assez de place sur votre téléphone. Ficolia doit encore installer son catalogue : la recherche par nom sera possible ensuite."
+        : raison === 'Catalogue mal arrivé' ? "Le catalogue est mal arrivé. Ficolia réessaie toute seule : la recherche par nom sera possible ensuite."
+        : "Ficolia installe son catalogue. La recherche''')
 def fichier(s): return un(s, f'{Q}default{Q}:{Q}Pas assez de place{Q}', f'{Q}default{Q}:{Q}Catalogue mal arrivé{Q}')
 if sys.argv[1] == 'creer':
     for n in (OUV, ATT): open(f'{sys.argv[2]}/{n}.dc.html', 'w', encoding='utf-8').write(planche(n)); print('créée :', n)
+elif sys.argv[1] == 'recherche':
+    f = sys.argv[2] + '/E2-Recherche-SansCatalogue.dc.html'; t = recherche(open(f, encoding='utf-8', newline='').read()); open(f, 'w', encoding='utf-8', newline='').write(t); print('recherche : à jour')
 else:
     from PIL import Image, ImageDraw, ImageFont
     T = os.path.abspath(sys.argv[2]); os.makedirs(T, exist_ok=True)

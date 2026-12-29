@@ -32,13 +32,13 @@
 
 | N° | Écran | D'où il vient | Statut |
 | --- | --- | --- | --- |
-| 11 | **Dessiné** : première ouverture sans réseau (29/12). Reste à l'intégrer | `TE212-E2` | session principale |
-| 12 | Le catalogue ne s'installe pas (fichier refusé, place insuffisante) | `TE212-E3` | proposé |
+| 11 | Première ouverture sans réseau | `TE212-E2` | **fait**, intégré le 29/12 |
+| 12 | Le catalogue ne s'installe pas (fichier refusé, place insuffisante) | `TE212-E3` | **dessiné** le 29/12, deux planches créées ; à intégrer par la session principale |
 | 13 | L'historique revenu par la sauvegarde, sans catalogue : aucun verdict en attendant | `TE212-E4`, `TE213-P11` | proposé |
 | 14 | « Nous écrire » pendant une pause : « En attente », jamais « Message envoyé » | `TE213-P5` | proposé |
 | 15 | Photos ou signalement en attente depuis sept jours : ils s'effacent, et l'écran le dit | architecture, §9.2.1 | proposé |
 | 16 | Dire une fois, dans « Vos envois », qu'un retrait en attente a abouti | JU-7.9, §17.4, règle 4 | proposé |
-| 17 | Les textes sur la copie de l'historique, dont un ajout à « Effacer l'historique ? » | JU-7.9, version 4, §19.8 | dessiné le 29/12 avec les textes de la porteuse ; ses réponses attendues |
+| 17 | Les textes sur la copie de l'historique, dont un ajout à « Effacer l'historique ? » | JU-7.9, version 4, §19.8 | **fait**, intégré le 29/12 |
 | 18 | Le verdict allaitement d'une palette et d'un kit : il mène aujourd'hui à un exemple | `TE28-D19` | à faire |
 
 ## 4. Textes (séance des textes ; `CT-3.6`, liste des textes)
@@ -56,7 +56,7 @@
 | --- | --- | --- | --- |
 | 23 | Fixer les durées laissées en blanc : photos, signalements, et la date « Retrait possible jusqu'au » | `JU-7.4`, semaine du 25/01 | à trancher |
 | 24 | Écrire dans la politique de confidentialité ce que la version courte ne dit plus : la photo d'emballage n'est montrée à la marque que si celle-ci conteste la liste. Y dire aussi combien de temps elle est gardée | politique de confidentialité (`T-543`) | à faire |
-| 25 | Faire relire la version courte et l'autorisation au-dessus d'« Envoyer » | avocat | à faire |
+| 25 | Faire relire la version courte et l'autorisation au-dessus d'« Envoyer » | avocat | **sans objet** (porteuse, 29/12, 20 h 37) : le lien « En savoir plus sur vos données et vos droits » complète le texte court |
 | 26 | Écrire la procédure pour retirer un envoi par « Nous écrire », quand le code secret est perdu. Deux écrans y renvoient, « Vos envois » et « Effacer l'historique ? » | `JU-7.3` ; proposition dans l'architecture, §9.6.2 | à faire |
 | 27 | Reporter la version courte dans l'analyse d'impact et le registre des traitements, là où ils citent l'écran | `JU-7.9`, `JU-7.5` | à vérifier |
 
@@ -84,7 +84,7 @@
 
 | N° | À inscrire ou à annoter |
 | --- | --- |
-| 38 | Les décisions `EA-D1` à `EA-D20` (fichier de travail de cette session, à l'archive) |
+| 38 | Les décisions `EA-D1` à `EA-D22` (fichier de travail de cette session, à l'archive) |
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
@@ -118,9 +118,12 @@
 | 54 | Vérifier que l'application sait lire l'absence de code de verrouillage, sur Android et sur iPhone | TE-5.4 |
 | 55 | Si le code est retiré après une première copie, que devient l'ancienne copie ? | essai (`TE-5.10`) |
 | 56 | Écrire dans la politique de confidentialité ce que « Réglages » ne dit plus : la copie part avec la sauvegarde du téléphone, il faut un code, elle est illisible sans lui ; sans copie, le passage direct d'un téléphone à l'autre | avec la tâche 24 |
-| 57 | Faire confirmer par l'avocat que la phrase courte suffit dans « Réglages », l'interrupteur étant allumé au départ | avocat |
-| 58 | Écrire dans la politique de confidentialité ce que « Réglages » ne dit plus sur les statistiques et les erreurs : les niveaux affichés ; à quoi servent les totaux ; la description technique, la version du système, le modèle du téléphone ; jamais ce que la personne écrit ni son historique | avec la tâche 24 ; l'avocat confirme que la version courte suffit |
-| 59 | Écrire dans la politique de confidentialité ce que l'écran d'avant les photos ne dit plus : la durée avant l'effacement ; la photo gardée sert de preuve, sans lien avec la personne ; le code-barres part avec les photos | avec la tâche 24 ; l'avocat confirme que le texte court suffit, sans la durée |
+| 57 | L'interrupteur de la copie allumé au départ : se règle avec la base légale | `JU-7.4`, semaine du 25/01 |
+| 58 | Écrire dans la politique de confidentialité ce que « Réglages » ne dit plus sur les statistiques et les erreurs : les niveaux affichés ; à quoi servent les totaux ; la description technique, la version du système, le modèle du téléphone ; jamais ce que la personne écrit ni son historique | avec la tâche 24 |
+| 59 | Écrire dans la politique de confidentialité ce que l'écran d'avant les photos ne dit plus : la durée avant l'effacement ; la photo gardée sert de preuve, sans lien avec la personne ; le code-barres part avec les photos | avec la tâche 24 |
+| 60 | La politique de confidentialité doit exister avant le lancement : trois écrans y renvoient pour les droits de la personne. Y dire qui est responsable, les droits et comment les exercer | politique de confidentialité (`T-543`) |
+| 61 | Sur un téléphone plein, peut-on encore enregistrer un scan ? Sinon, « Votre scan est bien enregistré » serait faux (`D-528`) | essai, TE-5.4 |
+| 62 | Le lien « En savoir plus » du formulaire de signalement garde son nom court : à aligner sur le nouveau lien ? | porteuse |
 
 ## Par où commencer
 

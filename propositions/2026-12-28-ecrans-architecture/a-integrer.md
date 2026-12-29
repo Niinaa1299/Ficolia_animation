@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 au soir : les §1 à §5 et le §7 sont intégrés au dépôt par la session principale (`propositions/2026-12-29-integration-architecture/`). Reste à intégrer, acceptés par la porteuse : le §6, la copie de l'historique (16 planches), et le §8, l'écran d'avant les photos en court (13 planches).** Cette session ne modifie aucune planche existante.
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026, 21 h : les §1 à §8 sont intégrés. Reste à intégrer, acceptés par la porteuse : le §9, deux planches nouvelles et la recherche sans catalogue ; le §10, le lien vers les données et les droits, 21 planches.** Cette session ne modifie aucune planche existante.
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -124,7 +124,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration** : il reste `copie.py adapter` et `photos-court.py adapter`, dans l'ordre qu'on veut : ils ne touchent pas les mêmes planches. Essayé sur les planches du dépôt après l'intégration du 29/12 : 16 planches prêtes, aucune refusée.
+**Ordre d'intégration** : `catalogue-echec.py recherche <dossier>` et `droits.py adapter <dossier> --ecrire`, dans l'ordre qu'on veut. Essayés sur les planches du dépôt après l'intégration des textes choisis : aucune refusée.
 
 ## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
@@ -186,9 +186,9 @@ Demande du 29/12 : « Dessiner plus court ». Sa réponse, devant les captures :
 - **Ce qui part** vers la politique de confidentialité : la durée ; « comme preuve, sans lien avec vous » ; la raison (la liste doit être lue et vérifiée) ; le code-barres, envoyé aussi. Le retrait depuis l'historique reste dit à la fin de l'envoi.
 - **Script** : `photos-court.py adapter`, 13 planches `E4-Photo*`, aucune refusée ; rendus sans erreur, liens identiques. Capture : `photos-court.png`.
 
-## 9. Le premier catalogue ne s'installe pas (`TE212-E3`) — montré ; **planches pas encore créées**
+## 9. Le premier catalogue ne s'installe pas (`TE212-E3`) — **validé le 29/12 (« Ok »), planches créées, à intégrer**
 
-**Proposé** par l'architecture, pas décidé. Deux raisons, dites chacune (`T-512`), à l'ouverture puis après un scan. Capture : `catalogue-echec.png`, par `catalogue-echec.py captures`. Textes, tous PROPOSITION :
+**Proposé** par l'architecture, pas décidé. Deux raisons, dites chacune (`T-512`), à l'ouverture puis après un scan. Capture : `catalogue-echec.png`, par `catalogue-echec.py captures`. Textes provisoires :
 - **Pas assez de place** : « Ficolia ne peut pas installer son catalogue. Libérez un peu de place sur votre téléphone, puis réessayez. » Bouton « Réessayer l'installation ».
 - **Le catalogue n'est pas installé** : « Il est mal arrivé sur votre téléphone. Ficolia réessaie toute seule. » Pas de bouton, comme pour la pause.
 - Après un scan, le texte et la carte de `E3-SansVerdict-CatalogueAttente`, inchangés.
@@ -196,9 +196,23 @@ Demande du 29/12 : « Dessiner plus court ». Sa réponse, devant les captures :
 **À savoir**
 - Pas de figue animée : le récit s'arrête à ses six écrans (brief, §2).
 - **`D-528` à essayer** : sur un téléphone plein, peut-on encore enregistrer un scan ? Sinon, « Votre scan est bien enregistré » serait faux (TE-5.4).
-- À la création : la recherche sans catalogue devra donner la même raison ; liens d'entrée depuis l'accueil et le scanner.
 
-## 10. Repéré le 28/12 au soir, pas encore traité
+**Planches créées sur cette branche**, page Étape 3, à côté de celles de l'installation : `E3-SansVerdict-CatalogueEchec` (« Le catalogue ne s'installe pas · première ouverture ») et `E3-SansVerdict-CatalogueEchecAttente` (« … · scan en attente »). Un réglage donne la raison.
+**À faire par la session principale**
+- `catalogue-echec.py recherche <dossier>` : `E2-Recherche-SansCatalogue` donne la même raison. Deux phrases, PROPOSITION : « Pas assez de place sur votre téléphone. Ficolia doit encore installer son catalogue : la recherche par nom sera possible ensuite. » ; « Le catalogue est mal arrivé. Ficolia réessaie toute seule : la recherche par nom sera possible ensuite. »
+- Liens d'entrée : sur l'accueil, réglage du service, un cas de plus ; sur le scanner, un résultat de plus.
+- Les deux planches dans `canvas.json`, `noms.json` et le plan.
+
+**Essayé** : l'ouverture, le scan gardé, la recherche et sa raison, « Réessayer l'installation », dans les deux raisons. Aucune erreur.
+
+## 10. « En savoir plus sur vos données et vos droits » — **décidé le 29/12, 20 h 37, à intégrer**
+
+Un même lien, à trois endroits, vers la politique de confidentialité (pas encore écrite, `T-543`) : « Réglages » (il remplace « En savoir plus ») ; avant les photos, produit et signalement, sous le texte court ; « Nous écrire », sous la phrase sur l'adresse. Raison : un texte court suffit s'il dit à quoi servent les données, qui en est responsable et que la personne a des droits, le reste étant à un geste ; il ne manquait que les droits.
+
+- **Script** : `droits.py adapter`, 21 planches (4, 13 et 4), aucune refusée. Capture : `droits.png`. Liens hauts de 48 px, essayés aux quatre écrans.
+- **Pas touché** : le « En savoir plus » du formulaire de signalement (19 planches), hors de sa liste. Question posée (tâche 62).
+
+## 11. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.
