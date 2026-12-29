@@ -155,6 +155,8 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 
 **Vérifié** : aucune fenêtre ne parle de la copie ; chaque état s'ouvre par un réglage ; liens, interrupteur et retour marchent.
 
+**La place de la ligne sous l'historique** : tranché le 29/12, « Garder sous la liste ».
+
 **À trancher avec elle**
 - « Elle est **gardée** sur votre compte Google » et « **La copie s'efface** » laissent croire que la copie existe, ce que l'application ne sait pas. Ma version, à côté (`copie-4-propositions.png`), PROPOSITION : « Elle va sur votre compte Google… » et « S'il existe une copie, elle s'efface… ».
 - « La copie s'efface à la prochaine sauvegarde » attend un essai sur un vrai téléphone (JU-7.9, §19.9).
