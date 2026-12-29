@@ -1,0 +1,112 @@
+# Tâches transverses nées des nouveaux écrans
+
+État du 29/12/2026. Demande de la porteuse : « tu recapituleras dans un fichier toutes les nouvelles taches transverses qui sont nait de ces nouveaux ecrans ».
+
+**Transverse** : une tâche qui sort du dessin et revient à une autre conversation (textes, juridique, architecture, développement, registre, tests). Rien n'est porté au planning ni coché. Les numéros du planning viennent des fichiers de travail, le planning publié n'a pas été relu.
+
+**Écrans concernés** : « Ficolia fait une pause » (produit absent, première ouverture) ; la recherche par nom (sans connexion, sans catalogue) ; « Vos envois » et « Retirer cet envoi » ; la coloration, montrée, pas encore acceptée.
+
+**Statut** : *à faire*, la règle est décidée ; *à trancher*, il faut ta réponse ; *à vérifier*, il faut un essai ou une relecture.
+
+## 1. Ce qui attend une réponse de la porteuse
+
+| N° | Tâche | D'où elle vient | Où la traiter |
+| --- | --- | --- | --- |
+| 1 | Accepter la coloration traitée comme un kit : couleur la plus défavorable, puis le détail | `TE28-D34` | ici |
+| 2 | « Garder l'historique » à la place d'« Annuler » dans « Effacer l'historique ? ». JU-7.9 jugeait « Annuler » juste à cet endroit (`JU79-K11`) : le confirmer | `EA-D6` | ici |
+| 3 | Un texte propre pour retirer « Signalement envoyé, photos en attente » ; en attendant, celui de « Signalement et photos » | « Retirer cet envoi » | séance des textes |
+| 4 | Garder le scan fait à la première ouverture pendant une pause (proposé ; accepté à l'écran) | `TE212-P14`, point d | TE-2.21, puis TE-2.6 |
+| 5 | L'écran à montrer quand une des listes d'un kit ou d'une palette manque | `TE212-O12` | TE-2.6 |
+
+## 2. Prototype, session principale
+
+| N° | Tâche | Statut |
+| --- | --- | --- |
+| 6 | Intégrer et publier : la pause, la recherche sans catalogue, « Retirer cet envoi » ; détail dans `a-integrer.md` | à faire |
+| 7 | Retirer les trois planches de recherche « sans connexion », après lecture de leur version en ligne | à faire |
+| 8 | Poser les liens d'entrée : « Accepter » vers la pause de première ouverture ; un résultat de scan vers le scan gardé ; la recherche vers « sans catalogue » | à faire |
+| 9 | Mettre à jour la version de test (`docs/`), qui garde les anciens écrans | à faire |
+| 10 | Appliquer aux nouveaux écrans le style retenu, puis le contrôle final : texte agrandi, petit téléphone, lecteur d'écran (`PR-3.7`) | à faire |
+
+## 3. Écrans qui restent à dessiner
+
+| N° | Écran | D'où il vient | Statut |
+| --- | --- | --- | --- |
+| 11 | Première ouverture sans réseau : dire qu'une connexion est nécessaire pour installer le catalogue | `TE212-E2` | proposé |
+| 12 | Le catalogue ne s'installe pas (fichier refusé, place insuffisante) | `TE212-E3` | proposé |
+| 13 | L'historique revenu par la sauvegarde, sans catalogue : aucun verdict en attendant | `TE212-E4`, `TE213-P11` | proposé |
+| 14 | « Nous écrire » pendant une pause : « En attente », jamais « Message envoyé » | `TE213-P5` | proposé |
+| 15 | Photos ou signalement en attente depuis sept jours : ils s'effacent, et l'écran le dit | architecture, §9.2.1 | proposé |
+| 16 | Dire une fois, dans « Vos envois », qu'un retrait en attente a abouti | JU-7.9, §17.4, règle 4 | proposé |
+| 17 | Les textes sur la copie de l'historique, dont un ajout à « Effacer l'historique ? » | JU-7.9, version 4, §19.8 | à valider par la porteuse |
+| 18 | Le verdict allaitement d'une palette et d'un kit : il mène aujourd'hui à un exemple | `TE28-D19` | à faire |
+
+## 4. Textes (séance des textes ; `CT-3.6`, liste des textes)
+
+| N° | Tâche | Statut |
+| --- | --- | --- |
+| 19 | Arrêter les quatre phrases nouvelles sur le catalogue pas encore installé : une à la pause, trois à la recherche | à faire |
+| 20 | Verser à la liste les textes de « Retirer cet envoi », avec la version courte d'avant l'envoi. **Elle remplace la version longue de JU-7.9 (§17, `RE-8a` à `RE-8d`) et les textes `TE213-P7` et `TE213-P8` de l'architecture** | à faire |
+| 21 | Relire toute l'application avec la règle « un bouton dit son action en entier » (`EA-D6`). « Annuler » ne figure plus que dans les réglages ; « Terminer », « Fermer » et « Continuer » sont à regarder | à faire |
+| 22 | La phrase du verdict d'un kit : « ce type de produit en accentue les effets » vaut-elle pour un produit rincé ? | à vérifier, avec le toxicologue |
+
+## 5. Juridique et données
+
+| N° | Tâche | Où | Statut |
+| --- | --- | --- | --- |
+| 23 | Fixer les durées laissées en blanc : photos, signalements, et la date « Retrait possible jusqu'au » | `JU-7.4`, semaine du 25/01 | à trancher |
+| 24 | Écrire dans la politique de confidentialité ce que la version courte ne dit plus : la photo d'emballage n'est montrée à la marque que si celle-ci conteste la liste. Y dire aussi combien de temps elle est gardée | politique de confidentialité (`T-543`) | à faire |
+| 25 | Faire relire la version courte et l'autorisation au-dessus d'« Envoyer » | avocat | à faire |
+| 26 | Écrire la procédure pour retirer un envoi par « Nous écrire », quand le code secret est perdu. Deux écrans y renvoient, « Vos envois » et « Effacer l'historique ? » | `JU-7.3` ; proposition dans l'architecture, §9.6.2 | à faire |
+| 27 | Reporter la version courte dans l'analyse d'impact et le registre des traitements, là où ils citent l'écran | `JU-7.9`, `JU-7.5` | à vérifier |
+
+## 6. Architecture et développement
+
+| N° | Tâche | Où | Statut |
+| --- | --- | --- | --- |
+| 28 | Distinguer trois causes au téléphone : pas de réseau, réseau trop faible, serveur en pause. Chaque écran dit la sienne (`T-512`) | TE-2.6, TE-5.4 | à faire |
+| 29 | Installer le catalogue tout seul au retour du service, puis donner le résultat du scan gardé dans l'historique | TE-5.4 | à faire |
+| 30 | Recherche sur le téléphone : tolérance aux fautes de frappe, à définir | TE-5 | à faire |
+| 31 | Retrait : « Envoi retiré » seulement après la réponse du serveur ; « Rien n'est parti » seulement si aucun envoi n'a été tenté ; une demande en attente survit à « Effacer l'historique » | `TE-5.6` ; JU-7.9, §17.4 | proposé, à valider à TE-2.6 |
+| 32 | Garder sur le téléphone, pour chaque envoi, le type, le jour et la date de fin : la page « Vos envois » en a besoin | `TE-5.6` | à vérifier avec la trace prévue (`D-1111`) |
+| 33 | Couper vraiment le lien entre la photo d'emballage et l'envoi. Sans cela, « sans lien avec vous » serait faux | `TE-4.8` | à faire avant le lancement |
+| 34 | Mettre la photo à part au même moment partout : à la publication ou à la séance ? Deux passages de l'architecture diffèrent (§9.2.4 et §9.7.1) | TE-2.6 | à trancher |
+| 35 | Reporter dans l'architecture les textes et les écrans retenus ici | `TE-2.22` | à faire |
+
+## 7. Saisie du catalogue
+
+| N° | Tâche | Statut |
+| --- | --- | --- |
+| 36 | Écrire dans la procédure de saisie comment distinguer un coffret d'un kit : le choix change le verdict affiché | à faire (`TE212-O24`) |
+| 37 | Saisir le nom de chaque liste tel qu'il est imprimé : il s'affiche à l'écran | à faire |
+
+## 8. Registre (génération de la v7.3)
+
+| N° | À inscrire ou à annoter |
+| --- | --- |
+| 38 | Les décisions `EA-D1` à `EA-D8` (fichier de travail de cette session, à l'archive) |
+| 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
+| 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
+| 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
+
+## 9. À tester
+
+| N° | Question | Où |
+| --- | --- | --- |
+| 42 | Le texte d'avant l'envoi est-il lu, et l'exception de la photo comprise ? | tests avec la cible (`PR-4`) |
+| 43 | Trouve-t-on « Vos envois » sans aide, et comprend-on « Retrait en attente » ? | `PR-4` |
+| 44 | Pendant une pause, comprend-on que les produits du catalogue répondent toujours ? | `PR-4` |
+| 45 | Couper le serveur : première ouverture, scan, recherche, envoi et retrait se comportent-ils comme aux écrans ? | `TE-5.10` |
+
+## Par où commencer
+
+1. Les réponses 1 et 2, puis l'intégration (6 à 8).
+2. Les tâches 4, 5, 31 et 34, à porter à la liste unique des décisions (`TE-2.21`, semaine du 11/01) avant la validation de l'architecture (`TE-2.6`, semaine du 18/01).
+3. Les durées (23) la semaine du 25/01, puis les textes (19, 20) et la politique de confidentialité (24).
+4. Avant le lancement, sans exception : 24, 26, 31 et 33. Sans elles, un écran dirait quelque chose de faux.
+
+## Limites
+
+- Liste tirée des écrans de cette session et de quatre documents : fin de TE-2.12, TE-2.13, JU-7.9 (version 4) et l'architecture 0.3. Les deux derniers sont lus par passages.
+- Une partie de ces tâches existe déjà ailleurs, surtout aux §5 et §6 : elles sont citées parce que les nouveaux écrans en dépendent. À rapprocher du planning avant d'en créer.
+- L'ordre proposé est celui de Claude.

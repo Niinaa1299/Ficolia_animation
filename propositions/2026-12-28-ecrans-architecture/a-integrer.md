@@ -45,7 +45,7 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 
 **Textes** : repris mot pour mot, sauf une phrase nouvelle, PROPOSITION : « Ficolia doit encore installer son catalogue. L'installation se fera toute seule, dès que le service reviendra. »
 
-**Ouvert** : garder le scan du cas 3 (`TE212-P14`) : accepté à l'écran, à confirmer côté architecture (TE-2.13) ; les envois pendant une pause (`TE212-O23`, TE-2.13) ; ce que montre l'historique sans catalogue (`TE212-E4`).
+**Ouvert** : garder le scan du cas 3 (`TE212-P14`) : accepté à l'écran, à valider à TE-2.6 ; les envois pendant une pause, proposés à TE-2.13 (`TE213-P5`), pas dessinés ; ce que montre l'historique sans catalogue (`TE212-E4`).
 
 **Limites** : rendu local, animation figée ; texte agrandi et lecteur d'écran non essayés ; le bouton « Retour » du gabarit reste à 44 px (lot des 48 px).
 
@@ -115,7 +115,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 ## 4. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
-- **Le coffret** (`TE28-D34`, `TE212-E10`) : `E3-Produit-Coffret` suit la règle pour un coffret. Il montre aussi la coloration avec un verdict par élément, alors qu'un kit dont les éléments s'emploient ensemble suit désormais la règle de la palette : la couleur la plus défavorable, puis le détail.
+- **Le coffret** (`TE28-D34`, `TE212-E10`) — la coloration est montrée en captures le 29/12 (`coloration-avant-apres.png`) ; planches et modifications prêtes dans `coloration.py`, essayées sur une copie, **non créées : son accord est attendu**. Le constat : `E3-Produit-Coffret` suit la règle pour un coffret. Il montre aussi la coloration avec un verdict par élément, alors qu'un kit dont les éléments s'emploient ensemble suit désormais la règle de la palette : la couleur la plus défavorable, puis le détail.
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.
 
 Captures refaites par `generer-pause.py` et `generer-recherche.py`.
