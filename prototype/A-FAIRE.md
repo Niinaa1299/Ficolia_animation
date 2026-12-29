@@ -10,9 +10,9 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Mise à jour du 29/12, suite : cinq sujets de l'architecture intégrés, trois planches retirées** (« Intégrer et retirer »)
 - « Vos envois », numéros d'aide de « Nous écrire » et du signalement, recherche sans catalogue, coloration en kit, première ouverture sans réseau. 9 planches nouvelles, 3 retirées : **232 planches, 231 écrans au plan**. **Dépôt seulement : canevas à mettre à jour avec ton accord**, écrans de pause compris. Détail, écarts et limites : `propositions/2026-12-29-integration-architecture/LISEZ-MOI.md`.
-- **À trancher** : les numéros d'aide en boutons de 48 px (`capture-2-numeros-aide.png`).
+- **Numéros d'aide en boutons de 48 px, faits** (« Boutons puis canevas »). Reste l'écran « Réaction à un produit » (15 et 112 en petits liens) : à montrer.
 - **À intégrer plus tard** : la copie de l'historique, quand tes réponses seront complètes dans l'autre session.
-- **Pour le lot du style, en plus** : signalement avec photos à 200 % (154 px pour le formulaire) ; les neuf écrans coupés à 200 % parmi ceux-ci.
+- **Pour le lot du style, en plus** : les écrans encore coupés à 200 % parmi ceux-ci.
 - **À tracer au registre** : `D-52` (dates de « Vos envois ») ; le cap de l'accueil §2 (écrans de pause et sans réseau entre « Accepter » et le scanner).
 
 **Mise à jour du 29/12 : trois écrans de pause intégrés, venus de la session de l'architecture** (« Intégrer les trois »)

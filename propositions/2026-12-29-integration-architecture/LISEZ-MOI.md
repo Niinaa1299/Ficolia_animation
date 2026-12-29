@@ -25,8 +25,8 @@ Ta réponse : « Intégrer et retirer ». Origine : session « Ficolia · écran
 
 ## Écarts et limites
 
-1. **Les numéros d'aide sont trop petits** : 16 à 32 × 20 px, pour une règle à 48 px. Proposition en vrais boutons : `capture-2-numeros-aide.png`, par `generer-boutons-appel.py`. Elle garde tes mots sauf une phrase, PROPOSITION : « Besoin d'aide maintenant ? Appels gratuits, jour et nuit. » Le texte doit de toute façon être relu par l'avocat et la sage-femme.
-2. **Signalement avec photos, texte à 200 %** : les textes fixes au-dessus d'« Envoyer » ne laissent que 154 px au formulaire (416 avant). Tout reste atteignable. À corriger avec le texte agrandi (lot du style).
+1. **Les numéros d'aide, en boutons de 48 px** (« Boutons puis canevas », 29/12) : 23 planches (`E6-Ecrire*`, `E4-Signalement*`). Phrase nouvelle, PROPOSITION : « Besoin d'aide maintenant ? Appels gratuits, jour et nuit. » Relectures à venir : avocat, sage-femme. **Reste** : l'écran « Réaction à un produit » a encore le 15 et le 112 en petits liens dans une phrase (18 à 25 × 22 px), un autre texte, pas encore montré.
+2. **Texte à 200 %, corrigé sur ces 23 planches** : si tout ne tient pas, l'écran entier défile et le formulaire garde au moins 300 px. Avant la correction, les textes fixes ne laissaient que 154 px au signalement avec photos, et rien avec les boutons. À taille normale, rien ne change.
 3. **Confirmation du retrait** : le texte long remplace « Vos photos seront effacées. », que tu avais gardé seul le 28/12 ; il serait devenu inexact. « la liste d'ingrédients déjà recopiée » reste à rendre plus clair (séance des textes).
 4. **`D-52`** (pas de date) : « envoyées le [date] » et « Retrait possible jusqu'au [date] » s'en écartent. À tracer au registre.
 5. **Cap de l'accueil, §2** (rien entre « Accepter » et le premier scan) : les écrans de pause et sans réseau s'y placent quand le catalogue ne peut pas s'installer. À tracer.
