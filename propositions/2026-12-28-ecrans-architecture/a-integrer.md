@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : tout est à intégrer, §1 (une modification, deux planches), §2 (une planche) et §3 (trois planches, 48 modifications par script). Aucune planche existante n'est modifiée sur cette branche.**
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026 : tout est à intégrer, §1 (une modification, deux planches), §2 (une planche nouvelle, trois à retirer) et §3 (trois planches, 48 modifications par script). Aucune planche existante n'est modifiée sur cette branche.**
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -56,7 +56,7 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 **Sans connexion** (`recherche-1-sans-connexion.png`)
 - **A, conseillée** : le même écran qu'avec connexion, sans message. Les résultats sont les mêmes.
 - **B** : le message de `E2-Recherche-HorsLigneCatalogue`, « Sans connexion : la recherche porte sur les produits enregistrés dans l'application. » Il laisse croire qu'une connexion donnerait plus de résultats, ce qui n'est plus vrai.
-- Dans les deux cas, `E2-Recherche-HorsLigne` et `E5-Recherche-HorsLigne` ne correspondent plus à la décision (113 du prototype, à réviser). Avec A, `E2-Recherche-HorsLigneCatalogue` non plus. Aucun lien n'y mène, sauf depuis le plan. Les retirer demande l'accord de la porteuse (R6).
+- Dans les deux cas, `E2-Recherche-HorsLigne` et `E5-Recherche-HorsLigne` ne correspondent plus à la décision (113 du prototype, à réviser). Avec A, `E2-Recherche-HorsLigneCatalogue` non plus. Aucun lien n'y mène, sauf depuis le plan. Leur retrait est accepté (plus bas).
 
 **Aucun résultat** : rien à changer. `E2-Recherche-Aucun` invite déjà à scanner (`TE212-P16`), et sa phrase reste vraie sans connexion.
 
@@ -65,7 +65,13 @@ Tenu par la session « écrans de l'architecture », branche `claude/ecrans-arch
 - « Pas de connexion. Ficolia doit encore installer son catalogue : la recherche par nom sera possible ensuite. »
 - « Ficolia fait une pause. Son catalogue doit encore être installé : la recherche par nom sera possible ensuite. »
 
-**Accord de la porteuse** : « A », à « Pour la recherche sans connexion, tu préfères A ou B ? ». Il n'y a donc rien à dessiner sans connexion : `E2-Recherche`, `E2-Recherche-Resultats` et `E2-Recherche-Aucun` valent dans les deux cas. **Ne pas encore retirer** les trois planches « sans connexion » : la question ne lui a pas été posée. « Créer la planche » (29/12), pour la recherche sans catalogue.
+**Accord de la porteuse** : « A », à « Pour la recherche sans connexion, tu préfères A ou B ? ». Il n'y a donc rien à dessiner sans connexion : `E2-Recherche`, `E2-Recherche-Resultats` et `E2-Recherche-Aucun` valent dans les deux cas. **« Retirer les planches »** (29/12), à « On retire ces trois planches ? ».
+
+**À retirer, du dépôt et du canevas** : `E2-Recherche-HorsLigne`, `E2-Recherche-HorsLigneCatalogue`, `E5-Recherche-HorsLigne`.
+- À retirer aussi de `canvas.json`, de `E0-Plan`, d'`outils/plan-du-prototype.py` et de `prototype/sources/noms.json`. Aucune autre planche n'y mène.
+- Lire d'abord la version en ligne de chacune (R3) : une retouche ou un commentaire de la porteuse ne doit pas se perdre.
+- Leurs ressources (`assets/`) servent à d'autres planches, dont `E2-Recherche-SansCatalogue` : les laisser.
+- La version de test (`docs/app/`, `docs/planches.json`) en porte des copies : à voir à sa prochaine mise à jour. « Créer la planche » (29/12), pour la recherche sans catalogue.
 
 **À intégrer : `E2-Recherche-SansCatalogue`**, créée sur cette branche. Page Étape 2, à côté des autres recherches ; titre proposé « Rechercher · avant l'installation du catalogue ». Un réglage, « Sans catalogue : la raison », ouvre les trois cas. À ajouter à `canvas.json` et au plan ; ressources existantes. Aucun écran n'y mène encore. Rendu vérifié pour les trois cas.
 
