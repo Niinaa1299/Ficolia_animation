@@ -8,6 +8,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 29/12 : trois écrans de pause intégrés, venus de la session de l'architecture** (« Intégrer les trois »)
+- `E3-SansVerdict-Service` modifié, `E3-SansVerdict-PauseCatalogue` et `E3-SansVerdict-PauseCatalogueAttente` nouveaux ; 226 planches, 225 écrans au plan. **Dépôt seulement, canevas à mettre à jour avec ton accord.** Révise les décisions 78 et 54 pour cet écran. Détail : `propositions/2026-12-29-ecrans-de-pause/LISEZ-MOI.md`.
+- **À corriger avec le lot du style** : après un écran « sans verdict », le bouton Retour s'annonce « Retour au verdict » aux lecteurs d'écran (code commun à presque toutes les planches).
+- **Choix du style rouvert** : A ou B, en attente de ta réponse (28/12, « fais la version b »).
+
 **Mise à jour du 28/12, séance d'ouverture après la passation : R1 et R3, `PR-3.14` relevée, `PR-2.5` commencée** (ta demande : « Commencer PR-3.14 », puis « on fait PR 2.5 en même temps que ma passe et ma relecture sur tout le protoype »)
 - **R1 et R3** : canevas lisible, version `1798282405-5b2f` inchangée ; 259 fichiers identiques au dépôt par empreinte ; aucun commentaire nouveau. Le fil `47b39099` reste ouvert, sa demande est traitée.
 - **Planning régénéré le 28/12** (version `1798444807-4842`) : tâche `PR-3.14` (reporter ce qui est décidé depuis le 14/12), puis une seconde passe de `PR-3.7`, avant `PR-3.8` ; `PR-6` (nouveau nom) la semaine du 18/01. Le registre est en v7.2 (26/12), absente du dépôt.
