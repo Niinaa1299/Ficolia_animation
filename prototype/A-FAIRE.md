@@ -9,14 +9,14 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
 **Mise à jour du 29/12, suite : cinq sujets de l'architecture intégrés, trois planches retirées** (« Intégrer et retirer »)
-- « Vos envois », numéros d'aide de « Nous écrire » et du signalement, recherche sans catalogue, coloration en kit, première ouverture sans réseau. 9 planches nouvelles, 3 retirées : **232 planches, 231 écrans au plan**. **Dépôt seulement : canevas à mettre à jour avec ton accord**, écrans de pause compris. Détail, écarts et limites : `propositions/2026-12-29-integration-architecture/LISEZ-MOI.md`.
+- « Vos envois », numéros d'aide de « Nous écrire » et du signalement, recherche sans catalogue, coloration en kit, première ouverture sans réseau. 9 planches nouvelles, 3 retirées : **232 planches, 231 écrans au plan**. **Dépôt et canevas** (« Boutons puis canevas » ; version `1798557731-a6e1`, 100 fichiers envoyés, 3 planches retirées, écrans de pause compris ; tout relu identique au dépôt). Détail, écarts et limites : `propositions/2026-12-29-integration-architecture/LISEZ-MOI.md`.
 - **Numéros d'aide en boutons de 48 px, faits** (« Boutons puis canevas »). Reste l'écran « Réaction à un produit » (15 et 112 en petits liens) : à montrer.
 - **À intégrer plus tard** : la copie de l'historique, quand tes réponses seront complètes dans l'autre session.
 - **Pour le lot du style, en plus** : les écrans encore coupés à 200 % parmi ceux-ci.
 - **À tracer au registre** : `D-52` (dates de « Vos envois ») ; le cap de l'accueil §2 (écrans de pause et sans réseau entre « Accepter » et le scanner).
 
 **Mise à jour du 29/12 : trois écrans de pause intégrés, venus de la session de l'architecture** (« Intégrer les trois »)
-- `E3-SansVerdict-Service` modifié, `E3-SansVerdict-PauseCatalogue` et `E3-SansVerdict-PauseCatalogueAttente` nouveaux ; 226 planches, 225 écrans au plan. **Dépôt seulement, canevas à mettre à jour avec ton accord** (31 fichiers : 28 planches modifiées, 2 nouvelles, `canvas.json`). R3 fait le 29/12 : version `1798546057-a57d`, 262 fichiers identiques au dépôt d'avant l'intégration ; seul le moteur du canevas a changé. Révise les décisions 78 et 54 pour cet écran. Détail : `propositions/2026-12-29-ecrans-de-pause/LISEZ-MOI.md`.
+- `E3-SansVerdict-Service` modifié, `E3-SansVerdict-PauseCatalogue` et `E3-SansVerdict-PauseCatalogueAttente` nouveaux ; 226 planches, 225 écrans au plan. **Dépôt, puis canevas le même jour** (version `1798557731-a6e1`). R3 fait le 29/12 : version `1798546057-a57d`, 262 fichiers identiques au dépôt d'avant l'intégration ; seul le moteur du canevas a changé. Révise les décisions 78 et 54 pour cet écran. Détail : `propositions/2026-12-29-ecrans-de-pause/LISEZ-MOI.md`.
 - **À corriger avec le lot du style** : après un écran « sans verdict », le bouton Retour s'annonce « Retour au verdict » aux lecteurs d'écran (code commun à presque toutes les planches).
 - **Choix du style rouvert** : A ou B, en attente de ta réponse (28/12, « fais la version b »).
 

@@ -1,6 +1,6 @@
 # Cinq sujets de l'architecture intégrés, trois planches retirées (29/12/2026)
 
-Ta réponse : « Intégrer et retirer ». Origine : session « Ficolia · écrans de l'architecture », branche `claude/ecrans-architecture`, carnet `propositions/2026-12-28-ecrans-architecture/a-integrer.md` (§2, 3, 4, 5 et 7), où sont tes accords du 28 et du 29/12. **Dépôt seulement : le canevas n'est pas encore mis à jour.**
+Ta réponse : « Intégrer et retirer ». Origine : session « Ficolia · écrans de l'architecture », branche `claude/ecrans-architecture`, carnet `propositions/2026-12-28-ecrans-architecture/a-integrer.md` (§2, 3, 4, 5 et 7), où sont tes accords du 28 et du 29/12. **Dépôt et canevas, le 29/12** (« Boutons puis canevas » ; version `1798557731-a6e1`).
 
 | Sujet | Planches nouvelles | Planches modifiées |
 | --- | --- | --- |

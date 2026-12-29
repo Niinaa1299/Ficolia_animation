@@ -1,6 +1,6 @@
 # « Ficolia fait une pause » : trois écrans intégrés (29/12/2026)
 
-Tes réponses : « a » et « Créer les deux écrans » (28/12, session des écrans de l'architecture), puis « Intégrer les trois » (29/12, ici). Origine : `TE28-D35`, `TE212-E9` ; carnet de l'autre session : `a-integrer.md`, branche `claude/ecrans-architecture`. **Dépôt seulement : le canevas n'est pas encore mis à jour.**
+Tes réponses : « a » et « Créer les deux écrans » (28/12, session des écrans de l'architecture), puis « Intégrer les trois » (29/12, ici). Origine : `TE28-D35`, `TE212-E9` ; carnet de l'autre session : `a-integrer.md`, branche `claude/ecrans-architecture`. **Dépôt, puis canevas le 29/12** (version `1798557731-a6e1`).
 
 | Écran | Planche | Ce qui change |
 | --- | --- | --- |
