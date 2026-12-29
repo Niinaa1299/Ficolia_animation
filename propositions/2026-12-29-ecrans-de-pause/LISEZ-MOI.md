@@ -9,7 +9,7 @@ Tes réponses : « a » et « Créer les deux écrans » (28/12, session des éc
 | 3. La même, après un scan | `E3-SansVerdict-PauseCatalogueAttente` | Nouveau |
 
 - **Pour y arriver** : 1, réglage « Résultat du scan » du scanner, « Service indisponible » ; 2, sur l'accueil, réglage « Serveur », « En pause, sans catalogue », puis « Accepter » ; 3, par l'écran 2, ou par le scanner, « Service indisponible, première ouverture sans catalogue ».
-- **31 planches touchées** : 11 portent le même gabarit « sans verdict » (une seule change à l'ouverture), 12 du scanner et 4 de l'accueil et de l'ouverture (un réglage de plus), le plan, 2 nouvelles, et `canvas.json`. Total : 226 planches, 225 écrans au plan.
+- **30 planches touchées, et `canvas.json`** : 11 portent le même gabarit « sans verdict » (une seule change à l'ouverture), 12 du scanner et 4 de l'accueil et de l'ouverture (un réglage de plus), le plan, 2 nouvelles. Total : 226 planches, 225 écrans au plan.
 - **Décision révisée** : 78 (07/10), pas de barre d'onglets sur cet écran. L'application n'est plus bloquée pendant une pause. Décision 54 (« Réessayer », « Voir l'historique ») aussi.
 - **Vérifié** : rendu sans erreur ; aucun lien cassé ; parcours joués, chemins existants inchangés ; hors du bloc « pause », les planches du gabarit sont identiques ; contraste, mouvement réduit et texte doublé sans défaut sur les trois écrans.
 
