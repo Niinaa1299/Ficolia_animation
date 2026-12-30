@@ -9,3 +9,19 @@ Rien n'est appliqué. Captures par `generer.py`, sur des copies.
 3. **Une teinte de palette** (`E3-Verdict-PaletteListe`, même capture) : la même fin de phrase que sur l'écran de la palette. En l'appliquant, l'étiquette deviendra « Proposition, à relire par la toxicologue ».
 
 À faire si une version est choisie : les 19 planches `E4-Signalement*` pour le point 1 ; texte à 200 % et parcours.
+
+## Mise à jour du 30/12 : la version 3 remplace les versions 1 et 2 du point 1
+
+Le bas des formulaires change (ta demande du 30/12, JU-7.9 : une ligne par cas, avec le 3919 et le 119 ; `aide.py`, session de l'architecture, carnet §11). Il prend environ 100 px de plus. La capture 1 ne vaut donc plus.
+
+**Version 3, conseillée : tout le formulaire défile, « Envoyer » est à la fin** (`capture-3-tout-defile.png`, par `generer-defilement.py`, à passer après `aide.py`). 23 planches : `E4-Signalement*` et `E6-Ecrire*`. Tes textes et l'ordre ne changent pas.
+
+| À l'ouverture, 390 × 844 | Numéros fixes | Tout défile |
+| --- | --- | --- |
+| Champ du message | coupé sur deux signalements (22 et 25 px visibles sur 68) | entier |
+| Lien des données et des droits | caché partout | entier partout |
+| « Envoyer » | visible | sous le pli : il faut défiler |
+
+- **Pour** : on ne peut pas envoyer sans être passé devant le lien et les cinq numéros.
+- **Contre** : à l'ouverture d'un signalement, les numéros ne se voient qu'en partie, et « Envoyer » demande de défiler (157 à 243 px).
+- Essayé : mesures sur quatre écrans, envoi d'un signalement. Reste à faire si elle est choisie : contrôle complet, petit téléphone, clavier ouvert (vrai téléphone).
