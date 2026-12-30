@@ -33,7 +33,7 @@
 | N° | Écran | D'où il vient | Statut |
 | --- | --- | --- | --- |
 | 11 | Première ouverture sans réseau | `TE212-E2` | **fait**, intégré le 29/12 |
-| 12 | Le catalogue ne s'installe pas (fichier refusé, place insuffisante) | `TE212-E3` | **dessiné** le 29/12, deux planches créées ; à intégrer par la session principale |
+| 12 | Le catalogue ne s'installe pas (fichier refusé, place insuffisante) | `TE212-E3` | **fait**, intégré le 29/12 |
 | 13 | L'historique revenu par la sauvegarde, sans catalogue : aucun verdict en attendant | `TE212-E4`, `TE213-P11` | proposé |
 | 14 | « Nous écrire » pendant une pause : « En attente », jamais « Message envoyé » | `TE213-P5` | proposé |
 | 15 | Photos ou signalement en attente depuis sept jours : ils s'effacent, et l'écran le dit | architecture, §9.2.1 | proposé |
@@ -84,7 +84,7 @@
 
 | N° | À inscrire ou à annoter |
 | --- | --- |
-| 38 | Les décisions `EA-D1` à `EA-D24` (fichier de travail de cette session, à l'archive) |
+| 38 | Les décisions `EA-D1` à `EA-D25` (fichier de travail de cette session, à l'archive) |
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
@@ -112,7 +112,7 @@
 
 | N° | Tâche | Où |
 | --- | --- | --- |
-| 51 | Faire relire le texte d'urgence et de détresse par l'avocat, puis par une sage-femme | déjà prévu (mars, puis juin) |
+| 51 | Faire relire le texte d'urgence, de détresse et de violences (3919 et 119 en plus) par l'avocat, puis par une sage-femme | déjà prévu (mars, puis juin) |
 | 52 | Répondre avec l'objet annoncé, « Réponse à votre message », sans rien dire de plus dans l'objet | exploitation du support |
 | 53 | Effacer vraiment l'adresse et le message 30 jours après le dernier échange, corbeille comprise | réglage de la messagerie (`JU-3.6`) |
 | 54 | Vérifier que l'application sait lire l'absence de code de verrouillage, sur Android et sur iPhone | TE-5.4 |
@@ -123,8 +123,12 @@
 | 59 | Écrire dans la politique de confidentialité ce que l'écran d'avant les photos ne dit plus : la durée avant l'effacement ; la photo gardée sert de preuve, sans lien avec la personne ; le code-barres part avec les photos | avec la tâche 24 |
 | 60 | La politique de confidentialité doit exister avant le lancement : trois écrans y renvoient pour les droits de la personne. Y dire qui est responsable, les droits et comment les exercer | politique de confidentialité (`T-543`) |
 | 61 | Sur un téléphone plein, peut-on encore enregistrer un scan ? Sinon, « Votre scan est bien enregistré » serait faux (`D-528`) | essai, TE-5.4 |
-| 62 | Le lien du formulaire de signalement, aligné sur le nouveau : **décidé** (« Faire les deux », 29/12) | à intégrer par la session principale |
+| 62 | Le lien du formulaire de signalement, aligné sur le nouveau | **fait**, intégré le 29/12 |
 | 63 | Écrire dans la politique de confidentialité ce que le formulaire de signalement ne dit plus : la durée avant l'effacement | avec la tâche 24 |
+| 64 | Masquer l'aperçu de Ficolia dans la liste des applications récentes du téléphone. Avant Android 13, le seul moyen connu bloque aussi les captures d'écran : à peser | développement ; TE-2.9, architecture §11.4 (TE-2.22) |
+| 65 | Numéros d'aide : ouvrir le téléphone avec le numéro écrit, sans lancer l'appel ; à vérifier aussi sur iPhone | développement ; essai sur un vrai téléphone |
+| 66 | Clavier ouvert, les numéros d'aide et le bouton ne doivent pas cacher le champ où l'on écrit | développement ; essai sur un petit téléphone |
+| 67 | « Ne désinstallez pas l'application avant. » : vérifier que la copie s'efface bien à la sauvegarde suivante | essai (`TE-5.10`) |
 
 ## Par où commencer
 

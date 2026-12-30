@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 29/12/2026, 21 h : les §1 à §8 sont intégrés. Reste à intégrer, acceptés par la porteuse : le §9, deux planches nouvelles et la recherche sans catalogue ; le §10, le lien vers les données et les droits, 40 planches.** Cette session ne modifie aucune planche existante.
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 30/12/2026 : les §1 à §10 sont intégrés. Reste le §11, quatre retouches venues de l'analyse d'impact, 27 planches : trois points décidés, le quatrième attend la porteuse.** Cette session ne modifie aucune planche existante.
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -124,7 +124,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration** : `catalogue-echec.py recherche <dossier>` et `droits.py adapter <dossier> --ecrire`, dans l'ordre qu'on veut. Essayés sur les planches du dépôt après l'intégration des textes choisis : aucune refusée.
+**Ordre d'intégration** : il ne reste que `aide.py adapter <dossier> --ecrire`.
 
 ## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
@@ -213,7 +213,21 @@ Un même lien, à trois endroits, vers la politique de confidentialité (pas enc
 - **Le signalement** (« Faire les deux », 29/12) : le même lien sur le formulaire (19 planches) ; avant les photos d'un signalement, « Ficolia utilise vos photos pour corriger la fiche, puis les efface. » remplace « Vos photos servent à corriger la fiche, puis sont effacées. », qui ne disait pas qui est responsable.
 - **Le formulaire en court** (« Raccourcir ce texte », 29/12) : « Ficolia utilise votre signalement pour corriger la fiche, puis l'efface. », puis « Vous ne recevrez pas de réponse. », inchangé. La durée part dans la politique de confidentialité ; le retrait reste dit à la fin de l'envoi.
 
-## 11. Repéré le 28/12 au soir, pas encore traité
+## 11. Quatre retouches venues de l'analyse d'impact (30/12) — points 1 à 3 décidés, **point 4 à valider**
+
+Source : JU-7.9, version 10, §26. `aide.py adapter`, 27 planches, aucune refusée. Captures : `aide-1-numeros.png`, `aide-2-textes.png`.
+
+1. **Au-dessus du bouton d'envoi**, « Nous écrire » (4) et signalement (19), une ligne par cas : « Les messages ne sont pas lus tout de suite. / En cas d'urgence : 15 ou 112. / En cas de détresse : 3114, gratuit, jour et nuit. / En cas de violences : 3919, ou 119 si vous avez moins de 18 ans. » « Besoin d'aide maintenant ?… » et les trois boutons partent.
+2. **Les cinq numéros** : zones de 56 × 48 px au moins. Un appui ouvre le téléphone, numéro déjà écrit ; l'appel ne part pas tout seul.
+3. **« Effacer l'historique ? »** (4 planches de réglages) : « Ne désinstallez pas l'application avant. », dans le même bloc que la phrase sur la copie, donc seulement copie activée.
+4. **« Message envoyé »**, PROPOSITION : « Dans ses e-mails, Ficolia ne demande jamais de mot de passe ni de paiement. »
+
+**Essayé** : copie allumée et éteinte ; en 390 × 844, en 360 × 640 et en texte à 200 %, rien ne déborde, le formulaire garde au moins 300 px ; aucune erreur, aucun lien cassé.
+
+**Limite** : le bas de l'écran prend environ 100 px de plus. En 390 × 844, à l'ouverture, le champ du message d'un signalement est presque caché, et le lien vers les données et les droits passe sous le pli sur les deux formulaires. Sur un petit téléphone, le bouton aussi. Les images de `2026-12-29-petites-corrections` (place de ce lien) sont à refaire avec ce nouveau bas.
+**Pas touché** : le 15 et le 112 de la branche « réaction », en liens dans la phrase (point 2 des petites corrections).
+
+## 12. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.
