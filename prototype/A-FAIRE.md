@@ -12,6 +12,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 23 h 00 UTC : lots 33 et 34 de la relecture** (`lot-33.py`, `lot-34.py`, 19 planches)
+- **Lot 33** : « oui j'aime bien » (porteuse, 22 h 47 UTC, fil `46aea06d`) valide « Méthode » en ligne avec flèche (lot 26) et l'étend à « Voir vos envois » et « J'ai déjà utilisé ce produit ». La session de relecture l'a aussi donnée à « Nous écrire » (Vos envois), « Signaler une réaction » et « Voir l'avis officiel » (rappel de lot), et le lui a dit dans le fil : **à confirmer par elle** pour ces trois-là. Textes et destinations inchangés.
+- **Lot 34** : « encore flou, avant quoi ? » (porteuse, 22 h 48 UTC, fil `a69f12a5`) : « Pour retirer un envoi, faites-le avant d'effacer l'historique. » (PROPOSITION), dans « Effacer l'historique ? ».
+- **En attente d'elle**, suivi par la session de relecture : le titre du volet du « i » (fil `5e8cd004`), refusé. Ne rien changer à ce volet d'ici là.
+
 **Mise à jour du 01/01/2027, 22 h 50 UTC : lot 32 de la relecture, le lien vers la politique dans « Retirer cet envoi ? »** (`lot-32.py`, commit `385948d`, 3 planches `E5-Envois*`)
 - « Ajouter le lien » (porteuse, 22 h 45 UTC, session de relecture) : « Vos données et vos droits », petit et gris, sous « Garder cet envoi ». Aucun texte nouveau. Lève le troisième écart du lot 30. **Avocat** : place du lien à relire.
 
