@@ -12,6 +12,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 22 h 05 UTC : lot 29 de la relecture, « pour la tétée » disparaît** (`lot-29.py`, commit `46bc6b7`, 25 planches : 16 verdicts et 9 listes de l'allaitement)
+- « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué ». Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». PROPOSITION, **toxicologue** : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
+- **À trancher** : pour la phrase sans verdict, elle avait dit « ok » (21 h 26 UTC, fil `34450b6e`) à une version plus exacte, sans « pour la tétée » : « Pour au moins un ingrédient, nous n'avons pas évalué ce qu'un bébé peut avaler en tétant. Ficolia ne peut donc pas donner de verdict. » Signalé à la session de relecture.
+- **R3** : dans `EA-Ingredients-Baume`, la porteuse a renommé les deux voies : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche ». Gardé tel quel. **À voir avec elle** : étendre aux huit autres listes et au lexique de la méthode, qui gardent « Par le lait maternel » et « Par la bouche, pendant la tétée ».
+
 **Mise à jour du 01/01/2027, 22 h 00 UTC : lot 28 de la relecture, les photos dans la politique de confidentialité** (`lot-28.py`, commit `75893a3`, 6 planches `E6-*`)
 - « non à inscrire en politique de confidentialité » (porteuse, 21 h 36 UTC, fil `d1b05406`) : nouvelle section « Les photos que vous envoyez » (titre, PROPOSITION), avec la phrase validée le 29/12, mot pour mot, et une place pour le but et la durée. **Avocat** : à rédiger ; avant l'envoi, seul le lien « Vos données et vos droits » mène à cette information.
 - **Décidé** : « Nous écrire » garde « Numéros d'urgence » en haut (« non laisse come ca », 21 h 35 UTC, fil `47baa116`) ; les deux écrans diffèrent par choix.
