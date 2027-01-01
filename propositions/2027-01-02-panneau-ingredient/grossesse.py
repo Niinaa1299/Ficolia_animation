@@ -1,4 +1,4 @@
-"""ESSAI, pas appliqué. Le panneau du lot 24 (relecture, remarque 49), adapté aux listes d'ingrédients de la grossesse.
+"""Appliqué le 02/01/2027 (heure de Paris). Le panneau du lot 24 (relecture, remarque 49), adapté aux listes d'ingrédients de la grossesse.
 
 Usage : python3 -I grossesse.py <dossier project> <planche, sans .dc.html>
 """

@@ -61,7 +61,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <sc-if value="{{is1}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: flex-start; gap: 4px">
-<h2 style="flex: 1 1 auto; min-width: 0; margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Composition sans signal identifié</h2>
+<h2 style="flex: 1 1 auto; min-width: 0; margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Composition à signal faible</h2>
 <sc-if value="{{infoLibelle}}" hint-placeholder-val="{{ false }}">
 <button type="button" sc-camel-on-click="{{openInfo}}" aria-label="Information sur ce niveau" aria-haspopup="dialog" style="flex-shrink: 0; width: 44px; height: 44px; margin: -10px -14px -10px 0; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{fg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
 </sc-if>
@@ -83,7 +83,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <sc-if value="{{is3}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: flex-start; gap: 4px">
-<h2 style="flex: 1 1 auto; min-width: 0; margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Composition préoccupante</h2>
+<h2 style="flex: 1 1 auto; min-width: 0; margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Composition à signal élevé</h2>
 <sc-if value="{{infoLibelle}}" hint-placeholder-val="{{ false }}">
 <button type="button" sc-camel-on-click="{{openInfo}}" aria-label="Information sur ce niveau" aria-haspopup="dialog" style="flex-shrink: 0; width: 44px; height: 44px; margin: -10px -14px -10px 0; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{fg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
 </sc-if>
@@ -94,7 +94,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <sc-if value="{{is4}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: flex-start; gap: 4px">
-<h2 style="flex: 1 1 auto; min-width: 0; margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Composition incompatible</h2>
+<h2 style="flex: 1 1 auto; min-width: 0; margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Composition à signal critique</h2>
 <sc-if value="{{infoLibelle}}" hint-placeholder-val="{{ false }}">
 <button type="button" sc-camel-on-click="{{openInfo}}" aria-label="Information sur ce niveau" aria-haspopup="dialog" style="flex-shrink: 0; width: 44px; height: 44px; margin: -10px -14px -10px 0; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{fg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
 </sc-if>
@@ -121,9 +121,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <h2 style="margin: 0; font-size: {{fs.body}}; font-weight: 700; line-height: 1.3">3 listes d'ingrédients sur cet emballage</h2>
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
 <div style="border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; flex-direction: column; overflow: hidden">
-<a href="E3-Allaitement-KitListe.dc.html" style="min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 14px; display: flex; align-items: center; gap: 12px; color: #321C31"><span aria-hidden="true" style="flex-shrink: 0; width: 24px; height: 24px; box-sizing: border-box; border-radius: 999px; border: 1px solid rgba(0,0,0,0.3); background: #FF8126"></span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: {{fs.body}}; font-weight: 700; line-height: 1.3">« Crème colorante »</span><span style="font-size: {{fs.small}}; line-height: 1.3">Composition préoccupante</span></span><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg></a>
+<a href="E3-Allaitement-KitListe.dc.html" style="min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 14px; display: flex; align-items: center; gap: 12px; color: #321C31"><span aria-hidden="true" style="flex-shrink: 0; width: 24px; height: 24px; box-sizing: border-box; border-radius: 999px; border: 1px solid rgba(0,0,0,0.3); background: #FF8126"></span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: {{fs.body}}; font-weight: 700; line-height: 1.3">« Crème colorante »</span><span style="font-size: {{fs.small}}; line-height: 1.3">Composition à signal élevé</span></span><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg></a>
 <a href="E3-Allaitement-KitListe3.dc.html" style="min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 14px; display: flex; align-items: center; gap: 12px; color: #321C31; border-top: 1px solid #E7E1DA"><span aria-hidden="true" style="flex-shrink: 0; width: 24px; height: 24px; box-sizing: border-box; border-radius: 999px; border: 1px solid rgba(0,0,0,0.3); background: #FFE100"></span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: {{fs.body}}; font-weight: 700; line-height: 1.3">« Révélateur »</span><span style="font-size: {{fs.small}}; line-height: 1.3">Composition à signal modéré</span></span><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg></a>
-<a href="E3-Allaitement-KitListe1.dc.html" style="min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 14px; display: flex; align-items: center; gap: 12px; color: #321C31; border-top: 1px solid #E7E1DA"><span aria-hidden="true" style="flex-shrink: 0; width: 24px; height: 24px; box-sizing: border-box; border-radius: 999px; border: 1px solid rgba(0,0,0,0.3); background: #5CC46A"></span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: {{fs.body}}; font-weight: 700; line-height: 1.3">« Soin après-coloration »</span><span style="font-size: {{fs.small}}; line-height: 1.3">Composition sans signal identifié</span></span><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg></a>
+<a href="E3-Allaitement-KitListe1.dc.html" style="min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 14px; display: flex; align-items: center; gap: 12px; color: #321C31; border-top: 1px solid #E7E1DA"><span aria-hidden="true" style="flex-shrink: 0; width: 24px; height: 24px; box-sizing: border-box; border-radius: 999px; border: 1px solid rgba(0,0,0,0.3); background: #5CC46A"></span><span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: {{fs.body}}; font-weight: 700; line-height: 1.3">« Soin après-coloration »</span><span style="font-size: {{fs.small}}; line-height: 1.3">Composition à signal faible</span></span><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg></a>
 </div>
 </div>
 <a href="E4-Signalement-Allaitement.dc.html" style="align-self: flex-start; flex-shrink: 0; margin: 10px 16px 0 16px; min-height: 44px; padding: 0 6px; display: flex; align-items: center; gap: 8px; font-size: {{fs.small}}; color: #6E5A6B">
@@ -259,7 +259,7 @@ class Component extends DCLogic {
         if (window.__fxoEtat) sessionStorage.setItem('ficolia-verdict-etat', JSON.stringify(window.__fxoEtat)); else sessionStorage.removeItem('ficolia-verdict-etat'); } catch (e) {} };
       window.addEventListener('pointerdown', fxoNote, true); window.addEventListener('keydown', fxoNote, true); } } catch (e) {}
 
-    var OPTS = ['1 · Composition sans signal identifié', '2 · Composition à signal modéré', '3 · Composition préoccupante', '4 · Composition incompatible'];
+    var OPTS = ['1 · Composition à signal faible', '2 · Composition à signal modéré', '3 · Composition à signal élevé', '4 · Composition à signal critique'];
     var P = {
       'Retenue': [
         { bg: '#5CC46A', fg: '#1A1A1A', tint: '#C6EACB' },
@@ -310,7 +310,7 @@ class Component extends DCLogic {
     var photo = this.props.photo !== false;
     var st = this.state || {};
     var self = this;
-    var LIB = ["Composition sans signal identifié", "Composition à signal modéré", "Composition préoccupante", "Composition incompatible"];
+    var LIB = ["Composition à signal faible", "Composition à signal modéré", "Composition à signal élevé", "Composition à signal critique"];
     // « i » du verdict (porteuse, 17/10) : le volet de première alerte s'ouvre de lui-même une seule fois, au premier verdict de
     // niveau 3 ou 4 ; le « i » le rouvre à tout moment. Niveaux et place à trancher. Hors du cadre : neutre (D-115, D2) ; dans le
     // cadre : la couleur du texte. Cible de 44 px, libellé pour les lecteurs d'écran (D-58, T-388). Un texte par niveau, à valider

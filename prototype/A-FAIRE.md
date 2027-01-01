@@ -12,13 +12,24 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 23 h 41 UTC : nouveaux libellés de verdict** (remarque 2 ; `libelles-verdict.py`, branche `claude/libelles-couleurs`, commit `4634a4d` ; 76 planches)
+- « jeu 2 » (porteuse, 23 h 34 UTC, session « libellés et couleurs du verdict ») : **1** Composition à signal faible ; **2** Composition à signal modéré (inchangé) ; **3** Composition à signal élevé ; **4** Composition à signal critique. Revient sur `D-103` : à tracer avec son accord. **Toxicologue et juriste** : à relire (`O-22` portait sur « incompatible »).
+- **Point à voir avec la toxicologue** : au niveau 1, « signal faible » est écrit au-dessus de « sont sans effet nocif connu ». Quand aucun ingrédient n'est signalé, le libellé annonce un signal que la phrase dément.
+- La phrase de la bulle de l'échelle suit (PROPOSITION). Ne changent pas : « Aucun signal identifié », qui parle d'un ingrédient, et les définitions du lexique.
+- **Contrôle** : 76 planches, aucune erreur, chaque libellé sur une ligne, rien de nouveau à 200 %, liens bons.
+
+**Mise à jour du 01/01/2027, 23 h 39 UTC : le nouveau panneau d'ingrédient est partout** (remarque 49 ; `propositions/2027-01-02-panneau-ingredient/`, 17 planches : 8 listes de la grossesse, 9 de l'allaitement)
+- **Accord** : « panneau ingrédient est déjà tranché dans la conversation de relecture non ? » (porteuse, session principale). Dans le fil `b72bd23c`, la proposition disait « je ferai pareil pour tous les panneaux d'ingrédient » ; sa réponse : « met à jour » (21 h 26 UTC) ; elle a ensuite retouché `EA-Ingredients-Baume` et fermé le fil (21 h 41 UTC).
+- **Le panneau** : le nom, le nom courant en petit gris (sauf s'il est identique), la fonction sans titre, « Pourquoi est-il signalé ? » (PROPOSITION) si l'ingrédient est signalé, puis « Source », repliée. Bouton « Fermer » à 48 px. Les phrases des cas particuliers ne changent pas (ingrédient inconnu, type non précisé, verdict à mettre à jour, produit rincé).
+- **Contrôle** : 17 planches, aucune erreur, rien de coupé à 200 % ; 117 panneaux ouverts un par un, source dépliée. **Toxicologue** : titre et textes. **À tracer au registre** : la source est à un geste (`D-53`).
+
 **Mise à jour du 01/01/2027, 23 h 35 UTC : nouvelles couleurs de verdict** (remarque 6 ; `couleurs-verdict.py`, branche `claude/libelles-couleurs`, commit `26e6c3f` ; 76 planches)
 - **Choix de la porteuse** (session « libellés et couleurs du verdict ») : vert `#5CC46A`, jaune `#FFE100`, orange `#FF8126` (« on change le orange on n'éclarcit très très legerment », 23 h 27 UTC, puis « Appliquer la nuance 1 », 23 h 28 UTC), rouge `#C4002F` inchangé. Teintes pâles de la jauge : `#C6EACB`, `#FFF4A6`, `#FFD3B3`.
 - **Exception à `VERROU-4`, acceptée par elle** : le vert est maintenant plus foncé que le jaune. Le même message lui disait que l'accord valait pour cette exception. **À tracer au registre** avec son accord, comme le retour sur `D-107` et sur le choix du 28/12 ; `design/tokens.json` (dans le zip du brief) garde les anciennes valeurs.
 - **À tester avant la sortie, avec des personnes daltoniennes** : en deutéranopie et en protanopie simulées, le vert « sans signal identifié » et l'orange « préoccupante » sont les deux couleurs les plus proches. Calcul, pas un test. La couleur ne doit donc jamais s'afficher sans son libellé (`T-219`, `T-220`) : vérifié sur les cartes, les listes, les teintes de palette et le volet du « i ».
 - **Contrôle** : 76 planches, aucune erreur, contraste du texte d'au moins 4,5:1, liens bons. Quelques écrans d'« Après le lancement » et d'« Ecrans caducs » sont dans le lot, pour garder une seule palette ; rien d'autre n'y change. Les essais datés d'« Ecrans caducs » gardent les anciennes couleurs.
-- **Libellés** (remarque 2) : pas encore choisis ; un second script suivra.
-- **Style : A** (« Style A », porteuse, 23 h 32 UTC, session de relecture, sur les captures du 28/12) : relief sur la carte du verdict seulement ; le reste à plat avec un trait fin ; l'historique et la recherche en lignes. Referme le choix rouvert le 28/12. **À faire ici : le lot du style**, sur tous les écrans, avec les boutons de 48 px et les écrans coupés à 200 %. Ordre conseillé : d'abord les libellés (session dédiée) et le panneau d'ingrédient, qui changent les mêmes écrans ; puis le style ; puis la seconde passe de `PR-3.7`.
+- **Libellés** (remarque 2) : choisis depuis (ci-dessus).
+- **Style : A** (« Style A », porteuse, 23 h 32 UTC, session de relecture, sur les captures du 28/12) : relief sur la carte du verdict seulement ; le reste à plat avec un trait fin ; l'historique et la recherche en lignes. Referme le choix rouvert le 28/12. **À faire ici : le lot du style**, sur tous les écrans, avec les boutons de 48 px et les écrans coupés à 200 %. Les libellés, les couleurs et le panneau d'ingrédient sont en place : c'est la tâche suivante. Puis la seconde passe de `PR-3.7`.
 
 **Mise à jour du 01/01/2027, 23 h 30 UTC : lot 39 de la relecture, la fin de phrase d'une teinte de palette** (`lot-39.py`, commit `8ab611b`, 6 planches `E3-Verdict-PaletteListe*` et `E3-Allaitement-PaletteListe*`)
 - « Même fin de phrase » (porteuse, 01/01, 23 h 27 UTC, session de relecture) : « Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. », comme sur l'écran de la palette. La question ne citait que le niveau 3 ; le niveau 2, qui portait la même ancienne fin, est aligné aussi. **Toxicologue** : à relire.
@@ -31,8 +42,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **En ligne** : toutes les corrections, lots 5 à 37 (puis le lot 38, ci-dessus). Le suivi remarque par remarque est sur la branche `claude/relecture-prototype` (commit `d1740af`, `propositions/2027-01-01-relecture/remarques.md`), **non fusionnée** : à faire seulement avec son accord (R6). « Clos sans autre retour » n'est pas un accord mot pour mot.
 - **Pas maintenant** : les pages « Après le lancement » et « Ecrans caducs ». Ne rien y corriger ni proposer. Leurs fils restent ouverts.
 - **Contrôle général après la relecture** (lecture seule, 210 écrans actifs, 390 × 844) : aucune erreur, liens bons, contraste bon. À 200 %, sept écrans coupés : `E3-Code-DeuxProduits`, `E3-Scan-Demande`, `E3-Scan-Reglages`, `E4-Photo-Envoyees`, `EA-Verdict-Baume-Incomplet`, `-Vert`, `-ZoneIncomplete`. Zones à toucher sous 48 px sur 179 écrans : pour le lot du style. Les textes « coupés » relevés sur le scanner, l'ouverture et les résultats sont des libellés réservés aux lecteurs d'écran. Ce n'est pas la seconde passe complète de `PR-3.7` (mots interdits et cohérence des copies non repassés), à faire une fois les libellés et les couleurs choisis.
-- **À trancher par elle, un par un** (le 1 dans la session principale ; les 4 et 5 dans la « séance des textes ») :
-  1. le panneau d'ingrédient (remarque 49) : l'étendre aux seize autres listes ? Essai prêt, **pas appliqué** : `propositions/2027-01-02-panneau-ingredient/` (`avant-apres.png`, `grossesse.py`, `allaitement.py`). Écart à tracer s'il est retenu : la source est à un geste (`D-53`) ;
+- **À trancher par elle, un par un** (restent les 4 et 5, dans la « séance des textes ») :
+  1. ~~le panneau d'ingrédient (remarque 49)~~ : **fait** partout (ci-dessus) ;
   2. ~~15 et 112 en boutons dans « Réaction à un produit »~~ : **fait** (lot 38, ci-dessus) ;
   3. ~~la fin de phrase pour une teinte de palette~~ : **fait** (lot 39, ci-dessus) ;
   4. l'accroche de l'ouverture : « pas ici, en session dédiée avec le choix du nom "séance des textes" » (porteuse, d'après la session de relecture) ;
@@ -126,7 +137,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798846450-763e`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798846971-00a1`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
