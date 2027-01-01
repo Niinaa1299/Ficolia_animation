@@ -75,3 +75,14 @@ Après ces captures, la porteuse a désigné un autre vert : « #5CC46A, franc e
 - Mesures : texte 7,9 sur le vert, 13,3 sur le jaune ; le vert reste plus foncé que le jaune (`VERROU-4` non respecté) ; plus petit écart 11,5 (vert et orange, deutéranopie simulée), contre 9,7 avec `#3DB85A` et 11,6 aujourd'hui (jaune et orange).
 - `couleurs-verdict.py`, réglé sur ces deux teintes : 76 planches, 0 refus, 76 rendues sans erreur sur une copie. Huit regardées : `couleurs-retenues-ecrans.png`.
 - **Accord pour appliquer attendu : script non transmis.**
+
+### L'orange, à peine plus clair
+
+« on change le orange on n'éclarcit très très legerment ». Trois nuances montrées, avec `#5CC46A` et `#FFE100` : `couleurs-orange.png`, mesures par `mesurer-orange.py`. Choix attendu ; conseil : la nuance 1.
+
+| | Actuel `#FF7A1A` | 1 `#FF8126` | 2 `#FF8832` | 3 `#FF903F` |
+| --- | --- | --- | --- | --- |
+| Texte | 6,7 | 7,0 | 7,3 | 7,7 |
+| Plus petit écart vert-orange, daltonismes simulés (ΔE 2000) | 11,5 | 11,0 | 9,8 | 7,7 |
+
+Plus l'orange est clair, plus il se rapproche du vert en daltonisme. Après le choix : régler l'orange et sa teinte pâle dans `couleurs-verdict.py`.
