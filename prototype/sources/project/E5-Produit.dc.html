@@ -266,21 +266,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </li>
 </sc-for>
 </ul>
-<!-- La copie de l'historique (JU-7.9, §19.8 ; textes donnés par la porteuse, 29/12) : la ligne dit où est l'historique, et mène au réglage. -->
-<div style="padding: 14px 8px 0 8px; display: flex; flex-direction: column">
-<sc-if value="{{copieOff}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">Cet historique reste sur votre téléphone.</p>
-<a href="E5-Reglages.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En garder une copie</a>
-</sc-if>
-<sc-if value="{{copieOn}}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">La copie de l'historique est activée.</p>
-<a href="E5-Reglages.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Modifier ce réglage</a>
-</sc-if>
-<sc-if value="{{copieSansCode}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">Votre téléphone n'a pas de code de verrouillage : aucune copie n'est faite.</p>
-<a href="E5-Reglages.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 15px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Voir ce réglage</a>
-</sc-if>
-</div>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <div style="margin: 12px 8px 0 8px; display: flex; flex-direction: column; gap: 6px">
 <sc-if value="{{showProv}}" hint-placeholder-val="{{ true }}">

@@ -147,27 +147,13 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <span aria-hidden="true" style="flex-shrink: 0; align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 id="ev-titre" style="margin: 8px 0 0 0; font-size: 22px; font-weight: 700; line-height: 1.25">{{voletTitre}}</h2>
 <sc-if value="{{cPhotos}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Vos photos seront effacées de nos serveurs.</p>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<p id="ev-garde" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Peuvent être gardées, sans lien avec vous :</p>
-<ul aria-labelledby="ev-garde" style="margin: 0; padding: 0 0 0 22px; display: flex; flex-direction: column; gap: 4px; font-size: 17px; line-height: 1.45">
-<li>la liste d'ingrédients déjà recopiée ;</li>
-<li>une photo où l'on ne voit que l'emballage, si elle sert déjà de preuve.</li>
-</ul>
-</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Vos photos seront effacées. Seule une photo de l'emballage peut être gardée.</p>
 </sc-if>
 <sc-if value="{{cSignal}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre signalement sera effacé de nos serveurs. Si la fiche a déjà été corrigée, la correction reste.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre signalement sera effacé. Si la correction est déjà faite, elle reste.</p>
 </sc-if>
 <sc-if value="{{cDeux}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre signalement et vos photos seront effacés de nos serveurs.</p>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<p id="ev-garde-2" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Peuvent être gardées, sans lien avec vous :</p>
-<ul aria-labelledby="ev-garde-2" style="margin: 0; padding: 0 0 0 22px; display: flex; flex-direction: column; gap: 4px; font-size: 17px; line-height: 1.45">
-<li>une correction déjà faite sur la fiche ;</li>
-<li>une photo où l'on ne voit que l'emballage, si elle sert déjà de preuve.</li>
-</ul>
-</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre signalement et vos photos seront effacés. Seule une photo de l'emballage peut être gardée.</p>
 </sc-if>
 <sc-if value="{{cRien}}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Cet envoi est encore sur ce téléphone. Il sera effacé et ne partira pas.</p>
@@ -268,7 +254,7 @@ class Component extends DCLogic {
     var partis = st.partis || {}, attente = st.attente || {};
     var etape = typeof st.etape === 'string' ? st.etape : (d === 2 ? 'confirme' : (d === 3 ? 'apres' : ''));
     var choisi = L[typeof st.choisi === 'number' ? st.choisi : cas];
-    var rien = choisi.type === 'rien', fait = rien || repond, preuve = " Une photo où l'on ne voit que l'emballage a pu être gardée comme preuve, sans lien avec vous.";
+    var rien = choisi.type === 'rien', fait = rien || repond;
     // Derrière « Envoi retiré », l'envoi n'est déjà plus dans la liste ; derrière « Retrait en attente », sa ligne le dit.
     var ici = function (e) { return etape === 'apres' && e.id === choisi.id; };
     var envois = d === 1 ? [] : L.filter(function (e) { return !partis[e.id] && !(ici(e) && fait); }).map(function (e) {
@@ -287,10 +273,7 @@ class Component extends DCLogic {
       voletTitre: etape === 'confirme' ? 'Retirer cet envoi ?' : (fait ? 'Envoi retiré' : 'Retrait en attente'),
       cPhotos: etape === 'confirme' && choisi.type === 'photos', cSignal: etape === 'confirme' && choisi.type === 'signal',
       cDeux: etape === 'confirme' && choisi.type === 'deux', cRien: etape === 'confirme' && rien,
-      apresTexte: rien ? "Il est effacé de ce téléphone. Rien n'est parti."
-        : (!repond ? "Votre demande est bien enregistrée. Elle partira au retour de la connexion, ou quand vous rouvrirez Ficolia. D'ici là, votre envoi peut encore se trouver sur nos serveurs."
-        : (choisi.type === 'photos' ? 'Vos photos sont effacées de nos serveurs.' + preuve
-        : (choisi.type === 'signal' ? 'Votre signalement est effacé de nos serveurs.' : 'Votre signalement et vos photos sont effacés de nos serveurs.' + preuve))),
+      apresTexte: rien ? "Rien n'avait été envoyé." : (!repond ? 'Votre demande partira au retour de la connexion.' : "C'est fait."),
       valider: function () { self.setState({ etape: 'apres', choisi: choisi.id }); },
       terminer: terminer, voileParle: etape === 'confirme' ? 'Garder cet envoi' : 'Terminer',
       fermer: function () { if (etape === 'apres') terminer(); else self.setState({ etape: '' }); },
