@@ -9,7 +9,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
 **Mise à jour du 01/01/2027, 16 h 30 UTC : R3, ses rangements et ses retouches rapatriés** (« c'est bon lecture et rangement fini, commentaires en cours à traiter au fur et à mesure », dans la session de relecture)
-- Canevas lu en `1798818224-aba3`. **Le canevas n'a pas été modifié** : il diffère du dépôt sur 26 fichiers, listés ci-dessous ; à remettre à jour avec son accord.
+- Canevas lu en `1798818224-aba3`. **Le canevas n'a pas été modifié** : il diffère du dépôt sur 27 planches (les 19 déplacées, dont le lien interne mène encore à l'ancien nom ; les sept retouchées ; `E0-Plan`) ; à remettre à jour avec son accord.
 - **Page « Ecrans caducs »** : 19 planches déplacées. Le dépôt prend leurs nouveaux noms de fichier (suffixe de quatre caractères) ; liens du plan, liens internes, `canvas.json`, `noms.json` et outils suivis. Contenu inchangé.
 - **Textes retouchés à la main, repris** : `E2-Liste-Coller` (« (facultatif) » retiré deux fois), `E2-Liste-Type` (« 7 ingrédients lus »), `EA-Verdict-Baume-Jaune` et `-Vert` (« pris en compte » au lieu de « est pris en compte »), `EA-Verdict-Spray` (« L'application du produit sur le mamelon », sans l'espace tapé après l'apostrophe).
 - **Non repris, effet de l'éditeur** : dans `E6-Ecrire` et `E4-Signalement-IngredientJointes`, le formulaire est sorti de sa condition d'affichage, sans changement de texte. Sur le canevas, il reste affiché après « Envoyer ». La version du dépôt fonctionne : la renvoyer.
