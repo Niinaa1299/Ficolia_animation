@@ -208,41 +208,41 @@
       "x": 4700,
       "y": 0
     },
-    "E1-Ingredients-Idee1.dc.html": {
+    "E1-Ingredients-Idee1-q8l8.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-1",
-      "title": "Ingrédients · idée 1 : liste simple, parfum en étiquette (29/10)",
+      "page": "page-n250lu",
+      "title": "Ingrédients · idée 1 : liste simple, parfum en étiquette (29/10) copy",
       "w": 390,
-      "x": 1880,
-      "y": 964
+      "x": -408,
+      "y": -173
     },
-    "E1-Ingredients-Idee2.dc.html": {
+    "E1-Ingredients-Idee2-t2z0.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-1",
-      "title": "Ingrédients · idée 2 : parfum dans la carte du produit (29/10)",
+      "page": "page-n250lu",
+      "title": "Ingrédients · idée 2 : parfum dans la carte du produit (29/10) copy",
       "w": 390,
-      "x": 2350,
-      "y": 964
+      "x": 62,
+      "y": -173
     },
-    "E1-Ingredients-Idee4.dc.html": {
+    "E1-Ingredients-Idee4-k9w6.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-1",
-      "title": "Ingrédients · idée 4 : ce qui détermine le niveau, puis la liste (29/10)",
+      "page": "page-n250lu",
+      "title": "Ingrédients · idée 4 : ce qui détermine le niveau, puis la liste (29/10) copy",
       "w": 390,
-      "x": 2820,
-      "y": 964
+      "x": 532,
+      "y": -173
     },
-    "E1-Ingredients-Idee5.dc.html": {
+    "E1-Ingredients-Idee5-x1k4.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-1",
-      "title": "Ingrédients · idée 5 : liste de l'idée 1, parfum de l'idée 3 (29/10)",
+      "page": "page-n250lu",
+      "title": "Ingrédients · idée 5 : liste de l'idée 1, parfum de l'idée 3 (29/10) copy",
       "w": 390,
-      "x": 3290,
-      "y": 964
+      "x": 1002,
+      "y": -173
     },
     "E1-Ingredients.dc.html": {
       "h": 844,
@@ -469,6 +469,15 @@
       "x": 470,
       "y": 0
     },
+    "E2-Recherche-SansCatalogue.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-2",
+      "title": "Rechercher · avant l'installation du catalogue (TE212-E5)",
+      "w": 390,
+      "x": 0,
+      "y": 1928
+    },
     "E2-Recherche.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -531,6 +540,60 @@
       "w": 390,
       "x": 1880,
       "y": 0
+    },
+    "E3-Allaitement-Kit.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · coloration : l'élément le plus défavorable, puis le détail",
+      "w": 390,
+      "x": 8930,
+      "y": 964
+    },
+    "E3-Allaitement-KitListe.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · un élément de la coloration",
+      "w": 390,
+      "x": 9400,
+      "y": 964
+    },
+    "E3-Allaitement-Palette.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · palette : la liste la plus défavorable, puis le détail par liste",
+      "w": 390,
+      "x": 7990,
+      "y": 964
+    },
+    "E3-Allaitement-PaletteListe.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · une liste de la palette",
+      "w": 390,
+      "x": 8460,
+      "y": 964
+    },
+    "E3-AvisService.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Avis de service · incident de sécurité, pour les personnes sans adresse connue (recommandation 14 ; LT-O9 ; PR-3.13)",
+      "w": 390,
+      "x": 3760,
+      "y": 5784
+    },
+    "E3-Code-DeuxProduits.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Saisie du code · deux produits pour un même code (RF2-R11, 01/12 ; PR-3.13)",
+      "w": 390,
+      "x": 1880,
+      "y": 1928
     },
     "E3-Ingredients-Actualiser.dc.html": {
       "h": 844,
@@ -622,6 +685,24 @@
       "x": 0,
       "y": 964
     },
+    "E3-Produit-Kit.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Écran produit · coloration, un kit à plusieurs éléments (TE28-D34)",
+      "w": 390,
+      "x": 6580,
+      "y": 964
+    },
+    "E3-Produit-Palette.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Écran produit · plusieurs listes d'ingrédients (palette, TE28-D19)",
+      "w": 390,
+      "x": 5170,
+      "y": 964
+    },
     "E3-Produit-Rappel.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -629,6 +710,15 @@
       "title": "Écran produit · rappel de lot (29/10), bandeau déplacé du verdict le 25/11 (D-367)",
       "w": 390,
       "x": 2350,
+      "y": 964
+    },
+    "E3-Produit-Suspendu.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Écran produit · évaluation suspendue pour vérification (TE23-R6 ; LT-Q17 ; PR-3.13)",
+      "w": 390,
+      "x": 4700,
       "y": 964
     },
     "E3-Produit-Type.dc.html": {
@@ -703,6 +793,42 @@
       "x": 2820,
       "y": 1928
     },
+    "E3-SansVerdict-Catalogue.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Attente du premier catalogue · installation en cours, le scan est gardé (TE212-E1 ; TE28-D16)",
+      "w": 390,
+      "x": 3290,
+      "y": 1928
+    },
+    "E3-SansVerdict-CatalogueAttente.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Attente du premier catalogue · délai passé, scan en attente, résultat dans l'historique (TE212-E1 ; T-130)",
+      "w": 390,
+      "x": 3760,
+      "y": 1928
+    },
+    "E3-SansVerdict-CatalogueEchec.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Le catalogue ne s'installe pas · première ouverture (TE212-E3)",
+      "w": 390,
+      "x": 4230,
+      "y": 1928
+    },
+    "E3-SansVerdict-CatalogueEchecAttente.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Le catalogue ne s'installe pas · scan en attente (TE212-E3)",
+      "w": 390,
+      "x": 4700,
+      "y": 1928
+    },
     "E3-SansVerdict-Frontiere.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -747,6 +873,42 @@
       "w": 390,
       "x": 470,
       "y": 3856
+    },
+    "E3-SansVerdict-PauseCatalogue.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Sans verdict · pause, première ouverture sans catalogue (TE212-E9)",
+      "w": 390,
+      "x": 3290,
+      "y": 2892
+    },
+    "E3-SansVerdict-PauseCatalogueAttente.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Sans verdict · pause, première ouverture, scan en attente (TE212-E9)",
+      "w": 390,
+      "x": 3760,
+      "y": 2892
+    },
+    "E3-SansVerdict-ReseauCatalogue.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Pas de connexion · première ouverture sans catalogue (TE212-E2)",
+      "w": 390,
+      "x": 4230,
+      "y": 2892
+    },
+    "E3-SansVerdict-ReseauCatalogueAttente.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Pas de connexion · première ouverture, scan en attente (TE212-E2)",
+      "w": 390,
+      "x": 4700,
+      "y": 2892
     },
     "E3-SansVerdict-Service.dc.html": {
       "h": 844,
@@ -820,6 +982,42 @@
       "x": 0,
       "y": 2892
     },
+    "E3-Verdict-Kit.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · coloration : l'élément le plus défavorable, puis le détail",
+      "w": 390,
+      "x": 7050,
+      "y": 964
+    },
+    "E3-Verdict-KitListe.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · un élément de la coloration",
+      "w": 390,
+      "x": 7520,
+      "y": 964
+    },
+    "E3-Verdict-Palette.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · palette : la liste la plus défavorable, puis le détail par liste",
+      "w": 390,
+      "x": 5640,
+      "y": 964
+    },
+    "E3-Verdict-PaletteListe.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · une liste de la palette",
+      "w": 390,
+      "x": 6110,
+      "y": 964
+    },
     "E3-Verdict-Rappel.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -855,6 +1053,24 @@
       "w": 390,
       "x": 2350,
       "y": 0
+    },
+    "E4-Photo-CodeBarres.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-4",
+      "title": "Photo · code-barres, s'il ne se voit pas (TE24-D3)",
+      "w": 390,
+      "x": 2820,
+      "y": 964
+    },
+    "E4-Photo-CodeDifferent.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-4",
+      "title": "Photo · code photographié différent du code scanné",
+      "w": 390,
+      "x": 3760,
+      "y": 964
     },
     "E4-Photo-Echec.dc.html": {
       "h": 844,
@@ -1135,50 +1351,68 @@
       "x": 2820,
       "y": 0
     },
-    "E5-Echelle-Barre.dc.html": {
+    "E5-Echelle-Barre-p3e0.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-5",
-      "title": "Échelle · variante B, segments à côté du nom",
+      "page": "page-n250lu",
+      "title": "Échelle · variante B, segments à côté du nom copy",
       "w": 390,
-      "x": 0,
-      "y": 2892
+      "x": -408,
+      "y": 1006
     },
-    "E5-Echelle-Cercles.dc.html": {
+    "E5-Echelle-Curseur-l9g9.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-5",
-      "title": "Échelle · variante A, cercles à côté du nom",
+      "page": "page-n250lu",
+      "title": "Échelle · variante D, curseur à quatre crans à côté du nom copy",
       "w": 390,
-      "x": 3290,
-      "y": 1928
+      "x": 532,
+      "y": 1006
     },
-    "E5-Echelle-Curseur.dc.html": {
+    "E5-Echelle-Jauge-e4u2.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-5",
-      "title": "Échelle · variante D, curseur à quatre crans à côté du nom",
+      "page": "page-n250lu",
+      "title": "Échelle · variante E, jauge à aiguille à côté du nom copy",
       "w": 390,
-      "x": 940,
-      "y": 2892
+      "x": 1002,
+      "y": 1006
     },
-    "E5-Echelle-Jauge.dc.html": {
+    "E5-Echelle-Paliers-g2x6.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-5",
-      "title": "Échelle · variante E, jauge à aiguille à côté du nom",
+      "page": "page-n250lu",
+      "title": "Échelle · variante C, paliers agrandis à côté du nom copy",
       "w": 390,
-      "x": 1410,
-      "y": 2892
+      "x": 62,
+      "y": 1006
     },
-    "E5-Echelle-Paliers.dc.html": {
+    "E5-Envois-Confirmer.dc.html": {
       "h": 844,
       "is_interactive": true,
       "page": "etape-5",
-      "title": "Échelle · variante C, paliers agrandis à côté du nom",
+      "title": "Vos envois · « Retirer cet envoi ? »",
       "w": 390,
-      "x": 470,
-      "y": 2892
+      "x": 2350,
+      "y": 3856
+    },
+    "E5-Envois-Retire.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Vos envois · envoi retiré",
+      "w": 390,
+      "x": 2820,
+      "y": 3856
+    },
+    "E5-Envois.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Vos envois · photos et signalements, envoyés ou en attente (JU79-D8)",
+      "w": 390,
+      "x": 1880,
+      "y": 3856
     },
     "E5-Historique-Attente.dc.html": {
       "h": 844,
@@ -1197,6 +1431,24 @@
       "w": 390,
       "x": 470,
       "y": 1928
+    },
+    "E5-Historique-PhotosAReprendre.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Historique · ligne « Photos à reprendre », volet et « Retirer ce rappel » (JU-7.2, écran 1 ; PR-3.13)",
+      "w": 390,
+      "x": 940,
+      "y": 3856
+    },
+    "E5-Historique-PhotosEnvoyees.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Historique · ligne « Photos envoyées » et son volet, vers « Vos envois »",
+      "w": 390,
+      "x": 1410,
+      "y": 3856
     },
     "E5-Historique-Reevalue.dc.html": {
       "h": 844,
@@ -1243,41 +1495,41 @@
       "x": 0,
       "y": 0
     },
-    "E5-Info-Bas-N1.dc.html": {
+    "E5-Info-Bas-N1-p0y6.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-5",
-      "title": "« i » · A, dans le cadre en bas à droite · niveau 1",
+      "page": "page-n250lu",
+      "title": "« i » · A, dans le cadre en bas à droite · niveau 1 copy",
       "w": 390,
-      "x": 1880,
-      "y": 2892
+      "x": 1472,
+      "y": 1006
     },
-    "E5-Info-Bas-N4.dc.html": {
+    "E5-Info-Bas-N4-p2h1.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-5",
-      "title": "« i » · A, dans le cadre en bas à droite · niveau 4, « i » blanc",
+      "page": "page-n250lu",
+      "title": "« i » · A, dans le cadre en bas à droite · niveau 4, « i » blanc copy",
       "w": 390,
-      "x": 2350,
-      "y": 2892
+      "x": 1942,
+      "y": 1006
     },
-    "E5-Info-Entete-N3.dc.html": {
+    "E5-Info-Entete-N3-g9g1.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-5",
-      "title": "« i » · C, hors du cadre en haut à droite · niveau 3",
+      "page": "page-n250lu",
+      "title": "« i » · C, hors du cadre en haut à droite · niveau 3 copy",
       "w": 390,
-      "x": 3290,
-      "y": 2892
+      "x": 2882,
+      "y": 1006
     },
-    "E5-Info-Libelle-N1.dc.html": {
+    "E5-Info-Libelle-N1-s1v8.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-5",
-      "title": "« i » · B (retenue), à côté du libellé · niveau 1 : libellé à 19 px, sur une ligne",
+      "page": "page-n250lu",
+      "title": "« i » · B (retenue), à côté du libellé · niveau 1 : libellé à 19 px, sur une ligne copy",
       "w": 390,
-      "x": 2820,
-      "y": 2892
+      "x": 2412,
+      "y": 1006
     },
     "E5-Info-Volet-N1.dc.html": {
       "h": 844,
@@ -1414,6 +1666,15 @@
       "x": 0,
       "y": 1928
     },
+    "E5-Scan-PhotosAReprendre.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Alerte à l'ouverture · photos à reprendre, carte neutre sans nom de produit (JU-7.2, écran 1 ; PR-3.13)",
+      "w": 390,
+      "x": 470,
+      "y": 3856
+    },
     "E5-Scan-Repere.dc.html": {
       "h": 844,
       "is_interactive": true,
@@ -1430,6 +1691,15 @@
       "title": "Verdict réévalué au niveau 3 · lien « J'ai déjà utilisé ce produit » (3.17 B)",
       "w": 390,
       "x": 3760,
+      "y": 964
+    },
+    "E5-Verdict-Reevalue-N4.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-5",
+      "title": "Verdict réévalué au niveau 4 · lien « J'ai déjà utilisé ce produit » (3.17 B ; PR-3.13)",
+      "w": 390,
+      "x": 4230,
       "y": 964
     },
     "E5-Verdict-Reevalue.dc.html": {
@@ -1666,14 +1936,14 @@
       "x": 1410,
       "y": 0
     },
-    "EA-Ingredients-Spray-Mention.dc.html": {
+    "EA-Ingredients-Spray-Mention-e2y5.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "ligne-allaitement",
-      "title": "Trace (17/10) · Spray solaire corps · ingrédients, la mention « contact rapproché » ouverte sur son explication (17/10)",
+      "page": "page-n250lu",
+      "title": "Trace (17/10) · Spray solaire corps · ingrédients, la mention « contact rapproché » ouverte sur son explicatio copy",
       "w": 390,
-      "x": 1880,
-      "y": 3257
+      "x": 1562,
+      "y": 2420
     },
     "EA-Ingredients-Spray.dc.html": {
       "h": 844,
@@ -1738,14 +2008,14 @@
       "x": 2820,
       "y": 0
     },
-    "EA-Verdict-Baume-RenvoiLien.dc.html": {
+    "EA-Verdict-Baume-RenvoiLien-i7c3.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "ligne-allaitement",
-      "title": "Trace (17/10) · Soin des mamelons · jaune · renvoi : petit rond sur la photo (autre idée, 17/10)",
+      "page": "page-n250lu",
+      "title": "Trace (17/10) · Soin des mamelons · jaune · renvoi : petit rond sur la photo (autre idée, 17/10) copy",
       "w": 390,
-      "x": 1410,
-      "y": 3257
+      "x": 1092,
+      "y": 2420
     },
     "EA-Verdict-Baume-Vert.dc.html": {
       "h": 844,
@@ -1765,14 +2035,14 @@
       "x": 3290,
       "y": 0
     },
-    "EA-Verdict-Gel-Icones.dc.html": {
+    "EA-Verdict-Gel-Icones-d7b2.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "ligne-allaitement",
-      "title": "Trace (17/10) · Soin des mamelons · jaune · renvoi : le panneau ouvert (17/10)",
+      "page": "page-n250lu",
+      "title": "Trace (17/10) · Soin des mamelons · jaune · renvoi : le panneau ouvert (17/10) copy",
       "w": 390,
-      "x": 940,
-      "y": 3257
+      "x": 622,
+      "y": 2420
     },
     "EA-Verdict-Gel-Source.dc.html": {
       "h": 844,
@@ -1792,14 +2062,14 @@
       "x": 2820,
       "y": 964
     },
-    "EA-Verdict-Lait-Drapeau.dc.html": {
+    "EA-Verdict-Lait-Drapeau-z8f9.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "ligne-allaitement",
-      "title": "Trace (17/10) · Lait corps · jaune · forme B, pastilles à ouvrir (retenue le 17/10)",
+      "page": "page-n250lu",
+      "title": "Trace (17/10) · Lait corps · jaune · forme B, pastilles à ouvrir (retenue le 17/10) copy",
       "w": 390,
-      "x": 0,
-      "y": 3257
+      "x": -318,
+      "y": 2420
     },
     "EA-Verdict-Lait-Orange.dc.html": {
       "h": 844,
@@ -1819,32 +2089,32 @@
       "x": 470,
       "y": 0
     },
-    "EA-Verdict-Renvoi-Panneau.dc.html": {
+    "EA-Verdict-Renvoi-Panneau-b4x8.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "ligne-allaitement",
-      "title": "Trace (22/10) · Soin des mamelons · jaune · renvoi : le panneau, le même pour les trois formes (22/10)",
+      "page": "page-n250lu",
+      "title": "Trace (22/10) · Soin des mamelons · jaune · renvoi : le panneau, le même pour les trois formes (22/10) copy",
       "w": 390,
-      "x": 470,
-      "y": 3257
+      "x": 152,
+      "y": 2420
     },
-    "EA-Verdict-Renvoi-Photo.dc.html": {
+    "EA-Verdict-Renvoi-Photo-l9n9.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "ligne-allaitement",
-      "title": "Trace (22/10) · Soin des mamelons · jaune · renvoi : petit rond sur la photo (à comparer, 22/10) — retenu le 30/10",
+      "page": "page-n250lu",
+      "title": "Trace (22/10) · Soin des mamelons · jaune · renvoi : petit rond sur la photo (à comparer, 22/10) — retenu le 3 copy",
       "w": 390,
-      "x": 2810,
-      "y": 3257
+      "x": 2492,
+      "y": 2420
     },
-    "EA-Verdict-Renvoi-Rond.dc.html": {
+    "EA-Verdict-Renvoi-Rond-r6z4.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "ligne-allaitement",
-      "title": "Trace (22/10) · Soin des mamelons · jaune · renvoi : petit rond en bas à droite (à comparer, 22/10)",
+      "page": "page-n250lu",
+      "title": "Trace (22/10) · Soin des mamelons · jaune · renvoi : petit rond en bas à droite (à comparer, 22/10) copy",
       "w": 390,
-      "x": 2340,
-      "y": 3257
+      "x": 2022,
+      "y": 2420
     },
     "EA-Verdict-Spray.dc.html": {
       "h": 844,
@@ -1853,285 +2123,6 @@
       "title": "Spray solaire corps · jaune · trois cases, tout sur le verdict (30/10)",
       "w": 390,
       "x": 1410,
-      "y": 964
-    },
-    "E3-Code-DeuxProduits.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Saisie du code · deux produits pour un même code (RF2-R11, 01/12 ; PR-3.13)",
-      "w": 390,
-      "x": 1880,
-      "y": 1928
-    },
-    "E5-Verdict-Reevalue-N4.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Verdict réévalué au niveau 4 · lien « J'ai déjà utilisé ce produit » (3.17 B ; PR-3.13)",
-      "w": 390,
-      "x": 4230,
-      "y": 964
-    },
-    "E5-Scan-PhotosAReprendre.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Alerte à l'ouverture · photos à reprendre, carte neutre sans nom de produit (JU-7.2, écran 1 ; PR-3.13)",
-      "w": 390,
-      "x": 470,
-      "y": 3856
-    },
-    "E5-Historique-PhotosAReprendre.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Historique · ligne « Photos à reprendre », volet et « Retirer ce rappel » (JU-7.2, écran 1 ; PR-3.13)",
-      "w": 390,
-      "x": 940,
-      "y": 3856
-    },
-    "E3-AvisService.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Avis de service · incident de sécurité, pour les personnes sans adresse connue (recommandation 14 ; LT-O9 ; PR-3.13)",
-      "w": 390,
-      "x": 3760,
-      "y": 5784
-    },
-    "E3-Produit-Suspendu.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Écran produit · évaluation suspendue pour vérification (TE23-R6 ; LT-Q17 ; PR-3.13)",
-      "w": 390,
-      "x": 4700,
-      "y": 964
-    },
-    "E3-SansVerdict-Catalogue.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Attente du premier catalogue · installation en cours, le scan est gardé (TE212-E1 ; TE28-D16)",
-      "w": 390,
-      "x": 3290,
-      "y": 1928
-    },
-    "E3-SansVerdict-CatalogueAttente.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Attente du premier catalogue · délai passé, scan en attente, résultat dans l'historique (TE212-E1 ; T-130)",
-      "w": 390,
-      "x": 3760,
-      "y": 1928
-    },
-    "E3-Produit-Palette.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Écran produit · plusieurs listes d'ingrédients (palette, TE28-D19)",
-      "w": 390,
-      "x": 5170,
-      "y": 964
-    },
-    "E3-Verdict-Palette.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Verdict grossesse · palette : la liste la plus défavorable, puis le détail par liste",
-      "w": 390,
-      "x": 5640,
-      "y": 964
-    },
-    "E3-Verdict-PaletteListe.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Verdict grossesse · une liste de la palette",
-      "w": 390,
-      "x": 6110,
-      "y": 964
-    },
-    "E4-Photo-CodeBarres.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-4",
-      "title": "Photo · code-barres, s'il ne se voit pas (TE24-D3)",
-      "w": 390,
-      "x": 2820,
-      "y": 964
-    },
-    "E4-Photo-CodeDifferent.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-4",
-      "title": "Photo · code photographié différent du code scanné",
-      "w": 390,
-      "x": 3760,
-      "y": 964
-    },
-    "E5-Historique-PhotosEnvoyees.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Historique · ligne « Photos envoyées » et son volet, vers « Vos envois »",
-      "w": 390,
-      "x": 1410,
-      "y": 3856
-    },
-    "E3-SansVerdict-PauseCatalogue.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Sans verdict · pause, première ouverture sans catalogue (TE212-E9)",
-      "w": 390,
-      "x": 3290,
-      "y": 2892
-    },
-    "E3-SansVerdict-PauseCatalogueAttente.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Sans verdict · pause, première ouverture, scan en attente (TE212-E9)",
-      "w": 390,
-      "x": 3760,
-      "y": 2892
-    },
-    "E2-Recherche-SansCatalogue.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-2",
-      "title": "Rechercher · avant l'installation du catalogue (TE212-E5)",
-      "w": 390,
-      "x": 0,
-      "y": 1928
-    },
-    "E3-SansVerdict-ReseauCatalogue.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Pas de connexion · première ouverture sans catalogue (TE212-E2)",
-      "w": 390,
-      "x": 4230,
-      "y": 2892
-    },
-    "E3-SansVerdict-ReseauCatalogueAttente.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Pas de connexion · première ouverture, scan en attente (TE212-E2)",
-      "w": 390,
-      "x": 4700,
-      "y": 2892
-    },
-    "E3-Produit-Kit.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Écran produit · coloration, un kit à plusieurs éléments (TE28-D34)",
-      "w": 390,
-      "x": 6580,
-      "y": 964
-    },
-    "E3-Verdict-Kit.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Verdict grossesse · coloration : l'élément le plus défavorable, puis le détail",
-      "w": 390,
-      "x": 7050,
-      "y": 964
-    },
-    "E3-Verdict-KitListe.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Verdict grossesse · un élément de la coloration",
-      "w": 390,
-      "x": 7520,
-      "y": 964
-    },
-    "E5-Envois.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Vos envois · photos et signalements, envoyés ou en attente (JU79-D8)",
-      "w": 390,
-      "x": 1880,
-      "y": 3856
-    },
-    "E5-Envois-Confirmer.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Vos envois · « Retirer cet envoi ? »",
-      "w": 390,
-      "x": 2350,
-      "y": 3856
-    },
-    "E5-Envois-Retire.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-5",
-      "title": "Vos envois · envoi retiré",
-      "w": 390,
-      "x": 2820,
-      "y": 3856
-    },
-    "E3-SansVerdict-CatalogueEchec.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Le catalogue ne s'installe pas · première ouverture (TE212-E3)",
-      "w": 390,
-      "x": 4230,
-      "y": 1928
-    },
-    "E3-SansVerdict-CatalogueEchecAttente.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Le catalogue ne s'installe pas · scan en attente (TE212-E3)",
-      "w": 390,
-      "x": 4700,
-      "y": 1928
-    },
-    "E3-Allaitement-Palette.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Verdict allaitement · palette : la liste la plus défavorable, puis le détail par liste",
-      "w": 390,
-      "x": 7990,
-      "y": 964
-    },
-    "E3-Allaitement-PaletteListe.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Verdict allaitement · une liste de la palette",
-      "w": 390,
-      "x": 8460,
-      "y": 964
-    },
-    "E3-Allaitement-Kit.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Verdict allaitement · coloration : l'élément le plus défavorable, puis le détail",
-      "w": 390,
-      "x": 8930,
-      "y": 964
-    },
-    "E3-Allaitement-KitListe.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "etape-3a",
-      "title": "Verdict allaitement · un élément de la coloration",
-      "w": 390,
-      "x": 9400,
       "y": 964
     }
   },
@@ -2144,42 +2135,21 @@
     "view": "canvas"
   },
   "noteOrder": [
-    "note-o3ukvt"
+    "note-xn92w5"
   ],
   "notes": {
-    "note-o3ukvt": {
+    "note-xn92w5": {
       "kind": "title1",
-      "page": "ligne-allaitement",
+      "page": "page-n250lu",
       "size": 40,
       "text": "CADUC",
       "w": 240,
-      "x": 5,
-      "y": 3022
+      "x": -313,
+      "y": 2185
     }
   },
   "order": [
     "E0-Plan.dc.html",
-    "E1-Scan.dc.html",
-    "E1-Code.dc.html",
-    "E1-Produit.dc.html",
-    "E1-Verdict.dc.html",
-    "E1-Ingredients.dc.html",
-    "E1-Allaitement.dc.html",
-    "E1-Ingredients-Allaitement.dc.html",
-    "E1-Aide-Scan.dc.html",
-    "E1-Produit-Gel.dc.html",
-    "E1-Verdict-Gel.dc.html",
-    "E1-Ingredients-Gel.dc.html",
-    "E1-Allaitement-Gel.dc.html",
-    "E1-Ingredients-Allaitement-Gel.dc.html",
-    "E1-Aide-Info.dc.html",
-    "E1-Aide-Echelle.dc.html",
-    "E1-Aide-Historique.dc.html",
-    "E1-Aide-Menu.dc.html",
-    "E1-Ingredients-Idee1.dc.html",
-    "E1-Ingredients-Idee2.dc.html",
-    "E1-Ingredients-Idee4.dc.html",
-    "E1-Ingredients-Idee5.dc.html",
     "E2-Recherche.dc.html",
     "E2-Recherche-Resultats.dc.html",
     "E2-Recherche-Aucun.dc.html",
@@ -2243,15 +2213,6 @@
     "E5-Reglages-Confirmer.dc.html",
     "E5-Reglages-Efface.dc.html",
     "E5-Scan-AlertesArretees.dc.html",
-    "E5-Echelle-Cercles.dc.html",
-    "E5-Echelle-Barre.dc.html",
-    "E5-Echelle-Paliers.dc.html",
-    "E5-Echelle-Curseur.dc.html",
-    "E5-Echelle-Jauge.dc.html",
-    "E5-Info-Bas-N1.dc.html",
-    "E5-Info-Bas-N4.dc.html",
-    "E5-Info-Libelle-N1.dc.html",
-    "E5-Info-Entete-N3.dc.html",
     "E5-Info-Volet-N1.dc.html",
     "E0-Fondations.dc.html",
     "E0-Polices.dc.html",
@@ -2346,10 +2307,6 @@
     "E3-SansVerdict-Inconnu.dc.html",
     "E3-MiseAJour.dc.html",
     "E3-MiseAJour-Faite.dc.html",
-    "E1-Ouverture-Arbre.dc.html",
-    "E1-Ouverture-Arbre-Reduit.dc.html",
-    "E1-Accueil-Bienvenue.dc.html",
-    "E1-Accueil-Conditions.dc.html",
     "E3-Verdict-TypeNonPrisEnCharge.dc.html",
     "E2-Recherche-ListeA.dc.html",
     "E2-Recherche-ListeC.dc.html",
@@ -2375,13 +2332,6 @@
     "EA-Verdict-Gel.dc.html",
     "EA-Verdict-Gel-Source.dc.html",
     "EA-Ingredients-Gel.dc.html",
-    "EA-Verdict-Lait-Drapeau.dc.html",
-    "EA-Verdict-Gel-Icones.dc.html",
-    "EA-Verdict-Baume-RenvoiLien.dc.html",
-    "EA-Ingredients-Spray-Mention.dc.html",
-    "EA-Verdict-Renvoi-Rond.dc.html",
-    "EA-Verdict-Renvoi-Photo.dc.html",
-    "EA-Verdict-Renvoi-Panneau.dc.html",
     "E3-Code-DeuxProduits.dc.html",
     "E5-Verdict-Reevalue-N4.dc.html",
     "E5-Scan-PhotosAReprendre.dc.html",
@@ -2395,7 +2345,47 @@
     "E3-SansVerdict-Catalogue.dc.html",
     "E3-SansVerdict-CatalogueAttente.dc.html",
     "E3-SansVerdict-CatalogueEchec.dc.html",
-    "E3-SansVerdict-CatalogueEchecAttente.dc.html"
+    "E3-SansVerdict-CatalogueEchecAttente.dc.html",
+    "E1-Scan.dc.html",
+    "E1-Code.dc.html",
+    "E1-Produit.dc.html",
+    "E1-Verdict.dc.html",
+    "E1-Ingredients.dc.html",
+    "E1-Allaitement.dc.html",
+    "E1-Ingredients-Allaitement.dc.html",
+    "E1-Aide-Scan.dc.html",
+    "E1-Produit-Gel.dc.html",
+    "E1-Verdict-Gel.dc.html",
+    "E1-Ingredients-Gel.dc.html",
+    "E1-Allaitement-Gel.dc.html",
+    "E1-Ingredients-Allaitement-Gel.dc.html",
+    "E1-Aide-Info.dc.html",
+    "E1-Aide-Echelle.dc.html",
+    "E1-Aide-Historique.dc.html",
+    "E1-Aide-Menu.dc.html",
+    "E1-Ouverture-Arbre.dc.html",
+    "E1-Ouverture-Arbre-Reduit.dc.html",
+    "E1-Accueil-Bienvenue.dc.html",
+    "E1-Accueil-Conditions.dc.html",
+    "E1-Ingredients-Idee1-q8l8.dc.html",
+    "E1-Ingredients-Idee2-t2z0.dc.html",
+    "E1-Ingredients-Idee4-k9w6.dc.html",
+    "E1-Ingredients-Idee5-x1k4.dc.html",
+    "E5-Echelle-Barre-p3e0.dc.html",
+    "E5-Echelle-Paliers-g2x6.dc.html",
+    "E5-Echelle-Curseur-l9g9.dc.html",
+    "E5-Echelle-Jauge-e4u2.dc.html",
+    "E5-Info-Bas-N1-p0y6.dc.html",
+    "E5-Info-Bas-N4-p2h1.dc.html",
+    "E5-Info-Libelle-N1-s1v8.dc.html",
+    "E5-Info-Entete-N3-g9g1.dc.html",
+    "EA-Verdict-Lait-Drapeau-z8f9.dc.html",
+    "EA-Verdict-Gel-Icones-d7b2.dc.html",
+    "EA-Verdict-Baume-RenvoiLien-i7c3.dc.html",
+    "EA-Ingredients-Spray-Mention-e2y5.dc.html",
+    "EA-Verdict-Renvoi-Rond-r6z4.dc.html",
+    "EA-Verdict-Renvoi-Photo-l9n9.dc.html",
+    "EA-Verdict-Renvoi-Panneau-b4x8.dc.html"
   ],
   "pages": [
     {
@@ -2433,6 +2423,10 @@
     {
       "id": "ligne-allaitement",
       "name": "Ligne allaitement"
+    },
+    {
+      "id": "page-n250lu",
+      "name": "Ecrans caducs"
     }
   ],
   "title": "ficolia - prototype_vTravail"

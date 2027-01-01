@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head>
 <meta charset="utf-8">
-<title>Ficolia — Verdict grossesse</title>
+<title>Ficolia — Échelle, variante E : jauge à aiguille</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -53,18 +53,19 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </svg>
 </div>
 <div style="flex-shrink: 0; padding: 12px 14px 12px 18px; border-top: {{card.sep}}; background: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<div style="flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<div style="flex: 1 1 {{g.nom}}; min-width: 0; display: flex; flex-direction: column; gap: 2px">
 <span style="font-size: {{fs.row}}; font-weight: 700; line-height: 1.25">Lait corps nourrissant</span>
 <span style="font-size: {{fs.small}}; line-height: 1.3; color: #6E5A6B">Marque exemple · 250 ml</span>
 </div>
-<div role="img" aria-label="Niveau {{rang}} sur 4" style="width: 64px; flex-shrink: 0; display: flex; justify-content: center">
-<svg width="56" height="21" sc-camel-view-box="0 0 60 22" aria-hidden="true">
-<rect x="1" y="14" width="12" height="7" rx="3" fill="{{s.f1}}" stroke="{{s.k1}}" stroke-width="{{s.w1}}"></rect>
-<rect x="16" y="10" width="12" height="11" rx="3" fill="{{s.f2}}" stroke="{{s.k2}}" stroke-width="{{s.w2}}"></rect>
-<rect x="31" y="6" width="12" height="15" rx="3" fill="{{s.f3}}" stroke="{{s.k3}}" stroke-width="{{s.w3}}"></rect>
-<rect x="46" y="2" width="12" height="19" rx="3" fill="{{s.f4}}" stroke="{{s.k4}}" stroke-width="{{s.w4}}"></rect>
+<svg role="img" aria-label="Niveau {{rang}} sur 4" width="{{g.w}}" height="{{g.h}}" sc-camel-view-box="0 0 132 80" style="flex-shrink: 0; display: block; overflow: visible; width: 64px; height: 46px">
+<path d="M 4.02 68.27 A 62 62 0 0 1 20.95 27.40 L 38.39 43.89 A 38 38 0 0 0 28.01 68.94 Z" fill="{{g.f1}}" stroke="{{g.k1}}" stroke-width="{{g.w1}}" stroke-linejoin="round"></path>
+<path d="M 23.40 24.95 A 62 62 0 0 1 64.27 8.02 L 64.94 32.01 A 38 38 0 0 0 39.89 42.39 Z" fill="{{g.f2}}" stroke="{{g.k2}}" stroke-width="{{g.w2}}" stroke-linejoin="round"></path>
+<path d="M 67.73 8.02 A 62 62 0 0 1 108.60 24.95 L 92.11 42.39 A 38 38 0 0 0 67.06 32.01 Z" fill="{{g.f3}}" stroke="{{g.k3}}" stroke-width="{{g.w3}}" stroke-linejoin="round"></path>
+<path d="M111.05 27.4 C121.53 38.48 127.55 53.03 127.98 68.27 L103.99 68.94 C103.88 65.13 103.2 61.38 102 57.82 C100.25 52.67 97.41 47.91 93.61 43.89 L101.4 36.52 Z" fill="{{g.f4}}" stroke="{{g.k4}}" stroke-width="{{g.w4}}" stroke-linejoin="round"></path>
+<g transform="rotate({{g.rot}} 66 70)"><path d="M 12 70 L 66 64.5 L 75 70 L 66 75.5 Z" fill="#321C31"></path></g>
+<circle cx="66" cy="70" r="8.5" fill="#321C31"></circle>
+<circle cx="66" cy="70" r="3" fill="#FAF8F4"></circle>
 </svg>
-</div>
 </div>
 </div>
 <section aria-label="Verdict" style="flex-shrink: 0; margin: {{vTop}} 12px 0 12px; padding: 20px 15px 18px 15px; border-radius: 24px; border: 1px solid rgba(0,0,0,0.16); background: {{bg}}; color: {{fg}}; display: flex; flex-direction: column; gap: 10px">
@@ -79,7 +80,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <p style="margin: 0; font-size: {{fs.body}}; line-height: 1.45; text-wrap: pretty">Les ingrédients de ce produit sont sans effet nocif connu pour la grossesse.</p>
 </div>
 </sc-if>
-<sc-if value="{{is2}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{is2}}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; align-items: flex-start; gap: 4px">
 <h2 style="flex: 1 1 auto; min-width: 0; margin: 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em">Composition à signal modéré</h2>
@@ -197,7 +198,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;niveau&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;1 · Composition sans signal identifié&quot;,&quot;2 · Composition à signal modéré&quot;,&quot;3 · Composition préoccupante&quot;,&quot;4 · Composition incompatible&quot;],&quot;default&quot;:&quot;4 · Composition incompatible&quot;,&quot;section&quot;:&quot;Verdict illustratif&quot;},&quot;texte&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Standard&quot;,&quot;Grand (130 %)&quot;,&quot;Très grand (200 %)&quot;],&quot;default&quot;:&quot;Standard&quot;,&quot;section&quot;:&quot;Taille du texte&quot;},&quot;photo&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Photo du produit&quot;},&quot;alerte&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Volet de première alerte : premier verdict de niveau 3 ou 4, il s’ouvre de lui-même (une seule fois)&quot;},&quot;infoNiveaux&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Les quatre niveaux&quot;,&quot;Niveaux 3 et 4 seulement&quot;],&quot;default&quot;:&quot;Les quatre niveaux&quot;,&quot;section&quot;:&quot;« i » du verdict : niveaux (à trancher)&quot;},&quot;infoPlace&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Dans le cadre, en bas à droite&quot;,&quot;Dans le cadre, à côté du libellé&quot;,&quot;Hors du cadre, en haut à droite&quot;],&quot;default&quot;:&quot;Dans le cadre, en bas à droite&quot;,&quot;section&quot;:&quot;« i » du verdict : place (à trancher)&quot;},&quot;voletOuvert&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Volet rouvert par le « i » (aperçu)&quot;},&quot;protectrice&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Emplacement « catégorie protectrice » (niveaux 3 et 4)&quot;},&quot;palette&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Retenue&quot;,&quot;Précédente — 28/09&quot;,&quot;Ajustée — référence&quot;],&quot;default&quot;:&quot;Retenue&quot;,&quot;section&quot;:&quot;Palette de verdict&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;niveau&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;1 · Composition sans signal identifié&quot;,&quot;2 · Composition à signal modéré&quot;,&quot;3 · Composition préoccupante&quot;,&quot;4 · Composition incompatible&quot;],&quot;default&quot;:&quot;2 · Composition à signal modéré&quot;,&quot;section&quot;:&quot;Verdict illustratif&quot;},&quot;texte&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Standard&quot;,&quot;Grand (130 %)&quot;,&quot;Très grand (200 %)&quot;],&quot;default&quot;:&quot;Standard&quot;,&quot;section&quot;:&quot;Taille du texte&quot;},&quot;photo&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Photo du produit&quot;},&quot;alerte&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Volet de première alerte : premier verdict de niveau 3 ou 4, il s’ouvre de lui-même (une seule fois)&quot;},&quot;infoNiveaux&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Les quatre niveaux&quot;,&quot;Niveaux 3 et 4 seulement&quot;],&quot;default&quot;:&quot;Les quatre niveaux&quot;,&quot;section&quot;:&quot;« i » du verdict : niveaux (les quatre, retenus le 17/10)&quot;},&quot;infoPlace&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Dans le cadre, en bas à droite&quot;,&quot;Dans le cadre, à côté du libellé&quot;,&quot;Hors du cadre, en haut à droite&quot;],&quot;default&quot;:&quot;Dans le cadre, à côté du libellé&quot;,&quot;section&quot;:&quot;« i » du verdict : place (B, retenue le 17/10)&quot;},&quot;voletOuvert&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Volet rouvert par le « i » (aperçu)&quot;},&quot;protectrice&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Emplacement « catégorie protectrice » (niveaux 3 et 4)&quot;},&quot;taille&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Moyenne (96 px)&quot;,&quot;Petite (72 px)&quot;,&quot;Grande (132 px)&quot;],&quot;default&quot;:&quot;Moyenne (96 px)&quot;,&quot;section&quot;:&quot;Jauge : taille&quot;},&quot;secteurs&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;En couleur&quot;,&quot;Atténués&quot;],&quot;default&quot;:&quot;En couleur&quot;,&quot;section&quot;:&quot;Jauge : secteurs non atteints&quot;},&quot;palette&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Retenue&quot;,&quot;Précédente — 28/09&quot;,&quot;Ajustée — référence&quot;],&quot;default&quot;:&quot;Retenue&quot;,&quot;section&quot;:&quot;Palette de verdict&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidUpdate(prevProps) {
     if (prevProps && (prevProps.niveau !== this.props.niveau || prevProps.alerte !== this.props.alerte || prevProps.voletOuvert !== this.props.voletOuvert) && this.state && (this.state.closed || this.state.info)) {
@@ -212,7 +213,7 @@ class Component extends DCLogic {
     // son bouton « Retour » mène aussi là d'où l'on vient ; après un pas dans la planche, il reprend son rôle. Sans note (planche
     // ouverte directement sur le canevas), tout garde sa destination par défaut. La barre d'onglets et les planches E0 (plan,
     // fondations) commencent un parcours neuf.
-    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'E5-Info-Bas-N4.dc.html';
+    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'E5-Echelle-Jauge-e4u2.dc.html';
       var fxrLire = function () { try { var p = JSON.parse(sessionStorage.getItem('ficolia-pile') || '[]'); return Array.isArray(p) ? p : []; } catch (e) { return []; } };
       var fxrCible = function () { var p = fxrLire(); for (var i = p.length - 1; i >= 0; i--) if (p[i] && p[i].vers === fxrNom && p[i].de) return { i: i, e: p[i] }; return null; };
       var fxrNomme = function (b, e) { var s = !!e.sel;
@@ -261,7 +262,7 @@ class Component extends DCLogic {
 
     // Retour exact du signalement (décision 275) : le verdict touché en dernier se note dans la mémoire de session ;
     // le signalement la relit pour « Retour au verdict ». Sans mémoire, le retour par défaut reste.
-    try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'E5-Info-Bas-N4.dc.html';
+    try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'E5-Echelle-Jauge-e4u2.dc.html';
       var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom);
         // Décision 330 : le verdict note aussi son produit, sa ligne et son niveau ; le signalement en tire la liste des ingrédients.
         if (window.__fxoEtat) sessionStorage.setItem('ficolia-verdict-etat', JSON.stringify(window.__fxoEtat)); else sessionStorage.removeItem('ficolia-verdict-etat'); } catch (e) {} };
@@ -301,6 +302,22 @@ class Component extends DCLogic {
       s['k' + n] = on ? '#321C31' : '#D6CEC6';
       s['w' + n] = on ? 1.5 : 1;
     });
+    // Variante E (porteuse, 16/10, d'après une image) : une jauge à aiguille, à côté du nom, sans texte.
+    // Quatre secteurs séparés, aux couleurs des niveaux ; l'aiguille se pose au milieu du secteur du niveau,
+    // jamais entre deux : pas de fausse précision (ECARTEE-39). La position de l'aiguille dit le niveau sans la couleur (T-220).
+    var atten = this.props.secteurs === 'Atténués';
+    var g = { rot: String(22.5 + 45 * i) };
+    // Taille (porteuse, 16/10 : « moins grand la jauge quand même, c'est caricatural ») ; le nom garde la place
+    // pour que la jauge reste en face de lui à 320 px de large (246 px utiles).
+    var TAILLES = { 'Moyenne (96 px)': [96, 58, 130], 'Petite (72 px)': [72, 44, 150], 'Grande (132 px)': [132, 80, 100] };
+    var tg = TAILLES[this.props.taille] || TAILLES['Moyenne (96 px)'];
+    g.w = String(tg[0]); g.h = String(tg[1]); g.nom = tg[2] + 'px';
+    pal.forEach(function (l, k) {
+      var on = k === i, n = k + 1;
+      g['f' + n] = atten && !on ? l.tint : l.bg;
+      g['k' + n] = atten && on ? '#321C31' : '#D6CEC6';
+      g['w' + n] = atten && on ? 1.5 : 1;
+    });
     // Taille du texte : corps, titre d'écran, libellé. Le libellé reste plus grand que le corps à toutes les tailles.
     var T = { 'Standard': [1, 1, 1], 'Grand (130 %)': [1.3, 1.25, 1.27], 'Très grand (200 %)': [2, 1.8, 1.85] };
     var t = T[this.props.texte] || T['Standard'];
@@ -335,6 +352,7 @@ class Component extends DCLogic {
       statusText: i === 1 || i === 2 ? 'Proposition, à relire par la toxicologue' : (function (ch) { return ch ? (i === 3 ? 'Libellé provisoire · phrase validée (CT-1.2, ' : 'Phrase validée (CT-1.2, ') + ch + ')' : 'Aucun chemin pour un produit rincé'; })(['G1a',null,'G3a','G4b'][i]),
       showProtect: i >= 2 && !!this.props.protectrice,
       showAlert: (i >= 2 && this.props.alerte !== false && !st.closed) || !!st.info || (infoOn && !!this.props.voletOuvert && !st.closed),
+      g: g,
       closeAlert: function () { self.setState({ closed: true, info: false }); },
       infoBas: infoOn && place === 0, infoLibelle: infoOn && place === 1, infoEntete: infoOn && place === 2,
       rangeeBas: this.props.statuts !== false || (infoOn && place === 0),

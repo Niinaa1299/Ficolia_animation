@@ -87,12 +87,12 @@ RUBRIQUES = [
      "EA-Verdict-Baume-Incomplet EA-Ingredients-Baume EA-Produit-Spray EA-Verdict-Spray EA-Ingredients-Spray "
      "EA-Produit-Gel EA-Verdict-Gel EA-Ingredients-Gel"),
     ("Variantes comparées · hors parcours", "Pistes mises côte à côte pour choisir ; aucun bouton n'y mène.",
-     "E1-Ingredients-Idee1 E1-Ingredients-Idee2 E1-Ingredients-Idee4 E1-Ingredients-Idee5 E5-Echelle-Cercles "
-     "E5-Echelle-Barre E5-Echelle-Paliers E5-Echelle-Curseur E5-Echelle-Jauge E5-Info-Bas-N1 E5-Info-Bas-N4 "
-     "E5-Info-Libelle-N1 E5-Info-Entete-N3 E5-Info-Volet-N1"),
+     "E1-Ingredients-Idee1-q8l8 E1-Ingredients-Idee2-t2z0 E1-Ingredients-Idee4-k9w6 E1-Ingredients-Idee5-x1k4 E5-Echelle-Cercles "
+     "E5-Echelle-Barre-p3e0 E5-Echelle-Paliers-g2x6 E5-Echelle-Curseur-l9g9 E5-Echelle-Jauge-e4u2 E5-Info-Bas-N1-p0y6 E5-Info-Bas-N4-p2h1 "
+     "E5-Info-Libelle-N1-s1v8 E5-Info-Entete-N3-g9g1 E5-Info-Volet-N1"),
     ("Traces datées · « CADUC »", "Gardées pour mémoire, sous le titre « CADUC » de la page Ligne allaitement.",
-     "EA-Verdict-Lait-Drapeau EA-Verdict-Gel-Icones EA-Verdict-Baume-RenvoiLien EA-Verdict-Renvoi-Panneau "
-     "EA-Verdict-Renvoi-Rond EA-Verdict-Renvoi-Photo EA-Ingredients-Spray-Mention"),
+     "EA-Verdict-Lait-Drapeau-z8f9 EA-Verdict-Gel-Icones-d7b2 EA-Verdict-Baume-RenvoiLien-i7c3 EA-Verdict-Renvoi-Panneau-b4x8 "
+     "EA-Verdict-Renvoi-Rond-r6z4 EA-Verdict-Renvoi-Photo-l9n9 EA-Ingredients-Spray-Mention-e2y5"),
     ("Fondations et traçabilité", "Étape 0.",
      "E0-Fondations E0-Polices E0-Trace-1 E0-Trace-2 E0-Trace-3 E0-Trace-4 E0-Trace-5 E0-Trace-6 E0-Trace-7 "
      "E0-Trace-8"),
