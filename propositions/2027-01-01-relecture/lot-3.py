@@ -2,8 +2,8 @@
 """Lot 3 de la relecture : les réglages, « Vos envois » et la ligne de la copie sous l'historique. Remarques 34 à 42. PROPOSITION tant que
 la porteuse ne l'a pas validé. Depuis la racine du dépôt :
   python3 -I propositions/2027-01-01-relecture/lot-3.py <dossier-des-planches> [--ecrire]
-Essai par défaut ; rien n'est écrit si une seule planche ne correspond pas. 19 planches : E5-Reglages* (4), E5-Envois* (3) et les 12 qui
-portent le gabarit de l'historique. Indépendant de lots-1-2.py : l'ordre n'importe pas."""
+Essai par défaut ; rien n'est écrit si une seule planche ne correspond pas. 25 planches : E5-Reglages* (4), E5-Envois* (3), les 12 qui
+portent le gabarit de l'historique et les 6 qui portent celui des politiques."""
 import glob, os, sys
 def un(s, a, b, n=1):
     if s.count(a) != n: raise ValueError(f'{s.count(a)} fois au lieu de {n} : {a[:70]}')
@@ -18,14 +18,20 @@ LIGNE = ('<a href="E5-Envois.dc.html" style="min-height: 44px; box-sizing: borde
   '<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">\n<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Vos envois</span>\n<span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Voir ou retirer ce que vous avez envoyé.</span>\n</span>\n'
   '<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="1.6" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>\n</a>')
 def reglages(s):
-    s = un(s, "Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé. Elle va sur votre compte Google.", "Pour retrouver votre historique si vous changez ou perdez votre téléphone. La copie est gardée sur votre compte Google.")
+    s = un(s, "Elle permet de retrouver l'historique si votre téléphone est perdu, volé ou cassé. Elle va sur votre compte Google.", "Pour retrouver votre historique si vous changez ou perdez votre téléphone.")
     s = un(s, ">Envoyer des statistiques d'utilisation</span>", ">Partager des chiffres d'utilisation</span>")
     s = un(s, "Des totaux, comme le nombre de scans. Jamais le nom d'un produit.", "Par exemple, le nombre de scans, pour repérer ce qui marche mal. Jamais le nom d'un produit.")
     s = un(s, "Pour nous aider à la corriger. Jamais le nom d'un produit.", "Si l'application se bloque, Ficolia reçoit une description du problème. Jamais le nom d'un produit.")
     s = coupe(s, '<div style="padding: 12px 14px; border: 1.5px dashed #6E5A6B; border-radius: 16px; font-size: 15px; line-height: 1.4; color: #6E5A6B">[Retirer un envoi', '</div>', LIGNE)
     s = un(s, "Effacer l'historique n'efface pas vos envois de nos serveurs. Ensuite, vous ne pourrez plus les retirer depuis l'application : il faudra nous écrire.", "Ce que vous avez déjà envoyé à Ficolia n'est pas effacé. Pour retirer un envoi, <span style=\"white-space: nowrap\">faites-le</span> avant.")
-    s = un(s, "La copie s'efface à la prochaine sauvegarde du téléphone. Ne désinstallez pas l'application avant.", "La copie sur votre compte Google s'effacera à la prochaine sauvegarde du téléphone. D'ici là, gardez l'application installée.")
+    s = coupe(s, '<sc-if value="{{copieAllumee}}"', '</sc-if>\n', '')
     return un(s, "L'historique est effacé.</p>", "L'historique est effacé. Pour retirer un envoi, écrivez-nous depuis le menu.</p>")
+# La copie sur le compte Google : « à retirer à placer seulement dans une des politiques » (porteuse, 01/01).
+STATS = "[Statistiques d'utilisation : les totaux envoyés et la raison de chacun (25 compteurs, liste du 14/12) — à rédiger avec la politique]</div>\n"
+def politique(s):
+    return un(s, STATS, STATS + '<section style="display: flex; flex-direction: column; gap: 6px">\n<h2 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.3">La copie de l\'historique</h2>\n'
+      + P("La copie est gardée sur votre compte Google.") + P("Si vous effacez l'historique, la copie s'effacera à la prochaine sauvegarde du téléphone. D'ici là, gardez l'application installée.")
+      + '<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>\n</section>\n')
 def envois(s):
     SEULE = "Seule une photo de l'emballage peut être gardée."
     DIV, FIN = '<div style="display: flex; flex-direction: column; gap: 6px">\n<p id="ev-garde', '</ul>\n</div>\n'
@@ -42,7 +48,8 @@ def historique(s): return coupe(s, COPIE, "Voir ce réglage</a>\n</sc-if>\n</div
 def main():
     d, neuf, err = sys.argv[1], {}, []
     H = [f for f in sorted(glob.glob(d + '/*.dc.html')) if COPIE in open(f, encoding='utf-8').read()]
-    for F, n, regle in ((sorted(glob.glob(d + '/E5-Reglages*.dc.html')), 4, reglages), (sorted(glob.glob(d + '/E5-Envois*.dc.html')), 3, envois), (H, 12, historique)):
+    C = [f for f in sorted(glob.glob(d + '/E6-*.dc.html')) if STATS in open(f, encoding='utf-8').read()]
+    for F, n, regle in ((C, 6, politique), (sorted(glob.glob(d + '/E5-Reglages*.dc.html')), 4, reglages), (sorted(glob.glob(d + '/E5-Envois*.dc.html')), 3, envois), (H, 12, historique)):
         if len(F) != n: err.append(f'{regle.__name__} : {len(F)} planches au lieu de {n}')
         for f in F:
             try: neuf[f] = regle(open(f, encoding='utf-8', newline='').read())
