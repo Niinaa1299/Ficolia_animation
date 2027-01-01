@@ -49,8 +49,8 @@ RUBRIQUES = [
      "E3-SansVerdict-Inconnu E3-SansVerdict-NonEvalue E3-SansVerdict-PasCosmetique E3-SansVerdict-Frontiere "
      "E3-SansVerdict-ListeAbsente E3-SansVerdict-Service E3-SansVerdict-PauseCatalogue E3-SansVerdict-PauseCatalogueAttente E3-SansVerdict-ReseauCatalogue E3-SansVerdict-ReseauCatalogueAttente E3-SansVerdict-CatalogueEchec E3-SansVerdict-CatalogueEchecAttente E3-SansVerdict-Attente E5-SansVerdict-Recherche "
      "E5-SansVerdict-Faible"),
-    ("Huile essentielle pure", "Au plancher et hors plancher (étape 7).",
-     "E7-NonEvalue E7-Produit E7-Verdict E7-Allaitement E7-Fiche"),
+    ("Huile essentielle pure", "Au plancher (étape 7).",
+     "E7-NonEvalue"),
     ("Rechercher", "Par nom, puis le produit trouvé ; les deux produits du parcours principal.",
      "E2-Recherche E2-Recherche-Resultats E2-Recherche-Aucun E2-Recherche-SansCatalogue "
      "E2-Produit E2-Verdict E2-Ingredients E2-Allaitement E2-Ingredients-Allaitement E2-Produit-Gel "
@@ -90,9 +90,9 @@ RUBRIQUES = [
      "E1-Ingredients-Idee1-q8l8 E1-Ingredients-Idee2-t2z0 E1-Ingredients-Idee4-k9w6 E1-Ingredients-Idee5-x1k4 E5-Echelle-Cercles "
      "E5-Echelle-Barre-p3e0 E5-Echelle-Paliers-g2x6 E5-Echelle-Curseur-l9g9 E5-Echelle-Jauge-e4u2 E5-Info-Bas-N1-p0y6 E5-Info-Bas-N4-p2h1 "
      "E5-Info-Libelle-N1-s1v8 E5-Info-Entete-N3-g9g1 E5-Info-Volet-N1"),
-    ("Traces datées · « CADUC »", "Gardées pour mémoire, sous le titre « CADUC » de la page Ligne allaitement.",
+    ("Traces datées · « CADUC »", "Gardées pour mémoire, dans la page « Ecrans caducs ».",
      "EA-Verdict-Lait-Drapeau-z8f9 EA-Verdict-Gel-Icones-d7b2 EA-Verdict-Baume-RenvoiLien-i7c3 EA-Verdict-Renvoi-Panneau-b4x8 "
-     "EA-Verdict-Renvoi-Rond-r6z4 EA-Verdict-Renvoi-Photo-l9n9 EA-Ingredients-Spray-Mention-e2y5"),
+     "EA-Verdict-Renvoi-Rond-r6z4 EA-Verdict-Renvoi-Photo-l9n9 EA-Ingredients-Spray-Mention-e2y5 E7-Produit E7-Verdict E7-Allaitement E7-Fiche"),
     ("Fondations et traçabilité", "Étape 0.",
      "E0-Fondations E0-Polices E0-Trace-1 E0-Trace-2 E0-Trace-3 E0-Trace-4 E0-Trace-5 E0-Trace-6 E0-Trace-7 "
      "E0-Trace-8"),

@@ -1867,20 +1867,20 @@
     "E7-Allaitement.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-7",
+      "page": "page-n250lu",
       "title": "Hors plancher (30/10) · Huile essentielle pure · allaitement, écran d'attente",
       "w": 390,
-      "x": 940,
-      "y": 0
+      "x": 2412,
+      "y": -173
     },
     "E7-Fiche.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-7",
+      "page": "page-n250lu",
       "title": "Hors plancher (30/10) · Huile essentielle pure · liste d'ingrédients (17/10)",
       "w": 390,
-      "x": 1410,
-      "y": 0
+      "x": 2882,
+      "y": -173
     },
     "E7-NonEvalue.dc.html": {
       "h": 844,
@@ -1894,20 +1894,20 @@
     "E7-Produit.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-7",
+      "page": "page-n250lu",
       "title": "Hors plancher (30/10) · Huile essentielle pure · écran produit",
       "w": 390,
-      "x": 0,
-      "y": 0
+      "x": 1472,
+      "y": -173
     },
     "E7-Verdict.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-7",
+      "page": "page-n250lu",
       "title": "Hors plancher (30/10) · Huile essentielle pure · verdict grossesse (niveau 4, par précaution)",
       "w": 390,
-      "x": 470,
-      "y": 0
+      "x": 1942,
+      "y": -173
     },
     "EA-Ingredients-Baume.dc.html": {
       "h": 844,
@@ -2124,6 +2124,15 @@
       "w": 390,
       "x": 1410,
       "y": 964
+    },
+    "E5-Echelle-Cercles.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "page-n250lu",
+      "title": "Échelle · variante A, cercles à côté du nom",
+      "w": 390,
+      "x": -878,
+      "y": 1006
     }
   },
   "createdOnFiles": {
@@ -2371,6 +2380,7 @@
     "E1-Ingredients-Idee2-t2z0.dc.html",
     "E1-Ingredients-Idee4-k9w6.dc.html",
     "E1-Ingredients-Idee5-x1k4.dc.html",
+    "E5-Echelle-Cercles.dc.html",
     "E5-Echelle-Barre-p3e0.dc.html",
     "E5-Echelle-Paliers-g2x6.dc.html",
     "E5-Echelle-Curseur-l9g9.dc.html",
