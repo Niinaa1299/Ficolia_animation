@@ -25,3 +25,7 @@ Le bas des formulaires change (ta demande du 30/12, JU-7.9 : une ligne par cas, 
 - **Pour** : on ne peut pas envoyer sans être passé devant le lien et les cinq numéros.
 - **Contre** : à l'ouverture d'un signalement, les numéros ne se voient qu'en partie, et « Envoyer » demande de défiler (157 à 243 px).
 - Essayé : mesures sur quatre écrans, envoi d'un signalement. Reste à faire si elle est choisie : contrôle complet, petit téléphone, clavier ouvert (vrai téléphone).
+
+## 01/01/2027 : le point 1 est en pause
+
+Dans la session de l'architecture, à « Tu valides la phrase de « Message envoyé » ? », tu as répondu : « non c'est trop lourd, je n'aime pas du tout le rendu. » L'autre session le lit comme un refus de tout le rendu du 30/12, numéros d'aide compris. À confirmer par toi : la question ne portait que sur « Message envoyé ». Un dessin plus léger est en cours là-bas : `aide.py` ne s'intègre pas. La capture 3 est bâtie sur ce bas d'écran : elle sera refaite sur le dessin choisi, si le lien ou le champ du message restent cachés. « Réaction à un produit » (point 2) prendra ce même dessin. Seule la phrase de la palette (point 3) n'en dépend pas.
