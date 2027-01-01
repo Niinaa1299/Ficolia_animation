@@ -14,7 +14,7 @@ def photo(nom, sortie):
     # 25 : l'encadré devient une ligne et un lien (les deux formes du gabarit)
     def bloc(texte): return ('<div style="flex-shrink: 0; margin: 10px 24px 0 24px; display: flex; flex-direction: column; gap: 2px">\n'
         f'<p style="margin: 0; font-size: 16px; line-height: 1.45; text-wrap: pretty">{texte}</p>\n{LIEN}\n{ETIQ}</div>\n</sc-if>\n')
-    for cle, texte in (('standalone', 'Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à {{verbeProduit}} ce produit, puis sont effacées.'), ('fromSignal', 'Vos photos servent à corriger les informations du produit, puis sont effacées.')):
+    for cle, texte in (('standalone', 'Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à {{verbeProduit}} ce produit.'), ('fromSignal', 'Vos photos servent à corriger les informations du produit.')):
         k = s.index('<div style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1.5px solid #2B5C8F', s.index('{{' + cle + '}}', s.index('Posez le produit et photographiez-le seul')))
         f = s.index('</div>\n</div>\n</sc-if>\n', k) + len('</div>\n</div>\n</sc-if>\n'); s = s[:k] + bloc(texte) + s[f:]
     s = tous(s, '>La face avant du produit<', '>Le devant du produit<', s.count('>La face avant du produit<'))
@@ -26,7 +26,7 @@ for n, o in (('E4-Photo-SignalementProduit', 'l1-avant-photos'), ('E4-Photo-Face
 # Le signalement, photos jointes
 s = lit('E4-Signalement-ProduitJointes')
 k = s.index('<div style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1.5px solid #2B5C8F', s.index('e4-msg-aide')); f = s.index('</sc-if>\n</div>\n</div>\n</div>\n', s.index('{{texteDuree}}')) + len('</sc-if>\n</div>\n</div>\n')
-FIN = ("<div style=\"flex-shrink: 0; margin: 14px 24px 0 24px; display: flex; flex-direction: column\">\n<p style=\"margin: 0; font-size: 14px; line-height: 1.4; color: #6E5A6B; text-wrap: pretty\">Une photo de l'emballage seul peut être gardée, même si vous retirez votre envoi.</p>\n" + LIEN + "\n</div>\n")
+FIN = '<div style="flex-shrink: 0; margin: 8px 24px 0 24px; display: flex; flex-direction: column">\n' + LIEN + '\n</div>\n'
 s = s[:k] + FIN + s[f:]
 s = tous(s, 'En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué avant de les prendre.', "En envoyant vos photos, vous acceptez que Ficolia les utilise.", 1)
 s = re.sub(r'<p style="[^"]*">Les messages ne sont pas lus tout de suite\.</p>\n(<button type="button" sc-camel-on-click="\{\{ouvrirAide\}\}".*?</button>)',
