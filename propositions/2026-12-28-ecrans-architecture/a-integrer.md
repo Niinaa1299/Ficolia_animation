@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 01/01/2027 : les §1 à §10 sont intégrés. Le §11 est REFUSÉ dans ce rendu : ne pas l'intégrer.** Cette session ne modifie aucune planche existante.
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 01/01/2027 : les §1 à §10 sont intégrés. Dernier lot pour finir `PR-3.14`, dessiné à la demande de la porteuse : le §11, numéros d'aide en volet et désinstallation (27 planches), et le §12, allaitement d'une palette et d'un kit (4 planches nouvelles, 2 modifiées). Elle relit les captures : attendre son accord avant d'intégrer.** Cette session ne modifie aucune planche existante.
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -124,7 +124,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration** : rien à passer. `aide.py` est refusé dans ce rendu (§11).
+**Ordre d'intégration**, après son accord : `aide.py adapter <dossier> --ecrire` et `allaitement-listes.py adapter <dossier> --ecrire`, dans l'ordre qu'on veut. Essayés sur les 234 planches du dépôt : aucune refusée.
 
 ## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
@@ -213,23 +213,31 @@ Un même lien, à trois endroits, vers la politique de confidentialité (pas enc
 - **Le signalement** (« Faire les deux », 29/12) : le même lien sur le formulaire (19 planches) ; avant les photos d'un signalement, « Ficolia utilise vos photos pour corriger la fiche, puis les efface. » remplace « Vos photos servent à corriger la fiche, puis sont effacées. », qui ne disait pas qui est responsable.
 - **Le formulaire en court** (« Raccourcir ce texte », 29/12) : « Ficolia utilise votre signalement pour corriger la fiche, puis l'efface. », puis « Vous ne recevrez pas de réponse. », inchangé. La durée part dans la politique de confidentialité ; le retrait reste dit à la fin de l'envoi.
 
-## 11. Quatre retouches venues de l'analyse d'impact (30/12) — **rendu refusé, ne pas intégrer**
+## 11. Numéros d'aide dans un volet, et désinstallation — dessiné le 01/01, **à relire par la porteuse**
 
-**Sa réponse** (01/01/2027), à « Tu valides la phrase de « Message envoyé » ? » : « non c'est trop lourd, je n'aime pas du tout le rendu. » Lu : la phrase du point 4 est écartée, et le rendu est à refaire, plus léger. À préciser avec elle : les points 1 à 3 étaient décidés sur le fond.
+Source : JU-7.9, version 10, §26. Le rendu du 30/12 (une ligne par cas au-dessus d'« Envoyer ») est **refusé** le 01/01 : « non c'est trop lourd, je n'aime pas du tout le rendu. » Puis, à « Ce qui manque pour la finir » : « vas y fait tout ». `aide.py adapter`, 27 planches. Captures : `aide-1-numeros.png`, `aide-2-effacer.png`.
 
-Source : JU-7.9, version 10, §26. `aide.py adapter`, 27 planches, aucune refusée. Captures : `aide-1-numeros.png`, `aide-2-textes.png`.
+- **« Nous écrire » (4) et signalement (19)**, au-dessus du bouton d'envoi : « Les messages ne sont pas lus tout de suite. », puis un lien, « Besoin d'aide maintenant ? » (PROPOSITION). Il ouvre un volet : « En cas d'urgence », 15 ou 112 ; « En cas de détresse », « Gratuit, jour et nuit », 3114 ; « En cas de violences », « 119 si vous avez moins de 18 ans », 3919 ou 119. Les mots sont les siens, disposés en lignes.
+- **Les numéros** : 64 × 48 px au moins. Un appui ouvre le téléphone, numéro déjà écrit ; l'appel ne part pas tout seul.
+- **« Effacer l'historique ? »** (4 planches de réglages) : « Ne désinstallez pas l'application avant. », copie activée seulement.
+- **Abandonnée** : la phrase de « Message envoyé » sur les mots de passe et les paiements.
+- **Essayé** : ouvrir, fermer, message gardé ; 390 × 844, 360 × 640, texte du volet à 200 % (il défile) ; rien ne déborde.
+- **Effet utile** : sur « Nous écrire », le lien vers les données et les droits se voit maintenant en entier à l'ouverture. Sur le signalement, il reste sous le pli.
+- **Limite** : un appui de plus pour voir les numéros. Révise la décision du 28/12 (numéros au-dessus du bouton) et celle du 29/12 (trois boutons).
 
-1. **Au-dessus du bouton d'envoi**, « Nous écrire » (4) et signalement (19), une ligne par cas : « Les messages ne sont pas lus tout de suite. / En cas d'urgence : 15 ou 112. / En cas de détresse : 3114, gratuit, jour et nuit. / En cas de violences : 3919, ou 119 si vous avez moins de 18 ans. » « Besoin d'aide maintenant ?… » et les trois boutons partent.
-2. **Les cinq numéros** : zones de 56 × 48 px au moins. Un appui ouvre le téléphone, numéro déjà écrit ; l'appel ne part pas tout seul.
-3. **« Effacer l'historique ? »** (4 planches de réglages) : « Ne désinstallez pas l'application avant. », dans le même bloc que la phrase sur la copie, donc seulement copie activée.
-4. **« Message envoyé »**, PROPOSITION : « Dans ses e-mails, Ficolia ne demande jamais de mot de passe ni de paiement. »
+## 12. Le verdict allaitement d'une palette et d'un kit (`TE28-D19`, `TE28-D34`) — dessiné le 01/01, **à relire par la porteuse**
 
-**Essayé** : copie allumée et éteinte ; en 390 × 844, en 360 × 640 et en texte à 200 %, rien ne déborde, le formulaire garde au moins 300 px ; aucune erreur, aucun lien cassé.
+La ligne « Allaitement » menait à un lait corps d'exemple. `allaitement-listes.py`. Capture : `allaitement-listes.png`.
 
-**Limite** : le bas de l'écran prend environ 100 px de plus. En 390 × 844, à l'ouverture, le champ du message d'un signalement est presque caché, et le lien vers les données et les droits passe sous le pli sur les deux formulaires. Sur un petit téléphone, le bouton aussi. Les images de `2026-12-29-petites-corrections` (place de ce lien) sont à refaire avec ce nouveau bas.
-**Pas touché** : le 15 et le 112 de la branche « réaction », en liens dans la phrase (point 2 des petites corrections).
+- **Planches créées sur cette branche**, page Étape 3, à côté de celles de la grossesse : `E3-Allaitement-Palette`, `E3-Allaitement-PaletteListe`, `E3-Allaitement-Kit`, `E3-Allaitement-KitListe`. À ajouter à `canvas.json`, à `noms.json` et au plan.
+- **`adapter`** : `E3-Produit-Palette` et `E3-Produit-Kit` y mènent ; l'étiquette « mène à un exemple » part.
+- **Même modèle que la grossesse** : en haut, le niveau de la liste la plus défavorable ; une ligne par liste. Phrases de la ligne allaitement. Niveaux fictifs, les mêmes qu'en grossesse.
+- **« Produit parfumé »** : la case d'`E1-Allaitement`, sur une liste jaune qui contient du parfum. Rien sur le mamelon : cette case ne vaut que pour les soins du corps.
+- **Essayé** : du produit à chaque liste, aux ingrédients, au signalement, et retour. Aucune erreur.
+- **Dépend d'un choix ouvert** : la fin de phrase d'une teinte de palette et la raison de la coloration (petites corrections, point 3 ; toxicologue). À appliquer aussi à ces quatre planches.
+- **Limite** : les ingrédients ouverts sont ceux d'un produit d'exemple, comme en grossesse.
 
-## 12. Repéré le 28/12 au soir, pas encore traité
+## 13. Repéré le 28/12 au soir, pas encore traité
 
 Décidé, dans le fichier de fin de TE-2.12 :
 - **La question du type de produit** sort du lancement (`TE28-D37`) : les planches `E3-Question*` restent, pour après. Leurs liens depuis la recherche sont à revoir.

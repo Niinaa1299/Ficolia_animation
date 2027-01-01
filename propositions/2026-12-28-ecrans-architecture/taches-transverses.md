@@ -39,7 +39,7 @@
 | 15 | Photos ou signalement en attente depuis sept jours : ils s'effacent, et l'écran le dit | architecture, §9.2.1 | proposé |
 | 16 | Dire une fois, dans « Vos envois », qu'un retrait en attente a abouti | JU-7.9, §17.4, règle 4 | proposé |
 | 17 | Les textes sur la copie de l'historique, dont un ajout à « Effacer l'historique ? » | JU-7.9, version 4, §19.8 | **fait**, intégré le 29/12 |
-| 18 | Le verdict allaitement d'une palette et d'un kit : il mène aujourd'hui à un exemple | `TE28-D19` | à faire |
+| 18 | Le verdict allaitement d'une palette et d'un kit | `TE28-D19` | dessiné le 01/01, à relire par la porteuse, puis à intégrer |
 
 ## 4. Textes (séance des textes ; `CT-3.6`, liste des textes)
 
@@ -84,7 +84,7 @@
 
 | N° | À inscrire ou à annoter |
 | --- | --- |
-| 38 | Les décisions `EA-D1` à `EA-D26` (fichier de travail de cette session, à l'archive) |
+| 38 | Les décisions `EA-D1` à `EA-D27` (fichier de travail de cette session, à l'archive) |
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |
@@ -129,6 +129,7 @@
 | 65 | Numéros d'aide : ouvrir le téléphone avec le numéro écrit, sans lancer l'appel ; à vérifier aussi sur iPhone | développement ; essai sur un vrai téléphone |
 | 66 | Clavier ouvert, les numéros d'aide et le bouton ne doivent pas cacher le champ où l'on écrit | développement ; essai sur un petit téléphone |
 | 67 | « Ne désinstallez pas l'application avant. » : vérifier que la copie s'efface bien à la sauvegarde suivante | essai (`TE-5.10`) |
+| 68 | Lexique, « Réaction à un produit » et réponse automatique : y reprendre les mêmes numéros (3919 et 119 compris) ? | séance des retouches, JU-7.9 (`JU79-P40`) |
 
 ## Par où commencer
 
