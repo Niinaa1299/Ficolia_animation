@@ -12,6 +12,10 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 22 h 15 UTC : lot 31 de la relecture, la garantie sur les produits revient dans les réglages** (`lot-31.py`, commit `667a3d7`, 4 planches `E5-Reglages*`)
+- « ne la retire pas mais reformule la avec un ton plus doux mais concis » (porteuse, 21 h 47 UTC, fil `9038bc82`) : « Vos produits n'y figurent pas. » (PROPOSITION) à la fin des deux réglages, chiffres d'utilisation et rapport en cas d'erreur. Remplace le retrait du lot 22 : l'ajout dans la politique n'est plus nécessaire pour cette raison.
+- **À tenir dans le code, et à relire par l'avocat** : la phrase n'est vraie pour le rapport d'erreur que si le code-barres, le nom du produit et le texte d'une recherche en sont retirés avant l'envoi.
+
 **Mise à jour du 01/01/2027, 22 h 10 UTC : lot 30 de la relecture, deux sections de plus dans la politique de confidentialité** (`lot-30.py`, commit `5af2400`, 6 planches `E6-*`)
 - « Quand vous retirez un envoi » et « Quand vous nous écrivez » (titres, PROPOSITION), avec les phrases retirées des écrans, celles du 29/12. Accords de la porteuse : « ok go » (21 h 45 UTC, fil `d17b8b6f`) et « ok » (21 h 45 UTC, fil `e1203e47`). Validés aussi : la version courte de « Retirer cet envoi ? » et la présentation de « Nous écrire ».
 - **Avocat**, trois écarts à lever :
