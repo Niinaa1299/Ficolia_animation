@@ -11,6 +11,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 **Mise à jour du 01/01/2027, 20 h 55 UTC : lot 13 de la relecture, « Signaler une erreur » d'un seul tenant**
 - **Lot 13** (`lot-13.py`, commit `8511327`, remarque 27, fil `b6d7fe88` : « le badeau fixe en bas d'écran + la ligne d'avertissement = écran pas joli aucun lien d'ensemble ») : plus de bas d'écran fixe, 19 planches `E4-Signalement*`. « Numéros d'urgence » reste visible sans défiler partout où il l'était (mesuré à 390 × 844) ; sur un petit téléphone, il faut défiler, comme avant. Mise en page à confirmer par elle.
 - **Au passage** : à 200 %, « Changer » sortait de son cadre ; il passe à la ligne.
+- **R3** : « La connexion internet est lente : le verdict se mettra à jour dès que possible. » (porteuse, `E3-Verdict-Actualiser`), mis aussi dans les 8 copies du même écran.
 - **R3** : « Photographiez en entier la face avant du produit. » et « Photographiez de près toute la liste. Si besoin, prenez plusieurs photos. » (porteuse, `E4-Photo-Face` et `-Ingredients`), mis aussi dans les 11 autres copies du parcours. Le titre de l'écran dit encore « Devant du produit ».
 
 **Mise à jour du 01/01/2027, 20 h 45 UTC : lots 10, 11 et 12 de la relecture**
