@@ -57,7 +57,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <span style="font-size: {{fs.row}}; font-weight: 700; line-height: 1.25">Lait corps nourrissant</span>
 <span style="font-size: {{fs.small}}; line-height: 1.3; color: #6E5A6B">Marque exemple · 250 ml</span>
 </div>
-<div role="img" aria-label="Niveau {{rang}} sur 4" style="width: 76px; flex-shrink: 0; display: flex; justify-content: center">
+<div role="img" aria-label="Niveau {{rang}} sur 4" style="width: 76px; flex-shrink: 0; display: flex; justify-content: center; position: relative; z-index: {{echelleZ}}; border-radius: 14px; background: #FFFFFF; box-shadow: {{echelleHalo}}">
 <svg width="76" height="40" sc-camel-view-box="0 0 104 54" aria-hidden="true">
 <path d="{{s.d1}}" fill="{{s.f1}}" stroke="{{s.k1}}" stroke-width="{{s.w1}}" stroke-linejoin="round"></path>
 <path d="{{s.d2}}" fill="{{s.f2}}" stroke="{{s.k2}}" stroke-width="{{s.w2}}" stroke-linejoin="round"></path>
@@ -196,15 +196,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </div>
 </sc-if>
 <sc-if value="{{aideInfo}}" hint-placeholder-val="{{ true }}">
-<div role="note" aria-label="Conseil" style="position: absolute; z-index: 5; left: {{bulle.left}}px; bottom: calc({{bulle.bottom}}px + var(--vt-h, 844px) - 844px + clamp(0px, 844px - var(--vt-h, 844px), 45px)); width: 260px; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
+<button type="button" tabindex="-1" sc-camel-on-click="{{fermerAide}}" aria-label="Fermer le conseil" style="position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(30,26,30,0.38); cursor: pointer; transform: none"></button>
+<div role="note" aria-label="Conseil" style="position: absolute; z-index: 5; right: {{bulle.right}}px; top: calc({{bulle.top}}px - clamp(0px, 844px - var(--vt-h, 844px), 45px)); width: 260px; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4; text-wrap: pretty">{{texteInfo}}</p>
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px">
 <sc-if value="{{aideStatut}}" hint-placeholder-val="{{ true }}">
 <span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
 </sc-if>
 <button type="button" sc-camel-on-click="{{fermerAide}}" style="margin-left: auto; min-height: 44px; padding: 0 18px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Compris</button>
 </div>
-<span aria-hidden="true" style="position: absolute; left: {{bulle.pointe}}px; bottom: -8px; width: 14px; height: 14px; box-sizing: border-box; background: #FFFFFF; border-right: 1px solid #E7E1DA; border-bottom: 1px solid #E7E1DA; transform: rotate(45deg)"></span>
+<span aria-hidden="true" style="position: absolute; right: {{bulle.pointe}}px; top: -8px; width: 14px; height: 14px; box-sizing: border-box; background: #FFFFFF; border-left: 1px solid #E7E1DA; border-top: 1px solid #E7E1DA; transform: rotate(45deg)"></span>
 </div>
 </sc-if>
 </div>
@@ -298,7 +299,7 @@ class Component extends DCLogic {
       openInfo: function () { self.setState({ info: true, closed: false }); },
       // La phrase du « i » (porteuse, 29/12 : « parfait »). Le niveau 4 garde l'ancienne : un ingrédient noté 4 donne 4 dans tous les produits.
       volet: { intro: i === 3 ? "Ce niveau porte sur la composition, dans ce type de produit." : "Le niveau dépend des ingrédients, mais aussi du produit. Un même ingrédient compte moins dans un gel douche, qu'on rince, que dans un lait corps, qui reste sur la peau.",
-        titre: LIB[i], niveau: NIV[i] || '', couleur: (NIV[i] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: i >= 1 }
+        titre: i === 3 ? "D'où vient ce niveau" : 'Pourquoi ce niveau dépend du produit', niveau: NIV[i] || '', couleur: (NIV[i] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: i >= 1 }
     };
   }
   renderVals() {
@@ -377,12 +378,13 @@ class Component extends DCLogic {
     v.aideInfo = this.props.aide !== false && !st.aideVue && !v.showAlert && !st.info && !st.closed;
     v.aideStatut = this.props.statuts !== false;
     var echelle = this.props.cible === "L'échelle (deuxième verdict)";
-    v.bulle = echelle ? { left: 110, bottom: 555, pointe: 206 } : { left: 118, bottom: 482, pointe: 229 };
+    v.bulle = echelle ? { right: 20, top: 324, pointe: 40 } : { right: 12, top: 392, pointe: 17 }; // sous l'échelle (remarque 4, 01/01)
     // Mesuré sur 844 px de haut. La version de test raccourcit l'écran du téléphone (--vt-h) : la bulle garde sa distance au
     // haut, où sont le « i » et l'échelle ; et, l'écran étant plus court que le contenu, le cadre de la photo s'y tasse
     // (jusqu'à 45 px), ce qui remonte le « i » et l'échelle d'autant (clamp). Sur le canevas, --vt-h n'existe pas : rien ne change.
     v.texteInfo = echelle ? (this.props.texteEchelle || "Ce repère se lit de gauche à droite : quatre niveaux, de « sans signal identifié » à « incompatible ».") : (this.props.texteInfo || "Touchez « i » pour comprendre ce niveau.");
     v.fermerAide = function () { self.setState({ aideVue: true }); };
+    v.echelleZ = v.aideInfo && echelle ? 5 : 'auto'; v.echelleHalo = v.aideInfo && echelle ? '0 0 0 8px #FFFFFF' : 'none';
     return v;
   }
 }
