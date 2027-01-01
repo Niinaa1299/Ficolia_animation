@@ -12,9 +12,23 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 23 h 45 UTC : la porteuse a terminé sa relecture du prototype** (« relecture terminée de mon côté. les écrans après le lancement et caducs ne sont pas à traiter maintenant », 23 h 22 UTC, session de relecture)
+- **En ligne** : toutes les corrections, lots 5 à 37. Le suivi remarque par remarque est sur la branche `claude/relecture-prototype` (commit `d1740af`, `propositions/2027-01-01-relecture/remarques.md`), **non fusionnée** : à faire seulement avec son accord (R6). « Clos sans autre retour » n'est pas un accord mot pour mot.
+- **Pas maintenant** : les pages « Après le lancement » et « Ecrans caducs ». Ne rien y corriger ni proposer. Leurs fils restent ouverts.
+- **Contrôle général après la relecture** (lecture seule, 210 écrans actifs, 390 × 844) : aucune erreur, liens bons, contraste bon. À 200 %, sept écrans coupés : `E3-Code-DeuxProduits`, `E3-Scan-Demande`, `E3-Scan-Reglages`, `E4-Photo-Envoyees`, `EA-Verdict-Baume-Incomplet`, `-Vert`, `-ZoneIncomplete`. Zones à toucher sous 48 px sur 179 écrans : pour le lot du style. Les textes « coupés » relevés sur le scanner, l'ouverture et les résultats sont des libellés réservés aux lecteurs d'écran. Ce n'est pas la seconde passe complète de `PR-3.7` (mots interdits et cohérence des copies non repassés), à faire une fois les libellés et les couleurs choisis.
+- **À trancher par elle, un par un** :
+  1. le panneau d'ingrédient (remarque 49) : l'étendre aux seize autres listes ? Essai prêt, **pas appliqué** : `propositions/2027-01-02-panneau-ingredient/` (`avant-apres.png`, `grossesse.py`, `allaitement.py`). Écart à tracer s'il est retenu : la source est à un geste (`D-53`) ;
+  2. 15 et 112 en boutons dans « Réaction à un produit » ;
+  3. la fin de phrase pour une teinte de palette ;
+  4. l'accroche de l'ouverture ;
+  5. « Qui évalue » ;
+  6. le style, A ou B, puis le lot du style.
+- **Autres sessions** : « libellés et couleurs du verdict » (`claude/libelles-couleurs`), « design et animations ». **Plus tard** : schémas des fiches.
+- **À faire relire** : avocat, toxicologue, sage-femme, selon les points notés lot par lot ci-dessous.
+
 **Mise à jour du 01/01/2027, 23 h 30 UTC : lot 37 de la relecture, la bulle d'aide de l'échelle est retirée** (`lot-37.py`, commit `d0e5928`, 5 planches)
 - « Retirer la bulle » (porteuse, 23 h 18 UTC, session de relecture) : le volet du « i » montre déjà les quatre niveaux. Le deuxième verdict mène au verdict ordinaire ; la bulle du « i », au premier verdict, et celles de l'historique et du menu ne changent pas. Limite, dite à la porteuse : sans toucher le « i », plus rien n'explique l'échelle.
-- `E1-Aide-Echelle`, que plus rien n'atteint, est **rangée dans « Ecrans caducs »**, pas supprimée (`canvas.json`, plan). Le rangement n'a pas été demandé par elle : à lui dire. Dans la tâche 3.6d, il ne reste que `E1-Aide-Info`.
+- `E1-Aide-Echelle`, que plus rien n'atteint, est **rangée dans « Ecrans caducs »**, pas supprimée (`canvas.json`, plan). Le rangement n'a pas été demandé par elle ; il lui a été dit. Dans la tâche 3.6d, il ne reste que `E1-Aide-Info`.
 - **Validé par elle** (« ok », 23 h 18 UTC, fil `53f71453`, d'après la session de relecture) : le texte du lot 36.
 
 **Mise à jour du 01/01/2027, 23 h 10 UTC : lots 35 et 36 de la relecture** (`lot-35.py`, `lot-36.py`, commit `18c19a0`, 60 planches)
@@ -66,12 +80,12 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Avocat et sage-femme** (`T-404`) : au signalement, les numéros viennent après le bouton. Ils se voient sans défiler sur un téléphone courant (390 × 844), sauf sur « Ce n'est pas le bon produit » ; sur un petit téléphone, il faut défiler partout.
 
 **Mise à jour du 01/01/2027, 21 h 50 UTC : lot 26 de la relecture, « Méthode » dans le volet du « i »** (`lot-26.py`, 56 planches)
-- « comme ça ? souligné de ctte manière ? j'aime pas trop » (porteuse, 21 h 31 UTC, sur `E3-Verdict-Kit`) : le lien devient une ligne avec une flèche, sans soulignement, comme « Numéros d'urgence » et « Source ». Même destination. **À confirmer par elle** ; les autres liens soulignés attendent sa réponse.
+- « comme ça ? souligné de ctte manière ? j'aime pas trop » (porteuse, 21 h 31 UTC, sur `E3-Verdict-Kit`) : le lien devient une ligne avec une flèche, sans soulignement, comme « Numéros d'urgence » et « Source ». Même destination. Confirmé depuis (lot 33).
 
 **Mise à jour du 01/01/2027, 21 h 45 UTC : lot 25 de la relecture, « Signaler une erreur » comme « Nous écrire »** (`lot-25.py`, commit `2718b94`, 19 planches)
 - « ok applique ce changement aux écrans concernés » (porteuse, fil `3ec0b5ab`, 21 h 28 UTC) : **valide « Nous écrire »** (lot 23) et l'étend au signalement. « Numéros d'urgence » passe en haut, dans une carte à part du produit ; en bas, « Envoyer » puis « Vos données et vos droits ».
 - Place des numéros au signalement : remplacée le même soir (lot 27, ci-dessus).
-- **R3** : dans le volet du « i » de `E3-Verdict-Kit`, la porteuse a réuni les deux derniers paragraphes. Gardé tel quel. **À voir avec elle** : faire pareil dans les autres volets du « i » ? (Sur cette planche, le texte déplacé ne s'affiche plus au niveau 1, réglage non montré.)
+- **R3** : dans le volet du « i » de `E3-Verdict-Kit`, la porteuse a réuni les deux derniers paragraphes. Gardé tel quel. Sans objet depuis le lot 35, qui remplace ce volet.
 
 **Mise à jour du 01/01/2027, 21 h 40 UTC : lot 24 de la relecture, panneau d'un ingrédient** (`lot-24.py`, commit `9ef968e`, 1 planche : `EA-Ingredients-Baume`)
 - **Reprise de la remarque 49**, en pause : « met à jour » (porteuse, fil `b72bd23c`, 21 h 26 UTC), lu comme la fin de la pause. Nom, nom courant en petit gris, étiquette, fonction sans titre, « Pourquoi est-il signalé ? » (PROPOSITION) seulement si l'ingrédient l'est, une ligne par voie, source repliée. Chaque voie garde son résultat (`D-278`), « Non évalué » compris.
