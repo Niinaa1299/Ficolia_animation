@@ -8,6 +8,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 01/01/2027, 20 h 10 UTC : lot 4 de la relecture, dépôt et canevas** (« ok pour 17 et 15 » ; « publie tout sur le canevas pour que je puisse modifier directement sur l'artefact », dans la session de relecture ; `lot-4.py`, commit `6acff18`)
+- **32 planches** : verdict périmé, type de produit inconnu, ingrédient inconnu, type choisi, plusieurs versions, case de la tétée, évaluation incomplète. **Validées : remarques 15 et 17. Les autres (13, 16, 18, 23, 47, 48) sont des propositions, mises en ligne pour qu'elle les retouche elle-même.**
+- **Canevas à jour** : version `1798833631-115e`, 276 fichiers relus identiques au dépôt (commit `c641155`). C'est le point de comparaison du prochain R3.
+- **Nouvelle façon de travailler** : elle veut voir les prochains lots sur le canevas et les corriger sur place. R3 avant chaque envoi ; ses retouches passent avant les scripts.
+- **Restes repérés** : avec une connexion, « Verdict à mettre à jour » garde sa longue phrase ; le verdict dit encore « Le type de ce produit n'a pas été précisé. » et le lexique « n'a pas été reconnu », alors que les listes disent « inconnu » ; « Réseau trop faible. » et « Ficolia fait une pause. » ne sont pas dessinés.
+- **Relectures** : toxicologue (47, 48), avocat (18).
+
 **Mise à jour du 01/01/2027, 20 h UTC : lot 3 de la relecture, dépôt et canevas** (« Lot 3 et canevas, oui », dans la session de relecture ; `lot-3.py`, commit `41d3144`)
 - **25 planches** : `E5-Reglages*` (4), `E5-Envois*` (3), le gabarit de l'historique (12), celui des politiques (6). Remarques 34 à 42. Textes plus courts ; la ligne « Vos envois » remplace un texte d'attente ; la copie Google n'est plus dite que dans la politique de confidentialité.
 - **Canevas à jour** : version `1798833302-f7d7`, 276 fichiers relus identiques au dépôt. C'est le point de comparaison de la prochaine séance. Le lot 3 est parti le premier (`1798833213-90a7`), les lots 1 et 2 ensuite (« Mettre les lots 1 et 2 », sa réponse).
