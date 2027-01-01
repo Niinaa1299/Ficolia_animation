@@ -10,6 +10,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Mise à jour du 01/01/2027, 20 h 35 UTC : lot 8 de la relecture, dépôt et canevas** (même consigne de la porteuse)
 - **R3** : la porteuse a retiré à la main le lien « Ce que la liste ne dit pas » de `E1-Ingredients`. Gardé. **À lui demander** : le retirer aussi des 16 autres listes d'ingrédients ? Elle avait choisi ce lien (remarque 1, choix B) ; sans lui, les deux limites de l'avocat (CT34-P1, CT34-P2) ne se lisent plus que dans « À propos et méthode » : à dire à l'avocat (CT34-D2).
+- **R3, suite** : elle écrit « type de produit » au lieu de « type » dans `E3-Produit-TypeAPreciser`, `E3-Produit-TypeAutre` et `E3-QuestionSuggeree`. Gardé. **À lui demander** : l'étendre à `E3-Produit-Type`, `E3-QuestionSuggeree-Recherche`, `E3-Question`, `E3-Question-Recherche`, aux trois écrans de la liste collée, et aux états cachés des trois écrans retouchés ?
+- **Canevas** : version `1798834960-69ab`, identique au dépôt, point de comparaison du prochain R3. La porteuse retouche la page en direct : envoyer par petits groupes, chaque envoi sur la version du moment.
 - **Lot 8** (`lot-8.py`, commit `83e600f`, 39 planches) : caméra refusée (28, dessin validé), « Autoriser la caméra » garde l'ajout en cours ; « Terminer » à 200 % (30) ; voile derrière la bulle « Crevasses » (4).
 - **Propositions à lui faire confirmer** : « Ficolia ne connaît pas le type de ce produit. Sans lui, elle ne peut pas donner de verdict. » (17, 23), « La mise à jour se fait toute seule. » (15), et « pris en compte » étendu aux 14 autres verdicts allaitement (47).
 
