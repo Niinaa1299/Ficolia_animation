@@ -56,9 +56,6 @@ RUBRIQUES = [
      "E2-Produit E2-Verdict E2-Ingredients E2-Allaitement E2-Ingredients-Allaitement E2-Produit-Gel "
      "E2-Verdict-Gel E2-Ingredients-Gel E2-Allaitement-Gel E2-Ingredients-Allaitement-Gel "
      "E3-Question-Recherche E3-QuestionSuggeree-Recherche"),
-    ("Rechercher · liste d'ingrédients collée", "Pistes A et C (D-344, décisions 271 et 272).",
-     "E2-Recherche-ListeA E2-Recherche-ListeC E2-Liste-Coller E2-Liste-Type E2-Liste-Produit E2-Liste-Verdict "
-     "E2-Liste-Allaitement"),
     ("Le verdict à ses quatre niveaux", "Le même verdict grossesse, du niveau 1 au niveau 4.",
      "E2-Verdict-N1 E2-Verdict-N2 E2-Verdict-N3 E2-Verdict-N4"),
     ("Historique", "La liste, ses états, et les produits réévalués.",
@@ -86,6 +83,9 @@ RUBRIQUES = [
      "EA-Produit-Baume EA-Verdict-Baume-Jaune EA-Verdict-Baume-Vert EA-Verdict-Baume-ZoneIncomplete "
      "EA-Verdict-Baume-Incomplet EA-Ingredients-Baume EA-Produit-Spray EA-Verdict-Spray EA-Ingredients-Spray "
      "EA-Produit-Gel EA-Verdict-Gel EA-Ingredients-Gel"),
+    ("Après le lancement · liste d'ingrédients collée", "Hors du lancement (décidé le 01/01) ; parmi les premières fonctionnalités à ajouter ensuite.",
+     "E2-Recherche-ListeA E2-Recherche-ListeC E2-Liste-Coller E2-Liste-Type E2-Liste-Produit E2-Liste-Verdict "
+     "E2-Liste-Allaitement"),
     ("Variantes comparées · hors parcours", "Pistes mises côte à côte pour choisir ; aucun bouton n'y mène.",
      "E1-Ingredients-Idee1-q8l8 E1-Ingredients-Idee2-t2z0 E1-Ingredients-Idee4-k9w6 E1-Ingredients-Idee5-x1k4 E5-Echelle-Cercles "
      "E5-Echelle-Barre-p3e0 E5-Echelle-Paliers-g2x6 E5-Echelle-Curseur-l9g9 E5-Echelle-Jauge-e4u2 E5-Info-Bas-N1-p0y6 E5-Info-Bas-N4-p2h1 "
