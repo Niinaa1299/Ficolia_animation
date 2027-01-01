@@ -108,7 +108,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <span style="padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(0,0,0,0.16); background: {{ item.bg }}; color: {{ item.fg }}; font-size: 14px; font-weight: 700; line-height: 1.3">Détermine ce niveau</span>
 </sc-if>
 <sc-if value="{{ item.isNr }}" hint-placeholder-val="{{ false }}">
-<span style="margin-top: 4px; padding: 3px 10px; border-radius: 999px; border: 1px solid #6E5A6B; background: #FFFFFF; color: #6E5A6B; font-size: 14px; font-weight: 700; line-height: 1.3">Non reconnu</span>
+<span style="margin-top: 4px; padding: 3px 10px; border-radius: 999px; border: 1px solid #6E5A6B; background: #FFFFFF; color: #6E5A6B; font-size: 14px; font-weight: 700; line-height: 1.3">Inconnu de Ficolia</span>
 </sc-if>
 </span>
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
@@ -377,7 +377,7 @@ class Component extends DCLogic {
       sel.ncColor = it.courant.charAt(0) === '[' ? MUTED : INK;
       var t = it.type;
       if (t === 'nr') {
-        sel.isTexte = true; sel.f3 = "Cet ingrédient n'a pas été reconnu : sans lui, Ficolia ne peut pas donner de verdict."; sel.source = '[Aucune source : ingrédient non reconnu]';
+        sel.isTexte = true; sel.f3 = 'Ficolia ne connaît pas cet ingrédient. Sans lui, elle ne peut pas donner de verdict.'; sel.source = '[Aucune source : ingrédient non reconnu]';
       } else if (ev === 2 && t !== 'parfum') {
         sel.isTexte = true; sel.f3 = "Sans le type de ce produit, Ficolia ne peut pas évaluer cet ingrédient."; sel.source = PH.sourceVide;
       } else if (ev === 3 && t !== 'parfum') {
@@ -408,14 +408,14 @@ class Component extends DCLogic {
     return {
       isG: !allait, isA: allait, ligne: allait ? 'Allaitement' : 'Grossesse',
       // Sans verdict établi, un bandeau grisé dit pourquoi (porteuse, 01/11) ; les mots sont ceux de l'écran de verdict.
-      verdictLabel: !sansNiveau ? OPTS[i].replace(/^\d · /, '') : ['', 'Évaluation incomplète · ingrédient non reconnu', 'Évaluation incomplète · type de produit non précisé', "Verdict non affiché pour l'instant"][ev],
+      verdictLabel: !sansNiveau ? OPTS[i].replace(/^\d · /, '') : ['', 'Évaluation incomplète · ingrédient inconnu', 'Évaluation incomplète · type de produit inconnu', 'Verdict à mettre à jour'][ev],
       verdictBg: sansNiveau ? '#F1ECE4' : c.bg, verdictFg: sansNiveau ? '#321C31' : c.fg, showBand: !allait,
       isRince: rince, notRince: !rince,
       rang: String(i + 1), s: s,
       showDetLink: hasDet,
       rangLabel: sansNiveau ? 'Niveau non établi' : 'Niveau ' + (i + 1) + ' sur 4',
       noteEval: ev >= 2,
-      noteEvalTexte: ev === 2 ? "Le type de ce produit n'a pas été précisé : ses ingrédients sont listés sans évaluation." : ev === 3 ? "Ce verdict n'a pas été mis à jour par le téléphone depuis trop longtemps : les ingrédients sont listés sans évaluation." : '',
+      noteEvalTexte: ev === 2 ? 'Ingrédients sans évaluation' : ev === 3 ? 'Ingrédients sans évaluation' : '',
       items: items, dets: dets, detBg: c.bg,
       parf: ({
         "Pastille foncée (encre)": { bg: '#321C31', fg: '#FFFFFF', bord: '0', pad: '6px 12px 6px 10px', marge: '0', chev: '#FFFFFF' },
