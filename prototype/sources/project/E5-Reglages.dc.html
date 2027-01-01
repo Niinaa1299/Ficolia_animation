@@ -105,7 +105,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span id="e5-rapport-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Envoyer un rapport en cas d'erreur</span>
-<span id="e5-rapport-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Si l'application se bloque, Ficolia reçoit une description du problème. Vos produits n'y figurent pas.</span>
+<span id="e5-rapport-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Si l'application s'arrête ou ne répond plus, Ficolia reçoit une description du problème. Vos produits n'y figurent pas.</span>
 </div>
 <button type="button" role="switch" aria-checked="{{rapportChecked}}" aria-labelledby="e5-rapport-nom" aria-describedby="e5-rapport-aide" sc-camel-on-click="{{toggleRapport}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{srBorder}}; border-radius: 999px; background: {{srBg}}">
@@ -255,8 +255,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <h2 id="e5-effacer-titre" style="margin: 8px 0 0 0; font-size: 22px; font-weight: 700; line-height: 1.25">Effacer l'historique ?</h2>
 <p id="e5-effacer-texte" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Les produits consultés, leurs verdicts, les scans et les envois en attente seront retirés de ce téléphone.</p>
 <sc-if value="{{resteEnvoi}}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ce que vous avez déjà envoyé à Ficolia n'est pas effacé. Pour retirer un envoi, <span style="white-space: nowrap">faites-le</span> avant.</p>
-<a href="E5-Envois.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 17px; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px; margin: -6px 0">Voir vos envois</a>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Ce que vous avez déjà envoyé à Ficolia n'est pas effacé. Pour retirer un envoi, <span style="white-space: nowrap">faites-le</span> avant d'effacer l'historique.</p>
+<a href="E5-Envois.dc.html" style="min-height: 52px; box-sizing: border-box; padding: 8px 4px 8px 0; border-top: 1px solid #E7E1DA; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 17px; font-weight: 700; line-height: 1.3; color: #321C31; text-decoration: none"><span>Voir vos envois</span><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg></a>
 </sc-if>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
