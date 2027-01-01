@@ -1138,3 +1138,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lots 14 à 17** : photos qui se chevauchent, « Réaction à un produit » sans intertitres, phrase sur la lecture des messages hors du volet d'urgence, « Vos données et vos droits » sous « Envoyer ».
 - **01/01/2027, relecture, lot 18** : la bulle du « i » passe sous le « i », qui garde sa couleur.
 - **01/01/2027, relecture, lot 20** : « Devant du produit » devient « Face avant du produit ». Réaction à un produit, lien sur les données et bulle du « i » validés par la porteuse.
+- **01/01/2027, relecture, lots 21 et 22** : lien sur les données sous le bouton (photos, « Nous écrire ») ; « Jamais le nom d'un produit. » retiré des réglages. Schémas des fiches : plus tard, en session dédiée.
