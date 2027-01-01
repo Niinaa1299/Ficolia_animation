@@ -8,6 +8,12 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Décidé le 01/01/2027 : la liste collée sort du lancement** (« Liste collée on la sort au lancement, mais fera partie des premières fonctionnalités à ajouter après le lancement », dans la session de relecture) ; tranche ce point de `CA-6.2` (`T-640`)
+- **Sept planches** (`E2-Recherche-ListeA`, `-ListeC`, `E2-Liste-*`) rangées au dépôt dans une nouvelle page, « Après le lancement » (nom et page proposés par Claude, à confirmer). Rien n'est supprimé. Plan mis à jour. **Le canevas suivra au prochain envoi.**
+- **Écrans du lancement** : rien à changer. Le sélecteur « Par nom | Coller une liste » et le lien sont éteints dans la recherche (réglage « liste » à « Aucune ») ; aucun écran du lancement n'y mène.
+- **Premières fonctionnalités après le lancement** : 1. la liste collée. Avant de l'ajouter : trouver quoi afficher sans signal (brouillon écarté le 24/12), et appliquer les remarques 9, 10 et 11, déjà acceptées. Retouches de la porteuse sur `E2-Liste-Coller` et `-Type` à garder.
+- **À répercuter** : registre (`D-344`, décisions 271, 272 et 287, `CA-6.2`) ; question 272 à l'avocat (envoi du nom et de la marque), sans objet au lancement.
+
 **En attente (01/01/2027, 20 h 20 UTC) : lot 5 de la relecture** (`lot-5.py`, commit `2b3e6d2`, branche `claude/relecture-prototype` ; 91 planches ; remarques 1, 3, 12, 20 à 22, 33, 44, 46, 50)
 - Essayé sur une copie : 0 refus, 0 erreur, parcours joués. **Ni au dépôt ni sur le canevas** : accord demandé, car la porteuse n'a pas vu ce lot, et le volet du « i » (remarque 3) et le dessin de l'historique vide (33) ne sont pas validés. Capture : `propositions/2027-01-01-relecture/lot-5-a-valider.png`.
 - Défaut trouvé et corrigé : la bulle du soin des mamelons (46) coupait « Compris ». À passer juste après `lot-5.py` : `propositions/2027-01-01-relecture/bulle-apres-lot-5.py` (16 planches).
