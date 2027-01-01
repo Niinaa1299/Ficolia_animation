@@ -13,6 +13,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Coloration** : « 3 produits » ; volet du « i » : « Ce niveau est celui de la crème colorante, le produit le plus défavorable des trois. » (PROPOSITION).
 - **Lot 11** (`lot-11.py`, commit `82a98a7`, remarque 23, fil `c59cb217`) : « Verdict à mettre à jour » dit pourquoi et quoi faire, sans connexion ou avec une connexion lente (PROPOSITION). `E3-Verdict-Actualiser` devient le cas de la connexion lente. **Ouvert** : Ficolia en pause (pas de phrase) ; délai avant la mise en attente ; âge à partir duquel un verdict est trop ancien ; vérifier au développement que la mise à jour repart bien seule.
 - **Lot 12** (`lot-12.py`, commit `d49db21`, remarques 16 et 17, fils `ca7473f0` et `eb9f09cc`) : « Les ingrédients ci-dessous ne sont pas évalués. » (mots de la porteuse), dans le bandeau. À relire par la toxicologue. Limite : sur « Verdict à mettre à jour », ils l'ont été, mais l'évaluation est trop ancienne.
+- **R3** : la porteuse écrit « Photographier la liste d'ingrédients » sur le bouton de `E3-SansVerdict-ListeAbsente`. Gardé.
+- **Page « Étape 0 »** : les huit planches de traçabilité descendent (y 5320) ; le plan en recouvrait une.
 - **Plan** : 245 écrans ; hauteur portée à 5200 (il était coupé de 184 px en bas depuis l'envoi de 20 h 30).
 
 **Décidé le 01/01/2027, 20 h 22 UTC : la question du type de produit sort du lancement** (remarque 14, fil `070299be` : « plus tard = au meme moment que la liste collée : fonctionnalité a integrer la premire mise à jour de l'app »)
