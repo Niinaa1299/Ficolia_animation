@@ -16,7 +16,8 @@ T = [
  ("Un ingrédient de la liste n'a pas été reconnu. Sans lui, Ficolia ne peut pas donner de verdict.", INCONNU, None, None),
  ("'Évaluation incomplète · type de produit non précisé'", "'Évaluation incomplète · type de produit inconnu'", 3, 3),                     # 17
  ("\"Verdict non affiché pour l'instant\"][ev]", "'Verdict à mettre à jour'][ev]", 3, 3),                                                  # 16
- ('      noteEval: ev >= 2,', "      noteEval: false, // le bandeau dit déjà pourquoi il n'y a pas de verdict (remarques 16 et 17, 01/01)", 3, 3),
+ ("\"Le type de ce produit n'a pas été précisé : ses ingrédients sont listés sans évaluation.\"", "'Ingrédients sans évaluation'", 3, 3),         # 16 et 17 (D-113, B3)
+ ("\"Ce verdict n'a pas été mis à jour par le téléphone depuis trop longtemps : les ingrédients sont listés sans évaluation.\"", "'Ingrédients sans évaluation'", 3, 3),
  (">Verdict non affiché pour l'instant</h2>", '>Verdict à mettre à jour</h2>', 9, 9),                                                       # 23
  ("Ce verdict n'a pas été mis à jour par le téléphone depuis trop longtemps pour être affiché. La mise à jour demande une connexion internet.", 'Connectez-vous à internet.', 9, 9),
  ('color: #321C31">Phrase de la porteuse (09/12)</span>', 'color: #321C31">Proposition</span>', 9, 9),
