@@ -461,7 +461,7 @@ class Component extends DCLogic {
       listTop: (heads.length || hasParfum) ? '10px' : '10px',
       // Idée 5 à plat (porteuse, 30/10 et 01/11) : le verdict rappelé sous le produit, sur la couleur du niveau ;
       // évaluation incomplète : un bandeau grisé, avec son motif (porteuse, 01/11).
-      showBand: true, verdictLabel: !incomplet ? N[lvl].replace(/^\d · /, '') : (lvl === 4 ? 'Évaluation incomplète' : 'Évaluation incomplète pour la tétée'),
+      showBand: true, verdictLabel: !incomplet ? N[lvl].replace(/^\d · /, '') : (lvl === 4 ? 'Évaluation incomplète' : 'Évaluation incomplète · ingrédient non évalué'),
       verdictBg: incomplet ? '#F1ECE4' : c.bg, verdictFg: incomplet ? '#321C31' : c.fg,
       parf: { bg: 'transparent', fg: '#321C31', bord: '0', pad: '0 4px', marge: '-4px', chev: '#6E5A6B' },
       items: items, open: !!it, sel: sel,
