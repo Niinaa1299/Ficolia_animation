@@ -1,6 +1,6 @@
 # Libellés et couleurs du verdict (remarques 2 et 6 de la relecture)
 
-01/01/2027 (UTC). **Rien n'est appliqué : ni planche, ni canevas, ni registre.** D'abord les libellés, puis les couleurs après le choix de la porteuse.
+01/01/2027 (UTC). **Rien n'est appliqué : ni planche, ni canevas, ni registre.** Les couleurs d'abord, puis les libellés (ordre demandé par la porteuse).
 
 ## 1. Libellés : trois jeux (PROPOSITIONS)
 
@@ -28,5 +28,21 @@ Captures : `libelles-jeu-1.png`, `libelles-jeu-2.png`, `libelles-jeu-3.png`. Scr
 ### Après le choix
 Script d'application pour la session principale ; les définitions du lexique et les phrases qui citent un libellé à relire ; relecture par la toxicologue et la juriste ; retour sur `D-103` à tracer.
 
-## 2. Couleurs
-À venir, après le choix des libellés. Revient sur `D-107`.
+## 2. Couleurs : trois jeux (PROPOSITIONS)
+
+La porteuse a demandé les couleurs avant les libellés (01/01) : « le vert est trop fluo / menthe pas joli ca ne ressemble pas à un vert = rien à signaler / jaune trop fade, ocre pas joli / orange , rouge ca va ». L'orange `#FF7A1A` et le rouge `#C4002F` ne bougent donc pas.
+
+| | Actuel | Jeu 1 | Jeu 2 (conseillé, avec une exception) | Jeu 3 |
+| --- | --- | --- | --- | --- |
+| Vert | `#96F7C5` | `#BDF0A8` | `#7ED67A` | `#4DBD63` |
+| Jaune | `#FFCC00` | `#FFD60A` | `#FFDD00` | `#FFDD00` |
+| Contraste du texte, vert et jaune | 13,6 · 11,5 | 13,4 · 12,3 | 9,8 · 12,9 | 7,3 · 12,9 |
+| Chaque niveau plus foncé que le précédent (`VERROU-4`) | oui | oui, de très peu en deutéranopie | **non** : le vert est plus foncé que le jaune | **non** : de même, et plus foncé que l'orange en deutéranopie |
+| Plus petit écart entre deux niveaux, deutéranopie (ΔE 2000) | 11,6 (jaune, orange) | 13,1 (jaune, orange) | 12,1 (vert, orange) | 11,8 (vert, orange) |
+| Écart du vert avec la pistache de la marque (ΔE 2000) | 20,4 | 13,9 | 10,6 | 12,5 |
+
+Captures : `couleurs-jeux.png`. Scripts : `couleurs.mjs`, `mesurer-jeux.py`.
+
+- **Le dilemme** : un jaune vif est très clair. Avec la règle de `VERROU-4`, le vert doit l'être encore plus, donc pâle. Un vert franc demande une exception à ce verrou de publication, que seule la porteuse peut décider.
+- **Limites** : les daltonismes sont simulés par calcul (Machado et al., 2009), pas testés avec des personnes. Le niveau reste écrit sur chaque carte. Seuls quatre verdicts grossesse ont été rendus, pas les listes d'ingrédients ni l'allaitement.
+- Revient sur `D-107` et sur le choix du 28/12 : à tracer.
