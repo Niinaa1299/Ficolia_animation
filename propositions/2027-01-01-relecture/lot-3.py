@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Lot 3 de la relecture : les réglages, « Vos envois » et la ligne de la copie sous l'historique. Remarques 34 à 42. PROPOSITION tant que
-la porteuse ne l'a pas validé. Depuis la racine du dépôt :
+"""Lot 3 de la relecture : les réglages, « Vos envois » et la ligne de la copie sous l'historique. Remarques 34 à 42. Validé par la
+porteuse (01/01, en conversation : « Lot 3 et canevas, oui »). Depuis la racine du dépôt :
   python3 -I propositions/2027-01-01-relecture/lot-3.py <dossier-des-planches> [--ecrire]
 Essai par défaut ; rien n'est écrit si une seule planche ne correspond pas. 25 planches : E5-Reglages* (4), E5-Envois* (3), les 12 qui
 portent le gabarit de l'historique et les 6 qui portent celui des politiques."""
