@@ -96,7 +96,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <sc-if value="{{standalone}}" hint-placeholder-val="{{ true }}">
 <div style="flex-shrink: 0; margin: 10px 24px 0 24px; display: flex; flex-direction: column; gap: 2px">
 <p style="margin: 0; font-size: 16px; line-height: 1.45; text-wrap: pretty">Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à {{verbeProduit}} ce produit.</p>
-<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 14px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Vos données et vos droits</a>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
 </sc-if>
@@ -105,15 +104,15 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <sc-if value="{{fromSignal}}" hint-placeholder-val="{{ false }}">
 <div style="flex-shrink: 0; margin: 10px 24px 0 24px; display: flex; flex-direction: column; gap: 2px">
 <p style="margin: 0; font-size: 16px; line-height: 1.45; text-wrap: pretty">Vos photos servent à corriger les informations du produit.</p>
-<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 14px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Vos données et vos droits</a>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
 </sc-if>
 </div>
 </sc-if>
 </div>
-<div style="flex-shrink: 0; margin-top: auto; padding: 12px 20px 34px 20px; display: flex; flex-direction: column">
+<div style="flex-shrink: 0; margin-top: auto; padding: 12px 20px 22px 20px; display: flex; flex-direction: column; gap: 10px">
 <button type="button" sc-camel-on-click="{{start}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Commencer</button>
+<a href="E6-Confidentialite.dc.html" style="align-self: center; min-height: 48px; display: flex; align-items: center; font-size: 14px; line-height: 1.35; color: #6E5A6B; text-decoration: underline; text-underline-offset: 3px">Vos données et vos droits</a>
 </div>
 </div>
 </sc-if>

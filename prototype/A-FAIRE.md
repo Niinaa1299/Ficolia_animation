@@ -15,14 +15,19 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 **Mise à jour du 01/01/2027, 21 h 25 UTC : lot 20 de la relecture, « Face avant du produit »** (« Mettre Face avant », porteuse, en conversation dans la session de relecture ; `lot-20.py`, commit `2668641`, 32 planches)
 - Titre de l'écran de photo, étendu à « La face avant du produit » (départ), « Vos photos », « Face avant et liste » (signalement), titre de la planche, `noms.json` et plan.
 - **Au passage** : à 200 %, « Reprendre » passait sur les mots de la ligne ; il passe dessous (photos et signalement).
-- **Validé par elle dans ses fils** (21 h 16 et 21 h 17 UTC) : « Réaction à un produit » sans intertitres (lot 15, « OK »), « Vos données et vos droits » sous « Envoyer » (lot 17, « OK »), bulle du « i » (lots 18 et 19, « parfait »). À faire pour le lot 17 : même place dans les photos et « Nous écrire ».
+- **Lot 22** (`lot-22.py`, commit `af56be4`, 4 planches `E5-Reglages*`) : « Jamais le nom d'un produit. » retiré des statistiques (« "jamais le nom d'un produit" me gène », porteuse, fil `9038bc82`) et, par extension, des blocages. **Avocat** : cette garantie n'est plus dite à l'écran ; à mettre dans la politique de confidentialité, encore à rédiger.
+- **Validé par elle dans ses fils** (21 h 16 et 21 h 17 UTC) : « Réaction à un produit » sans intertitres (lot 15, « OK »), « Vos données et vos droits » sous « Envoyer » (lot 17, « OK »), bulle du « i » (lots 18 et 19, « parfait »).
+- **Lot 21** (`lot-21.py`, commit `8f7d546`, 17 planches) : « Vos données et vos droits » passe aussi sous « Commencer » (photos) et sous « Envoyer » (« Nous écrire »), d'après son « OK » du fil `cebcd38c`. **Avocat** : place et taille du lien, après le bouton partout.
+
+**À décider plus tard, en session dédiée** (porteuse, 01/01/2027, 21 h 21 UTC, fil `f24103cb`, fiche « Crevasses » : « schéma à ajouter quand c'est pertienent : à décider et travailler en session dédiée avec le contenu des fiches pas maintenant. note le »)
+- **Schémas dans les fiches** : quelles fiches, quels schémas, avec leur contenu. Pas de session à ouvrir maintenant.
 
 **Mise à jour du 01/01/2027, 21 h 05 UTC : lots 14 à 17 de la relecture** (commit `b0ce405`, 39 planches)
 - **14** (remarque 30, fil `6c1f747e`) : « Photographiez de près toute la liste. Si besoin, prenez plusieurs photos qui se chevauchent. » (début : mots de la porteuse, retouche sur la page ; fin : PROPOSITION d'après son commentaire).
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798836858-ee38`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798838587-8823`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
