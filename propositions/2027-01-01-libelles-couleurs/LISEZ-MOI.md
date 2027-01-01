@@ -46,3 +46,16 @@ Captures : `couleurs-jeux.png` (les verdicts), `couleurs-volet.png` (le volet du
 - **Le dilemme** : un jaune vif est très clair. Avec la règle de `VERROU-4`, le vert doit l'être encore plus, donc pâle. Un vert franc demande une exception à ce verrou de publication, que seule la porteuse peut décider.
 - **Limites** : les daltonismes sont simulés par calcul (Machado et al., 2009), pas testés avec des personnes. Le niveau reste écrit sur chaque carte. Seuls quatre verdicts grossesse ont été rendus, pas les listes d'ingrédients ni l'allaitement.
 - Revient sur `D-107` et sur le choix du 28/12 : à tracer.
+
+### Deuxième série : les teintes relevées par la porteuse
+
+Elle a relevé trois verts et trois jaunes, et demandé « montre un exemple de chaque ». Associés par colonne ; les mélanges restent possibles.
+
+| | Jeu A | Jeu B | Jeu C |
+| --- | --- | --- | --- |
+| Vert · jaune | `#5CC46A` · `#FFDD00` | `#3DB85A` · `#FFE100` | `#34A853` · `#FFE53B` |
+| Contraste du texte, vert | 7,9 | 6,8 | 5,7 |
+| `VERROU-4` | non | non | non, et le vert est plus foncé que l'orange même en vision courante |
+| Écart vert-orange, deutéranopie · protanopie (ΔE 2000) | 11,5 · 13,3 | 11,7 · 9,7 | 14,9 · 7,3 |
+
+Repère : aujourd'hui, le plus petit écart entre deux niveaux est de 11,6. Captures : `couleurs-jeux-2.png`, `couleurs-volet-2.png` (`couleurs.mjs <dossier> 2`).
