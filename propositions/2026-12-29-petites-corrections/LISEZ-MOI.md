@@ -29,3 +29,5 @@ Le bas des formulaires change (ta demande du 30/12, JU-7.9 : une ligne par cas, 
 ## 01/01/2027 : le point 1 est en pause
 
 Dans la session de l'architecture, à « Tu valides la phrase de « Message envoyé » ? », tu as répondu : « non c'est trop lourd, je n'aime pas du tout le rendu. » L'autre session le lit comme un refus de tout le rendu du 30/12, numéros d'aide compris. À confirmer par toi : la question ne portait que sur « Message envoyé ». Un dessin plus léger est en cours là-bas : `aide.py` ne s'intègre pas. La capture 3 est bâtie sur ce bas d'écran : elle sera refaite sur le dessin choisi, si le lien ou le champ du message restent cachés. « Réaction à un produit » (point 2) prendra ce même dessin. Seule la phrase de la palette (point 3) n'en dépend pas.
+
+**01/01, plus tard** : le dessin plus léger est choisi et intégré (les cinq numéros dans un volet). Le bas des formulaires prend moins de place qu'avant : la version 3 n'a plus lieu d'être. Restent le point 2, à redessiner dans le même esprit, et le point 3, qui vaut maintenant aussi pour `E3-Allaitement-PaletteListe`.

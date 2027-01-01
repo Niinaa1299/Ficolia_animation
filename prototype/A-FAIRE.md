@@ -8,6 +8,14 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 01/01/2027 : `PR-3.14`, dernier lot intégré** (« Valider et intégrer », à un message qui annonçait l'intégration et la mise à jour du canevas ; session de l'architecture, carnet §11 et §12, commit `b216994`)
+- **R3** : canevas en `1798811296-c814`, 272 fichiers identiques au dépôt ; seul son moteur avait changé. Aucun commentaire nouveau.
+- **Canevas à jour** : version `1798812098-f787`, 276 fichiers relus identiques au dépôt (commit `dc9f4c9`). C'est le point de comparaison de la prochaine séance.
+- **Numéros d'aide** : au-dessus d'« Envoyer », « Besoin d'aide maintenant ? » ouvre un volet avec 15, 112, 3114, 3919 et 119 (23 planches). Ils ne se voient plus sans toucher le lien : à noter dans l'analyse d'impact, à relire par l'avocat et la sage-femme. « Effacer l'historique ? » : « Ne désinstallez pas l'application avant. », si la copie est activée (4).
+- **Allaitement d'une palette et d'une coloration** : quatre planches nouvelles, `E3-Allaitement-Palette(+Liste)` et `E3-Allaitement-Kit(+Liste)`. **238 planches, 237 écrans au plan.**
+- **La suite, dite dans l'autre session** : ta relecture globale du prototype, puis une séance dédiée aux retouches. **R5 : une seule session à la fois sur le canevas et sur la branche.**
+- **Encore ouvert** : l'accroche, « Qui évalue », le style A ou B, la phrase d'une teinte de palette (grossesse et allaitement), une raison pour la coloration, « Réaction à un produit » (15 et 112 en petits liens).
+
 **Mise à jour du 29/12, 21 h 30 : dernier lot de l'architecture intégré** (« Intégrer ce lot » ; session de l'architecture, carnet §9 et §10, commit `4b8d176`). **Dépôt et canevas**, version `1798576194-f135`.
 - **Le premier catalogue ne s'installe pas** (`TE212-E3`) : `E3-SansVerdict-CatalogueEchec` et `E3-SansVerdict-CatalogueEchecAttente`, deux raisons, la même dans la recherche ; liens depuis l'accueil et le scanner. **234 planches, 233 écrans au plan.**
 - **« En savoir plus sur vos données et vos droits »** : le même lien dans les réglages, avant les photos, « Nous écrire » et le signalement (40 planches) ; texte du signalement en court.

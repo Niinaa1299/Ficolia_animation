@@ -18,6 +18,10 @@ a:active,button:active{transform:scale(0.97)}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #4C2944;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){a,button{transition:none}a:active,button:active{transform:none}}
 .fxv-video{display:block}.fxv-fige{display:none}@media (prefers-reduced-motion:reduce){.fxv-video{display:none}.fxv-fige{display:block}}
+@keyframes aide-monte{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@keyframes aide-fondu{from{opacity:0}to{opacity:1}}
+.aide-volet{animation:aide-monte 280ms cubic-bezier(0.32,0.72,0,1)}.aide-voile{animation:aide-fondu 200ms cubic-bezier(0.23,1,0.32,1)}
+@media (prefers-reduced-motion:reduce){.aide-volet{animation:aide-fondu 200ms ease}}
 </style>
 </helmet>
 <div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow-x: hidden; overflow-y: auto">
@@ -61,7 +65,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 </div>
 <div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: flex; flex-direction: column; gap: 10px">
-<!-- Urgence et détresse (T-404 ; LT-K6) : texte décidé par la porteuse le 28/12, juste au-dessus du bouton d'envoi, à la place de l'encadré. Relectures à venir : avocat, sage-femme. Numéros en boutons de 48 px (porteuse, 29/12 : « Boutons puis canevas ») ; « Besoin d'aide maintenant ? Appels gratuits, jour et nuit. » : Proposition. -->
+<!-- Urgence et détresse (T-404 ; LT-K6) : texte décidé par la porteuse le 28/12, juste au-dessus du bouton d'envoi, à la place de l'encadré. Relectures à venir : avocat, sage-femme. Les numéros sont dans un volet, avec le 3919 et le 119 (porteuse, 30/12 et 01/01) ; « Besoin d'aide maintenant ? » : Proposition. -->
 <sc-if value="{{failed}}" hint-placeholder-val="{{ true }}">
 <div role="alert" style="padding: 12px 15px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4">Pas de connexion. Message non envoyé.</p>
@@ -69,18 +73,24 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
 </sc-if>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite. Besoin d'aide maintenant&nbsp;? Appels gratuits, jour et nuit.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px"><a href="tel:15" aria-label="Appeler le 15, urgence" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">15</span><span style="font-size: 13px; line-height: 1.2">urgence</span></a><a href="tel:112" aria-label="Appeler le 112, urgence" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">112</span><span style="font-size: 13px; line-height: 1.2">urgence</span></a><a href="tel:3114" aria-label="Appeler le 3114, détresse" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">3114</span><span style="font-size: 13px; line-height: 1.2">détresse</span></a></div></div>
+<div style="margin: 0 4px; display: flex; flex-direction: column">
+<p style="margin: 0; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite.</p>
+<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Besoin d'aide maintenant&nbsp;?</button>
+</div>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Réessayer</button>
 </sc-if>
 <sc-if value="{{canSend}}" hint-placeholder-val="{{ false }}">
-<div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite. Besoin d'aide maintenant&nbsp;? Appels gratuits, jour et nuit.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px"><a href="tel:15" aria-label="Appeler le 15, urgence" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">15</span><span style="font-size: 13px; line-height: 1.2">urgence</span></a><a href="tel:112" aria-label="Appeler le 112, urgence" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">112</span><span style="font-size: 13px; line-height: 1.2">urgence</span></a><a href="tel:3114" aria-label="Appeler le 3114, détresse" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">3114</span><span style="font-size: 13px; line-height: 1.2">détresse</span></a></div></div>
+<div style="margin: 0 4px; display: flex; flex-direction: column">
+<p style="margin: 0; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite.</p>
+<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Besoin d'aide maintenant&nbsp;?</button>
+</div>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Envoyer</button>
 </sc-if>
 <sc-if value="{{cantSend}}" hint-placeholder-val="{{ false }}">
-<div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite. Besoin d'aide maintenant&nbsp;? Appels gratuits, jour et nuit.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px"><a href="tel:15" aria-label="Appeler le 15, urgence" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">15</span><span style="font-size: 13px; line-height: 1.2">urgence</span></a><a href="tel:112" aria-label="Appeler le 112, urgence" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">112</span><span style="font-size: 13px; line-height: 1.2">urgence</span></a><a href="tel:3114" aria-label="Appeler le 3114, détresse" style="flex: 1 1 0; min-width: min-content; min-height: 48px; box-sizing: border-box; padding: 4px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 17px; font-weight: 700; line-height: 1.15">3114</span><span style="font-size: 13px; line-height: 1.2">détresse</span></a></div></div>
+<div style="margin: 0 4px; display: flex; flex-direction: column">
+<p style="margin: 0; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite.</p>
+<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Besoin d'aide maintenant&nbsp;?</button>
+</div>
 <button type="button" aria-disabled="true" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; opacity: 0.45">Envoyer</button>
 </sc-if>
 </div>
@@ -148,6 +158,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span>Menu</span>
 </a>
 </nav>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{aideOuverte}}" hint-placeholder-val="{{ false }}">
+<!-- Numéros d'aide dans un volet (porteuse, 30/12 et 01/01 ; JU-7.9, §26). Un appui ouvre le téléphone, numéro déjà écrit ; l'appel ne part pas tout seul. Relectures à venir : avocat, sage-femme. -->
+<div style="position: fixed; top: 0; left: 0; z-index: 5; width: min(100vw, 390px); height: min(100vh, 844px); display: flex; flex-direction: column; justify-content: flex-end">
+<button type="button" class="aide-voile" sc-camel-on-click="{{fermerAide}}" aria-label="Fermer" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(30,26,30,0.38); cursor: pointer; transform: none"></button>
+<div role="dialog" aria-modal="true" aria-labelledby="aide-titre" class="aide-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column">
+<span aria-hidden="true" style="align-self: center; flex-shrink: 0; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
+<h2 id="aide-titre" style="margin: 20px 0 14px 0; font-size: 20px; font-weight: 700; line-height: 1.25">Besoin d'aide maintenant&nbsp;?</h2>
+<div style="padding: 12px 0; border-top: 1px solid #E7E1DA; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px">
+<p style="margin: 0; flex: 1 1 130px; font-size: 17px; line-height: 1.35">En cas d'urgence</p>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:15" aria-label="Composer le 15, urgence" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">15</a><span>ou</span><a href="tel:112" aria-label="Composer le 112, urgence" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">112</a></div>
+</div>
+<div style="padding: 12px 0; border-top: 1px solid #E7E1DA; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px">
+<p style="margin: 0; flex: 1 1 130px; font-size: 17px; line-height: 1.35">En cas de détresse<span style="display: block; font-size: 15px; line-height: 1.4; color: #6E5A6B">Gratuit, jour et nuit</span></p>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:3114" aria-label="Composer le 3114, détresse" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">3114</a></div>
+</div>
+<div style="padding: 12px 0; border-top: 1px solid #E7E1DA; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px">
+<p style="margin: 0; flex: 1 1 130px; font-size: 17px; line-height: 1.35">En cas de violences<span style="display: block; font-size: 15px; line-height: 1.4; color: #6E5A6B">119 si vous avez moins de 18 ans</span></p>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:3919" aria-label="Composer le 3919, violences" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">3919</a><span>ou</span><a href="tel:119" aria-label="Composer le 119, violences, moins de 18 ans" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">119</a></div>
+</div>
+<button type="button" sc-camel-on-click="{{fermerAide}}" style="flex-shrink: 0; margin-top: 12px; min-height: 52px; padding: 8px 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Fermer</button>
 </div>
 </div>
 </sc-if>
@@ -256,6 +289,7 @@ class Component extends DCLogic {
     var mailOk = email.indexOf('@') > 0 && email.indexOf('.', email.indexOf('@')) > 0;
     var ok = mailOk && msg.trim() !== '';
     return {
+      aideOuverte: !!(this.state && this.state.aide), ouvrirAide: function () { self.setState({ aide: true }); }, fermerAide: function () { self.setState({ aide: false }); },
       // Prototype : la planche garde son état ; ce bouton ramène au début du parcours (13/10).
       restart: function () { self.setState({ touched: false, view: 'form', failed: null, email: null, msg: null }); },
       isForm: view === 'form',
