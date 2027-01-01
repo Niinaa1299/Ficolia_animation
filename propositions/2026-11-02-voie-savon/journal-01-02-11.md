@@ -1159,3 +1159,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027** : nouvelles couleurs de verdict choisies par la porteuse : vert `#5CC46A`, jaune `#FFE100`, orange `#FF8126`, rouge inchangé. Exception à `VERROU-4` acceptée par elle.
 - **01/01/2027** : style A choisi par la porteuse (relief sur la carte du verdict seulement). Le lot du style suivra les libellés.
 - **02/01/2027** : le panneau d'ingrédient du soin des mamelons (remarque 49) est étendu à toutes les listes, grossesse et allaitement.
+- **02/01/2027** : nouveaux libellés de verdict choisis par la porteuse : à signal faible, modéré, élevé, critique.
