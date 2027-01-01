@@ -12,7 +12,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **40 planches** : `E4-Photo*` (13), `E4-Signalement*` (19), `E6-Ecrire*` (4), `E5-Reglages*` (4). Remarques 24 à 27, 29 à 32, 43, et 46 en partie. Titre de `E4-Photo-Face` et plan : « devant du produit ».
 - **Contrôle** : 40 rendus sans erreur, contraste bon, parcours joués (urgence, « Nous écrire », signalement, réaction, photos, réglages). À 200 %, `E4-Photo-CameraRefusee` et `-Envoyees` restent coupées, comme avant (lot du style) ; « Terminer » couvre en partie le déclencheur de `E4-Photo-Ingredients` (défaut ancien, même lot).
 - **Canevas** : pas encore mis à jour, accord demandé. Version `1798820154-4c58`.
-- **À trancher, dans la session de relecture** : remettre « Vous ne recevrez pas de réponse. » sur l'écran d'après l'envoi, ou non.
+- **« Vous ne recevrez pas de réponse. »** revient sur l'écran d'après l'envoi d'un signalement, seulement si un message a été écrit (« Après l'envoi », sa réponse ; `reponse-apres-envoi.py`, commit `bc5684a`, 19 planches).
 - **Relectures** : avocat (accord court pour les photos ; encadrés de données remplacés par un lien ; une photo d'emballage peut être gardée, ce qui n'est plus dit avant l'envoi) ; avocat et sage-femme (« Réaction à un produit », « Numéros d'urgence »). Politique de confidentialité : version de l'application, modèle du téléphone, effacement après 30 jours, photo d'emballage gardée.
 
 **Mise à jour du 01/01/2027, 16 h 30 UTC : R3, ses rangements et ses retouches rapatriés** (« c'est bon lecture et rangement fini, commentaires en cours à traiter au fur et à mesure », dans la session de relecture)
