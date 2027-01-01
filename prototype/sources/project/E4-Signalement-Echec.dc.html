@@ -191,7 +191,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <svg aria-hidden="true" width="25" height="33" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
 </span>
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px">
-<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Face avant et liste</span>
+<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Devant et liste</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">3 photos jointes</span>
 </div>
 <a href="E4-Photo-SignalementProduit.dc.html" aria-label="Reprendre les photos" style="flex-shrink: 0; min-height: 44px; box-sizing: border-box; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; font-size: 15px; font-weight: 700">Reprendre</a>
@@ -250,27 +250,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <label for="e4-msg" style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Message (facultatif)</label>
 <span style="font-size: 14px; line-height: 1.3; color: #6E5A6B">{{msgCount}}</span>
 </div>
-<p id="e4-msg-aide" style="margin: 0; font-size: 15px; line-height: 1.4">Dites-nous ce qui est faux sur cette fiche.</p>
+<p id="e4-msg-aide" style="margin: 0; font-size: 15px; line-height: 1.4">Dites-nous ce qui est faux.</p>
 <textarea id="e4-msg" aria-describedby="e4-msg-aide" rows="2" maxlength="300" value="{{msg}}" sc-camel-on-change="{{onMsg}}" style="box-sizing: border-box; width: 100%; height: 68px; padding: 12px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.4; resize: none"></textarea>
 
 </div>
 </sc-if>
-<div style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
-<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
-<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 15px; line-height: 1.4">{{texteDuree}}</p>
-<sc-if value="{{showMsg}}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0; font-size: 15px; line-height: 1.4">Vous ne recevrez pas de réponse.</p>
-</sc-if>
-<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: 0; text-wrap: balance; display: flex; align-items: center; font-size: 15px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus sur vos données et vos droits</a>
-<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
-</sc-if>
-</div>
+<div style="flex-shrink: 0; margin: 8px 24px 0 24px; display: flex; flex-direction: column">
+<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 14px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Vos données et vos droits</a>
 </div>
 </div>
 <div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: flex; flex-direction: column; gap: 10px">
-<!-- Urgence et détresse (T-404 ; LT-K6) : texte décidé par la porteuse le 28/12, juste au-dessus du bouton d'envoi, à la place de l'encadré. Relectures à venir : avocat, sage-femme. Les numéros sont dans un volet, avec le 3919 et le 119 (porteuse, 30/12 et 01/01) ; « Besoin d'aide maintenant ? » : Proposition. -->
+<!-- Urgence et détresse (T-404 ; LT-K6) : texte décidé par la porteuse le 28/12, juste au-dessus du bouton d'envoi, à la place de l'encadré. Relectures à venir : avocat, sage-femme. Les numéros sont dans un volet, avec le 3919 et le 119 (porteuse, 30/12 et 01/01) ; « Numéros d'urgence » (porteuse, 01/01 : « ok »). -->
 <sc-if value="{{failed}}" hint-placeholder-val="{{ true }}">
 <div role="alert" style="padding: 12px 15px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4">Pas de connexion. Signalement non envoyé.</p>
@@ -279,26 +269,23 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </sc-if>
 </div>
 <div style="margin: 0 4px; display: flex; flex-direction: column">
-<p style="margin: 0; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite.</p>
-<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Besoin d'aide maintenant&nbsp;?</button>
+<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Numéros d'urgence</button>
 </div>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Réessayer</button>
 </sc-if>
 <!-- Avant l'envoi, piste B (porteuse, 28/12 : « ok ») : l'usage et la durée au départ ; l'autorisation et le retrait au-dessus d'« Envoyer », au moment du geste (T-5). Durées entre crochets : à fixer à JU-7.4. Textes : Proposition, à relire par l'avocat. -->
 <sc-if value="{{avecPhotos}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué avant de les prendre.</p>
+<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant vos photos, vous acceptez que Ficolia les utilise.</p>
 </sc-if>
 <sc-if value="{{ready}}" hint-placeholder-val="{{ false }}">
 <div style="margin: 0 4px; display: flex; flex-direction: column">
-<p style="margin: 0; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite.</p>
-<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Besoin d'aide maintenant&nbsp;?</button>
+<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Numéros d'urgence</button>
 </div>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Envoyer</button>
 </sc-if>
 <sc-if value="{{incomplet}}" hint-placeholder-val="{{ false }}">
 <div style="margin: 0 4px; display: flex; flex-direction: column">
-<p style="margin: 0; font-size: 15px; line-height: 1.4; text-wrap: pretty">Les messages ne sont pas lus tout de suite.</p>
-<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Besoin d'aide maintenant&nbsp;?</button>
+<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Numéros d'urgence</button>
 </div>
 <button type="button" aria-disabled="true" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer; opacity: 0.45">Envoyer</button>
 </sc-if>
@@ -387,12 +374,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span></span>
 </div>
 <section aria-label="Réaction à un produit" style="flex-shrink: 0; margin: 28px 12px 0 12px; padding: 20px 15px 18px 15px; border: 1px solid #6E5A6B; border-radius: 24px; background: #FAF8F4; color: #321C31; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.3; text-wrap: balance">Merci de nous le dire.</h2>
-<!-- Ordre (porteuse, 04/11 : « pas trop alarmiste ? », puis « ok ») : l'écoute, le professionnel de santé, les urgences, puis le portail. Texte à valider par la juriste (T-457). -->
+<!-- Ordre (porteuse, 04/11), en deux temps (porteuse, 01/01 : « Lots 1 et 2 validés ») : l'écoute, la santé, puis le portail. À valider par l'avocat et la sage-femme (T-457). -->
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Nous sommes désolés que cela vous soit arrivé.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Pour toute question sur cette réaction, parlez-en à un professionnel de santé. Si elle est importante ou ne passe pas, le <a href="tel:15" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">15</a> et le <a href="tel:112" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">112</a> répondent à toute heure.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Votre réaction compte : le ministère de la Santé recueille ces déclarations, sur un portail ouvert à tous.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B">Ficolia ne peut pas les recevoir elle-même.</p>
+<div style="padding-top: 6px"><h2 style="margin: 0 0 4px 0; font-size: 18px; font-weight: 700; line-height: 1.3">Votre santé d'abord</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Parlez-en à un professionnel de santé. Si la réaction est importante ou ne passe pas, le <a href="tel:15" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">15</a> et le <a href="tel:112" style="font-weight: 700; text-decoration: underline; text-underline-offset: 3px">112</a> répondent à toute heure.</p>
+</div>
+<div style="padding: 6px 0 4px 0"><h2 style="margin: 0 0 4px 0; font-size: 18px; font-weight: 700; line-height: 1.3">Déclarer la réaction</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Cela se fait auprès du ministère de la Santé. Ficolia ne peut pas recevoir votre déclaration.</p>
+</div>
 <a href="https://signalement.social-sante.gouv.fr/" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Ouvrir le portail de signalement</a>
 <p style="margin: 0; font-size: 14px; line-height: 1.3; color: #6E5A6B; text-align: center">signalement.social-sante.gouv.fr</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
@@ -426,6 +415,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 <h1 style="margin: 0; font-size: 30px; font-weight: 700; line-height: 1.15; text-wrap: balance">Signalement envoyé</h1>
 <p style="margin: 0; font-size: 17px; line-height: 1.45">Merci pour votre aide.</p>
+<sc-if value="{{sansReponse}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 17px; line-height: 1.45">Vous ne recevrez pas de réponse.</p>
+</sc-if>
 <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #6E5A6B; text-wrap: pretty">Vous pouvez retirer cet envoi depuis l'historique.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
@@ -477,7 +469,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <button type="button" class="aide-voile" sc-camel-on-click="{{fermerAide}}" aria-label="Fermer" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(30,26,30,0.38); cursor: pointer; transform: none"></button>
 <div role="dialog" aria-modal="true" aria-labelledby="aide-titre" class="aide-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column">
 <span aria-hidden="true" style="align-self: center; flex-shrink: 0; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
-<h2 id="aide-titre" style="margin: 20px 0 14px 0; font-size: 20px; font-weight: 700; line-height: 1.25">Besoin d'aide maintenant&nbsp;?</h2>
+<h2 id="aide-titre" style="margin: 20px 0 14px 0; font-size: 20px; font-weight: 700; line-height: 1.25">Numéros d'urgence</h2>
+<p style="margin: -6px 0 14px 0; font-size: 16px; line-height: 1.4; color: #6E5A6B">Les messages ne sont pas lus tout de suite.</p>
 <div style="padding: 12px 0; border-top: 1px solid #E7E1DA; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px">
 <p style="margin: 0; flex: 1 1 130px; font-size: 17px; line-height: 1.35">En cas d'urgence</p>
 <div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:15" aria-label="Composer le 15, urgence" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">15</a><span>ou</span><a href="tel:112" aria-label="Composer le 112, urgence" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">112</a></div>
@@ -720,11 +713,10 @@ class Component extends DCLogic {
       ingrAbsent: ingr === ABSENT,
       jointesOn: jointes,
       avecPhotos: avecPhotos,
-      // Les photos jointes ont leur propre information, avant d'être prises (JU79-D8, porteuse, 29/12).
-      texteDuree: "Ficolia utilise votre signalement pour corriger la fiche, puis l'efface.",
       jointesOff: !jointes,
       ingrName: ingr === ABSENT ? '' : ingr,
       showMsg: this.props.message === true,
+      sansReponse: msg.trim() !== '' || (view === 'sent' && !st.view),
       msg: msg,
       msgCount: msg.length + '/300',
       failed: failed,

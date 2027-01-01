@@ -76,7 +76,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </div>
 <div style="min-height: 56px; box-sizing: border-box; padding: 8px 16px; border-top: 1px solid #E7E1DA; display: flex; align-items: center; gap: 12px">
 <span aria-hidden="true" style="flex-shrink: 0; width: 28px; height: 28px; border-radius: 999px; background: #321C31; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700">1</span>
-<span style="font-size: 17px; font-weight: 500; line-height: 1.3">La face avant du produit</span>
+<span style="font-size: 17px; font-weight: 500; line-height: 1.3">Le devant du produit</span>
 </div>
 <div style="min-height: 56px; box-sizing: border-box; padding: 8px 16px; border-top: 1px solid #E7E1DA; display: flex; align-items: center; gap: 12px">
 <span aria-hidden="true" style="flex-shrink: 0; width: 28px; height: 28px; border-radius: 999px; background: #321C31; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700">2</span>
@@ -94,29 +94,21 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </sc-if>
 <p style="flex-shrink: 0; margin: 18px 24px 0 24px; font-size: 16px; line-height: 1.45; text-wrap: pretty">Posez le produit et photographiez-le seul.</p>
 <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}">
-<div style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
-<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
-<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 15px; line-height: 1.4">Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à {{verbeProduit}} ce produit, puis sont effacées.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.4">Une photo où l'on ne voit que l'emballage peut être gardée et montrée à la marque, même si vous retirez votre envoi.</p>
-<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: 0; text-wrap: balance; display: flex; align-items: center; font-size: 15px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus sur vos données et vos droits</a>
+<div style="flex-shrink: 0; margin: 10px 24px 0 24px; display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; line-height: 1.45; text-wrap: pretty">Ficolia ne donne pas de verdict à partir de ces photos. Elles servent à {{verbeProduit}} ce produit.</p>
+<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 14px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Vos données et vos droits</a>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
 </sc-if>
-</div>
 </div>
 </sc-if>
 <sc-if value="{{fromSignal}}" hint-placeholder-val="{{ true }}">
-<div style="flex-shrink: 0; margin: 18px 20px 0 20px; padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
-<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
-<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 15px; line-height: 1.4">Ficolia utilise vos photos pour corriger la fiche, puis les efface.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.4">Une photo où l'on ne voit que l'emballage peut être gardée et montrée à la marque, même si vous retirez votre envoi.</p>
-<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; margin: 0; text-wrap: balance; display: flex; align-items: center; font-size: 15px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">En savoir plus sur vos données et vos droits</a>
+<div style="flex-shrink: 0; margin: 10px 24px 0 24px; display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 16px; line-height: 1.45; text-wrap: pretty">Vos photos servent à corriger les informations du produit.</p>
+<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 14px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Vos données et vos droits</a>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
+<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition</span>
 </sc-if>
-</div>
 </div>
 </sc-if>
 </div>
@@ -162,15 +154,15 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <button type="button" sc-camel-on-click="{{toIntro}}" aria-label="Fermer" style="width: 44px; height: 44px; box-sizing: border-box; padding: 0; border-radius: 999px; border: 1px solid rgba(255,247,240,0.45); background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
 </button>
-<h1 style="margin: 0; text-align: center; font-size: 17px; font-weight: 700; color: #FFF7F0">Face avant</h1>
+<h1 style="margin: 0; text-align: center; font-size: 17px; font-weight: 700; color: #FFF7F0">Devant du produit</h1>
 <button type="button" sc-camel-on-click="{{toggleFlash}}" aria-pressed="{{flashPressed}}" aria-label="Flash" style="width: 44px; height: 44px; box-sizing: border-box; padding: 0; border-radius: 999px; border: none; background: {{flashBg}}; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="{{flashFill}}" stroke="{{flashFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L5 14h6l-1 8 8-12h-6z"></path></svg>
 </button>
 </div>
 <div style="flex: 1 1 auto; min-height: 0; margin: 20px 24px 0 24px; border: 2px solid #FFF7F0; border-radius: 28px; background: #2B262B; display: flex; align-items: center; justify-content: center; overflow: hidden">
-<svg role="img" aria-label="Face avant du produit (illustration du prototype)" width="170" height="221" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
+<svg role="img" aria-label="Devant du produit (illustration du prototype)" width="170" height="221" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
 </div>
-<p style="flex-shrink: 0; margin: 14px 24px 0 24px; font-size: 16px; line-height: 1.4; text-align: center; text-wrap: pretty">La face avant, bien à plat et en entier.</p>
+<p style="flex-shrink: 0; margin: 14px 24px 0 24px; font-size: 16px; line-height: 1.4; text-align: center; text-wrap: pretty">Photographiez le devant du produit, en entier.</p>
 <div style="flex-shrink: 0; padding: 18px 20px 34px 20px; display: flex; align-items: center; justify-content: center">
 <button type="button" sc-camel-on-click="{{shootFace}}" aria-label="Prendre la photo" style="flex-shrink: 0; width: 72px; height: 72px; box-sizing: border-box; padding: 0; border-radius: 999px; border: 4px solid #FFF7F0; background: #FFF7F0; box-shadow: inset 0 0 0 3px #1E1A1E; cursor: pointer"></button>
 </div>
@@ -190,7 +182,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <div style="flex: 1 1 auto; min-height: 0; margin: 20px 24px 0 24px; border: 2px solid #FFF7F0; border-radius: 28px; background: #2B262B; display: flex; align-items: center; justify-content: center; overflow: hidden">
 <svg role="img" aria-label="Liste d'ingrédients sur l'emballage (illustration du prototype)" width="215" height="280" sc-camel-view-box="0 0 230 300"><rect x="1" y="1" width="228" height="298" rx="14" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="22" y="30" width="96" height="10" rx="5" fill="#7E8285"></rect><rect x="22" y="70" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="92" width="170" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="114" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="136" width="150" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="158" width="180" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="180" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="202" width="128" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="224" width="176" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="246" width="96" height="7" rx="3.5" fill="#C9CCCE"></rect></svg>
 </div>
-<p style="flex-shrink: 0; margin: 14px 24px 0 24px; font-size: 16px; line-height: 1.4; text-align: center; text-wrap: pretty">Toute la liste, lisible. Si elle fait le tour du flacon, prenez plusieurs photos qui se recouvrent.</p>
+<p style="flex-shrink: 0; margin: 14px 24px 0 24px; font-size: 16px; line-height: 1.4; text-align: center; text-wrap: pretty">Photographiez toute la liste, de près. Si besoin, prenez plusieurs photos.</p>
 <p style="flex-shrink: 0; margin: 8px 24px 0 24px; font-size: 15px; line-height: 1.4; text-align: center; color: #FFF7F0">{{shotsLabel}}</p>
 <div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: grid; grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1fr); align-items: center; gap: 12px">
 <span></span>
@@ -243,11 +235,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <div style="flex-shrink: 0; margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 10px">
 <sc-if value="{{entier}}" hint-placeholder-val="{{ false }}">
 <div style="min-height: 84px; box-sizing: border-box; padding: 10px 10px 10px 12px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 12px">
-<button type="button" sc-camel-on-click="{{voirFace}}" aria-label="Voir en grand la photo de la face avant" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; padding: 0; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<button type="button" sc-camel-on-click="{{voirFace}}" aria-label="Voir en grand la photo du devant" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; padding: 0; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; cursor: pointer">
 <svg aria-hidden="true" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
 </button>
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px">
-<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Face avant</span>
+<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Devant du produit</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">1 photo</span>
 </div>
 <button type="button" sc-camel-on-click="{{redoFace}}" style="flex-shrink: 0; min-height: 44px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Reprendre</button>
@@ -303,13 +295,13 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Réessayer</button>
 </sc-if>
 <sc-if value="{{diffOn}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué avant de les prendre.</p>
+<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant vos photos, vous acceptez que Ficolia les utilise.</p>
 <button type="button" sc-camel-on-click="{{redoCode}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Reprendre la photo du code-barres</button>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 1px solid #6E5A6B; width: 100%; font-family: inherit; cursor: pointer">Envoyer quand même</button>
 </sc-if>
 <!-- Avant l'envoi, piste B (porteuse, 28/12 : « ok ») : l'usage et la durée au départ ; l'autorisation et le retrait au-dessus d'« Envoyer », au moment du geste (T-5). Durées entre crochets : à fixer à JU-7.4. Textes : Proposition, à relire par l'avocat. -->
 <sc-if value="{{readyAlone}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué avant de les prendre.</p>
+<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant vos photos, vous acceptez que Ficolia les utilise.</p>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Envoyer</button>
 </sc-if>
 <sc-if value="{{joinListe}}" hint-placeholder-val="{{ true }}">
@@ -331,7 +323,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <h2 id="e4-grand-titre" style="margin: 8px 0 0 0; font-size: 22px; font-weight: 700; line-height: 1.25">{{grandTitre}}</h2>
 <div style="align-self: stretch; height: 340px; box-sizing: border-box; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
 <sc-if value="{{grandFace}}" hint-placeholder-val="{{ true }}">
-<svg role="img" aria-label="Photo de la face avant (illustration du prototype)" width="200" height="260" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
+<svg role="img" aria-label="Photo du devant (illustration du prototype)" width="200" height="260" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
 </sc-if>
 <sc-if value="{{grandListe}}" hint-placeholder-val="{{ false }}">
 <svg role="img" aria-label="Photo de la liste d'ingrédients (illustration du prototype)" width="230" height="300" sc-camel-view-box="0 0 230 300"><rect x="1" y="1" width="228" height="298" rx="14" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="22" y="30" width="96" height="10" rx="5" fill="#7E8285"></rect><rect x="22" y="70" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="92" width="170" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="114" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="136" width="150" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="158" width="180" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="180" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="202" width="128" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="224" width="176" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="246" width="96" height="7" rx="3.5" fill="#C9CCCE"></rect></svg>
@@ -583,7 +575,7 @@ class Component extends DCLogic {
       grandListe: st.grand === 'liste',
       grandCode: st.grand === 'code',
       voirCode: function () { self.setState({ grand: 'code', touched: true }); },
-      grandTitre: st.grand === 'liste' ? "Liste d'ingrédients" : (st.grand === 'code' ? 'Code-barres' : 'Face avant'),
+      grandTitre: st.grand === 'liste' ? "Liste d'ingrédients" : (st.grand === 'code' ? 'Code-barres' : 'Devant du produit'),
       voirFace: function () { self.setState({ grand: 'face', touched: true }); },
       voirListe: function () { self.setState({ grand: 'liste', touched: true }); },
       fermerGrand: function () { self.setState({ grand: null }); }
