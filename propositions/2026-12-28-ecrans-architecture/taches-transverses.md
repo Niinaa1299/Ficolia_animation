@@ -39,7 +39,7 @@
 | 15 | Photos ou signalement en attente depuis sept jours : ils s'effacent, et l'écran le dit | architecture, §9.2.1 | proposé |
 | 16 | Dire une fois, dans « Vos envois », qu'un retrait en attente a abouti | JU-7.9, §17.4, règle 4 | proposé |
 | 17 | Les textes sur la copie de l'historique, dont un ajout à « Effacer l'historique ? » | JU-7.9, version 4, §19.8 | **fait**, intégré le 29/12 |
-| 18 | Le verdict allaitement d'une palette et d'un kit | `TE28-D19` | dessiné le 01/01, à relire par la porteuse, puis à intégrer |
+| 18 | Le verdict allaitement d'une palette et d'un kit | `TE28-D19` | **validé** le 01/01, à intégrer par la session principale |
 
 ## 4. Textes (séance des textes ; `CT-3.6`, liste des textes)
 
@@ -84,7 +84,7 @@
 
 | N° | À inscrire ou à annoter |
 | --- | --- |
-| 38 | Les décisions `EA-D1` à `EA-D27` (fichier de travail de cette session, à l'archive) |
+| 38 | Les décisions `EA-D1` à `EA-D28` (fichier de travail de cette session, à l'archive) |
 | 39 | Décisions du prototype à réviser : 54 (boutons de la pause), 78 (barre d'onglets), 113 (recherche sans connexion) ; 57 et 62, sans objet au lancement |
 | 40 | L'écart à `D-52` : « Vos envois » affiche deux dates |
 | 41 | `L-35`, « hors réseau, la recherche par nom ne fonctionne pas » : ne vaut plus (`TE28-D36`) |

@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 01/01/2027 : les §1 à §10 sont intégrés. Dernier lot pour finir `PR-3.14`, dessiné à la demande de la porteuse : le §11, numéros d'aide en volet et désinstallation (27 planches), et le §12, allaitement d'une palette et d'un kit (4 planches nouvelles, 2 modifiées). Elle relit les captures : attendre son accord avant d'intégrer.** Cette session ne modifie aucune planche existante.
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 01/01/2027 : les §1 à §10 sont intégrés. Dernier lot pour finir `PR-3.14`, dessiné à la demande de la porteuse : le §11, numéros d'aide en volet et désinstallation (27 planches), et le §12, allaitement d'une palette et d'un kit (4 planches nouvelles, 2 modifiées). Validé par la porteuse le 01/01 (« Valider et intégrer ») : à intégrer, puis canevas à mettre à jour, avant sa relecture globale.** Cette session ne modifie aucune planche existante.
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -124,7 +124,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration**, après son accord : `aide.py adapter <dossier> --ecrire` et `allaitement-listes.py adapter <dossier> --ecrire`, dans l'ordre qu'on veut. Essayés sur les 234 planches du dépôt : aucune refusée.
+**Ordre d'intégration** : `aide.py adapter <dossier> --ecrire` et `allaitement-listes.py adapter <dossier> --ecrire`, dans l'ordre qu'on veut. Essayés sur les 234 planches du dépôt : aucune refusée.
 
 ## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
@@ -213,7 +213,7 @@ Un même lien, à trois endroits, vers la politique de confidentialité (pas enc
 - **Le signalement** (« Faire les deux », 29/12) : le même lien sur le formulaire (19 planches) ; avant les photos d'un signalement, « Ficolia utilise vos photos pour corriger la fiche, puis les efface. » remplace « Vos photos servent à corriger la fiche, puis sont effacées. », qui ne disait pas qui est responsable.
 - **Le formulaire en court** (« Raccourcir ce texte », 29/12) : « Ficolia utilise votre signalement pour corriger la fiche, puis l'efface. », puis « Vous ne recevrez pas de réponse. », inchangé. La durée part dans la politique de confidentialité ; le retrait reste dit à la fin de l'envoi.
 
-## 11. Numéros d'aide dans un volet, et désinstallation — dessiné le 01/01, **à relire par la porteuse**
+## 11. Numéros d'aide dans un volet, et désinstallation — **validé le 01/01, à intégrer**
 
 Source : JU-7.9, version 10, §26. Le rendu du 30/12 (une ligne par cas au-dessus d'« Envoyer ») est **refusé** le 01/01 : « non c'est trop lourd, je n'aime pas du tout le rendu. » Puis, à « Ce qui manque pour la finir » : « vas y fait tout ». `aide.py adapter`, 27 planches. Captures : `aide-1-numeros.png`, `aide-2-effacer.png`.
 
@@ -225,7 +225,7 @@ Source : JU-7.9, version 10, §26. Le rendu du 30/12 (une ligne par cas au-dessu
 - **Effet utile** : sur « Nous écrire », le lien vers les données et les droits se voit maintenant en entier à l'ouverture. Sur le signalement, il reste sous le pli.
 - **Limite** : un appui de plus pour voir les numéros. Révise la décision du 28/12 (numéros au-dessus du bouton) et celle du 29/12 (trois boutons).
 
-## 12. Le verdict allaitement d'une palette et d'un kit (`TE28-D19`, `TE28-D34`) — dessiné le 01/01, **à relire par la porteuse**
+## 12. Le verdict allaitement d'une palette et d'un kit (`TE28-D19`, `TE28-D34`) — **validé le 01/01, à intégrer**
 
 La ligne « Allaitement » menait à un lait corps d'exemple. `allaitement-listes.py`. Capture : `allaitement-listes.png`.
 
