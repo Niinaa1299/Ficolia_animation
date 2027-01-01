@@ -12,6 +12,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **3, le « i » est gardé** (« on ne retire pas le i il sera juste mieux utilisé en termes de contenu / allez met à jour », fil `4686883d`) : titre « Pourquoi ce niveau dépend du produit », et « D'où vient ce niveau » au niveau 4. 48 planches. Le contenu du volet reste à améliorer.
 - **4, prise en main** (même fil) : le même voile gris derrière toutes les bulles ; l'échelle reste en couleurs, et sa bulle passe dessous au lieu de la cacher. 2 planches.
 - **5, recherche sans résultat** (« alors ? », fil `5f185199`, après « et avec une animation minimaliste ? ») : la place vide, animée une fois (2,8 s), fixe avec « réduire les animations ». 7 planches. **Mis en ligne pour qu'elle juge sur l'écran : pas encore un choix.** Ébauche, à reprendre dans la session « design et animations ». Retire la figue de cet écran (décision 239) ; fond `#F5F0F3` nouveau, à inscrire aux fondations s'il est retenu.
+- **Canevas** : version `1798834455-383f`, point de comparaison du prochain R3. Deux fichiers y attendent : `canvas.json` et `E0-Plan` (page « Après le lancement »).
 - **Du lot 5, il reste sept règles** : `question`, `palette`, `camera`, `vide`, `objet`, `rond` (puis `bulle-apres-lot-5.py`) et `source` ; réponse attendue.
 - **Nouvelle session** : « Ficolia · design et animations », branche `claude/design-animations` (à sa demande, fil `375548d2`). Elle n'écrit ni sur le canevas ni sur cette branche.
 
