@@ -14,6 +14,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Mise à jour du 01/01/2027, 22 h 25 UTC : les deux voies de l'allaitement portent le même nom partout** (`propositions/2027-01-01-relecture/titres-des-voies.py`, 9 planches : 8 listes et `E6-Methode-Lexique`)
 - « Mettre partout » (porteuse, 01/01) : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche », ses titres de `EA-Ingredients-Baume`. Les explications et les « Ecrans caducs » ne changent pas.
+- **R3** : dans `EA-Verdict-Baume-ZoneIncomplete`, la porteuse a complété la case : « Un ingrédient qu'un bébé peut avaler **lors de la tétée** n'est pas évalué ». Même phrase mise dans les 15 autres verdicts d'allaitement, où cet état est caché (`case-lors-de-la-tetee.py`).
 - **Toxicologue et sage-femme** : « Pendant la tétée, par le lait maternel » ne couvre pas le lait tiré, donné au biberon, alors que l'évaluation porte sur le lait lui-même. Convient-il ?
 
 **Mise à jour du 01/01/2027, 22 h 15 UTC : lot 31 de la relecture, la garantie sur les produits revient dans les réglages** (`lot-31.py`, commit `667a3d7`, 4 planches `E5-Reglages*`)
@@ -28,7 +29,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   3. le volet « Retirer cet envoi ? » n'a pas de lien vers la politique.
 
 **Mise à jour du 01/01/2027, 22 h 05 UTC : lot 29 de la relecture, « pour la tétée » disparaît** (`lot-29.py`, commit `46bc6b7`, 25 planches : 16 verdicts et 9 listes de l'allaitement)
-- « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué ». Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». **Toxicologue**, à relire : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
+- « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué » (complétée ensuite par elle, ci-dessus). Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». **Toxicologue**, à relire : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
 - **Validé** : les trois phrases (« ok go », 21 h 43 UTC, même fil). Elles remplacent la phrase plus longue acceptée à 21 h 26 (fil `34450b6e`).
 - **R3** : dans `EA-Ingredients-Baume`, la porteuse a renommé les deux voies : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche ». Gardé tel quel. Étendu partout à sa demande (ci-dessus).
 
