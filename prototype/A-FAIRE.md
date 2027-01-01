@@ -12,6 +12,10 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 21 h 40 UTC : lot 24 de la relecture, panneau d'un ingrédient** (`lot-24.py`, commit `9ef968e`, 1 planche : `EA-Ingredients-Baume`)
+- **Reprise de la remarque 49**, en pause : « met à jour » (porteuse, fil `b72bd23c`, 21 h 26 UTC), lu comme la fin de la pause. Nom, nom courant en petit gris, étiquette, fonction sans titre, « Pourquoi est-il signalé ? » (PROPOSITION) seulement si l'ingrédient l'est, une ligne par voie, source repliée. Chaque voie garde son résultat (`D-278`), « Non évalué » compris.
+- **À confirmer par elle** avant de l'étendre aux autres panneaux. **Toxicologue** : titre et textes des voies. **Écart à tracer s'il est retenu** : la source est à un geste (`D-53`).
+
 **Mise à jour du 01/01/2027, 21 h 35 UTC : lot 23 de la relecture, « Nous écrire » reconstruit** (`lot-23.py`, commit `629ea0b`, 4 planches `E6-Ecrire*`)
 - **Sa demande** (fil `3ec0b5ab`) : « sa place ic ? numero d'urgende ? j'aime pas trop la construction de l'écran ». Trois temps, mêmes textes : une carte en haut (erreur, santé, « Numéros d'urgence »), le formulaire avec chaque précision sous son champ, l'envoi. Plus de bas fixe. **Mise en page à confirmer par elle.**
 - **Écart** à sa décision du 28/12 (`T-404`) : « Numéros d'urgence » n'est plus au-dessus du bouton, il passe en haut, visible sans défiler, même sur un petit téléphone. Le signalement ne change pas. **Avocat et sage-femme**.
@@ -32,7 +36,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798838833-3e26`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798838945-7bdb`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
