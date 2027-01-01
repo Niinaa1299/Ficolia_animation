@@ -18,8 +18,7 @@ Ouvert le 01/01/2027. La porteuse relit tout le prototype, écran par écran. Ch
 
 | N° | Date | Écran (planche) | Remarque, dans ses mots | Proposition | Statut |
 | --- | --- | --- | --- | --- | --- |
-
-*(aucune pour l'instant)*
+| 1 | 01/01 | « Ingrédients et panneau » (`E1-Ingredients`), encadré sous la liste ; le même encadré est sur 18 écrans d'ingrédients. Commentaire du canevas, fil `c5b5cbf3` | « pas ici, en méthode ou dans un renvoi lien discret. je ne veux en aucun cas alourdir l'écran. » | Retirer l'encadré des 18 écrans ; ses deux phrases (CT34-P1, CT34-P2), mot pour mot, dans « À propos et méthode » (`E6-Methode`). À montrer en deux versions : A, rien sous la liste ; B, un lien discret vers la méthode. Revient sur CT34-D2 (limites dans l'écran « Ingrédients », lot 4 du 24/12) : à signaler à l'avocat. La troisième limite (CT34-P3) est déjà passée en méthode le 29/12. | à montrer |
 
 ## Choix déjà ouverts, à présenter un par un après la lecture
 
