@@ -1150,3 +1150,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lot 31** : dans les réglages, « Vos produits n'y figurent pas. » remplace « Jamais le nom d'un produit. ».
 - **01/01/2027** : les deux voies de l'allaitement s'appellent partout « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche » (porteuse : « Mettre partout »).
 - **01/01/2027, relecture, lot 32** : « Retirer cet envoi ? » mène à la politique de confidentialité par « Vos données et vos droits ».
+- **01/01/2027, relecture, lots 33 et 34** : la ligne avec une flèche remplace le lien souligné sur cinq autres liens ; « avant d'effacer l'historique » précise quand retirer un envoi.
