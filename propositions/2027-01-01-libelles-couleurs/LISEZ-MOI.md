@@ -1,6 +1,6 @@
 # Libellés et couleurs du verdict (remarques 2 et 6 de la relecture)
 
-01/01/2027 (UTC). **Couleurs choisies, script transmis à la session principale (voir « Couleurs retenues »). Libellés : choix attendu.** Cette session ne modifie ni planche, ni canevas, ni registre. Les couleurs d'abord, puis les libellés (ordre demandé par la porteuse).
+01/01/2027 (UTC). **Couleurs et libellés choisis, scripts transmis à la session principale (voir « Couleurs retenues » et « Libellés retenus »).** Cette session ne modifie ni planche, ni canevas, ni registre. Les couleurs d'abord, puis les libellés (ordre demandé par la porteuse).
 
 ## 1. Libellés : trois jeux (PROPOSITIONS)
 
@@ -102,3 +102,16 @@ Plus l'orange est clair, plus il se rapproche du vert en daltonisme. Après le c
 - **Exception à `VERROU-4`** : le vert est plus foncé que le jaune ; en deutéranopie simulée, il est aussi un peu plus foncé que l'orange (0,41 contre 0,43). Plus petit écart : 11,0, entre le vert et l'orange, contre 11,6 entre le jaune et l'orange auparavant. Calcul, pas un test avec des personnes : à tester avant la sortie.
 - **À tracer, avec l'accord de la porteuse** : `D-107`, `VERROU-4`, `design/tokens.json`. Non modifiés.
 - Les planches « Ecrans caducs » gardent les anciennes couleurs.
+
+## 3. Libellés retenus : le jeu 2
+
+« jeu 2 » (porteuse, 01/01). Textes toujours en PROPOSITION, à relire par la toxicologue et la juriste.
+
+1 · Composition à signal faible — 2 · Composition à signal modéré — 3 · Composition à signal élevé — 4 · Composition à signal critique.
+
+- **Script** : `libelles-verdict.py`. 76 planches, 0 refus, 76 rendues sans erreur sur une copie. Capture : `libelles-finaux.png`.
+- **Contrôle** (`controle-libelles.mjs`) : une ligne à 390 px (volet du « i » ouvert) et à 360 px sur 74 planches ; deux lignes à 200 % sur les 56 planches qui ont ce réglage ; aucun débordement.
+- **Changé aussi** : la phrase de la bulle de l'échelle, « de « signal faible » à « signal critique » » (PROPOSITION).
+- **Laissé** : « Aucun signal identifié », l'état d'un ingrédient ; les définitions du lexique.
+- **Limites à faire relire** : au niveau 1, quand aucun ingrédient n'est signalé, le libellé annonce un signal « faible » et la phrase dit « sans effet nocif connu » ; au niveau 3, « élevé » côtoie « signalé par précaution » ; aucun test avec des personnes (`T-541`).
+- **À tracer, avec l'accord de la porteuse** : `D-103`, `O-22` (la question à la juriste portait sur « incompatible »). Non modifiés.
