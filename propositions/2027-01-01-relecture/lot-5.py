@@ -77,6 +77,8 @@ def main():
     src = {f: open(f, encoding='utf-8', newline='').read() for f in F}; neuf, err = dict(src), []
     for cle, n, regle in REGLES:
         H = [f for f in F if cle in src[f]]; print(regle.__name__, len(H))
+        # Remarque 1 déjà appliquée par la session principale (90b0392) : la règle est sautée.
+        if (regle is liste and not H or regle is methode) and sum('Ce que la liste ne dit pas</' in src[f] for f in F) == 23: print('  déjà fait'); continue
         if not H or (n is not None and len(H) != n): err.append(f'{regle.__name__} : {len(H)} planches au lieu de {n}')
         for f in H:
             try: neuf[f] = regle(neuf[f], f) if regle is palette else regle(neuf[f])
