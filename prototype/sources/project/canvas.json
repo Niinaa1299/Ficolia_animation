@@ -2097,6 +2097,42 @@
       "w": 390,
       "x": 4700,
       "y": 1928
+    },
+    "E3-Allaitement-Palette.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · palette : la liste la plus défavorable, puis le détail par liste",
+      "w": 390,
+      "x": 7990,
+      "y": 964
+    },
+    "E3-Allaitement-PaletteListe.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · une liste de la palette",
+      "w": 390,
+      "x": 8460,
+      "y": 964
+    },
+    "E3-Allaitement-Kit.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · coloration : l'élément le plus défavorable, puis le détail",
+      "w": 390,
+      "x": 8930,
+      "y": 964
+    },
+    "E3-Allaitement-KitListe.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · un élément de la coloration",
+      "w": 390,
+      "x": 9400,
+      "y": 964
     }
   },
   "createdOnFiles": {
@@ -2280,9 +2316,13 @@
     "E3-Produit-Palette.dc.html",
     "E3-Verdict-Palette.dc.html",
     "E3-Verdict-PaletteListe.dc.html",
+    "E3-Allaitement-Palette.dc.html",
+    "E3-Allaitement-PaletteListe.dc.html",
     "E3-Produit-Kit.dc.html",
     "E3-Verdict-Kit.dc.html",
     "E3-Verdict-KitListe.dc.html",
+    "E3-Allaitement-Kit.dc.html",
+    "E3-Allaitement-KitListe.dc.html",
     "E3-Ingredients-TypeNonPrecise.dc.html",
     "E3-Scan-InfoAndroid.dc.html",
     "E3-Scan-Demande.dc.html",
