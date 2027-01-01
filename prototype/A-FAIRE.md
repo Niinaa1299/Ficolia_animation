@@ -8,6 +8,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 01/01/2027, 20 h 15 UTC : remarque 1 de la relecture, dépôt et canevas** (« allez modifie », fil `c5b5cbf3` du canevas, sur l'encadré sous la liste)
+- L'encadré quitte les 17 listes d'ingrédients ; un lien discret, « Ce que la liste ne dit pas », mène à la méthode, qui porte les deux phrases mot pour mot (6 planches). 23 planches. Ce sont les règles « liste » et « methode » de `lot-5.py` : **au moment du lot 5, ne passer que les neuf autres règles** (le script refuserait tout).
+- **Canevas** : version `1798834115-bb08`, point de comparaison du prochain R3. Deux fichiers y attendent : `canvas.json` et `E0-Plan` (page « Après le lancement »).
+- À l'avocat : il voulait ces limites près des résultats. Limite : le lien ouvre le haut de la page, pas le paragraphe.
+
 **Décidé le 01/01/2027 : la liste collée sort du lancement** (« Liste collée on la sort au lancement, mais fera partie des premières fonctionnalités à ajouter après le lancement », dans la session de relecture) ; tranche ce point de `CA-6.2` (`T-640`)
 - **Sept planches** (`E2-Recherche-ListeA`, `-ListeC`, `E2-Liste-*`) rangées au dépôt dans une nouvelle page, « Après le lancement » (nom et page proposés par Claude, à confirmer). Rien n'est supprimé. Plan mis à jour. **Le canevas suivra au prochain envoi.**
 - **Écrans du lancement** : rien à changer. Le sélecteur « Par nom | Coller une liste » et le lien sont éteints dans la recherche (réglage « liste » à « Aucune ») ; aucun écran du lancement n'y mène.
