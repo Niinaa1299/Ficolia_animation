@@ -12,6 +12,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 21 h 45 UTC : lot 25 de la relecture, « Signaler une erreur » comme « Nous écrire »** (`lot-25.py`, commit `2718b94`, 19 planches)
+- « ok applique ce changement aux écrans concernés » (porteuse, fil `3ec0b5ab`, 21 h 28 UTC) : **valide « Nous écrire »** (lot 23) et l'étend au signalement. « Numéros d'urgence » passe en haut, dans une carte à part du produit ; en bas, « Envoyer » puis « Vos données et vos droits ».
+- **Avocat et sage-femme** : les numéros d'urgence ne sont plus au-dessus du bouton nulle part (écart à sa décision du 28/12, `T-404`) ; ils se voient sans défiler partout.
+- **R3** : dans le volet du « i » de `E3-Verdict-Kit`, la porteuse a réuni les deux derniers paragraphes. Gardé tel quel. **À voir avec elle** : faire pareil dans les autres volets du « i » ? (Sur cette planche, le texte déplacé ne s'affiche plus au niveau 1, réglage non montré.)
+
 **Mise à jour du 01/01/2027, 21 h 40 UTC : lot 24 de la relecture, panneau d'un ingrédient** (`lot-24.py`, commit `9ef968e`, 1 planche : `EA-Ingredients-Baume`)
 - **Reprise de la remarque 49**, en pause : « met à jour » (porteuse, fil `b72bd23c`, 21 h 26 UTC), lu comme la fin de la pause. Nom, nom courant en petit gris, étiquette, fonction sans titre, « Pourquoi est-il signalé ? » (PROPOSITION) seulement si l'ingrédient l'est, une ligne par voie, source repliée. Chaque voie garde son résultat (`D-278`), « Non évalué » compris.
 - **À confirmer par elle** avant de l'étendre aux autres panneaux. **Toxicologue** : titre et textes des voies. **Écart à tracer s'il est retenu** : la source est à un geste (`D-53`).
