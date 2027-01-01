@@ -1136,3 +1136,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lots 10 à 12** : un écran par teinte et par produit de la coloration (8 planches créées), « Verdict à mettre à jour » expliqué selon la connexion, ingrédients « pas évalués » dans le bandeau.
 - **01/01/2027, relecture, lot 13** : « Signaler une erreur » défile d'un seul tenant, sans bas d'écran fixe. Deux consignes de photo réécrites par la porteuse, étendues au parcours entier.
 - **01/01/2027, relecture, lots 14 à 17** : photos qui se chevauchent, « Réaction à un produit » sans intertitres, phrase sur la lecture des messages hors du volet d'urgence, « Vos données et vos droits » sous « Envoyer ».
+- **01/01/2027, relecture, lot 18** : la bulle du « i » passe sous le « i », qui garde sa couleur.
