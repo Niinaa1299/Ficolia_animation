@@ -15,6 +15,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **« Type de produit » au lieu de « type »** : les écrans où l'ancien mot reste sont tous dans « Après le lancement ». À faire quand ils reviendront.
 - **À répercuter** : registre (`D-47`, `D-113` B1, décisions 156 et 184, `TE28-D37`).
 - **Lot 9** (`lot-9.py`, commit `38c0a34`) : lien « Ce que la liste ne dit pas » retiré des 16 autres listes (« j'ai supprimé la ligne elle n'avait rien à faire la bas », porteuse, en conversation dans la session de relecture). Les deux phrases restent dans « À propos et méthode » et les politiques. **À l'avocat** : plus aucun rappel de ces deux limites (CT34-P1, CT34-P2) près des résultats (CT34-D2).
+- **R3** : la porteuse écrit « son code-barres est envoyé à Ficolia » dans `E3-Scan-InfoAndroid`. Gardé.
 - **Outil du plan** : huit écrans de fin décembre y manquaient ; aligné, le plan se refait entièrement.
 
 **Mise à jour du 01/01/2027, 20 h 35 UTC : lot 8 de la relecture, dépôt et canevas** (même consigne de la porteuse)
