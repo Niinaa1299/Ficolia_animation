@@ -59,3 +59,11 @@ Elle a relevé trois verts et trois jaunes, et demandé « montre un exemple de 
 | Écart vert-orange, deutéranopie · protanopie (ΔE 2000) | 11,5 · 13,3 | 11,7 · 9,7 | 14,9 · 7,3 |
 
 Repère : aujourd'hui, le plus petit écart entre deux niveaux est de 11,6. Captures : `couleurs-jeux-2.png`, `couleurs-volet-2.png` (`couleurs.mjs <dossier> 2`).
+
+### Choix des teintes, et script prêt
+
+La porteuse a désigné le jeu B (« #3DB85A, façon feu vert / #FFE100, presque le même »), après les mesures d'accessibilité, puis demandé à voir d'abord (« montre d'abord »). **Son accord sur les captures est attendu : script non transmis.**
+
+- `couleurs-jeu-b.py` : essai sur une copie, 76 planches, 0 refus, 76 rendues sans erreur ; un second passage est refusé. Treize regardées une par une ou en planche de contact, les autres non.
+- Capture : `couleurs-jeu-b-ecrans.png`.
+- Le script ne change ni `design/tokens.json` ni le registre : à reprendre avec l'accord de la porteuse.
