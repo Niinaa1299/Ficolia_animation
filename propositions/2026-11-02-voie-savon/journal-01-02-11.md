@@ -1140,3 +1140,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lot 20** : « Devant du produit » devient « Face avant du produit ». Réaction à un produit, lien sur les données et bulle du « i » validés par la porteuse.
 - **01/01/2027, relecture, lots 21 et 22** : lien sur les données sous le bouton (photos, « Nous écrire ») ; « Jamais le nom d'un produit. » retiré des réglages. Schémas des fiches : plus tard, en session dédiée.
 - **01/01/2027, relecture, lot 23** : « Nous écrire » en trois temps, numéros d'urgence en haut ; « e-mail » partout.
+- **01/01/2027, relecture, lot 24** : panneau d'un ingrédient repris, sur le baume seulement, à juger sur le canevas.

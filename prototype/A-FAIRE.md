@@ -12,6 +12,10 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 21 h 40 UTC : lot 24 de la relecture, panneau d'un ingrédient** (`lot-24.py`, commit `9ef968e`, 1 planche : `EA-Ingredients-Baume`)
+- **Reprise de la remarque 49**, en pause : « met à jour » (porteuse, fil `b72bd23c`, 21 h 26 UTC), lu comme la fin de la pause. Nom, nom courant en petit gris, étiquette, fonction sans titre, « Pourquoi est-il signalé ? » (PROPOSITION) seulement si l'ingrédient l'est, une ligne par voie, source repliée. Chaque voie garde son résultat (`D-278`), « Non évalué » compris.
+- **À confirmer par elle** avant de l'étendre aux autres panneaux. **Toxicologue** : titre et textes des voies. **Écart à tracer s'il est retenu** : la source est à un geste (`D-53`).
+
 **Mise à jour du 01/01/2027, 21 h 35 UTC : lot 23 de la relecture, « Nous écrire » reconstruit** (`lot-23.py`, commit `629ea0b`, 4 planches `E6-Ecrire*`)
 - **Sa demande** (fil `3ec0b5ab`) : « sa place ic ? numero d'urgende ? j'aime pas trop la construction de l'écran ». Trois temps, mêmes textes : une carte en haut (erreur, santé, « Numéros d'urgence »), le formulaire avec chaque précision sous son champ, l'envoi. Plus de bas fixe. **Mise en page à confirmer par elle.**
 - **Écart** à sa décision du 28/12 (`T-404`) : « Numéros d'urgence » n'est plus au-dessus du bouton, il passe en haut, visible sans défiler, même sur un petit téléphone. Le signalement ne change pas. **Avocat et sage-femme**.
