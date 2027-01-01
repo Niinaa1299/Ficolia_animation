@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 from mesurer import L, M, ct, de, lin, sim
 N = "#1A1A1A"; B = "#FFFFFF"; FIN = [("#FF7A1A", N), ("#C4002F", B)]
 JEUX = {"actuel": [("#96F7C5", N), ("#FFCC00", N)], "1": [("#BDF0A8", N), ("#FFD60A", N)], "2": [("#7ED67A", N), ("#FFDD00", N)], "3": [("#4DBD63", N), ("#FFDD00", N)],
-        "A": [("#5CC46A", N), ("#FFDD00", N)], "B": [("#3DB85A", N), ("#FFE100", N)], "C": [("#34A853", N), ("#FFE53B", N)]}
+        "A": [("#5CC46A", N), ("#FFDD00", N)], "B": [("#3DB85A", N), ("#FFE100", N)], "C": [("#34A853", N), ("#FFE53B", N)], "retenu": [("#5CC46A", N), ("#FFE100", N)]}
 for nom, d in JEUX.items():
     p = d + FIN; C = [lin(c) for c, _ in p]
     print("\nJeu", nom, [c for c, _ in p], "| texte", [round(ct(L(lin(t)), L(c)), 1) for (_, t), c in zip(p, C)])

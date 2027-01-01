@@ -64,6 +64,14 @@ Repère : aujourd'hui, le plus petit écart entre deux niveaux est de 11,6. Capt
 
 La porteuse a désigné le jeu B (« #3DB85A, façon feu vert / #FFE100, presque le même »), après les mesures d'accessibilité, puis demandé à voir d'abord (« montre d'abord »). **Son accord sur les captures est attendu : script non transmis.**
 
-- `couleurs-jeu-b.py` : essai sur une copie, 76 planches, 0 refus, 76 rendues sans erreur ; un second passage est refusé. Treize regardées une par une ou en planche de contact, les autres non.
+- `couleurs-verdict.py` (alors réglé sur `#3DB85A`) : essai sur une copie, 76 planches, 0 refus, 76 rendues sans erreur ; un second passage est refusé. Treize regardées une par une ou en planche de contact, les autres non.
 - Capture : `couleurs-jeu-b-ecrans.png`.
 - Le script ne change ni `design/tokens.json` ni le registre : à reprendre avec l'accord de la porteuse.
+
+### Puis le vert `#5CC46A`
+
+Après ces captures, la porteuse a désigné un autre vert : « #5CC46A, franc et doux / lui ». Le jaune `#FFE100`, son dernier choix, est gardé : elle ne l'a pas redit, à confirmer.
+
+- Mesures : texte 7,9 sur le vert, 13,3 sur le jaune ; le vert reste plus foncé que le jaune (`VERROU-4` non respecté) ; plus petit écart 11,5 (vert et orange, deutéranopie simulée), contre 9,7 avec `#3DB85A` et 11,6 aujourd'hui (jaune et orange).
+- `couleurs-verdict.py`, réglé sur ces deux teintes : 76 planches, 0 refus, 76 rendues sans erreur sur une copie. Huit regardées : `couleurs-retenues-ecrans.png`.
+- **Accord pour appliquer attendu : script non transmis.**
