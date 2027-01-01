@@ -17,6 +17,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
+- **Canevas** : version `1798836736-422c`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. Sur cet écran, toucher à côté ne ferme pas la bulle, contrairement aux autres (ancien).
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
@@ -33,7 +34,6 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Lot 12** (`lot-12.py`, commit `d49db21`, remarques 16 et 17, fils `ca7473f0` et `eb9f09cc`) : « Les ingrédients ci-dessous ne sont pas évalués. » (mots de la porteuse), dans le bandeau. À relire par la toxicologue. Limite : sur « Verdict à mettre à jour », ils l'ont été, mais l'évaluation est trop ancienne.
 - **R3** : la porteuse écrit « Photographier la liste d'ingrédients » sur le bouton de `E3-SansVerdict-ListeAbsente`. Gardé.
 - **Page « Étape 0 »** : les huit planches de traçabilité descendent (y 5320) ; le plan en recouvrait une.
-- **Canevas** : version `1798835846-80f1`, identique au dépôt, point de comparaison du prochain R3.
 - **Plan** : 245 écrans ; hauteur portée à 5200 (il était coupé de 184 px en bas depuis l'envoi de 20 h 30).
 
 **Décidé le 01/01/2027, 20 h 22 UTC : la question du type de produit sort du lancement** (remarque 14, fil `070299be` : « plus tard = au meme moment que la liste collée : fonctionnalité a integrer la premire mise à jour de l'app »)
