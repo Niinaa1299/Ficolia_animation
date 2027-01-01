@@ -107,8 +107,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700">Signaler une erreur</h1>
 <span></span>
 </div>
-<!-- Texte agrandi : si tout ne tient pas, l'écran entier défile et le formulaire garde au moins 300 px (29/12). -->
-<div style="flex: 1 0 300px; min-height: 0; overflow-y: auto; display: flex; flex-direction: column">
+<!-- Le formulaire et l'envoi défilent ensemble, sans bas d'écran fixe (porteuse, 01/01). -->
+<div style="flex: 0 0 auto; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; margin: 14px 20px 0 20px; display: flex; align-items: center; gap: 12px">
 <sc-if value="{{hasPhoto}}" hint-placeholder-val="{{ true }}">
 <span style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
@@ -128,23 +128,23 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div style="flex-shrink: 0; margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Que voulez-vous signaler ?</h2>
 <!-- Toute la ligne se touche, comme les autres choix (porteuse, 28/12 : « 5. ok », après les tests). -->
-<button type="button" sc-camel-on-click="{{toMenu}}" style="width: 100%; min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toMenu}}" style="width: 100%; min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; text-align: left; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer">
 <sc-if value="{{oProduit}}" hint-placeholder-val="{{ false }}">
-<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Ce n'est pas le bon produit</span>
+<span style="flex: 1 1 0; min-width: min-content; font-size: 17px; font-weight: 700; line-height: 1.3">Ce n'est pas le bon produit</span>
 </sc-if>
 <sc-if value="{{oListe}}" hint-placeholder-val="{{ true }}">
-<span style="font-size: 17px; font-weight: 700; line-height: 1.3">La liste d'ingrédients est fausse</span>
+<span style="flex: 1 1 0; min-width: min-content; font-size: 17px; font-weight: 700; line-height: 1.3">La liste d'ingrédients est fausse</span>
 </sc-if>
 <sc-if value="{{oType}}" hint-placeholder-val="{{ false }}">
-<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Le type de produit est faux</span>
+<span style="flex: 1 1 0; min-width: min-content; font-size: 17px; font-weight: 700; line-height: 1.3">Le type de produit est faux</span>
 </sc-if>
 <sc-if value="{{oIngredient}}" hint-placeholder-val="{{ false }}">
-<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Un ingrédient est mal évalué</span>
+<span style="flex: 1 1 0; min-width: min-content; font-size: 17px; font-weight: 700; line-height: 1.3">Un ingrédient est mal évalué</span>
 </sc-if>
 <sc-if value="{{oVerdict}}" hint-placeholder-val="{{ false }}">
-<span style="font-size: 17px; font-weight: 700; line-height: 1.3">Le verdict me semble faux</span>
+<span style="flex: 1 1 0; min-width: min-content; font-size: 17px; font-weight: 700; line-height: 1.3">Le verdict me semble faux</span>
 </sc-if>
-<span style="flex-shrink: 0; display: flex; align-items: center; gap: 2px; font-size: 15px; font-weight: 700"><span style="text-decoration: underline; text-underline-offset: 3px">Changer</span><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></span>
+<span style="flex-shrink: 0; margin-left: auto; display: flex; align-items: center; gap: 2px; font-size: 15px; font-weight: 700"><span style="text-decoration: underline; text-underline-offset: 3px">Changer</span><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></span>
 </button>
 </div>
 <sc-if value="{{showIngr}}" hint-placeholder-val="{{ false }}">
@@ -254,11 +254,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <textarea id="e4-msg" aria-describedby="e4-msg-aide" rows="2" maxlength="300" value="{{msg}}" sc-camel-on-change="{{onMsg}}" style="box-sizing: border-box; width: 100%; height: 68px; padding: 12px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.4; resize: none"></textarea>
 </div>
 </sc-if>
-<div style="flex-shrink: 0; margin: 8px 24px 0 24px; display: flex; flex-direction: column">
-<a href="E6-Confidentialite.dc.html" style="align-self: flex-start; min-height: 48px; display: flex; align-items: center; font-size: 14px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Vos données et vos droits</a>
 </div>
-</div>
-<div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="flex-shrink: 0; margin-top: auto; padding: 16px 20px 34px 20px; display: flex; flex-direction: column; gap: 12px">
 <!-- Urgence et détresse (T-404 ; LT-K6) : texte décidé par la porteuse le 28/12, juste au-dessus du bouton d'envoi, à la place de l'encadré. Relectures à venir : avocat, sage-femme. Les numéros sont dans un volet, avec le 3919 et le 119 (porteuse, 30/12 et 01/01) ; « Numéros d'urgence » (porteuse, 01/01 : « ok »). -->
 <sc-if value="{{failed}}" hint-placeholder-val="{{ false }}">
 <div role="alert" style="padding: 12px 15px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; flex-direction: column; gap: 8px">
@@ -267,25 +264,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
 </sc-if>
 </div>
-<div style="margin: 0 4px; display: flex; flex-direction: column">
-<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Numéros d'urgence</button>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 16px">
+<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Numéros d'urgence</button>
+<a href="E6-Confidentialite.dc.html" style="min-height: 48px; display: flex; align-items: center; font-size: 15px; line-height: 1.35; font-weight: 700; color: #321C31; text-decoration: underline; text-underline-offset: 3px">Vos données et vos droits</a>
 </div>
+<sc-if value="{{avecPhotos}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 15px; line-height: 1.4; text-align: center; text-wrap: balance">En envoyant vos photos, vous acceptez que Ficolia les utilise.</p>
+</sc-if>
+<sc-if value="{{failed}}" hint-placeholder-val="{{ false }}">
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Réessayer</button>
 </sc-if>
 <!-- Avant l'envoi, piste B (porteuse, 28/12 : « ok ») : l'usage et la durée au départ ; l'autorisation et le retrait au-dessus d'« Envoyer », au moment du geste (T-5). Durées entre crochets : à fixer à JU-7.4. Textes : Proposition, à relire par l'avocat. -->
-<sc-if value="{{avecPhotos}}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0 4px; font-size: 15px; line-height: 1.4; text-wrap: pretty">En envoyant vos photos, vous acceptez que Ficolia les utilise.</p>
-</sc-if>
 <sc-if value="{{ready}}" hint-placeholder-val="{{ true }}">
-<div style="margin: 0 4px; display: flex; flex-direction: column">
-<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Numéros d'urgence</button>
-</div>
 <button type="button" sc-camel-on-click="{{send}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Envoyer</button>
 </sc-if>
 <sc-if value="{{incomplet}}" hint-placeholder-val="{{ false }}">
-<div style="margin: 0 4px; display: flex; flex-direction: column">
-<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="align-self: flex-start; min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Numéros d'urgence</button>
-</div>
 <button type="button" aria-disabled="true" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer; opacity: 0.45">Envoyer</button>
 </sc-if>
 </div>

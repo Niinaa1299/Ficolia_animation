@@ -8,6 +8,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 01/01/2027, 20 h 55 UTC : lot 13 de la relecture, « Signaler une erreur » d'un seul tenant**
+- **Lot 13** (`lot-13.py`, commit `8511327`, remarque 27, fil `b6d7fe88` : « le badeau fixe en bas d'écran + la ligne d'avertissement = écran pas joli aucun lien d'ensemble ») : plus de bas d'écran fixe, 19 planches `E4-Signalement*`. « Numéros d'urgence » reste visible sans défiler partout où il l'était (mesuré à 390 × 844) ; sur un petit téléphone, il faut défiler, comme avant. Mise en page à confirmer par elle.
+- **Au passage** : à 200 %, « Changer » sortait de son cadre ; il passe à la ligne.
+- **R3** : « Photographiez en entier la face avant du produit. » et « Photographiez de près toute la liste. Si besoin, prenez plusieurs photos. » (porteuse, `E4-Photo-Face` et `-Ingredients`), mis aussi dans les 11 autres copies du parcours. Le titre de l'écran dit encore « Devant du produit ».
+
 **Mise à jour du 01/01/2027, 20 h 45 UTC : lots 10, 11 et 12 de la relecture**
 - **Lot 10** (`lot-10.py`, commit `29c8f63`, remarques 19 et 51) : en lecture sur le canevas, chaque teinte ouvrait « Teinte 1 ». Un écran par teinte et par produit de la coloration (« ok », porteuse, fil `0ec18c0f`) : huit planches créées (`E3-Verdict-PaletteListe1` et `3`, `-KitListe1` et `3`, mêmes noms en allaitement ; sans chiffre = teinte 2, crème colorante). **À vérifier par elle, en lecture sur le canevas** : défaut jamais reproduit ici.
 - **Coloration** : « 3 produits » ; volet du « i » : « Ce niveau est celui de la crème colorante, le produit le plus défavorable des trois. » (PROPOSITION).
