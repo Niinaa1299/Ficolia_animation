@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head>
 <meta charset="utf-8">
-<title>Ficolia — Étude allaitement, verdict, lait corps</title>
+<title>Ficolia — Étude allaitement, verdict, soin des mamelons</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -27,7 +27,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
 <div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; padding-bottom: 12px">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
-<sc-if value="{{cLait}}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{cLait}}" hint-placeholder-val="{{ false }}">
 <a href="EA-Produit-Lait.dc.html" aria-label="Retour au produit" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </a>
@@ -42,7 +42,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </a>
 </sc-if>
-<sc-if value="{{cBaume}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{cBaume}}" hint-placeholder-val="{{ true }}">
 <a href="EA-Produit-Baume.dc.html" aria-label="Retour au produit" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </a>
@@ -60,7 +60,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <button type="button" sc-camel-on-click="{{openRenvoi}}" aria-haspopup="dialog" aria-label="Crevasses : fiche de bonnes pratiques" style="position: absolute; top: 10px; right: 10px; z-index: 1; width: 44px; height: 44px; box-sizing: border-box; padding: 0; border: 1px solid #E7E1DA; border-radius: 999px; background: #FFFFFF; box-shadow: 0 2px 8px rgba(50,28,49,0.12); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg></button>
 </sc-if>
 <div style="position: absolute; top: 7%; bottom: 7%; left: 50%; aspect-ratio: 1 / 1; transform: translateX(-50%); border-radius: 999px; background: #FFFFFF"></div>
-<sc-if value="{{isPompe}}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{isPompe}}" hint-placeholder-val="{{ false }}">
 <svg role="img" aria-label="Photo du produit (illustration du prototype)" sc-camel-view-box="0 0 200 260" width="160" height="208" style="position: absolute; top: 14%; left: 50%; height: 72%; width: auto; transform: translateX(-50%)"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="2"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
 </sc-if>
 <sc-if value="{{isSpray}}" hint-placeholder-val="{{ false }}">
@@ -69,7 +69,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <sc-if value="{{isFlacon}}" hint-placeholder-val="{{ false }}">
 <svg role="img" aria-label="Photo du produit (illustration du prototype)" sc-camel-view-box="0 0 200 260" width="160" height="208" style="position: absolute; top: 14%; left: 50%; height: 72%; width: auto; transform: translateX(-50%)"><rect x="74" y="16" width="52" height="34" rx="9" fill="#9DA1A4"></rect><rect x="46" y="50" width="108" height="196" rx="24" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="2"></rect><rect x="62" y="108" width="76" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="126" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="141" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="172" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
 </sc-if>
-<sc-if value="{{isTube}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{isTube}}" hint-placeholder-val="{{ true }}">
 <svg role="img" aria-label="Photo du produit (illustration du prototype)" sc-camel-view-box="0 0 200 260" width="160" height="208" style="position: absolute; top: 14%; left: 50%; height: 72%; width: auto; transform: translateX(-50%)"><rect x="52" y="12" width="96" height="12" rx="4" fill="#C9CCCE"></rect><path d="M56 24h88l-12 172H68z" fill="#FFFFFF" stroke-linejoin="round" stroke="#AEB1B3" stroke-width="2"></path><rect x="80" y="70" width="40" height="70" rx="9" fill="#E6E8E9"></rect><rect x="88" y="86" width="24" height="6" rx="3" fill="#AEB1B3"></rect><rect x="88" y="100" width="16" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="72" y="196" width="56" height="50" rx="9" fill="#9DA1A4"></rect></svg>
 </sc-if>
 </div>
@@ -169,7 +169,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </sc-if>
 </div>
 </sc-if>
-<sc-if value="{{elsCarte}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{elsCarte}}" hint-placeholder-val="{{ true }}">
 <div style="flex-shrink: 0; margin: 0 12px 0 12px; padding: 0 15px; border: 1px solid {{panelBorder}}; border-top: 0; border-radius: 0 0 24px 24px; background: #FFFFFF; display: flex; flex-direction: column">
 <sc-for list="{{ belowList }}" as="el" hint-placeholder-count="2">
 <div style="display: flex; align-items: flex-start; gap: 12px; padding: 14px 0 14px 0; border-top: {{ el.sep }}">
@@ -196,7 +196,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </sc-if>
 </div>
 </sc-if>
-<sc-if value="{{elsPuces}}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{elsPuces}}" hint-placeholder-val="{{ false }}">
 <div style="flex-shrink: 0; margin: 12px 12px 0 12px; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 <sc-for list="{{ belowList }}" as="el" hint-placeholder-count="2">
@@ -274,7 +274,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
 </a>
 </sc-if>
-<sc-if value="{{showRenvoiLien}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{showRenvoiLien}}" hint-placeholder-val="{{ true }}">
 <a href="E6-Fiche-Crevasses.dc.html" style="flex-shrink: 0; margin: 16px 20px 0 20px; min-height: 52px; display: flex; align-items: center; gap: 12px; color: #321C31">
 <span aria-hidden="true" style="width: 40px; height: 40px; flex-shrink: 0; border-radius: 12px; background: #321C31; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg></span>
 <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px">
@@ -289,7 +289,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </sc-if>
 <div style="flex-shrink: 0; margin: auto 20px 0 20px; padding-top: 24px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: {{fs.small}}; font-weight: 700; line-height: 1.3; color: #6E5A6B">Composition</h2>
-<sc-if value="{{cLait}}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{cLait}}" hint-placeholder-val="{{ false }}">
 <a href="EA-Ingredients-Lait.dc.html" style="min-height: 60px; padding: 8px 12px 8px 18px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #321C31">
 <span style="font-size: {{fs.row}}; font-weight: 700; line-height: 1.3">Ingrédients et rôle de chacun</span>
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
@@ -307,7 +307,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
 </a>
 </sc-if>
-<sc-if value="{{cBaume}}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{cBaume}}" hint-placeholder-val="{{ true }}">
 <a href="EA-Ingredients-Baume.dc.html" style="min-height: 60px; padding: 8px 12px 8px 18px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #321C31">
 <span style="font-size: {{fs.row}}; font-weight: 700; line-height: 1.3">Ingrédients et rôle de chacun</span>
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
@@ -480,7 +480,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;cas&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Lait corps nourrissant&quot;,&quot;Spray solaire corps&quot;,&quot;Gel douche surgras&quot;,&quot;Baume apaisant mamelons&quot;],&quot;default&quot;:&quot;Lait corps nourrissant&quot;,&quot;section&quot;:&quot;Produit d'exemple&quot;},&quot;niveau&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;1 · Composition sans signal identifié&quot;,&quot;2 · Composition à signal modéré&quot;,&quot;3 · Composition préoccupante&quot;,&quot;4 · Composition incompatible&quot;,&quot;Évaluation incomplète&quot;],&quot;default&quot;:&quot;2 · Composition à signal modéré&quot;,&quot;section&quot;:&quot;Verdict illustratif&quot;},&quot;zone&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Évaluée&quot;,&quot;Évaluation incomplète&quot;],&quot;default&quot;:&quot;Évaluée&quot;,&quot;section&quot;:&quot;Zone de tétée (soin des mamelons)&quot;},&quot;place&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Dans le cadre du verdict&quot;,&quot;Sous le cadre&quot;],&quot;default&quot;:&quot;Sous le cadre&quot;,&quot;section&quot;:&quot;Mentions et conditions : place (à juger)&quot;},&quot;renvoiForme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Petit rond&quot;,&quot;Petit rond sur la photo&quot;,&quot;Pastille parmi les mentions&quot;,&quot;Lien sous les mentions&quot;],&quot;default&quot;:&quot;Petit rond&quot;,&quot;section&quot;:&quot;Renvoi « Crevasses » : forme (17/10 : petit rond, pop-up)&quot;},&quot;renvoiOuvert&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Renvoi : panneau ouvert (aperçu)&quot;},&quot;source&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Panneau « source » ouvert&quot;},&quot;texte&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Standard&quot;,&quot;Grand (130 %)&quot;,&quot;Très grand (200 %)&quot;],&quot;default&quot;:&quot;Standard&quot;,&quot;section&quot;:&quot;Taille du texte&quot;},&quot;photo&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Photo du produit&quot;},&quot;alerte&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Volet de première alerte : premier verdict de niveau 3 ou 4, il s’ouvre de lui-même (une seule fois)&quot;},&quot;infoNiveaux&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Les quatre niveaux&quot;,&quot;Niveaux 3 et 4 seulement&quot;],&quot;default&quot;:&quot;Les quatre niveaux&quot;,&quot;section&quot;:&quot;« i » du verdict : niveaux (les quatre, retenus le 17/10)&quot;},&quot;infoPlace&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Dans le cadre, en bas à droite&quot;,&quot;Dans le cadre, à côté du libellé&quot;,&quot;Hors du cadre, en haut à droite&quot;],&quot;default&quot;:&quot;Dans le cadre, à côté du libellé&quot;,&quot;section&quot;:&quot;« i » du verdict : place (B, retenue le 17/10)&quot;},&quot;voletOuvert&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Volet rouvert par le « i » (aperçu)&quot;},&quot;protectrice&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Emplacement « catégorie protectrice » (niveaux 3 et 4)&quot;},&quot;palette&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Retenue&quot;,&quot;Ajustée — référence&quot;],&quot;default&quot;:&quot;Retenue&quot;,&quot;section&quot;:&quot;Palette de verdict&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;cas&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Lait corps nourrissant&quot;,&quot;Spray solaire corps&quot;,&quot;Gel douche surgras&quot;,&quot;Baume apaisant mamelons&quot;],&quot;default&quot;:&quot;Baume apaisant mamelons&quot;,&quot;section&quot;:&quot;Produit d'exemple&quot;},&quot;niveau&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;1 · Composition sans signal identifié&quot;,&quot;2 · Composition à signal modéré&quot;,&quot;3 · Composition préoccupante&quot;,&quot;4 · Composition incompatible&quot;,&quot;Évaluation incomplète&quot;],&quot;default&quot;:&quot;2 · Composition à signal modéré&quot;,&quot;section&quot;:&quot;Verdict illustratif&quot;},&quot;zone&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Évaluée&quot;,&quot;Évaluation incomplète&quot;],&quot;default&quot;:&quot;Évaluée&quot;,&quot;section&quot;:&quot;Zone de tétée (soin des mamelons)&quot;},&quot;place&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Dans le cadre du verdict&quot;,&quot;Sous le cadre&quot;],&quot;default&quot;:&quot;Sous le cadre&quot;,&quot;section&quot;:&quot;Mentions et conditions : place (à juger)&quot;},&quot;renvoiForme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Petit rond&quot;,&quot;Petit rond sur la photo&quot;,&quot;Pastille parmi les mentions&quot;,&quot;Lien sous les mentions&quot;],&quot;default&quot;:&quot;Petit rond sur la photo&quot;,&quot;section&quot;:&quot;Renvoi « Crevasses » : forme (17/10 : petit rond, pop-up)&quot;},&quot;renvoiOuvert&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Renvoi : panneau ouvert (aperçu)&quot;},&quot;source&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Panneau « source » ouvert&quot;},&quot;texte&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Standard&quot;,&quot;Grand (130 %)&quot;,&quot;Très grand (200 %)&quot;],&quot;default&quot;:&quot;Standard&quot;,&quot;section&quot;:&quot;Taille du texte&quot;},&quot;photo&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Photo du produit&quot;},&quot;alerte&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Volet de première alerte : premier verdict de niveau 3 ou 4, il s’ouvre de lui-même (une seule fois)&quot;},&quot;infoNiveaux&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Les quatre niveaux&quot;,&quot;Niveaux 3 et 4 seulement&quot;],&quot;default&quot;:&quot;Les quatre niveaux&quot;,&quot;section&quot;:&quot;« i » du verdict : niveaux (les quatre, retenus le 17/10)&quot;},&quot;infoPlace&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Dans le cadre, en bas à droite&quot;,&quot;Dans le cadre, à côté du libellé&quot;,&quot;Hors du cadre, en haut à droite&quot;],&quot;default&quot;:&quot;Dans le cadre, à côté du libellé&quot;,&quot;section&quot;:&quot;« i » du verdict : place (B, retenue le 17/10)&quot;},&quot;voletOuvert&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Volet rouvert par le « i » (aperçu)&quot;},&quot;protectrice&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Emplacement « catégorie protectrice » (niveaux 3 et 4)&quot;},&quot;palette&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Retenue&quot;,&quot;Ajustée — référence&quot;],&quot;default&quot;:&quot;Retenue&quot;,&quot;section&quot;:&quot;Palette de verdict&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidUpdate(prevProps) {
     var p = this.props, st = this.state;
@@ -496,7 +496,7 @@ class Component extends DCLogic {
     // son bouton « Retour » mène aussi là d'où l'on vient ; après un pas dans la planche, il reprend son rôle. Sans note (planche
     // ouverte directement sur le canevas), tout garde sa destination par défaut. La barre d'onglets et les planches E0 (plan,
     // fondations) commencent un parcours neuf.
-    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'EA-Verdict-Lait-Drapeau.dc.html';
+    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'EA-Verdict-Renvoi-Photo-l9n9.dc.html';
       var fxrLire = function () { try { var p = JSON.parse(sessionStorage.getItem('ficolia-pile') || '[]'); return Array.isArray(p) ? p : []; } catch (e) { return []; } };
       var fxrCible = function () { var p = fxrLire(); for (var i = p.length - 1; i >= 0; i--) if (p[i] && p[i].vers === fxrNom && p[i].de) return { i: i, e: p[i] }; return null; };
       var fxrNomme = function (b, e) { var s = !!e.sel;
@@ -545,7 +545,7 @@ class Component extends DCLogic {
 
     // Retour exact du signalement (décision 275) : le verdict touché en dernier se note dans la mémoire de session ;
     // le signalement la relit pour « Retour au verdict ». Sans mémoire, le retour par défaut reste. Ajouté le 09/12 (décision 332).
-    try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'EA-Verdict-Lait-Drapeau.dc.html';
+    try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'EA-Verdict-Renvoi-Photo-l9n9.dc.html';
       var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom);
         // Décision 330 : le verdict note aussi son produit, sa ligne et son niveau ; le signalement en tire la liste des ingrédients.
         if (window.__fxoEtat) sessionStorage.setItem('ficolia-verdict-etat', JSON.stringify(window.__fxoEtat)); else sessionStorage.removeItem('ficolia-verdict-etat'); } catch (e) {} };

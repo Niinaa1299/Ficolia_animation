@@ -8,6 +8,14 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 01/01/2027, 16 h 30 UTC : R3, ses rangements et ses retouches rapatriés** (« c'est bon lecture et rangement fini, commentaires en cours à traiter au fur et à mesure », dans la session de relecture)
+- Canevas lu en `1798818224-aba3`. **Le canevas n'a pas été modifié** : il diffère du dépôt sur 27 planches (les 19 déplacées, dont le lien interne mène encore à l'ancien nom ; les sept retouchées ; `E0-Plan`) ; à remettre à jour avec son accord.
+- **Page « Ecrans caducs »** : 19 planches déplacées. Le dépôt prend leurs nouveaux noms de fichier (suffixe de quatre caractères) ; liens du plan, liens internes, `canvas.json`, `noms.json` et outils suivis. Contenu inchangé.
+- **Textes retouchés à la main, repris** : `E2-Liste-Coller` (« (facultatif) » retiré deux fois), `E2-Liste-Type` (« 7 ingrédients lus »), `EA-Verdict-Baume-Jaune` et `-Vert` (« pris en compte » au lieu de « est pris en compte »), `EA-Verdict-Spray` (« L'application du produit sur le mamelon », sans l'espace tapé après l'apostrophe).
+- **Non repris, effet de l'éditeur** : dans `E6-Ecrire` et `E4-Signalement-IngredientJointes`, le formulaire est sorti de sa condition d'affichage, sans changement de texte. Sur le canevas, il reste affiché après « Envoyer ». La version du dépôt fonctionne : la renvoyer.
+- **À trancher par elle** : `E5-Echelle-Cercles` n'est plus sur le canevas (gardée au dépôt, encore au plan) ; les quatre `E7` « hors plancher » sont encore dans « Étape 7 » alors qu'elle les pense rangés ; étendre « pris en compte » aux 14 autres verdicts allaitement, et l'article (« L'inhalation », « Le dépôt ») aux deux autres cases du spray.
+- **`E7-NonEvalue` n'est pas caduque** (« au plancher », 30/10) : douze planches du scanner y mènent.
+
 **Mise à jour du 01/01/2027 : `PR-3.14`, dernier lot intégré** (« Valider et intégrer », à un message qui annonçait l'intégration et la mise à jour du canevas ; session de l'architecture, carnet §11 et §12, commit `b216994`)
 - **R3** : canevas en `1798811296-c814`, 272 fichiers identiques au dépôt ; seul son moteur avait changé. Aucun commentaire nouveau.
 - **Canevas à jour** : version `1798812098-f787`, 276 fichiers relus identiques au dépôt (commit `dc9f4c9`). C'est le point de comparaison de la prochaine séance.

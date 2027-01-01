@@ -244,7 +244,7 @@ class Component extends DCLogic {
     // son bouton « Retour » mène aussi là d'où l'on vient ; après un pas dans la planche, il reprend son rôle. Sans note (planche
     // ouverte directement sur le canevas), tout garde sa destination par défaut. La barre d'onglets et les planches E0 (plan,
     // fondations) commencent un parcours neuf.
-    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'EA-Ingredients-Spray-Mention.dc.html';
+    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'EA-Ingredients-Spray-Mention-e2y5.dc.html';
       var fxrLire = function () { try { var p = JSON.parse(sessionStorage.getItem('ficolia-pile') || '[]'); return Array.isArray(p) ? p : []; } catch (e) { return []; } };
       var fxrCible = function () { var p = fxrLire(); for (var i = p.length - 1; i >= 0; i--) if (p[i] && p[i].vers === fxrNom && p[i].de) return { i: i, e: p[i] }; return null; };
       var fxrNomme = function (b, e) { var s = !!e.sel;

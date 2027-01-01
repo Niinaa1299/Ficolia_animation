@@ -17,7 +17,7 @@ const ECRANS = {
   'verdict-g2': ['E2-Verdict-N2', { statuts: false, alerte: false, voletOuvert: false }],
   'verdict-g3': ['E2-Verdict-N3', { statuts: false, alerte: false, voletOuvert: false }],
   'verdict-g4': ['E2-Verdict-N4', { statuts: false, alerte: false, voletOuvert: false }],
-  'verdict-a': ['EA-Verdict-Lait-Drapeau', { statuts: false, alerte: false, voletOuvert: false, renvoiOuvert: false, source: false }],
+  'verdict-a': ['EA-Verdict-Lait-Drapeau-z8f9', { statuts: false, alerte: false, voletOuvert: false, renvoiOuvert: false, source: false }],
   'composition-a': ['EA-Ingredients-Lait', { statuts: false, panneau: 'Aucun' }],
   'composition-g': ['E1-Ingredients', { statuts: false, panneau: 'Fermé' }],
   'panneau-g': ['E1-Ingredients', { statuts: false, panneau: 'Ingrédient qui détermine le niveau' }],

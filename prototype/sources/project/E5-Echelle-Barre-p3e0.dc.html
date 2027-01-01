@@ -210,7 +210,7 @@ class Component extends DCLogic {
     // son bouton « Retour » mène aussi là d'où l'on vient ; après un pas dans la planche, il reprend son rôle. Sans note (planche
     // ouverte directement sur le canevas), tout garde sa destination par défaut. La barre d'onglets et les planches E0 (plan,
     // fondations) commencent un parcours neuf.
-    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'E5-Echelle-Barre.dc.html';
+    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'E5-Echelle-Barre-p3e0.dc.html';
       var fxrLire = function () { try { var p = JSON.parse(sessionStorage.getItem('ficolia-pile') || '[]'); return Array.isArray(p) ? p : []; } catch (e) { return []; } };
       var fxrCible = function () { var p = fxrLire(); for (var i = p.length - 1; i >= 0; i--) if (p[i] && p[i].vers === fxrNom && p[i].de) return { i: i, e: p[i] }; return null; };
       var fxrNomme = function (b, e) { var s = !!e.sel;
@@ -259,7 +259,7 @@ class Component extends DCLogic {
 
     // Retour exact du signalement (décision 275) : le verdict touché en dernier se note dans la mémoire de session ;
     // le signalement la relit pour « Retour au verdict ». Sans mémoire, le retour par défaut reste.
-    try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'E5-Echelle-Barre.dc.html';
+    try { if (!window.__ficoliaOrigine) { window.__ficoliaOrigine = 1; var fxoNom = 'E5-Echelle-Barre-p3e0.dc.html';
       var fxoNote = function () { try { sessionStorage.setItem('ficolia-verdict', fxoNom);
         // Décision 330 : le verdict note aussi son produit, sa ligne et son niveau ; le signalement en tire la liste des ingrédients.
         if (window.__fxoEtat) sessionStorage.setItem('ficolia-verdict-etat', JSON.stringify(window.__fxoEtat)); else sessionStorage.removeItem('ficolia-verdict-etat'); } catch (e) {} };

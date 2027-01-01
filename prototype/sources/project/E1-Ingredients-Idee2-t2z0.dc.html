@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head>
 <meta charset="utf-8">
-<title>Ficolia — Ingrédients, idée 5 : liste de l'idée 1, parfum de l'idée 3 (29/10)</title>
+<title>Ficolia — Ingrédients, idée 2 : parfum dans la carte du produit (29/10)</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -60,6 +60,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <span style="font-size: 16px; font-weight: 700; line-height: 1.25">Shampooing doux</span>
 </sc-if>
 <span style="font-size: 14px; line-height: 1.3; color: #6E5A6B">Marque exemple · 250 ml</span>
+<div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap">
+<button type="button" sc-camel-on-click="{{openParfum}}" style="align-self: flex-start; min-height: 44px; margin: -2px 0 -10px -6px; padding: 0 6px; border: 0; background: transparent; color: #321C31; display: inline-flex; align-items: center; gap: 6px; font-family: inherit; cursor: pointer">
+<svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><rect x="4" y="10" width="12" height="11" rx="3.5"></rect><rect x="7.5" y="5.5" width="5" height="4.5" rx="1"></rect><path d="M12.5 7.5H15"></path><circle cx="18" cy="5.5" r="1" fill="currentColor" stroke="none"></circle><circle cx="20.5" cy="7.5" r="1" fill="currentColor" stroke="none"></circle><circle cx="18" cy="9.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+<span style="font-size: 14px; font-weight: 700; line-height: 1.3; text-decoration: underline; text-underline-offset: 3px">Contient du parfum</span>
+<svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
+</button>
+<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
+<span style="flex-shrink: 0; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Provisoire</span>
+</sc-if>
+</div>
 </div>
 <sc-if value="{{isG}}" hint-placeholder-val="{{ true }}">
 <div role="img" aria-label="Niveau {{rang}} sur 4" style="width: 76px; flex-shrink: 0; display: flex; justify-content: center">
@@ -76,23 +86,13 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <sc-if value="{{isA}}" hint-placeholder-val="{{ false }}">
 <div style="margin: 14px 20px 0 20px; padding: 12px 14px; border: 1.5px dashed #6E5A6B; border-radius: 14px; font-size: 15px; line-height: 1.4; color: #6E5A6B">[Marquage et textes de la ligne allaitement — en attente de la clôture du module allaitement]</div>
 </sc-if>
-<div style="flex-shrink: 0; margin: 10px 20px 0 20px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap">
-<button type="button" sc-camel-on-click="{{openParfum}}" style="min-height: 44px; margin-left: {{parf.marge}}; padding: {{parf.pad}}; border: {{parf.bord}}; border-radius: 999px; background: {{parf.bg}}; color: {{parf.fg}}; display: inline-flex; align-items: center; gap: 8px; font-family: inherit; cursor: pointer">
-<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><rect x="4" y="10" width="12" height="11" rx="3.5"></rect><rect x="7.5" y="5.5" width="5" height="4.5" rx="1"></rect><path d="M12.5 7.5H15"></path><circle cx="18" cy="5.5" r="1" fill="currentColor" stroke="none"></circle><circle cx="20.5" cy="7.5" r="1" fill="currentColor" stroke="none"></circle><circle cx="18" cy="9.5" r="1" fill="currentColor" stroke="none"></circle></svg>
-<span style="font-size: 16px; font-weight: 700; line-height: 1.3">Contient du parfum</span>
-<svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{parf.chev}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
-</button>
-<sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="flex-shrink: 0; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Provisoire</span>
-</sc-if>
-</div>
-<div style="flex-shrink: 0; margin: 10px 20px 0 20px; display: flex; flex-direction: column; border-top: 1px solid #E7E1DA; border-bottom: 1px solid #E7E1DA">
+<div style="flex-shrink: 0; margin: 14px 20px 0 20px; display: flex; flex-direction: column; border-top: 1px solid #E7E1DA; border-bottom: 1px solid #E7E1DA">
 <sc-for list="{{ items }}" as="item" hint-placeholder-count="6">
 <button type="button" sc-camel-on-click="{{ item.open }}" style="min-height: 56px; padding: 12px 2px 12px 0; border: 0; border-top: {{ item.sep }}; background: transparent; color: #321C31; display: flex; align-items: center; gap: 10px; text-align: left; font-family: inherit; cursor: pointer">
 <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px">
 <span style="font-size: 17px; font-weight: 500; line-height: 1.3; overflow-wrap: anywhere">{{ item.inci }}</span>
 <sc-if value="{{ item.isDet }}" hint-placeholder-val="{{ false }}">
-<span style="padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(0,0,0,0.16); background: {{ item.bg }}; color: {{ item.fg }}; font-size: 14px; font-weight: 700; line-height: 1.3">Détermine ce niveau</span>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; line-height: 1.3"><span aria-hidden="true" style="width: 12px; height: 12px; flex-shrink: 0; border-radius: 3px; background: {{ item.bg }}; border: 1px solid rgba(0,0,0,0.25)"></span>Détermine ce niveau</span>
 </sc-if>
 </span>
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
@@ -191,7 +191,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;niveau&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;1 · Composition sans signal identifié&quot;,&quot;2 · Composition à signal modéré&quot;,&quot;3 · Composition préoccupante&quot;,&quot;4 · Composition incompatible&quot;],&quot;default&quot;:&quot;2 · Composition à signal modéré&quot;,&quot;section&quot;:&quot;Verdict illustratif&quot;},&quot;ligne&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Grossesse&quot;,&quot;Allaitement&quot;],&quot;default&quot;:&quot;Grossesse&quot;,&quot;section&quot;:&quot;Ligne lue&quot;},&quot;panneau&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Fermé&quot;,&quot;Ingrédient qui détermine le niveau&quot;,&quot;Ingrédient signalé&quot;,&quot;Parfum&quot;,&quot;Aucun signal identifié&quot;,&quot;Données insuffisantes&quot;,&quot;Non évalué&quot;],&quot;default&quot;:&quot;Fermé&quot;,&quot;section&quot;:&quot;Panneau ouvert au départ&quot;},&quot;rince&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Produit rincé&quot;},&quot;photosensibilite&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Mention de photosensibilité (ingrédient signalé)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;reperParfum&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Encre (comme l'idée 3)&quot;,&quot;Pastille foncée (encre)&quot;,&quot;Couleur d'information (bleu ardoise, nouvelle)&quot;],&quot;default&quot;:&quot;Encre (comme l'idée 3)&quot;,&quot;section&quot;:&quot;Repère du parfum (29/10, à comparer)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;niveau&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;1 · Composition sans signal identifié&quot;,&quot;2 · Composition à signal modéré&quot;,&quot;3 · Composition préoccupante&quot;,&quot;4 · Composition incompatible&quot;],&quot;default&quot;:&quot;2 · Composition à signal modéré&quot;,&quot;section&quot;:&quot;Verdict illustratif&quot;},&quot;ligne&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Grossesse&quot;,&quot;Allaitement&quot;],&quot;default&quot;:&quot;Grossesse&quot;,&quot;section&quot;:&quot;Ligne lue&quot;},&quot;panneau&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Fermé&quot;,&quot;Ingrédient qui détermine le niveau&quot;,&quot;Ingrédient signalé&quot;,&quot;Parfum&quot;,&quot;Aucun signal identifié&quot;,&quot;Données insuffisantes&quot;,&quot;Non évalué&quot;],&quot;default&quot;:&quot;Fermé&quot;,&quot;section&quot;:&quot;Panneau ouvert au départ&quot;},&quot;rince&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Produit rincé&quot;},&quot;photosensibilite&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Mention de photosensibilité (ingrédient signalé)&quot;},&quot;statuts&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;section&quot;:&quot;Statuts des textes (provisoire)&quot;},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
 class Component extends DCLogic {
   componentDidUpdate(prevProps) {
     if (prevProps && prevProps.panneau !== this.props.panneau && this.state && (this.state.sel || this.state.closed)) {
@@ -206,7 +206,7 @@ class Component extends DCLogic {
     // son bouton « Retour » mène aussi là d'où l'on vient ; après un pas dans la planche, il reprend son rôle. Sans note (planche
     // ouverte directement sur le canevas), tout garde sa destination par défaut. La barre d'onglets et les planches E0 (plan,
     // fondations) commencent un parcours neuf.
-    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'E1-Ingredients-Idee5.dc.html';
+    try { if (!window.__ficoliaPile) { window.__ficoliaPile = 1; var fxrNom = 'E1-Ingredients-Idee2-t2z0.dc.html';
       var fxrLire = function () { try { var p = JSON.parse(sessionStorage.getItem('ficolia-pile') || '[]'); return Array.isArray(p) ? p : []; } catch (e) { return []; } };
       var fxrCible = function () { var p = fxrLire(); for (var i = p.length - 1; i >= 0; i--) if (p[i] && p[i].vers === fxrNom && p[i].de) return { i: i, e: p[i] }; return null; };
       var fxrNomme = function (b, e) { var s = !!e.sel;
@@ -374,10 +374,6 @@ class Component extends DCLogic {
       rang: String(i + 1), s: s,
       showDetLink: hasDet,
       items: items, dets: dets, detBg: c.bg,
-      parf: ({
-        "Pastille foncée (encre)": { bg: '#321C31', fg: '#FFFFFF', bord: '0', pad: '6px 12px 6px 10px', marge: '0', chev: '#FFFFFF' },
-        "Couleur d'information (bleu ardoise, nouvelle)": { bg: '#E9EFF4', fg: '#2F4A62', bord: '1px solid #C9D6E2', pad: '6px 12px 6px 10px', marge: '0', chev: '#2F4A62' }
-      })[this.props.reperParfum] || { bg: 'transparent', fg: '#321C31', bord: '0', pad: '0 4px', marge: '-4px', chev: '#6E5A6B' },
       open: !!it, sel: sel,
       showStatus: this.props.statuts !== false,
       openParfum: function () { self.setState({ sel: 'parfum', closed: false }); },
