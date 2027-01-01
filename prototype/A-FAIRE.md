@@ -10,13 +10,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Mise à jour du 01/01/2027, 20 h UTC : lot 3 de la relecture, dépôt et canevas** (« Lot 3 et canevas, oui », dans la session de relecture ; `lot-3.py`, commit `41d3144`)
 - **25 planches** : `E5-Reglages*` (4), `E5-Envois*` (3), le gabarit de l'historique (12), celui des politiques (6). Remarques 34 à 42. Textes plus courts ; la ligne « Vos envois » remplace un texte d'attente ; la copie Google n'est plus dite que dans la politique de confidentialité.
-- **Canevas** : version `1798833213-90a7`, point de comparaison de la prochaine séance. Seules ces 25 planches sont envoyées, relues identiques au dépôt ; 38 fichiers y attendent encore. Les lots 1 et 2 (`E4-Photo*`, `E4-Signalement*`, `E6-Ecrire*`, titre de `E4-Photo-Face`, plan) attendent son accord. Seul « Vos données et vos droits », dans les réglages, part avec le lot 3.
+- **Canevas à jour** : version `1798833302-f7d7`, 276 fichiers relus identiques au dépôt. C'est le point de comparaison de la prochaine séance. Le lot 3 est parti le premier (`1798833213-90a7`), les lots 1 et 2 ensuite (« Mettre les lots 1 et 2 », sa réponse).
 - **À l'avocat** : la copie Google est activée au départ et n'est plus dite dans les réglages ni au moment d'effacer ; la liste d'ingrédients recopiée n'est plus citée au retrait d'un envoi.
 
 **Mise à jour du 01/01/2027, 19 h 40 UTC : lots 1 et 2 de la relecture intégrés au dépôt** (« Lots 1 et 2 validés », puis « Transmets tout », dans la session de relecture ; son script `lots-1-2.py`, commit `88aefe9`, branche `claude/relecture-prototype`)
 - **40 planches** : `E4-Photo*` (13), `E4-Signalement*` (19), `E6-Ecrire*` (4), `E5-Reglages*` (4). Remarques 24 à 27, 29 à 32, 43, et 46 en partie. Titre de `E4-Photo-Face` et plan : « devant du produit ».
 - **Contrôle** : 40 rendus sans erreur, contraste bon, parcours joués (urgence, « Nous écrire », signalement, réaction, photos, réglages). À 200 %, `E4-Photo-CameraRefusee` et `-Envoyees` restent coupées, comme avant (lot du style) ; « Terminer » couvre en partie le déclencheur de `E4-Photo-Ingredients` (défaut ancien, même lot).
-- **Canevas** : pas encore mis à jour, accord demandé. Version `1798820154-4c58`.
+- **Canevas** : mis à jour le même jour (voir ci-dessus).
 - **« Vous ne recevrez pas de réponse. »** revient sur l'écran d'après l'envoi d'un signalement, seulement si un message a été écrit (« Après l'envoi », sa réponse ; `reponse-apres-envoi.py`, commit `bc5684a`, 19 planches).
 - **Relectures** : avocat (accord court pour les photos ; encadrés de données remplacés par un lien ; une photo d'emballage peut être gardée, ce qui n'est plus dit avant l'envoi) ; avocat et sage-femme (« Réaction à un produit », « Numéros d'urgence »). Politique de confidentialité : version de l'application, modèle du téléphone, effacement après 30 jours, photo d'emballage gardée.
 
