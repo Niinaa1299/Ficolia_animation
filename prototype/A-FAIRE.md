@@ -12,6 +12,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 21 h 35 UTC : lot 23 de la relecture, « Nous écrire » reconstruit** (`lot-23.py`, commit `629ea0b`, 4 planches `E6-Ecrire*`)
+- **Sa demande** (fil `3ec0b5ab`) : « sa place ic ? numero d'urgende ? j'aime pas trop la construction de l'écran ». Trois temps, mêmes textes : une carte en haut (erreur, santé, « Numéros d'urgence »), le formulaire avec chaque précision sous son champ, l'envoi. Plus de bas fixe. **Mise en page à confirmer par elle.**
+- **Écart** à sa décision du 28/12 (`T-404`) : « Numéros d'urgence » n'est plus au-dessus du bouton, il passe en haut, visible sans défiler, même sur un petit téléphone. Le signalement ne change pas. **Avocat et sage-femme**.
+- **« e-mail » partout** (fil `ef64eb41`, « mail ou e-mail ? on a mis quoi ailleurs ? ») : « Corriger l'adresse e-mail », comme « Votre adresse e-mail » ; sa retouche sur la page disait « l'adresse mail ».
+
 **Mise à jour du 01/01/2027, 21 h 25 UTC : lot 20 de la relecture, « Face avant du produit »** (« Mettre Face avant », porteuse, en conversation dans la session de relecture ; `lot-20.py`, commit `2668641`, 32 planches)
 - Titre de l'écran de photo, étendu à « La face avant du produit » (départ), « Vos photos », « Face avant et liste » (signalement), titre de la planche, `noms.json` et plan.
 - **Au passage** : à 200 %, « Reprendre » passait sur les mots de la ligne ; il passe dessous (photos et signalement).
