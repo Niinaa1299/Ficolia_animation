@@ -8,6 +8,17 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Décisions en attente** (« à inscrire comme déciosn en attente », porteuse, 01/01/2027, 20 h 45 UTC, fil `c59cb217`)
+- **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
+- **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
+
+**Mise à jour du 01/01/2027, 21 h 05 UTC : lots 14 à 17 de la relecture** (commit `b0ce405`, 39 planches)
+- **14** (remarque 30, fil `6c1f747e`) : « Photographiez de près toute la liste. Si besoin, prenez plusieurs photos qui se chevauchent. » (début : mots de la porteuse, retouche sur la page ; fin : PROPOSITION d'après son commentaire).
+- **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
+- **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
+- **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
+- **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
+
 **Mise à jour du 01/01/2027, 20 h 55 UTC : lot 13 de la relecture, « Signaler une erreur » d'un seul tenant**
 - **Lot 13** (`lot-13.py`, commit `8511327`, remarque 27, fil `b6d7fe88` : « le badeau fixe en bas d'écran + la ligne d'avertissement = écran pas joli aucun lien d'ensemble ») : plus de bas d'écran fixe, 19 planches `E4-Signalement*`. « Numéros d'urgence » reste visible sans défiler partout où il l'était (mesuré à 390 × 844) ; sur un petit téléphone, il faut défiler, comme avant. Mise en page à confirmer par elle.
 - **Au passage** : à 200 %, « Changer » sortait de son cadre ; il passe à la ligne.
