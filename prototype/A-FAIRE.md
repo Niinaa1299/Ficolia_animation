@@ -15,7 +15,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 **Mise à jour du 01/01/2027, 21 h 25 UTC : lot 20 de la relecture, « Face avant du produit »** (« Mettre Face avant », porteuse, en conversation dans la session de relecture ; `lot-20.py`, commit `2668641`, 32 planches)
 - Titre de l'écran de photo, étendu à « La face avant du produit » (départ), « Vos photos », « Face avant et liste » (signalement), titre de la planche, `noms.json` et plan.
 - **Au passage** : à 200 %, « Reprendre » passait sur les mots de la ligne ; il passe dessous (photos et signalement).
-- **Validé par elle dans ses fils** (21 h 16 et 21 h 17 UTC) : « Réaction à un produit » sans intertitres (lot 15, « OK »), « Vos données et vos droits » sous « Envoyer » (lot 17, « OK »), bulle du « i » (lots 18 et 19, « parfait »). À faire pour le lot 17 : même place dans les photos et « Nous écrire ».
+- **Validé par elle dans ses fils** (21 h 16 et 21 h 17 UTC) : « Réaction à un produit » sans intertitres (lot 15, « OK »), « Vos données et vos droits » sous « Envoyer » (lot 17, « OK »), bulle du « i » (lots 18 et 19, « parfait »).
+- **Lot 21** (`lot-21.py`, commit `8f7d546`, 17 planches) : « Vos données et vos droits » passe aussi sous « Commencer » (photos) et sous « Envoyer » (« Nous écrire »), d'après son « OK » du fil `cebcd38c`. **Avocat** : place et taille du lien, après le bouton partout.
 
 **Mise à jour du 01/01/2027, 21 h 05 UTC : lots 14 à 17 de la relecture** (commit `b0ce405`, 39 planches)
 - **14** (remarque 30, fil `6c1f747e`) : « Photographiez de près toute la liste. Si besoin, prenez plusieurs photos qui se chevauchent. » (début : mots de la porteuse, retouche sur la page ; fin : PROPOSITION d'après son commentaire).
