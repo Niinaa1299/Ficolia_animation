@@ -12,6 +12,17 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 22 h 15 UTC : lot 31 de la relecture, la garantie sur les produits revient dans les réglages** (`lot-31.py`, commit `667a3d7`, 4 planches `E5-Reglages*`)
+- « ne la retire pas mais reformule la avec un ton plus doux mais concis » (porteuse, 21 h 47 UTC, fil `9038bc82`) : « Vos produits n'y figurent pas. » (PROPOSITION) à la fin des deux réglages, chiffres d'utilisation et rapport en cas d'erreur. Remplace le retrait du lot 22 : l'ajout dans la politique n'est plus nécessaire pour cette raison.
+- **À tenir dans le code, et à relire par l'avocat** : la phrase n'est vraie pour le rapport d'erreur que si le code-barres, le nom du produit et le texte d'une recherche en sont retirés avant l'envoi.
+
+**Mise à jour du 01/01/2027, 22 h 10 UTC : lot 30 de la relecture, deux sections de plus dans la politique de confidentialité** (`lot-30.py`, commit `5af2400`, 6 planches `E6-*`)
+- « Quand vous retirez un envoi » et « Quand vous nous écrivez » (titres, PROPOSITION), avec les phrases retirées des écrans, celles du 29/12. Accords de la porteuse : « ok go » (21 h 45 UTC, fil `d17b8b6f`) et « ok » (21 h 45 UTC, fil `e1203e47`). Validés aussi : la version courte de « Retirer cet envoi ? » et la présentation de « Nous écrire ».
+- **Avocat**, trois écarts à lever :
+  1. l'écran dit « Seule une photo de l'emballage peut être gardée », la politique ajoute la liste d'ingrédients recopiée et la correction déjà faite ;
+  2. dans la politique, « Les photos que vous envoyez » dit la photo d'emballage gardée sans condition, « Quand vous retirez un envoi » seulement « si elle sert déjà de preuve » ;
+  3. le volet « Retirer cet envoi ? » n'a pas de lien vers la politique.
+
 **Mise à jour du 01/01/2027, 22 h 05 UTC : lot 29 de la relecture, « pour la tétée » disparaît** (`lot-29.py`, commit `46bc6b7`, 25 planches : 16 verdicts et 9 listes de l'allaitement)
 - « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué ». Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». **Toxicologue**, à relire : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
 - **Validé** : les trois phrases (« ok go », 21 h 43 UTC, même fil). Elles remplacent la phrase plus longue acceptée à 21 h 26 (fil `34450b6e`).
@@ -46,7 +57,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 **Mise à jour du 01/01/2027, 21 h 25 UTC : lot 20 de la relecture, « Face avant du produit »** (« Mettre Face avant », porteuse, en conversation dans la session de relecture ; `lot-20.py`, commit `2668641`, 32 planches)
 - Titre de l'écran de photo, étendu à « La face avant du produit » (départ), « Vos photos », « Face avant et liste » (signalement), titre de la planche, `noms.json` et plan.
 - **Au passage** : à 200 %, « Reprendre » passait sur les mots de la ligne ; il passe dessous (photos et signalement).
-- **Lot 22** (`lot-22.py`, commit `af56be4`, 4 planches `E5-Reglages*`) : « Jamais le nom d'un produit. » retiré des statistiques (« "jamais le nom d'un produit" me gène », porteuse, fil `9038bc82`) et, par extension, des blocages. **Avocat** : cette garantie n'est plus dite à l'écran ; à mettre dans la politique de confidentialité, encore à rédiger.
+- **Lot 22** (`lot-22.py`, commit `af56be4`, 4 planches `E5-Reglages*`) : « Jamais le nom d'un produit. » retiré des statistiques (« "jamais le nom d'un produit" me gène », porteuse, fil `9038bc82`) et, par extension, des blocages. Remplacé le même soir (lot 31, ci-dessus) : la garantie est de nouveau dite, autrement.
 - **Validé par elle dans ses fils** (21 h 16 et 21 h 17 UTC) : « Réaction à un produit » sans intertitres (lot 15, « OK »), « Vos données et vos droits » sous « Envoyer » (lot 17, « OK »), bulle du « i » (lots 18 et 19, « parfait »).
 - **Lot 21** (`lot-21.py`, commit `8f7d546`, 17 planches) : « Vos données et vos droits » passe aussi sous « Commencer » (photos) et sous « Envoyer » (« Nous écrire »), d'après son « OK » du fil `cebcd38c`. **Avocat** : place et taille du lien, après le bouton partout.
 
@@ -58,7 +69,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798839907-7ceb`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798840160-f5bf`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
