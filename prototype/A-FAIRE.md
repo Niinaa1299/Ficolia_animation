@@ -12,6 +12,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 22 h 10 UTC : lot 30 de la relecture, deux sections de plus dans la politique de confidentialité** (`lot-30.py`, commit `5af2400`, 6 planches `E6-*`)
+- « Quand vous retirez un envoi » et « Quand vous nous écrivez » (titres, PROPOSITION), avec les phrases retirées des écrans, celles du 29/12. Accords de la porteuse : « ok go » (21 h 45 UTC, fil `d17b8b6f`) et « ok » (21 h 45 UTC, fil `e1203e47`). Validés aussi : la version courte de « Retirer cet envoi ? » et la présentation de « Nous écrire ».
+- **Avocat**, trois écarts à lever :
+  1. l'écran dit « Seule une photo de l'emballage peut être gardée », la politique ajoute la liste d'ingrédients recopiée et la correction déjà faite ;
+  2. dans la politique, « Les photos que vous envoyez » dit la photo d'emballage gardée sans condition, « Quand vous retirez un envoi » seulement « si elle sert déjà de preuve » ;
+  3. le volet « Retirer cet envoi ? » n'a pas de lien vers la politique.
+
 **Mise à jour du 01/01/2027, 22 h 05 UTC : lot 29 de la relecture, « pour la tétée » disparaît** (`lot-29.py`, commit `46bc6b7`, 25 planches : 16 verdicts et 9 listes de l'allaitement)
 - « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué ». Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». **Toxicologue**, à relire : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
 - **Validé** : les trois phrases (« ok go », 21 h 43 UTC, même fil). Elles remplacent la phrase plus longue acceptée à 21 h 26 (fil `34450b6e`).
