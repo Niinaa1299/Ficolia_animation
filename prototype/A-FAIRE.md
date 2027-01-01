@@ -12,13 +12,16 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 23 h 55 UTC : lot 38 de la relecture, le 15 et le 112 en boutons** (`lot-38.py`, commit `591c781`, 20 planches : 19 `E4-Signalement*` et `E6-Fiche-DejaUtilise`)
+- « Mettre les boutons » (porteuse, 23 h 25 UTC, session de relecture, sur capture) : sous la phrase, deux boutons de 48 px, comme dans « Numéros d'urgence ». Mots inchangés ; au signalement, la phrase sur la réaction importante commence un nouveau paragraphe. **Avocat et sage-femme** : à relire avec tout l'écran (`T-457`).
+
 **Mise à jour du 01/01/2027, 23 h 45 UTC : la porteuse a terminé sa relecture du prototype** (« relecture terminée de mon côté. les écrans après le lancement et caducs ne sont pas à traiter maintenant », 23 h 22 UTC, session de relecture)
-- **En ligne** : toutes les corrections, lots 5 à 37. Le suivi remarque par remarque est sur la branche `claude/relecture-prototype` (commit `d1740af`, `propositions/2027-01-01-relecture/remarques.md`), **non fusionnée** : à faire seulement avec son accord (R6). « Clos sans autre retour » n'est pas un accord mot pour mot.
+- **En ligne** : toutes les corrections, lots 5 à 37 (puis le lot 38, ci-dessus). Le suivi remarque par remarque est sur la branche `claude/relecture-prototype` (commit `d1740af`, `propositions/2027-01-01-relecture/remarques.md`), **non fusionnée** : à faire seulement avec son accord (R6). « Clos sans autre retour » n'est pas un accord mot pour mot.
 - **Pas maintenant** : les pages « Après le lancement » et « Ecrans caducs ». Ne rien y corriger ni proposer. Leurs fils restent ouverts.
 - **Contrôle général après la relecture** (lecture seule, 210 écrans actifs, 390 × 844) : aucune erreur, liens bons, contraste bon. À 200 %, sept écrans coupés : `E3-Code-DeuxProduits`, `E3-Scan-Demande`, `E3-Scan-Reglages`, `E4-Photo-Envoyees`, `EA-Verdict-Baume-Incomplet`, `-Vert`, `-ZoneIncomplete`. Zones à toucher sous 48 px sur 179 écrans : pour le lot du style. Les textes « coupés » relevés sur le scanner, l'ouverture et les résultats sont des libellés réservés aux lecteurs d'écran. Ce n'est pas la seconde passe complète de `PR-3.7` (mots interdits et cohérence des copies non repassés), à faire une fois les libellés et les couleurs choisis.
 - **À trancher par elle, un par un** :
   1. le panneau d'ingrédient (remarque 49) : l'étendre aux seize autres listes ? Essai prêt, **pas appliqué** : `propositions/2027-01-02-panneau-ingredient/` (`avant-apres.png`, `grossesse.py`, `allaitement.py`). Écart à tracer s'il est retenu : la source est à un geste (`D-53`) ;
-  2. 15 et 112 en boutons dans « Réaction à un produit » ;
+  2. ~~15 et 112 en boutons dans « Réaction à un produit »~~ : **fait** (lot 38, ci-dessus) ;
   3. la fin de phrase pour une teinte de palette ;
   4. l'accroche de l'ouverture ;
   5. « Qui évalue » ;
