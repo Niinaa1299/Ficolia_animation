@@ -8,6 +8,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 01/01/2027, 20 h 45 UTC : lots 10, 11 et 12 de la relecture**
+- **Lot 10** (`lot-10.py`, commit `29c8f63`, remarques 19 et 51) : en lecture sur le canevas, chaque teinte ouvrait « Teinte 1 ». Un écran par teinte et par produit de la coloration (« ok », porteuse, fil `0ec18c0f`) : huit planches créées (`E3-Verdict-PaletteListe1` et `3`, `-KitListe1` et `3`, mêmes noms en allaitement ; sans chiffre = teinte 2, crème colorante). **À vérifier par elle, en lecture sur le canevas** : défaut jamais reproduit ici.
+- **Coloration** : « 3 produits » ; volet du « i » : « Ce niveau est celui de la crème colorante, le produit le plus défavorable des trois. » (PROPOSITION).
+- **Lot 11** (`lot-11.py`, commit `82a98a7`, remarque 23, fil `c59cb217`) : « Verdict à mettre à jour » dit pourquoi et quoi faire, sans connexion ou avec une connexion lente (PROPOSITION). `E3-Verdict-Actualiser` devient le cas de la connexion lente. **Ouvert** : Ficolia en pause (pas de phrase) ; délai avant la mise en attente ; âge à partir duquel un verdict est trop ancien ; vérifier au développement que la mise à jour repart bien seule.
+- **Lot 12** (`lot-12.py`, commit `d49db21`, remarques 16 et 17, fils `ca7473f0` et `eb9f09cc`) : « Les ingrédients ci-dessous ne sont pas évalués. » (mots de la porteuse), dans le bandeau. À relire par la toxicologue. Limite : sur « Verdict à mettre à jour », ils l'ont été, mais l'évaluation est trop ancienne.
+- **Plan** : 245 écrans ; hauteur portée à 5200 (il était coupé de 184 px en bas depuis l'envoi de 20 h 30).
+
 **Décidé le 01/01/2027, 20 h 22 UTC : la question du type de produit sort du lancement** (remarque 14, fil `070299be` : « plus tard = au meme moment que la liste collée : fonctionnalité a integrer la premire mise à jour de l'app »)
 - **Huit planches** dans « Après le lancement » : `E3-Question*` (4), `E3-Produit-Type`, `-TypeAutre`, `-TypeAPreciser`, `E5-Historique-TypeAPreciser`. Rien n'est supprimé.
 - **Écrans du lancement** : plus aucun lien vers ces huit planches (scanners, recherche, historique, retours des verdicts ; 38 planches, `propositions/2027-01-01-relecture/question-du-type-hors-lancement.py`). Les résultats de scan simulés « question du type » et « type suggéré » ne sont plus proposés.

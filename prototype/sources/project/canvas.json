@@ -11,7 +11,7 @@
       "y": 0
     },
     "E0-Plan.dc.html": {
-      "h": 4640,
+      "h": 5200,
       "is_interactive": true,
       "page": "etape-0",
       "title": "Plan du prototype · point de départ du test de navigation",
@@ -545,7 +545,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict allaitement · coloration : l'élément le plus défavorable, puis le détail",
+      "title": "Verdict allaitement · coloration : le produit le plus défavorable, puis le détail",
       "w": 390,
       "x": 8930,
       "y": 964
@@ -554,10 +554,28 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict allaitement · un élément de la coloration",
+      "title": "Verdict allaitement · coloration, crème colorante",
       "w": 390,
       "x": 9400,
       "y": 964
+    },
+    "E3-Allaitement-KitListe1.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · coloration, soin après-coloration",
+      "w": 390,
+      "x": 9400,
+      "y": 1928
+    },
+    "E3-Allaitement-KitListe3.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · coloration, révélateur",
+      "w": 390,
+      "x": 9400,
+      "y": 2892
     },
     "E3-Allaitement-Palette.dc.html": {
       "h": 844,
@@ -572,10 +590,28 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict allaitement · une liste de la palette",
+      "title": "Verdict allaitement · palette, teinte 2",
       "w": 390,
       "x": 8460,
       "y": 964
+    },
+    "E3-Allaitement-PaletteListe1.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · palette, teinte 1",
+      "w": 390,
+      "x": 8460,
+      "y": 1928
+    },
+    "E3-Allaitement-PaletteListe3.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict allaitement · palette, teinte 3",
+      "w": 390,
+      "x": 8460,
+      "y": 2892
     },
     "E3-AvisService.dc.html": {
       "h": 844,
@@ -689,7 +725,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Écran produit · coloration, un kit à plusieurs éléments (TE28-D34)",
+      "title": "Écran produit · coloration, trois produits dans la boîte (TE28-D34)",
       "w": 390,
       "x": 6580,
       "y": 964
@@ -959,7 +995,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict à actualiser",
+      "title": "Verdict à actualiser · connexion lente",
       "w": 390,
       "x": 470,
       "y": 2892
@@ -986,7 +1022,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict grossesse · coloration : l'élément le plus défavorable, puis le détail",
+      "title": "Verdict grossesse · coloration : le produit le plus défavorable, puis le détail",
       "w": 390,
       "x": 7050,
       "y": 964
@@ -995,10 +1031,28 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict grossesse · un élément de la coloration",
+      "title": "Verdict grossesse · coloration, crème colorante",
       "w": 390,
       "x": 7520,
       "y": 964
+    },
+    "E3-Verdict-KitListe1.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · coloration, soin après-coloration",
+      "w": 390,
+      "x": 7520,
+      "y": 1928
+    },
+    "E3-Verdict-KitListe3.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · coloration, révélateur",
+      "w": 390,
+      "x": 7520,
+      "y": 2892
     },
     "E3-Verdict-Palette.dc.html": {
       "h": 844,
@@ -1013,10 +1067,28 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict grossesse · une liste de la palette",
+      "title": "Verdict grossesse · palette, teinte 2",
       "w": 390,
       "x": 6110,
       "y": 964
+    },
+    "E3-Verdict-PaletteListe1.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · palette, teinte 1",
+      "w": 390,
+      "x": 6110,
+      "y": 1928
+    },
+    "E3-Verdict-PaletteListe3.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "etape-3a",
+      "title": "Verdict grossesse · palette, teinte 3",
+      "w": 390,
+      "x": 6110,
+      "y": 2892
     },
     "E3-Verdict-Rappel.dc.html": {
       "h": 844,
@@ -1358,6 +1430,15 @@
       "title": "Échelle · variante B, segments à côté du nom copy",
       "w": 390,
       "x": -408,
+      "y": 1006
+    },
+    "E5-Echelle-Cercles.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "page": "page-n250lu",
+      "title": "Échelle · variante A, cercles à côté du nom",
+      "w": 390,
+      "x": -878,
       "y": 1006
     },
     "E5-Echelle-Curseur-l9g9.dc.html": {
@@ -2124,15 +2205,6 @@
       "w": 390,
       "x": 1410,
       "y": 964
-    },
-    "E5-Echelle-Cercles.dc.html": {
-      "h": 844,
-      "is_interactive": true,
-      "page": "page-n250lu",
-      "title": "Échelle · variante A, cercles à côté du nom",
-      "w": 390,
-      "x": -878,
-      "y": 1006
     }
   },
   "createdOnFiles": {
@@ -2286,13 +2358,21 @@
     "E3-Produit-Palette.dc.html",
     "E3-Verdict-Palette.dc.html",
     "E3-Verdict-PaletteListe.dc.html",
+    "E3-Verdict-PaletteListe1.dc.html",
+    "E3-Verdict-PaletteListe3.dc.html",
     "E3-Allaitement-Palette.dc.html",
     "E3-Allaitement-PaletteListe.dc.html",
+    "E3-Allaitement-PaletteListe1.dc.html",
+    "E3-Allaitement-PaletteListe3.dc.html",
     "E3-Produit-Kit.dc.html",
     "E3-Verdict-Kit.dc.html",
     "E3-Verdict-KitListe.dc.html",
+    "E3-Verdict-KitListe1.dc.html",
+    "E3-Verdict-KitListe3.dc.html",
     "E3-Allaitement-Kit.dc.html",
     "E3-Allaitement-KitListe.dc.html",
+    "E3-Allaitement-KitListe1.dc.html",
+    "E3-Allaitement-KitListe3.dc.html",
     "E3-Ingredients-TypeNonPrecise.dc.html",
     "E3-Scan-InfoAndroid.dc.html",
     "E3-Scan-Demande.dc.html",

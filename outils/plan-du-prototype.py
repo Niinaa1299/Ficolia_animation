@@ -23,7 +23,7 @@ import html, json, os, sys
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(RACINE, "prototype", "sources", "project")
 NOM = "E0-Plan.dc.html"
-LARGEUR, HAUTEUR = 1600, 4640
+LARGEUR, HAUTEUR = 1600, 5200
 
 # (titre de la rubrique, phrase d'explication, planches dans l'ordre où on les rencontre)
 RUBRIQUES = [
@@ -39,7 +39,7 @@ RUBRIQUES = [
     ("Parcours principal · gel douche", "Le nettoyant du parcours principal (D-354).",
      "E1-Produit-Gel E1-Verdict-Gel E1-Ingredients-Gel E1-Allaitement-Gel E1-Ingredients-Allaitement-Gel"),
     ("Après un scan · le produit a un écran", "Plusieurs versions, évaluation incomplète, verdict à actualiser, rappel de lot.",
-     "E3-Produit-AutreVersion E3-Produit-Coffret E3-Produit-Palette E3-Verdict-Palette E3-Verdict-PaletteListe E3-Allaitement-Palette E3-Allaitement-PaletteListe E3-Produit-Kit E3-Verdict-Kit E3-Verdict-KitListe E3-Allaitement-Kit E3-Allaitement-KitListe E3-Produit-Suspendu E3-Produit-Incomplet E3-Verdict-Incomplet E3-Ingredients-Incomplet "
+     "E3-Produit-AutreVersion E3-Produit-Coffret E3-Produit-Palette E3-Verdict-Palette E3-Verdict-PaletteListe1 E3-Verdict-PaletteListe E3-Verdict-PaletteListe3 E3-Allaitement-Palette E3-Allaitement-PaletteListe1 E3-Allaitement-PaletteListe E3-Allaitement-PaletteListe3 E3-Produit-Kit E3-Verdict-Kit E3-Verdict-KitListe1 E3-Verdict-KitListe E3-Verdict-KitListe3 E3-Allaitement-Kit E3-Allaitement-KitListe1 E3-Allaitement-KitListe E3-Allaitement-KitListe3 E3-Produit-Suspendu E3-Produit-Incomplet E3-Verdict-Incomplet E3-Ingredients-Incomplet "
      "E3-Produit-Actualiser E3-Verdict-Actualiser E3-Ingredients-Actualiser E3-Produit-ActualiserHorsLigne "
      "E3-Verdict-ActualiserHorsLigne E3-Produit-Rappel E3-Verdict-Rappel"),
     ("Après un scan · le type de produit", "Le type est inconnu, ou Ficolia ne sait pas l'évaluer : pas de verdict.",
