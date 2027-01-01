@@ -32,7 +32,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798838587-8823`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798838833-3e26`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
