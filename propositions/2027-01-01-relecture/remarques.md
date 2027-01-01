@@ -11,7 +11,7 @@ Ouvert le 01/01/2027. La porteuse relit tout le prototype, écran par écran. Ch
 - **En ligne** : toutes les corrections, jusqu'au lot 37 (canevas `1798845722-1900`). « Clos sans autre retour » : elle a fini sans y revenir, ce n'est pas un accord mot pour mot.
 - **Pas maintenant** : liste collée et question du type (première mise à jour de l'application ; remarques 8 à 11, 13 et 14), « Ecrans caducs » (dont 45). Leurs fils restent ouverts.
 - **En session dédiée** : libellés et couleurs (2, 6) ; design et animations (7, 28, 33, icônes) ; schémas des fiches (55), plus tard.
-- **Reste à voir avec elle** : O2 à O6, un par un ; le panneau d'ingrédient (49), à étendre ou non.
+- **Reste à voir avec elle** : O3 à O6, un par un, dans cette session (O2 tranché) ; le panneau d'ingrédient (49), à étendre ou non : question posée par la session principale.
 - **À faire relire** : avocat, toxicologue, sage-femme, selon chaque remarque.
 
 ## Version relue
@@ -96,7 +96,7 @@ Ouvert le 01/01/2027. La porteuse relit tout le prototype, écran par écran. Ch
 | --- | --- | --- | --- |
 | O1 | Place du lien sur les données, au signalement | **réglé** par la remarque 53 : « Vos données et vos droits », petit et gris, sous « Envoyer » | remarque 53 |
 | O2 | 15 et 112 en boutons dans « Réaction à un produit », et dans la fiche « J'ai déjà utilisé ce produit » | **validé** (« Mettre les boutons », en conversation, 01/01), transmis : deux boutons de 48 px sous la phrase, mots inchangés, même dessin que « Numéros d'urgence » ; `lot-38.py` (20 planches, 0 refus) | `lot-38-captures.png` |
-| O3 | Fin de phrase pour une teinte de palette ; raison pour la coloration, qui se rince | `E3-Verdict-PaletteListe` et `E3-Allaitement-PaletteListe` ; question posée par la session principale le 01/01, lui transmettre la réponse si elle arrive ici ; la raison de la coloration se voit avec la toxicologue | même dossier |
+| O3 | Fin de phrase pour une teinte de palette ; raison pour la coloration, qui se rince | `E3-Verdict-PaletteListe` et `E3-Allaitement-PaletteListe` ; question posée dans cette session (six planches `*-PaletteListe*`, la fin de phrase de l'écran de la palette) ; la raison de la coloration se voit avec la toxicologue | même dossier |
 | O4 | Accroche de l'ouverture | pas de texte choisi (séance des textes, dernier état du 29/12) ; celle des planches reste | branche `claude/seance-textes` |
 | O5 | « Qui évalue » | `D-83` maintenue ; rien d'écrit : il manque la part des notes relue avant la sortie, pas encore décidée | même branche |
 | O6 | Style argile, A ou B | rouvert le 28/12 | `propositions/2026-12-28-style-argile-premier-lot/`, `prototype/A-FAIRE.md` |
