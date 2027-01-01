@@ -8,6 +8,10 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**En attente (01/01/2027, 20 h 20 UTC) : lot 5 de la relecture** (`lot-5.py`, commit `2b3e6d2`, branche `claude/relecture-prototype` ; 91 planches ; remarques 1, 3, 12, 20 à 22, 33, 44, 46, 50)
+- Essayé sur une copie : 0 refus, 0 erreur, parcours joués. **Ni au dépôt ni sur le canevas** : accord demandé, car la porteuse n'a pas vu ce lot, et le volet du « i » (remarque 3) et le dessin de l'historique vide (33) ne sont pas validés. Capture : `propositions/2027-01-01-relecture/lot-5-a-valider.png`.
+- Défaut trouvé et corrigé : la bulle du soin des mamelons (46) coupait « Compris ». À passer juste après `lot-5.py` : `propositions/2027-01-01-relecture/bulle-apres-lot-5.py` (16 planches).
+
 **Mise à jour du 01/01/2027, 20 h 10 UTC : lot 4 de la relecture, dépôt et canevas** (« ok pour 17 et 15 » ; « publie tout sur le canevas pour que je puisse modifier directement sur l'artefact », dans la session de relecture ; `lot-4.py`, commit `6acff18`)
 - **32 planches** : verdict périmé, type de produit inconnu, ingrédient inconnu, type choisi, plusieurs versions, case de la tétée, évaluation incomplète. **Validées : remarques 15 et 17. Les autres (13, 16, 18, 23, 47, 48) sont des propositions, mises en ligne pour qu'elle les retouche elle-même.**
 - **Canevas à jour** : version `1798833631-115e`, 276 fichiers relus identiques au dépôt (commit `c641155`). C'est le point de comparaison du prochain R3.
