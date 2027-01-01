@@ -25,18 +25,18 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <div style="height: 96px; box-sizing: border-box; padding: 52px 16px 0 16px">
 <sc-if value="{{camOn}}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; align-items: center; justify-content: space-between">
-<button type="button" sc-camel-on-click="{{toggleSound}}" aria-pressed="{{soundPressed}}" aria-label="Son de confirmation du scan" style="height: 48px; box-sizing: border-box; padding: 0 16px 0 12px; border-radius: 999px; border: none; background: rgba(255,247,240,0.16); color: #FFF7F0; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">
+<button type="button" onClick="{{toggleSound}}" aria-pressed="{{soundPressed}}" aria-label="Son de confirmation du scan" style="height: 48px; box-sizing: border-box; padding: 0 16px 0 12px; border-radius: 999px; border: none; background: rgba(255,247,240,0.16); color: #FFF7F0; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">
 <sc-if value="{{soundOn}}" hint-placeholder-val="{{ true }}">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M18 6.5a7.5 7.5 0 0 1 0 11"></path></svg>
 </sc-if>
 <sc-if value="{{soundOff}}" hint-placeholder-val="{{ false }}">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M3 3l18 18"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"></path><path d="M15.5 9a4 4 0 0 1 0 6"></path><path d="M3 3l18 18"></path></svg>
 </sc-if>
 <span>Son</span>
 </button>
-<button type="button" sc-camel-on-click="{{toggleTorch}}" aria-pressed="{{torchPressed}}" aria-label="Lampe torche" style="height: 48px; box-sizing: border-box; padding: 0 16px 0 12px; border-radius: 999px; border: none; background: {{torchBg}}; color: {{torchFg}}; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">
+<button type="button" onClick="{{toggleTorch}}" aria-pressed="{{torchPressed}}" aria-label="Lampe torche" style="height: 48px; box-sizing: border-box; padding: 0 16px 0 12px; border-radius: 999px; border: none; background: {{torchBg}}; color: {{torchFg}}; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">
 <!-- Icône redessinée et nommée (porteuse, 28/12 : « 7. ok », après les tests) ; 48 px (25/12). -->
-<svg width="26" height="26" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{torchFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="{{torchFill}}" d="M4.2 17.4l7-7 2.4 2.4-7 7a1.7 1.7 0 0 1-2.4-2.4z"></path><path fill="{{torchFill}}" d="M10.4 9.6l1.2-3.4 6.2 6.2-3.4 1.2z"></path><path d="M15 5.4l.8-2.4"></path><path d="M17.4 6.6l2.4-2.4"></path><path d="M18.6 9l2.4-.8"></path></svg>
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="{{torchFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="{{torchFill}}" d="M4.2 17.4l7-7 2.4 2.4-7 7a1.7 1.7 0 0 1-2.4-2.4z"></path><path fill="{{torchFill}}" d="M10.4 9.6l1.2-3.4 6.2 6.2-3.4 1.2z"></path><path d="M15 5.4l.8-2.4"></path><path d="M17.4 6.6l2.4-2.4"></path><path d="M18.6 9l2.4-.8"></path></svg>
 <span>Lampe</span>
 </button>
 </div>
@@ -44,7 +44,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </div>
 <sc-if value="{{alertOn}}" hint-placeholder-val="{{ false }}">
 <div role="status" style="position: absolute; z-index: 2; top: 108px; left: 16px; right: 16px; box-sizing: border-box; padding: 12px 6px 14px 13px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; align-items: flex-start; gap: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.25)">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
 <div style="flex: 1 1 auto; min-width: 0; padding-top: 1px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
 <sc-if value="{{al1}}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0; font-size: 16px; font-weight: 700; line-height: 1.45; text-wrap: pretty">Un produit de votre historique a été réévalué.</p>
@@ -77,8 +77,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #321C31; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #321C31">Proposition · texte à relire (JU-7.2)</span>
 </sc-if>
 </div>
-<button type="button" class="e5-clair" sc-camel-on-click="{{closeAlerte}}" aria-label="Fermer" style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
-<svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+<button type="button" class="e5-clair" onClick="{{closeAlerte}}" aria-label="Fermer" style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
 </button>
 </div>
 </sc-if>
@@ -87,7 +87,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <div style="width: 358px; display: flex; flex-direction: column; align-items: center; gap: 14px">
 <div style="position: relative">
 <a href="E1-Produit.dc.html" aria-label="Simuler un scan (prototype)" style="padding: 16px; display: flex; flex-direction: column; align-items: center; gap: 26px; color: #FFF7F0">
-<svg width="250" height="160" sc-camel-view-box="0 0 250 160" fill="none" aria-hidden="true">
+<svg width="250" height="160" viewBox="0 0 250 160" fill="none" aria-hidden="true">
 <path d="M2 32V12A10 10 0 0 1 12 2h20M218 2h20a10 10 0 0 1 10 10v20M248 128v20a10 10 0 0 1-10 10h-20M32 158H12A10 10 0 0 1 2 148v-20" stroke="#FFF7F0" stroke-width="3" stroke-linecap="round"></path>
 <path d="M22 80h206" stroke="#FFF7F0" stroke-width="1.5" stroke-opacity="0.55"></path>
 </svg>
@@ -167,12 +167,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <sc-if value="{{isInfo}}" hint-placeholder-val="{{ true }}">
 <div style="width: 318px; display: flex; flex-direction: column; align-items: center; gap: 14px">
 <section aria-labelledby="e3-info-titre" style="flex-shrink: 0; width: 318px; box-sizing: border-box; padding: 20px 20px 18px 20px; border-radius: 24px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
-<svg width="48" height="48" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
 <h2 id="e3-info-titre" style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; text-wrap: balance">La caméra lit le code-barres</h2>
 <!-- 23/12 (PR-3.13) : écran décidé le 01/12 (PU-1, PU12-D1 et PU12-D6) : écran à part entière, qui dit les données et leur usage (l'image lue sur le téléphone ; seul le code d'un produit absent du catalogue part, D-437 ; les photos d'un ajout ne partent que si on les envoie ; motif complété, la caméra prend aussi les photos, JU-7.2 suite, L17) ; « Continuer » (porteuse, 26/12 ; « Autoriser la caméra », libellé de travail, auparavant) et « Pas maintenant », qui mène au parcours sans caméra (T-212) ; l'écran précède chaque demande du téléphone, y compris après « Activer la caméra ». Textes : Proposition, à soumettre aux avocats avec les libellés (question 1.17). -->
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">L'image reste sur votre téléphone. Si Ficolia ne connaît pas le produit, son code-barres est envoyé à Ficolia.</p>
-<button type="button" sc-camel-on-click="{{continuer}}" style="align-self: stretch; margin-top: 6px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Continuer</button>
-<button type="button" sc-camel-on-click="{{pasMaintenant}}" style="align-self: stretch; min-height: 52px; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Pas maintenant</button>
+<button type="button" onClick="{{continuer}}" style="align-self: stretch; margin-top: 6px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFFFFF; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Continuer</button>
+<button type="button" onClick="{{pasMaintenant}}" style="align-self: stretch; min-height: 52px; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Pas maintenant</button>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Proposition · Android seulement (PU12-D1, 01/12) · texte aux avocats</span>
 </sc-if>
@@ -186,7 +186,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <div style="margin-top: 6px; display: flex; flex-direction: column; gap: 8px">
 <a href="E1-Aide-Scan.dc.html" style="min-height: 48px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 16px; font-weight: 700; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Lorsque vous utilisez l'appli</a>
 <a href="E1-Aide-Scan.dc.html" style="min-height: 48px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 16px; font-weight: 700; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Uniquement cette fois-ci</a>
-<button type="button" sc-camel-on-click="{{refuse}}" style="min-height: 48px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 16px; font-weight: 700; box-sizing: border-box; display: flex; align-items: center; justify-content: center; cursor: pointer">Ne pas autoriser</button>
+<button type="button" onClick="{{refuse}}" style="min-height: 48px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 16px; font-weight: 700; box-sizing: border-box; display: flex; align-items: center; justify-content: center; cursor: pointer">Ne pas autoriser</button>
 </div>
 </div>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
@@ -197,19 +197,19 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </sc-if>
 <sc-if value="{{isRefused}}" hint-placeholder-val="{{ false }}">
 <div style="width: 318px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
-<svg width="44" height="44" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.2-2h6.2l1.2 2h2.2A1.5 1.5 0 0 1 20 8.5v9A1.5 1.5 0 0 1 18.5 19h-13A1.5 1.5 0 0 1 4 17.5z"></path><circle cx="12" cy="13" r="3.5"></circle><path d="M3 3l18 18"></path></svg>
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.2-2h6.2l1.2 2h2.2A1.5 1.5 0 0 1 20 8.5v9A1.5 1.5 0 0 1 18.5 19h-13A1.5 1.5 0 0 1 4 17.5z"></path><circle cx="12" cy="13" r="3.5"></circle><path d="M3 3l18 18"></path></svg>
 <p style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">La caméra n'est pas autorisée.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Sans la caméra, un produit se retrouve par son nom ou par son code.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: center; padding: 3px 10px; border: 1px dashed rgba(255,247,240,0.7); border-radius: 999px; font-size: 13px; line-height: 1.3; color: #FFF7F0">Texte provisoire</span>
 </sc-if>
-<button type="button" sc-camel-on-click="{{retry}}" style="width: 318px; box-sizing: border-box; min-height: 56px; padding: 0 20px; border: 0; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Activer la caméra</button>
+<button type="button" onClick="{{retry}}" style="width: 318px; box-sizing: border-box; min-height: 56px; padding: 0 20px; border: 0; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Activer la caméra</button>
 <a href="E1-Code.dc.html" style="width: 318px; box-sizing: border-box; min-height: 56px; padding: 0 20px; border: 1px solid rgba(255,247,240,0.55); border-radius: 999px; background: transparent; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Saisir le code-barres</a>
 </div>
 </sc-if>
 <sc-if value="{{isGuide}}" hint-placeholder-val="{{ false }}">
 <div style="width: 318px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
-<svg width="44" height="44" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.2-2h6.2l1.2 2h2.2A1.5 1.5 0 0 1 20 8.5v9A1.5 1.5 0 0 1 18.5 19h-13A1.5 1.5 0 0 1 4 17.5z"></path><circle cx="12" cy="13" r="3.5"></circle><path d="M3 3l18 18"></path></svg>
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.2-2h6.2l1.2 2h2.2A1.5 1.5 0 0 1 20 8.5v9A1.5 1.5 0 0 1 18.5 19h-13A1.5 1.5 0 0 1 4 17.5z"></path><circle cx="12" cy="13" r="3.5"></circle><path d="M3 3l18 18"></path></svg>
 <p style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; text-wrap: balance">La caméra se réactive dans les réglages du téléphone.</p>
 <ol style="margin: 0; padding: 0 0 0 24px; display: flex; flex-direction: column; gap: 6px; font-size: 17px; line-height: 1.45; text-align: left">
 <li>Ouvrez les réglages de Ficolia.</li>
@@ -219,7 +219,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: center; padding: 3px 10px; border: 1px dashed rgba(255,247,240,0.7); border-radius: 999px; font-size: 13px; line-height: 1.3; color: #FFF7F0">Texte provisoire</span>
 </sc-if>
-<button type="button" sc-camel-on-click="{{openSettings}}" style="width: 318px; box-sizing: border-box; min-height: 56px; padding: 0 20px; border: 0; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Ouvrir les réglages</button>
+<button type="button" onClick="{{openSettings}}" style="width: 318px; box-sizing: border-box; min-height: 56px; padding: 0 20px; border: 0; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Ouvrir les réglages</button>
 <a href="E1-Code.dc.html" style="width: 318px; box-sizing: border-box; min-height: 56px; padding: 0 20px; border: 1px solid rgba(255,247,240,0.55); border-radius: 999px; background: transparent; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Saisir le code-barres</a>
 </div>
 </sc-if>
@@ -228,23 +228,23 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <p style="margin: 0; font-size: 16px; line-height: 1.4">[Réglages du téléphone, page de Ficolia. Écran du téléphone, non dessiné.]</p>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <a href="E1-Aide-Scan.dc.html" style="min-height: 48px; border: 0; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 16px; font-weight: 700; box-sizing: border-box; display: flex; align-items: center; justify-content: center; text-align: center; line-height: normal">Caméra activée, revenir</a>
-<button type="button" sc-camel-on-click="{{sysBack}}" style="min-height: 48px; border: 1px solid rgba(255,247,240,0.55); border-radius: 999px; background: transparent; color: #FFF7F0; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer">Revenir sans rien changer</button>
+<button type="button" onClick="{{sysBack}}" style="min-height: 48px; border: 1px solid rgba(255,247,240,0.55); border-radius: 999px; background: transparent; color: #FFF7F0; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer">Revenir sans rien changer</button>
 </div>
 </div>
 </sc-if>
 </div>
 <nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FAF8F4; border: 1px solid #E7E1DA; box-shadow: 0 8px 24px rgba(0,0,0,0.25); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
 <a href="E1-Scan.dc.html" aria-current="page" style="min-height: 56px; border-radius: 22px; background: #4C2944; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #FFF7F0; font-size: 12px; font-weight: 700">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
 <span>Scanner</span>
 </a>
 <a href="E2-Recherche.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>
 <span>Rechercher</span>
 </a>
 <sc-if value="{{al0}}" hint-placeholder-val="{{ false }}">
 <a href="E5-Historique.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px; position: relative">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
 <span>Historique</span>
 <sc-if value="{{dotOn}}" hint-placeholder-val="{{ false }}">
 <span aria-hidden="true" style="position: absolute; top: 9px; left: 50%; margin-left: 7px; width: 10px; height: 10px; border-radius: 999px; background: #2B5C8F; box-shadow: 0 0 0 2px #FAF8F4"></span>
@@ -254,7 +254,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </sc-if>
 <sc-if value="{{al1}}" hint-placeholder-val="{{ false }}">
 <a href="E5-Historique-Reevalue.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px; position: relative">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
 <span>Historique</span>
 <sc-if value="{{dotOn}}" hint-placeholder-val="{{ false }}">
 <span aria-hidden="true" style="position: absolute; top: 9px; left: 50%; margin-left: 7px; width: 10px; height: 10px; border-radius: 999px; background: #2B5C8F; box-shadow: 0 0 0 2px #FAF8F4"></span>
@@ -264,7 +264,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </sc-if>
 <sc-if value="{{al2}}" hint-placeholder-val="{{ false }}">
 <a href="E5-Historique-Reevalues.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px; position: relative">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
 <span>Historique</span>
 <sc-if value="{{dotOn}}" hint-placeholder-val="{{ false }}">
 <span aria-hidden="true" style="position: absolute; top: 9px; left: 50%; margin-left: 7px; width: 10px; height: 10px; border-radius: 999px; background: #2B5C8F; box-shadow: 0 0 0 2px #FAF8F4"></span>
@@ -274,7 +274,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </sc-if>
 <sc-if value="{{al3}}" hint-placeholder-val="{{ false }}">
 <a href="E5-Historique-Evalue.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px; position: relative">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
 <span>Historique</span>
 <sc-if value="{{dotOn}}" hint-placeholder-val="{{ false }}">
 <span aria-hidden="true" style="position: absolute; top: 9px; left: 50%; margin-left: 7px; width: 10px; height: 10px; border-radius: 999px; background: #2B5C8F; box-shadow: 0 0 0 2px #FAF8F4"></span>
@@ -284,7 +284,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </sc-if>
 <sc-if value="{{al4}}" hint-placeholder-val="{{ false }}">
 <a href="E5-Historique-PhotosAReprendre.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px; position: relative">
-<svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"></path><path d="M3.8 4.5V8h3.5"></path><path d="M12 7.5V12l3 2"></path></svg>
 <span>Historique</span>
 <sc-if value="{{dotOn}}" hint-placeholder-val="{{ false }}">
 <span aria-hidden="true" style="position: absolute; top: 9px; left: 50%; margin-left: 7px; width: 10px; height: 10px; border-radius: 999px; background: #2B5C8F; box-shadow: 0 0 0 2px #FAF8F4"></span>
@@ -293,7 +293,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 </a>
 </sc-if>
 <a href="E6-Menu.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px">
-<svg width="20" height="24" sc-camel-view-box="0 0 212 254" fill="none" aria-hidden="true">
+<svg width="20" height="24" viewBox="0 0 212 254" fill="none" aria-hidden="true">
 <path d="M111.285 0.0432112C115.534 -0.249507 122.134 0.907016 124.815 4.67677C127.174 7.99389 123.473 11.378 122.006 14.2308C120.858 16.478 119.99 18.8574 119.42 21.3161C117.903 27.8812 118.283 34.3195 120.121 40.7486C127.197 65.4592 151.515 78.2868 170.015 93.6335C197.757 116.647 217.963 149.626 209.321 186.869C203.902 209.704 189.567 229.419 169.515 241.614C151.975 252.621 130.757 256.147 110.599 251.403C95.0007 247.709 83.8365 241.6 70.9144 232.706C41.1505 212.22 22.2285 187.766 31.4074 149.826C34.4201 139.049 38.9979 132.048 45.1774 123.04C43.6304 127.202 41.6016 132.363 40.4057 136.605C37.4934 146.934 37.5269 159.587 40.1677 169.971C42.127 177.676 46.0147 185.3 50.3768 191.917C55.0172 198.956 60.4392 203.454 66.131 209.485C70.4538 214.067 74.3813 219.159 79.0993 223.405C82.2677 226.243 85.706 228.763 89.3657 230.931C104.963 240.174 123.569 242.909 141.166 238.548C168.009 231.636 190.125 203.985 193.695 176.785C197.198 150.095 181.874 123.1 162.909 105.41C151.36 94.6381 137.696 85.9346 127.276 73.9156C116.111 61.2581 108.242 45.6829 107.511 28.592C107.306 23.797 107.573 18.5658 106.973 13.836C105.956 5.82001 100.168 2.00884 111.285 0.0432112Z" fill="#6E5A6B"></path>
 <path d="M94.5608 37.9777L94.9561 38.6051C87.968 66.34 71.5019 82.1081 51.0493 100.707C33.6913 116.492 20.7468 137.563 18.175 161.219C16.6504 175.304 19.6859 189.506 26.8355 201.737C40.3739 224.463 65.5806 239.666 89.1458 250.28C90.4187 250.853 91.9104 251.633 93.1843 252.09C92.4114 252.535 92.4172 252.511 91.5688 252.717C81.6387 251.86 65.408 246.98 56.0022 243.143C34.519 234.442 13.2769 217.644 4.85606 195.449C-11.0198 153.373 14.3113 112.875 47.8156 88.6966C68.3691 73.8636 84.3587 61.9779 94.5608 37.9777Z" fill="#6E5A6B"></path>
 <path d="M112.284 134.705C112.44 130.899 112.829 125.753 111.138 122.35C109.37 118.789 107.211 116.891 106.427 112.616C105.56 107.895 108.689 104.608 108.702 100.041C108.714 95.6911 106.403 91.6371 105.806 87.487C105.718 86.8697 105.981 86.7655 106.31 86.4792C106.999 86.5881 107.293 86.8654 107.758 87.3935C111.921 92.1285 114.328 99.3933 113.268 105.63C112.78 108.502 110.831 111.919 111.663 114.928C113.213 120.531 117.67 124.878 117.493 131.205C117.244 138.013 113.63 144.094 113.378 150.966C113.247 154.513 113.726 159.794 118.49 159.681C127.421 159.217 125.052 153.413 124.917 147.357C124.697 137.428 137.178 132.64 138.43 122.432C138.768 119.672 139.642 110.294 141.001 108.834L141.466 108.856C144.591 113.361 142.582 124.274 140.365 128.988C138.433 134.397 128.111 143.789 130.4 150.081C134.725 161.971 142.202 145.123 143.484 142.661C144.934 144.166 145.894 145.185 147.796 146.185C146.69 147.987 145.234 150.496 144.007 152.159C158.925 150.018 165.335 141.24 181.302 145.962C173.232 150.023 167.517 147.534 159.781 152.938C162.163 157.393 164.984 159.184 169.741 160.722C171.287 161.222 173.058 161.337 174.398 162.105L174.452 162.474C168.529 168.206 156.552 160.327 150.565 158.547C142.491 156.147 131.243 158.181 125.044 164.069C117.932 170.831 122.917 178.521 126.011 185.601C127.199 188.32 127.359 193.677 130.276 195.444C137.545 199.847 137.878 205.305 142.335 211.398C143.925 213.572 148.271 215.755 150.518 217.498C137.196 219.182 137.074 212.413 131.258 203.549C130.279 202.057 126.563 200.329 124.903 198.693C124.568 198.069 124.277 197.579 123.881 196.99C122.372 192.516 123.296 188.596 121.166 184.794C120.866 184.258 119.753 183.843 119.06 183.879C110.738 184.519 112.483 195.564 111.647 201.538C111.138 205.174 108.573 214.698 103.419 214.711C102.949 214.712 102.19 214.081 102.023 213.597C101.131 211.009 103.384 208.69 104.457 206.548C108.173 198.412 104.898 192.239 108.942 183.65C89.9246 183.887 103.086 208.388 74.6405 204.25C84.2068 200.581 89.1612 197.076 93.3984 187.603C94.3117 185.562 95.1888 183.528 97.063 182.168C101.604 178.873 108.263 180.457 112.635 176.83C113.952 175.737 114.609 174.256 114.733 172.566C114.881 170.547 114.485 168.427 113.057 166.914C111.903 165.69 110.305 165.159 108.656 165.104C104.997 164.983 100.974 166.728 97.701 168.185C78.2594 176.842 87.7778 185.75 79.1338 193.729C75.8969 196.716 71.8005 196.32 67.746 196.196C78.8725 188.828 76.3634 186.752 80.1464 175.191C83.4848 164.989 93.8718 162.331 102.601 158.814C105.286 157.731 107.921 155.13 108.765 152.095C112.837 137.465 100.809 133.001 95.5957 121.557C92.6563 115.309 91.1778 108.465 90.9605 101.574C90.9223 100.353 90.5632 97.0011 91.7818 96.4173C93.4691 97.2742 96.2072 105.113 96.2964 106.867C96.9429 119.557 101.527 126.923 112.284 134.705Z" fill="#6E5A6B"></path>
