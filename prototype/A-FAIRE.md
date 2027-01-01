@@ -15,6 +15,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Lot 12** (`lot-12.py`, commit `d49db21`, remarques 16 et 17, fils `ca7473f0` et `eb9f09cc`) : « Les ingrédients ci-dessous ne sont pas évalués. » (mots de la porteuse), dans le bandeau. À relire par la toxicologue. Limite : sur « Verdict à mettre à jour », ils l'ont été, mais l'évaluation est trop ancienne.
 - **R3** : la porteuse écrit « Photographier la liste d'ingrédients » sur le bouton de `E3-SansVerdict-ListeAbsente`. Gardé.
 - **Page « Étape 0 »** : les huit planches de traçabilité descendent (y 5320) ; le plan en recouvrait une.
+- **Canevas** : version `1798835846-80f1`, identique au dépôt, point de comparaison du prochain R3.
 - **Plan** : 245 écrans ; hauteur portée à 5200 (il était coupé de 184 px en bas depuis l'envoi de 20 h 30).
 
 **Décidé le 01/01/2027, 20 h 22 UTC : la question du type de produit sort du lancement** (remarque 14, fil `070299be` : « plus tard = au meme moment que la liste collée : fonctionnalité a integrer la premire mise à jour de l'app »)
@@ -25,7 +26,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **À répercuter** : registre (`D-47`, `D-113` B1, décisions 156 et 184, `TE28-D37`).
 - **Lot 9** (`lot-9.py`, commit `38c0a34`) : lien « Ce que la liste ne dit pas » retiré des 16 autres listes (« j'ai supprimé la ligne elle n'avait rien à faire la bas », porteuse, en conversation dans la session de relecture). Les deux phrases restent dans « À propos et méthode » et les politiques. **À l'avocat** : plus aucun rappel de ces deux limites (CT34-P1, CT34-P2) près des résultats (CT34-D2).
 - **R3** : la porteuse écrit « son code-barres est envoyé à Ficolia » dans `E3-Scan-InfoAndroid`. Gardé.
-- **Canevas** : version `1798835489-138e`, identique au dépôt, point de comparaison du prochain R3. Une planche qu'elle a retouchée se modifie à partir de son fichier, sans en changer la forme (`viewBox`, `onClick`) : sinon le serveur refuse l'envoi.
+- **Canevas** : une planche qu'elle a retouchée se modifie à partir de son fichier, sans en changer la forme (`viewBox`, `onClick`) : sinon le serveur refuse l'envoi.
 - **Outil du plan** : huit écrans de fin décembre y manquaient ; aligné, le plan se refait entièrement.
 
 **Mise à jour du 01/01/2027, 20 h 35 UTC : lot 8 de la relecture, dépôt et canevas** (même consigne de la porteuse)
