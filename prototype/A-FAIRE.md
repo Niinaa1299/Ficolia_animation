@@ -10,6 +10,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Mise à jour du 01/01/2027, 20 h 10 UTC : lot 4 de la relecture, dépôt et canevas** (« ok pour 17 et 15 » ; « publie tout sur le canevas pour que je puisse modifier directement sur l'artefact », dans la session de relecture ; `lot-4.py`, commit `6acff18`)
 - **32 planches** : verdict périmé, type de produit inconnu, ingrédient inconnu, type choisi, plusieurs versions, case de la tétée, évaluation incomplète. **Validées : remarques 15 et 17. Les autres (13, 16, 18, 23, 47, 48) sont des propositions, mises en ligne pour qu'elle les retouche elle-même.**
+- **Canevas à jour** : version `1798833631-115e`, 276 fichiers relus identiques au dépôt (commit `c641155`). C'est le point de comparaison du prochain R3.
 - **Nouvelle façon de travailler** : elle veut voir les prochains lots sur le canevas et les corriger sur place. R3 avant chaque envoi ; ses retouches passent avant les scripts.
 - **Restes repérés** : avec une connexion, « Verdict à mettre à jour » garde sa longue phrase ; le verdict dit encore « Le type de ce produit n'a pas été précisé. » et le lexique « n'a pas été reconnu », alors que les listes disent « inconnu » ; « Réseau trop faible. » et « Ficolia fait une pause. » ne sont pas dessinés.
 - **Relectures** : toxicologue (47, 48), avocat (18).
