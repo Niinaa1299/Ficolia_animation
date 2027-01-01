@@ -15,7 +15,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 **Mise à jour du 01/01/2027, 23 h 50 UTC : contrôle de cohérence de tout le prototype** (`propositions/2027-01-02-controle-coherence/LISEZ-MOI.md`)
 - Demande : « vérifie que tout le prototype est cohérent et que tu n'as introduit aucune erreur ou oubli », puis « fais PR 3.9 en session dédiée avec double relecture avant de livrer » (porteuse, session principale).
 - **Corrigé, 39 planches** : huit mots périmés du lexique, dont deux par oubli de Claude ; la case du mamelon dite de deux façons ; l'ingrédient d'exemple « inconnu » ; 48 px dans les fondations ; trois titres ; `prototype/LISEZ-MOI.md`.
-- **Style A** : commencé (« Commencer le style A »), captures à lui montrer avant toute application.
+- **Style A** : commencé (« Commencer le style A »). Captures sur 24 écrans du jour, `propositions/2027-01-02-style-a/`, envoyées à la porteuse. **Rien d'appliqué : j'attends son accord.** Écart à tracer : fond crème et cadres blancs, l'inverse du brief (§5).
+- **`PR-3.9`** : session dédiée ouverte, « Ficolia · PR-3.9, note d'inscription au registre » (branche `claude/registre-pr-3-9`, dossier `propositions/2027-01-02-pr-3-9-note-inscription/`), avec double relecture avant livraison. **Il manque le registre v7.2** (26/12), absent du dépôt et du Drive : à demander à la porteuse.
 
 **Mise à jour du 01/01/2027, 23 h 41 UTC : nouveaux libellés de verdict** (remarque 2 ; `libelles-verdict.py`, branche `claude/libelles-couleurs`, commit `4634a4d` ; 76 planches)
 - « jeu 2 » (porteuse, 23 h 34 UTC, session « libellés et couleurs du verdict ») : **1** Composition à signal faible ; **2** Composition à signal modéré (inchangé) ; **3** Composition à signal élevé ; **4** Composition à signal critique. Revient sur `D-103` : à tracer avec son accord. **Toxicologue et juriste** : à relire (`O-22` portait sur « incompatible »).
