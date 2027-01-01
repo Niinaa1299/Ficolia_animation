@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Lot 4 de la relecture : les états sans verdict et les messages des verdicts. Remarques 13, 15, 16, 17, 18, 23, 47, 48. PROPOSITION tant
-que la porteuse ne l'a pas validé. Depuis la racine du dépôt :
+"""Lot 4 de la relecture : les états sans verdict et les messages des verdicts. Remarques 13, 15, 16, 17, 18, 23, 47, 48. Porteuse, 01/01 :
+« ok pour 17 et 15 », « publie tout sur le canevas pour que je puisse modifier directement ». Depuis la racine du dépôt :
   python3 -I propositions/2027-01-01-relecture/lot-4.py <dossier-des-planches> [--ecrire]
 Essai par défaut ; rien n'est écrit si un seul compte ne correspond pas. Les planches rangées dans « Ecrans caducs » ne sont pas touchées."""
 import glob, os, re, sys
