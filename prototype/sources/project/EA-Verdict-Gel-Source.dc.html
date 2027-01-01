@@ -441,13 +441,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <div role="dialog" aria-modal="true" aria-label="Information sur ce niveau" class="e1-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column; gap: 12px">
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 style="margin: 8px 0 0 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.25">{{volet.titre}}</h2>
-<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">{{volet.intro}}</p>
-<sc-if value="{{volet.niveau}}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty; color: {{volet.couleur}}">{{volet.niveau}}</p>
-</sc-if>
-<sc-if value="{{volet.liste}}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">La liste des ingrédients indique ce qui est en cause, avec la source de l'évaluation.</p>
-</sc-if>
+<ol style="list-style: none; margin: 4px 0; padding: 0; display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{volet.niveaux}}" as="n" hint-placeholder-count="4">
+<li aria-current="{{n.actuel}}" style="min-height: 44px; box-sizing: border-box; padding: 8px 12px; border-radius: 14px; background: {{n.fond}}; color: {{n.encre}}; display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex-shrink: 0; width: 20px; height: 20px; box-sizing: border-box; border-radius: 999px; background: {{n.couleur}}; border: {{n.bord}}"></span><span style="min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: {{fs.row}}; font-weight: {{n.graisse}}; line-height: 1.3">{{n.libelle}}</span><sc-if value="{{n.ici}}" hint-placeholder-val="{{ false }}"><span style="font-size: {{fs.small}}; line-height: 1.3">Ce produit</span></sc-if></span></li>
+</sc-for>
+</ol>
 <!-- « Ce que ce verdict ne dit pas » et « Ce n'est pas un avis médical. » : passés dans « À propos et méthode » (porteuse, 29/12). Révise CT34-D2/P3 et CT32-D32 : à relire par la juriste et l'avocat. -->
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
@@ -805,7 +803,6 @@ class Component extends DCLogic {
     var nCol = t[0] >= 2 ? 1 : (t[0] > 1 ? 2 : 3);
     if (this.props.cases !== 'Taille fixe (trois par rangée)') nCol = Math.max(1, Math.min(nCol, nCases));
     var renvoiOpen = renvoi && (st.renvoi !== undefined ? !!st.renvoi : !!this.props.renvoiOuvert);
-    var NIV = ['', '', '', '']; // plus de texte propre à un niveau (porteuse, 29/12 : « ca ne veut rien dire »)
     var vals = {
       isLevel: !incomplet, isIncomplet: incomplet,
       label: incomplet ? '' : LABELS[lvl],
@@ -843,9 +840,10 @@ class Component extends DCLogic {
       infoBas: infoOn && place === 0, infoLibelle: infoOn && place === 1, infoEntete: infoOn && place === 2,
       rangeeBas: this.props.statuts !== false || (infoOn && place === 0),
       openInfo: function () { self.setState({ info: true, closed: false }); },
-      // La phrase du « i » (porteuse, 29/12 : « parfait »). Le niveau 4 garde l'ancienne : un ingrédient noté 4 donne 4 dans tous les produits.
-      volet: { intro: lvl === 3 ? "Ce niveau porte sur la composition, dans ce type de produit." : "Le niveau dépend des ingrédients, mais aussi du produit. Un même ingrédient compte moins dans un gel douche, qu'on rince, que dans un lait corps, qui reste sur la peau.",
-        titre: incomplet ? '' : (lvl === 3 ? "D'où vient ce niveau" : 'Pourquoi ce niveau dépend du produit'), niveau: NIV[lvl] || '', couleur: (NIV[lvl] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: lvl >= 1 },
+      // Le « i » situe le verdict : les quatre niveaux, celui du produit mis en avant (porteuse, 01/01 : « Partez sur l'option 1 »).
+      volet: { titre: incomplet ? '' : 'Les quatre niveaux',
+        niveaux: LABELS.map(function (libelle, k) { var l = pal[k], ici = k === lvl; return { libelle: libelle, ici: ici, actuel: ici ? 'true' : 'false', couleur: ici ? l.fg : l.bg,
+          fond: ici ? l.bg : 'transparent', encre: ici ? l.fg : '#321C31', graisse: ici ? 700 : 400, bord: ici ? '0' : '1px solid rgba(0,0,0,0.3)' }; }) },
       srcOpen: !!srcKey,
       src: { about: src.about, nature: src.nature, ref: src.ref, date: src.date, refColor: muted(src.ref), dateColor: muted(src.date), phrase: src.phrase || '', lien: !!src.lien },
       // Panneau « source » (porteuse, 04/11 : « pas intuitif, pas joli » ; idée 1 retenue, à voir en capture) : les quatre informations
