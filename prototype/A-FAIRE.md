@@ -15,12 +15,14 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **« Type de produit » au lieu de « type »** : les écrans où l'ancien mot reste sont tous dans « Après le lancement ». À faire quand ils reviendront.
 - **À répercuter** : registre (`D-47`, `D-113` B1, décisions 156 et 184, `TE28-D37`).
 - **Lot 9** (`lot-9.py`, commit `38c0a34`) : lien « Ce que la liste ne dit pas » retiré des 16 autres listes (« j'ai supprimé la ligne elle n'avait rien à faire la bas », porteuse, en conversation dans la session de relecture). Les deux phrases restent dans « À propos et méthode » et les politiques. **À l'avocat** : plus aucun rappel de ces deux limites (CT34-P1, CT34-P2) près des résultats (CT34-D2).
+- **R3** : la porteuse écrit « son code-barres est envoyé à Ficolia » dans `E3-Scan-InfoAndroid`. Gardé.
+- **Canevas** : version `1798835489-138e`, identique au dépôt, point de comparaison du prochain R3. Une planche qu'elle a retouchée se modifie à partir de son fichier, sans en changer la forme (`viewBox`, `onClick`) : sinon le serveur refuse l'envoi.
 - **Outil du plan** : huit écrans de fin décembre y manquaient ; aligné, le plan se refait entièrement.
 
 **Mise à jour du 01/01/2027, 20 h 35 UTC : lot 8 de la relecture, dépôt et canevas** (même consigne de la porteuse)
 - **R3** : la porteuse a retiré à la main le lien « Ce que la liste ne dit pas » de `E1-Ingredients`. Gardé. Étendu aux 16 autres listes (lot 9).
 - **R3, suite** : elle écrit « type de produit » au lieu de « type » dans `E3-Produit-TypeAPreciser`, `E3-Produit-TypeAutre` et `E3-QuestionSuggeree`. Gardé.
-- **Canevas** : version `1798834960-69ab`, identique au dépôt, point de comparaison du prochain R3. La porteuse retouche la page en direct : envoyer par petits groupes, chaque envoi sur la version du moment.
+- **Canevas** : la porteuse retouche la page en direct : envoyer par petits groupes, chaque envoi sur la version du moment.
 - **Lot 8** (`lot-8.py`, commit `83e600f`, 39 planches) : caméra refusée (28, dessin validé), « Autoriser la caméra » garde l'ajout en cours ; « Terminer » à 200 % (30) ; voile derrière la bulle « Crevasses » (4).
 - **Propositions à lui faire confirmer** : « Ficolia ne connaît pas le type de ce produit. Sans lui, elle ne peut pas donner de verdict. » (17, 23), « La mise à jour se fait toute seule. » (15), et « pris en compte » étendu aux 14 autres verdicts allaitement (47).
 
