@@ -41,7 +41,7 @@ La porteuse a demandé les couleurs avant les libellés (01/01) : « le vert est
 | Plus petit écart entre deux niveaux, deutéranopie (ΔE 2000) | 11,6 (jaune, orange) | 13,1 (jaune, orange) | 12,1 (vert, orange) | 11,8 (vert, orange) |
 | Écart du vert avec la pistache de la marque (ΔE 2000) | 20,4 | 13,9 | 10,6 | 12,5 |
 
-Captures : `couleurs-jeux.png`. Scripts : `couleurs.mjs`, `mesurer-jeux.py`.
+Captures : `couleurs-jeux.png` (les verdicts), `couleurs-volet.png` (le volet du « i », lot 35, où les quatre couleurs se voient ensemble). Scripts : `couleurs.mjs`, `mesurer-jeux.py`.
 
 - **Le dilemme** : un jaune vif est très clair. Avec la règle de `VERROU-4`, le vert doit l'être encore plus, donc pâle. Un vert franc demande une exception à ce verrou de publication, que seule la porteuse peut décider.
 - **Limites** : les daltonismes sont simulés par calcul (Machado et al., 2009), pas testés avec des personnes. Le niveau reste écrit sur chaque carte. Seuls quatre verdicts grossesse ont été rendus, pas les listes d'ingrédients ni l'allaitement.
