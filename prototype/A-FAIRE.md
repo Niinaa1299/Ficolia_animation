@@ -8,12 +8,16 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Mise à jour du 01/01/2027, 20 h 35 UTC : lot 8 de la relecture, dépôt et canevas** (même consigne de la porteuse)
+- **R3** : la porteuse a retiré à la main le lien « Ce que la liste ne dit pas » de `E1-Ingredients`. Gardé. **À lui demander** : le retirer aussi des 16 autres listes d'ingrédients ? Elle avait choisi ce lien (remarque 1, choix B) ; sans lui, les deux limites de l'avocat (CT34-P1, CT34-P2) ne se lisent plus que dans « À propos et méthode » : à dire à l'avocat (CT34-D2).
+- **Lot 8** (`lot-8.py`, commit `83e600f`, 39 planches) : caméra refusée (28, dessin validé), « Autoriser la caméra » garde l'ajout en cours ; « Terminer » à 200 % (30) ; voile derrière la bulle « Crevasses » (4).
+- **Propositions à lui faire confirmer** : « Ficolia ne connaît pas le type de ce produit. Sans lui, elle ne peut pas donner de verdict. » (17, 23), « La mise à jour se fait toute seule. » (15), et « pris en compte » étendu aux 14 autres verdicts allaitement (47).
+
 **Mise à jour du 01/01/2027, 20 h 25 UTC : reste du lot 5, lot 7 et « Après le lancement », dépôt et canevas** (« avance sur le canevas toutes les réponses aux commentaires qui n'attendent aucun choix traite le », porteuse, dans la session de relecture)
 - **Consigne durable** : tout ce qui n'attend pas un choix d'elle se met au dépôt puis sur le canevas sans redemander. R3 avant chaque envoi. Attendent un choix : 2 (libellés des niveaux), 6 (couleurs), 14 (type suggéré), 19 (teintes), 49 (fiche d'un ingrédient, en pause).
 - **Canevas** : version `1798834600-0dd7`, identique au dépôt, point de comparaison du prochain R3.
 - **Reste du lot 5** : question du type sur une ligne (12), palette et coloration allégées (20, 21), caméra avant Android (22), historique vide (33, dessin à confirmer), objet de l'e-mail retiré (44), bulle « Crevasses » (46, avec `bulle-apres-lot-5.py`), volet « Source » (50). 40 planches.
 - **Lot 7** (`lot-7.py`, commit `07a6412`) : liste collée, remarques 9, 10 et 11. 5 planches, dans « Après le lancement ».
-- **À venir, lot 8** : caméra refusée (28), les trois restes du lot 4, voile de la bulle « Crevasses », « pris en compte » partout, « Terminer » à 200 %.
 - **À l'avocat** : 22 (« Les photos d'un produit ne partent que si vous les envoyez. » n'est plus dit).
 
 **Mise à jour du 01/01/2027, 20 h 20 UTC : remarques 3, 4 et 5 de la relecture, dépôt et canevas** (fils du canevas, lus à la source ; `lot-6.py`, commit `843bd82`, et les règles « info » et « info_allaitement » de `lot-5.py`)

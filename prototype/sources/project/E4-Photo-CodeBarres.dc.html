@@ -117,34 +117,36 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </div>
 </div>
 </sc-if>
+<!-- Le sélecteur de photos du téléphone ne demanderait aucune autorisation, à vérifier sur un téléphone ; ici, il mène à la relecture. « Autoriser la caméra » ouvrirait les réglages du téléphone ; ici, il simule le retour, caméra autorisée. -->
 <sc-if value="{{isRefus}}" hint-placeholder-val="{{ false }}">
-<div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column">
+<div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column; background: #1E1A1E; color: #FFF7F0">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
-<button type="button" sc-camel-on-click="{{toIntro}}" aria-label="Retour" style="width: 44px; height: 44px; box-sizing: border-box; padding: 0; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; cursor: pointer">
-<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+<button type="button" sc-camel-on-click="{{toIntro}}" aria-label="Retour" style="width: 44px; height: 44px; box-sizing: border-box; padding: 0; border-radius: 999px; border: 1px solid rgba(255,247,240,0.45); background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </button>
 <sc-if value="{{hAjouter}}" hint-placeholder-val="{{ true }}">
-<h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700">Ajouter ce produit</h1>
+<h1 style="margin: 0; text-align: center; font-size: 17px; font-weight: 700; color: #FFF7F0">Ajouter ce produit</h1>
 </sc-if>
 <sc-if value="{{hPhotos}}" hint-placeholder-val="{{ false }}">
-<h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700">Ajouter des photos</h1>
+<h1 style="margin: 0; text-align: center; font-size: 17px; font-weight: 700; color: #FFF7F0">Ajouter des photos</h1>
 </sc-if>
 <sc-if value="{{listeSeule}}" hint-placeholder-val="{{ false }}">
-<h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700">Photographier la liste</h1>
+<h1 style="margin: 0; text-align: center; font-size: 17px; font-weight: 700; color: #FFF7F0">Photographier la liste</h1>
 </sc-if>
 <span></span>
 </div>
-<div style="flex-shrink: 0; margin: 32px 24px 0 24px; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 22px; font-weight: 700; line-height: 1.25; text-wrap: balance">Ficolia n'a pas accès à la caméra</h2>
+<div style="flex: 1 1 auto; min-height: 0; margin: 20px 24px 0 24px; padding: 24px; border: 2px dashed rgba(255,247,240,0.45); border-radius: 28px; background: #2B262B; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; overflow-y: auto">
+<svg width="52" height="52" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFF7F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: auto"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.2-2h6.2l1.2 2h2.2A1.5 1.5 0 0 1 20 8.5v9A1.5 1.5 0 0 1 18.5 19h-13A1.5 1.5 0 0 1 4 17.5z"></path><circle cx="12" cy="13" r="3.5"></circle><path d="M3 3l18 18"></path></svg>
+<h2 style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.25; text-wrap: balance">Ficolia n'a pas accès à la caméra</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Vous pouvez choisir les photos dans votre téléphone, ou autoriser la caméra dans ses réglages.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
-<span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
-<p style="margin: 0; font-size: 13px; line-height: 1.4; color: #6E5A6B">[Prototype : le sélecteur de photos du téléphone ne demanderait aucune autorisation, à vérifier sur un téléphone. Ici, il mène tout droit à la relecture.]</p>
+<span style="padding: 3px 10px; border: 1px dashed rgba(255,247,240,0.7); border-radius: 999px; font-size: 13px; line-height: 1.3; color: #FFF7F0">Textes provisoires</span>
 </sc-if>
+<span aria-hidden="true" style="margin-top: auto"></span>
 </div>
-<div style="flex-shrink: 0; margin-top: auto; padding: 12px 20px 34px 20px; display: flex; flex-direction: column; gap: 12px">
-<button type="button" sc-camel-on-click="{{pickPhotos}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Choisir dans vos photos</button>
-<a href="E3-Scan-Reglages.dc.html" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Autoriser la caméra</a>
+<div style="flex-shrink: 0; padding: 20px 24px 34px 24px; display: flex; flex-direction: column; gap: 12px">
+<button type="button" sc-camel-on-click="{{pickPhotos}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Choisir dans vos photos</button>
+<button type="button" sc-camel-on-click="{{cameraOk}}" style="width: 100%; font-family: inherit; cursor: pointer; min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid rgba(255,247,240,0.55); border-radius: 999px; background: transparent; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Autoriser la caméra</button>
 </div>
 </div>
 </sc-if>
@@ -184,10 +186,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 </div>
 <p style="flex-shrink: 0; margin: 14px 24px 0 24px; font-size: 16px; line-height: 1.4; text-align: center; text-wrap: pretty">Photographiez toute la liste, de près. Si besoin, prenez plusieurs photos.</p>
 <p style="flex-shrink: 0; margin: 8px 24px 0 24px; font-size: 15px; line-height: 1.4; text-align: center; color: #FFF7F0">{{shotsLabel}}</p>
-<div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: grid; grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1fr); align-items: center; gap: 12px">
-<span></span>
+<div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: flex; align-items: center; gap: 12px">
+<span style="flex: 1 1 0"></span>
 <button type="button" sc-camel-on-click="{{shootListe}}" aria-label="Prendre la photo" style="flex-shrink: 0; width: 72px; height: 72px; box-sizing: border-box; padding: 0; border-radius: 999px; border: 4px solid #FFF7F0; background: #FFF7F0; box-shadow: inset 0 0 0 3px #1E1A1E; cursor: pointer"></button>
-<div style="display: flex; justify-content: flex-end">
+<div style="flex: 1 1 0; min-width: min-content; display: flex; justify-content: flex-end">
 <sc-if value="{{hasShots}}" hint-placeholder-val="{{ true }}">
 <button type="button" sc-camel-on-click="{{finish}}" style="min-height: 48px; padding: 0 18px; border: 0; border-radius: 999px; background: #FFF7F0; color: #321C31; font-family: inherit; font-size: 16px; font-weight: 700; cursor: pointer">Terminer</button>
 </sc-if>
@@ -214,10 +216,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #4C29
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="flex-shrink: 0; align-self: center; margin-top: 10px; padding: 3px 10px; border: 1px dashed #FFF7F0; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #FFF7F0">Proposition</span>
 </sc-if>
-<div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: grid; grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1fr); align-items: center; gap: 12px">
-<span></span>
+<div style="flex-shrink: 0; padding: 12px 20px 34px 20px; display: flex; align-items: center; gap: 12px">
+<span style="flex: 1 1 0"></span>
 <button type="button" sc-camel-on-click="{{shootCode}}" aria-label="Prendre la photo" style="flex-shrink: 0; width: 72px; height: 72px; box-sizing: border-box; padding: 0; border-radius: 999px; border: 4px solid #FFF7F0; background: #FFF7F0; box-shadow: inset 0 0 0 3px #1E1A1E; cursor: pointer"></button>
-<div style="display: flex; justify-content: flex-end">
+<div style="flex: 1 1 0; min-width: min-content; display: flex; justify-content: flex-end">
 </div>
 </div>
 </div>
@@ -558,6 +560,7 @@ class Component extends DCLogic {
       toggleFlash: function () { self.setState({ flash: !flash, touched: true }); },
       // Caméra refusée (décision 159) : « Choisir dans vos photos », ou les réglages du téléphone.
       start: function () { if (self.props.camera === 'Refusée') { go('refus'); } else { go(entier ? 'face' : 'liste', { shots: 0, failed: false, codePris: false, diff: false, sansCode: false }); } },
+      cameraOk: function () { go(entier ? 'face' : 'liste', { shots: 0, failed: false, codePris: false, diff: false, sansCode: false }); },
       pickPhotos: function () { go('relecture', { shots: 1, failed: false, diff: false, sansCode: true }); },
       toIntro: function () { go('intro'); },
       shootFace: function () { go('liste', { shots: 0 }); },
