@@ -12,6 +12,12 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 22 h 25 UTC : les deux voies de l'allaitement portent le même nom partout** (`propositions/2027-01-01-relecture/titres-des-voies.py`, 9 planches : 8 listes et `E6-Methode-Lexique`)
+- « Mettre partout » (porteuse, 01/01) : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche », ses titres de `EA-Ingredients-Baume`. Les explications et les « Ecrans caducs » ne changent pas.
+- **R3** : dans `EA-Verdict-Baume-ZoneIncomplete`, la porteuse a complété la case : « Un ingrédient qu'un bébé peut avaler **lors de la tétée** n'est pas évalué ». Même phrase mise dans les 15 autres verdicts d'allaitement, où cet état est caché (`case-lors-de-la-tetee.py`).
+- **Validés par la porteuse** (« ok », 21 h 52 et 21 h 53 UTC, fils `e4039d7c` et `a3c693e2`, remarques 42 et 38) : les textes courts d'« Envoi retiré » ; la ligne « Vos envois » dans les réglages. Déjà en ligne.
+- **Toxicologue et sage-femme** : « Pendant la tétée, par le lait maternel » ne couvre pas le lait tiré, donné au biberon, alors que l'évaluation porte sur le lait lui-même. Convient-il ?
+
 **Mise à jour du 01/01/2027, 22 h 15 UTC : lot 31 de la relecture, la garantie sur les produits revient dans les réglages** (`lot-31.py`, commit `667a3d7`, 4 planches `E5-Reglages*`)
 - « ne la retire pas mais reformule la avec un ton plus doux mais concis » (porteuse, 21 h 47 UTC, fil `9038bc82`) : « Vos produits n'y figurent pas. » (PROPOSITION) à la fin des deux réglages, chiffres d'utilisation et rapport en cas d'erreur. Remplace le retrait du lot 22 : l'ajout dans la politique n'est plus nécessaire pour cette raison.
 - **À tenir dans le code, et à relire par l'avocat** : la phrase n'est vraie pour le rapport d'erreur que si le code-barres, le nom du produit et le texte d'une recherche en sont retirés avant l'envoi.
@@ -24,9 +30,9 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   3. le volet « Retirer cet envoi ? » n'a pas de lien vers la politique.
 
 **Mise à jour du 01/01/2027, 22 h 05 UTC : lot 29 de la relecture, « pour la tétée » disparaît** (`lot-29.py`, commit `46bc6b7`, 25 planches : 16 verdicts et 9 listes de l'allaitement)
-- « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué ». Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». **Toxicologue**, à relire : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
+- « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué » (complétée ensuite par elle, ci-dessus). Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». **Toxicologue**, à relire : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
 - **Validé** : les trois phrases (« ok go », 21 h 43 UTC, même fil). Elles remplacent la phrase plus longue acceptée à 21 h 26 (fil `34450b6e`).
-- **R3** : dans `EA-Ingredients-Baume`, la porteuse a renommé les deux voies : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche ». Gardé tel quel. **À voir avec elle** : étendre aux huit autres listes et au lexique de la méthode, qui gardent « Par le lait maternel » et « Par la bouche, pendant la tétée ».
+- **R3** : dans `EA-Ingredients-Baume`, la porteuse a renommé les deux voies : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche ». Gardé tel quel. Étendu partout à sa demande (ci-dessus).
 
 **Mise à jour du 01/01/2027, 22 h 00 UTC : lot 28 de la relecture, les photos dans la politique de confidentialité** (`lot-28.py`, commit `75893a3`, 6 planches `E6-*`)
 - « non à inscrire en politique de confidentialité » (porteuse, 21 h 36 UTC, fil `d1b05406`) : nouvelle section « Les photos que vous envoyez » (titre, PROPOSITION), avec la phrase validée le 29/12, mot pour mot, et une place pour le but et la durée. **Avocat** : à rédiger ; avant l'envoi, seul le lien « Vos données et vos droits » mène à cette information.
@@ -69,7 +75,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798840160-f5bf`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798840394-2d11`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 

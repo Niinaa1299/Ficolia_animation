@@ -410,8 +410,8 @@ class Component extends DCLogic {
     // Chaque voie a sa ligne d'explication, pour qui découvre la méthode (porteuse, 16/10). Textes provisoires :
     // jamais « passe dans le lait » quand la chaîne est rompue (T-533 l), à faire relire à la toxicologue.
     var VOIES = {
-      lait: { nom: 'Par le lait maternel', explication: 'Ce que le bébé pourrait recevoir par le lait maternel.' },
-      bouche: { nom: 'Par la bouche, pendant la tétée', explication: "Ce que le bébé pourrait avaler du produit présent sur la zone de tétée : le mamelon et l'aréole." }
+      lait: { nom: 'Pendant la tétée, par le lait maternel', explication: 'Ce que le bébé pourrait recevoir par le lait maternel.' },
+      bouche: { nom: 'Pendant la tétée, par la bouche', explication: "Ce que le bébé pourrait avaler du produit présent sur la zone de tétée : le mamelon et l'aréole." }
     };
     function route(v, texte, etat) {
       return { nom: VOIES[v].nom, explication: VOIES[v].explication, texte: texte, fw: etat ? '700' : '400', color: texte.charAt(0) === '[' ? MUTED : INK };

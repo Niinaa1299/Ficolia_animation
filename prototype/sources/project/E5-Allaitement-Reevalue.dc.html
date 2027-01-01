@@ -656,7 +656,7 @@ class Component extends DCLogic {
     if (d.attribut) {
       // Préséance de l'attribut : jamais « mamelon et aréole non évalués » ni la consigne d'évitement (D-214, étape 6).
       if (!incomplet) els.push(zoneInc
-        ? { rang: 1, titre: 'Ingrédient non évalué', sujet: 'Tétée', etat: 'évaluation incomplète', sujetA: "Un ingrédient qu'un bébé peut avaler n'est pas évalué", etatA: '', texte: "Pour au moins un ingrédient, notre verdict ne tient pas compte de ce qu'un bébé peut avaler en tétant.", ligne: true, ic: 'Zone' }
+        ? { rang: 1, titre: 'Ingrédient non évalué', sujet: 'Tétée', etat: 'évaluation incomplète', sujetA: "Un ingrédient qu'un bébé peut avaler lors de la tétée n'est pas évalué", etatA: '', texte: "Pour au moins un ingrédient, notre verdict ne tient pas compte de ce qu'un bébé peut avaler en tétant.", ligne: true, ic: 'Zone' }
         : { rang: 1, titre: 'Tétée évaluée', sujet: 'Tétée', etat: 'évaluée', sujetA: 'Produit présent à la tétée', etatA: 'pris en compte', texte: "Ce produit s'applique aussi sur le mamelon. Ce verdict tient compte de ce qui peut en rester au moment de la tétée.", ligne: true, ic: 'Zone', attribut: true });
     } else if (d.corps) {
       // L'évitement est fondu dans la ligne zone de tétée (G2.2) ; le même texte sur toutes les couleurs (D-257).
