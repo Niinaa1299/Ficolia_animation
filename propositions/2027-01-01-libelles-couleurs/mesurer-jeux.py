@@ -9,7 +9,7 @@ N = "#1A1A1A"; B = "#FFFFFF"; FIN = [("#FF7A1A", N), ("#C4002F", B)]
 JEUX = {"actuel": [("#96F7C5", N), ("#FFCC00", N)], "1": [("#BDF0A8", N), ("#FFD60A", N)], "2": [("#7ED67A", N), ("#FFDD00", N)], "3": [("#4DBD63", N), ("#FFDD00", N)],
         "A": [("#5CC46A", N), ("#FFDD00", N)], "B": [("#3DB85A", N), ("#FFE100", N)], "C": [("#34A853", N), ("#FFE53B", N)], "retenu": [("#5CC46A", N), ("#FFE100", N)]}
 for nom, d in JEUX.items():
-    p = d + FIN; C = [lin(c) for c, _ in p]
+    p = d + ([("#FF8126", N), FIN[1]] if nom == "retenu" else FIN); C = [lin(c) for c, _ in p]
     print("\nJeu", nom, [c for c, _ in p], "| texte", [round(ct(L(lin(t)), L(c)), 1) for (_, t), c in zip(p, C)])
     for k, m in [("vision courante", None)] + list(M.items()):
         s = [sim(c, m) if m else c for c in C]; l = [L(x) for x in s]

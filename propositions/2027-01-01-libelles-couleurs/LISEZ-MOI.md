@@ -1,6 +1,6 @@
 # Libellés et couleurs du verdict (remarques 2 et 6 de la relecture)
 
-01/01/2027 (UTC). **Rien n'est appliqué : ni planche, ni canevas, ni registre.** Les couleurs d'abord, puis les libellés (ordre demandé par la porteuse).
+01/01/2027 (UTC). **Couleurs choisies, script transmis à la session principale (voir « Couleurs retenues »). Libellés : choix attendu.** Cette session ne modifie ni planche, ni canevas, ni registre. Les couleurs d'abord, puis les libellés (ordre demandé par la porteuse).
 
 ## 1. Libellés : trois jeux (PROPOSITIONS)
 
@@ -86,3 +86,19 @@ Après ces captures, la porteuse a désigné un autre vert : « #5CC46A, franc e
 | Plus petit écart vert-orange, daltonismes simulés (ΔE 2000) | 11,5 | 11,0 | 9,8 | 7,7 |
 
 Plus l'orange est clair, plus il se rapproche du vert en daltonisme. Après le choix : régler l'orange et sa teinte pâle dans `couleurs-verdict.py`.
+
+### Couleurs retenues
+
+« Appliquer la nuance 1 » (porteuse, 01/01), en réponse à la question qui nommait les quatre couleurs et disait que l'accord valait pour l'exception à la règle.
+
+| Niveau | Couleur | Teinte pâle de la jauge | Texte |
+| --- | --- | --- | --- |
+| 1 | `#5CC46A` | `#C6EACB` | `#1A1A1A`, 7,9:1 |
+| 2 | `#FFE100` | `#FFF4A6` | `#1A1A1A`, 13,3:1 |
+| 3 | `#FF8126` | `#FFD3B3` | `#1A1A1A`, 7,0:1 |
+| 4 | `#C4002F` (inchangé) | `#EAA6B6` | blanc, 6,2:1 |
+
+- **Script** : `couleurs-verdict.py`. 76 planches, 0 refus, 76 rendues sans erreur sur une copie. Capture : `couleurs-finales.png`.
+- **Exception à `VERROU-4`** : le vert est plus foncé que le jaune ; en deutéranopie simulée, il est aussi un peu plus foncé que l'orange (0,41 contre 0,43). Plus petit écart : 11,0, entre le vert et l'orange, contre 11,6 entre le jaune et l'orange auparavant. Calcul, pas un test avec des personnes : à tester avant la sortie.
+- **À tracer, avec l'accord de la porteuse** : `D-107`, `VERROU-4`, `design/tokens.json`. Non modifiés.
+- Les planches « Ecrans caducs » gardent les anciennes couleurs.
