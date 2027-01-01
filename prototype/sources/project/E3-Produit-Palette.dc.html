@@ -178,10 +178,10 @@ class Component extends DCLogic {
     } catch (e) {} };
       window.addEventListener('pointerdown', fxiNote, true); window.addEventListener('keydown', fxiNote, true); } } catch (e) {}
 
-    // Prise en main (décision 277) : premier verdict grossesse, la bulle du « i » ; deuxième, celle de l'échelle ; ensuite, le verdict ordinaire.
+    // Prise en main (décision 277) : premier verdict grossesse, la bulle du « i » ; ensuite, le verdict ordinaire (bulle de l'échelle retirée, porteuse, 01/01).
     // Le lien est aussi remis à jour au moment du geste, si le canevas réutilise la planche sans la recalculer.
     var fxtLien = function () { var t = null; try { t = sessionStorage.getItem('ficolia-tuto'); } catch (e) {}
-      return t === 'verdict1' ? 'E1-Aide-Info.dc.html' : (t === 'verdict2' ? 'E1-Aide-Echelle.dc.html' : 'E1-Verdict.dc.html'); };
+      return t === 'verdict1' ? 'E1-Aide-Info.dc.html' : 'E1-Verdict.dc.html'; };
     try { if (!window.__ficoliaTutoLien) { window.__ficoliaTutoLien = 1; var fxtMaj = function () { try { var h = fxtLien(), as = document.querySelectorAll('a[data-tuto-grossesse]'); for (var i = 0; i < as.length; i++) as[i].setAttribute('href', h); } catch (e) {} };
       window.addEventListener('pointerdown', fxtMaj, true); window.addEventListener('keydown', fxtMaj, true); window.addEventListener('focusin', fxtMaj, true); } } catch (e) {}
     var saved = (this.state && typeof this.state.fav === 'boolean') ? this.state.fav : !!this.props.favori;
