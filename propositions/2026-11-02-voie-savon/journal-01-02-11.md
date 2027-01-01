@@ -1142,3 +1142,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lot 23** : « Nous écrire » en trois temps, numéros d'urgence en haut ; « e-mail » partout.
 - **01/01/2027, relecture, lot 24** : panneau d'un ingrédient repris, sur le baume seulement, à juger sur le canevas.
 - **01/01/2027, relecture, lot 25** : « Nous écrire » validé ; même construction pour le signalement, numéros d'urgence en haut.
+- **01/01/2027, relecture, lot 26** : « Méthode », dans le volet du « i », devient une ligne avec une flèche.
