@@ -45,7 +45,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <div style="flex-shrink: 0; padding: 12px 14px 12px 18px; border-top: {{card.sep}}; background: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
 <div style="flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
 <span style="font-size: {{fs.row}}; font-weight: 700; line-height: 1.25">Coloration crème · nuance 5</span>
-<span style="font-size: {{fs.small}}; line-height: 1.3; color: #6E5A6B">Marque exemple · 3 éléments</span>
+<span style="font-size: {{fs.small}}; line-height: 1.3; color: #6E5A6B">Marque exemple · 3 produits</span>
 <span style="font-size: {{fs.small}}; font-weight: 700; line-height: 1.3">Liste « {{teinte}} »</span>
 </div>
 <div role="img" aria-label="Niveau {{rang}} sur 4" style="width: 76px; flex-shrink: 0; display: flex; justify-content: center">
@@ -282,9 +282,6 @@ class Component extends DCLogic {
     var pal = P[this.props.palette] || P['Retenue'];
     var i = OPTS.indexOf(this.props.niveau);
     if (i < 0) i = 1;
-    // La liste touchée sur le verdict de la palette ; elle tient au retour depuis les ingrédients. Un autre niveau réglé à la main l'emporte.
-    try { if (window.__fxpTeinte === undefined) { window.__fxpTeinte = sessionStorage.getItem('ficolia-kit') || ''; } } catch (e) {}
-    if (window.__fxpTeinte && i === 2) i = { '1': 0, '2': 2, '3': 1 }[window.__fxpTeinte];
     var teinte = ['Soin après-coloration', 'Révélateur', 'Crème colorante', 'Crème colorante'][i];
     // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau).
     try { window.__fxoEtat = { nom: 'Lait corps nourrissant', ligne: 'grossesse', niveau: i, incomplet: false }; } catch (e) {}

@@ -150,7 +150,7 @@
   "Caméra · refusée": "E3-Scan-Refus",
   "Caméra · réglages": "E3-Scan-Reglages",
   "Évaluation incomplète (état « verdict incomplet »)": "E3-Verdict-Incomplet",
-  "Verdict à actualiser": "E3-Verdict-Actualiser",
+  "Verdict à actualiser · connexion lente": "E3-Verdict-Actualiser",
   "Rappel de lot": "E3-Verdict-Rappel",
   "Question du type · après un scan (option b)": "E3-Question",
   "Verdict à actualiser · sans connexion": "E3-Verdict-ActualiserHorsLigne",

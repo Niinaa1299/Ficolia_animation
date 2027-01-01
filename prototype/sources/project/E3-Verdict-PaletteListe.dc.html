@@ -282,9 +282,6 @@ class Component extends DCLogic {
     var pal = P[this.props.palette] || P['Retenue'];
     var i = OPTS.indexOf(this.props.niveau);
     if (i < 0) i = 1;
-    // La liste touchée sur le verdict de la palette ; elle tient au retour depuis les ingrédients. Un autre niveau réglé à la main l'emporte.
-    try { if (window.__fxpTeinte === undefined) { window.__fxpTeinte = sessionStorage.getItem('ficolia-palette') || ''; } } catch (e) {}
-    if (window.__fxpTeinte && i === 2) i = { '1': 0, '2': 2, '3': 1 }[window.__fxpTeinte];
     var teinte = ['Teinte 1', 'Teinte 3', 'Teinte 2', 'Teinte 2'][i];
     // Décision 330 : ce que le signalement lit pour proposer la liste des ingrédients de ce verdict (produit, ligne, niveau).
     try { window.__fxoEtat = { nom: 'Lait corps nourrissant', ligne: 'grossesse', niveau: i, incomplet: false }; } catch (e) {}
