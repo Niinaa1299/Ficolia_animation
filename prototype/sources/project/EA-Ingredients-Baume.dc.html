@@ -168,7 +168,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <div style="display: flex; align-items: flex-start; gap: 12px">
 <div style="flex: 1 1 auto; min-width: 0; padding-top: 8px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px">
 <h2 style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere">{{sel.inci}}</h2>
+<sc-if value="{{sel.courantVu}}" hint-placeholder-val="{{ true }}">
 <p style="margin: -4px 0 0 0; font-size: 14px; line-height: 1.35; color: #6E5A6B">{{sel.courant}}</p>
+</sc-if>
 <sc-if value="{{sel.isDet}}" hint-placeholder-val="{{ false }}">
 <span style="padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(0,0,0,0.16); background: {{sel.bg}}; color: {{sel.fg}}; font-size: 14px; font-weight: 700; line-height: 1.3">Détermine ce niveau</span>
 </sc-if>
@@ -449,6 +451,7 @@ class Component extends DCLogic {
         showRince: key === 'Gel' && !incomplet && it.type === 'sig' };
       // La voie signalée d'abord ; un même état partout se dit une seule fois (remarque 49, 01/01).
       sel.signale = it.type === 'det' || it.type === 'sig';
+      sel.courantVu = sel.courant.toLowerCase() !== sel.inci.toLowerCase();
       sel.routes = sel.routes.filter(function (r) { return r.fw !== '700'; }).concat(sel.routes.filter(function (r) { return r.fw === '700'; }));
       if (sel.routes.every(function (r) { return r.texte === sel.routes[0].texte; })) { sel.routes = [sel.routes[0]]; if (!sel.signale) sel.routes[0].nom = ''; }
     }

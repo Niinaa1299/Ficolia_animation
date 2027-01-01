@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ESSAI, pas appliqué. Le panneau du lot 24 (relecture, remarque 49), sur une autre liste d'ingrédients de l'allaitement.
+"""Appliqué le 02/01/2027 (heure de Paris). Le panneau du lot 24 (relecture, remarque 49), sur une autre liste d'ingrédients de l'allaitement.
 
 Le nom, le nom courant en petit gris, l'étiquette ; la fonction en une phrase, sans titre ; puis « Pourquoi est-il signalé ? »
 (seulement s'il l'est), une ligne par voie, la voie signalée d'abord, sans cadre ; la source, à un geste.

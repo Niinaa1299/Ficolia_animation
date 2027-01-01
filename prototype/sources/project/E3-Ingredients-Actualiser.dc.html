@@ -157,43 +157,41 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <div style="display: flex; align-items: flex-start; gap: 12px">
 <div style="flex: 1 1 auto; min-width: 0; padding-top: 8px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px">
 <h2 style="margin: 0; font-size: 21px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere">{{sel.inci}}</h2>
+<sc-if value="{{sel.courantVu}}" hint-placeholder-val="{{ true }}">
+<p style="margin: -4px 0 0 0; font-size: 14px; line-height: 1.35; color: #6E5A6B">{{sel.courant}}</p>
+</sc-if>
 <sc-if value="{{sel.isDet}}" hint-placeholder-val="{{ false }}">
 <span style="padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(0,0,0,0.16); background: {{sel.bg}}; color: {{sel.fg}}; font-size: 14px; font-weight: 700; line-height: 1.3">Détermine ce niveau</span>
 </sc-if>
 </div>
-<button type="button" sc-camel-on-click="{{closePanel}}" aria-label="Fermer" style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer">
+<button type="button" sc-camel-on-click="{{closePanel}}" aria-label="Fermer" style="flex-shrink: 0; width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer">
 <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>
 </button>
 </div>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<h3 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Fonction cosmétique</h3>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: {{sel.fnColor}}">{{sel.fonctions}}</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<h3 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Nom courant</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: {{sel.ncColor}}">{{sel.courant}}</p>
-</div>
+<div style="padding-top: 14px; border-top: 1px solid #E7E1DA; display: flex; flex-direction: column; gap: 12px">
 <sc-if value="{{sel.isCause}}" hint-placeholder-val="{{ false }}">
-<div style="display: flex; flex-direction: column; gap: 4px">
-<h3 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Ce qui est en cause</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: #6E5A6B">{{sel.f3}}</p>
-</div>
+<h3 style="margin: 0; font-size: 18px; font-weight: 700; line-height: 1.3">Pourquoi est-il signalé ?</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: {{sel.f3Color}}">{{sel.f3}}</p>
 </sc-if>
 <sc-if value="{{sel.isEtat}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; font-size: 17px; font-weight: 700; line-height: 1.35">{{sel.f3}}</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: {{sel.f3Color}}">{{sel.f3}}</p>
 </sc-if>
 <sc-if value="{{sel.isTexte}}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: {{sel.f3Color}}">{{sel.f3}}</p>
 </sc-if>
 <sc-if value="{{sel.showRince}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; padding: 12px 14px; border: 1px solid #E7E1DA; border-radius: 14px; background: #FAF8F4; font-size: 16px; line-height: 1.45">L'incidence de cet ingrédient sur le verdict reste limitée, car ce produit se rince.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">L'incidence de cet ingrédient sur le verdict reste limitée, car ce produit se rince.</p>
 </sc-if>
 <sc-if value="{{sel.showPhoto}}" hint-placeholder-val="{{ false }}">
-<div style="padding: 12px 14px; border: 1.5px dashed #6E5A6B; border-radius: 14px; font-size: 15px; line-height: 1.4; color: #6E5A6B">[Constat de photosensibilité, pour les ingrédients concernés — texte de remplacement]</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: #6E5A6B">[Constat de photosensibilité, pour les ingrédients concernés — texte de remplacement]</p>
 </sc-if>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<h3 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Source de l'évaluation</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: {{sel.srcColor}}">{{sel.source}}</p>
+</div>
+<div style="border-top: 1px solid #E7E1DA; display: flex; flex-direction: column">
+<button type="button" sc-camel-on-click="{{basculerSource}}" aria-expanded="{{sourceOuverte}}" style="min-height: 48px; width: 100%; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.35; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer"><span>Source</span><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-right: 12px; transform: {{sourceSens}}"><path d="M5 9l7 7 7-7"></path></svg></button>
+<sc-if value="{{sourceOuverte}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0 0 6px 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; color: {{sel.srcColor}}">{{sel.source}}</p>
+</sc-if>
 </div>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
@@ -361,7 +359,7 @@ class Component extends DCLogic {
     list.forEach(function (x) { if (x.key === key) it = x; });
     var sel = { inci: '', fonctions: '', courant: '', f3: '', source: '', isDet: false, isCause: false, isEtat: false, isTexte: false, showRince: false, showPhoto: false, bg: c.bg, fg: c.fg, fnColor: INK, ncColor: INK, f3Color: INK, srcColor: INK };
     if (it) {
-      sel.inci = it.inci; sel.fonctions = it.fonctions; sel.courant = it.courant;
+      sel.inci = it.inci; sel.fonctions = it.fonctions; sel.courant = it.courant; sel.courantVu = it.courant.toLowerCase() !== it.inci.toLowerCase();
       sel.fnColor = it.fonctions.charAt(0) === '[' ? MUTED : INK;
       sel.ncColor = it.courant.charAt(0) === '[' ? MUTED : INK;
       var t = it.type;
@@ -413,7 +411,9 @@ class Component extends DCLogic {
       open: !!it, sel: sel,
       showStatus: this.props.statuts !== false,
       openParfum: function () { self.setState({ sel: 'parfum', closed: false }); },
-      closePanel: function () { self.setState({ sel: null, closed: true }); }
+      closePanel: function () { self.setState({ sel: null, closed: true, source: false }); },
+      sourceOuverte: !!(self.state || {}).source, sourceSens: (self.state || {}).source ? 'rotate(180deg)' : 'none',
+      basculerSource: function () { self.setState({ source: !(self.state || {}).source }); }
     };
   }
 }
