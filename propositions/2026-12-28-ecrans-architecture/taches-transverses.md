@@ -39,7 +39,7 @@
 | 15 | Photos ou signalement en attente depuis sept jours : ils s'effacent, et l'écran le dit | architecture, §9.2.1 | proposé |
 | 16 | Dire une fois, dans « Vos envois », qu'un retrait en attente a abouti | JU-7.9, §17.4, règle 4 | proposé |
 | 17 | Les textes sur la copie de l'historique, dont un ajout à « Effacer l'historique ? » | JU-7.9, version 4, §19.8 | **fait**, intégré le 29/12 |
-| 18 | Le verdict allaitement d'une palette et d'un kit | `TE28-D19` | **validé** le 01/01, à intégrer par la session principale |
+| 18 | Le verdict allaitement d'une palette et d'un kit | `TE28-D19` | **fait**, intégré le 01/01 |
 
 ## 4. Textes (séance des textes ; `CT-3.6`, liste des textes)
 
