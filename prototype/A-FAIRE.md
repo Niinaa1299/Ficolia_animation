@@ -10,6 +10,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Mise à jour du 01/01/2027, 20 h 25 UTC : reste du lot 5, lot 7 et « Après le lancement », dépôt et canevas** (« avance sur le canevas toutes les réponses aux commentaires qui n'attendent aucun choix traite le », porteuse, dans la session de relecture)
 - **Consigne durable** : tout ce qui n'attend pas un choix d'elle se met au dépôt puis sur le canevas sans redemander. R3 avant chaque envoi. Attendent un choix : 2 (libellés des niveaux), 6 (couleurs), 14 (type suggéré), 19 (teintes), 49 (fiche d'un ingrédient, en pause).
+- **Canevas** : version `1798834600-0dd7`, identique au dépôt, point de comparaison du prochain R3.
 - **Reste du lot 5** : question du type sur une ligne (12), palette et coloration allégées (20, 21), caméra avant Android (22), historique vide (33, dessin à confirmer), objet de l'e-mail retiré (44), bulle « Crevasses » (46, avec `bulle-apres-lot-5.py`), volet « Source » (50). 40 planches.
 - **Lot 7** (`lot-7.py`, commit `07a6412`) : liste collée, remarques 9, 10 et 11. 5 planches, dans « Après le lancement ».
 - **À venir, lot 8** : caméra refusée (28), les trois restes du lot 4, voile de la bulle « Crevasses », « pris en compte » partout, « Terminer » à 200 %.
@@ -19,7 +20,6 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **3, le « i » est gardé** (« on ne retire pas le i il sera juste mieux utilisé en termes de contenu / allez met à jour », fil `4686883d`) : titre « Pourquoi ce niveau dépend du produit », et « D'où vient ce niveau » au niveau 4. 48 planches. Le contenu du volet reste à améliorer.
 - **4, prise en main** (même fil) : le même voile gris derrière toutes les bulles ; l'échelle reste en couleurs, et sa bulle passe dessous au lieu de la cacher. 2 planches.
 - **5, recherche sans résultat** (« alors ? », fil `5f185199`, après « et avec une animation minimaliste ? ») : la place vide, animée une fois (2,8 s), fixe avec « réduire les animations ». 7 planches. **Mis en ligne pour qu'elle juge sur l'écran : pas encore un choix.** Ébauche, à reprendre dans la session « design et animations ». Retire la figue de cet écran (décision 239) ; fond `#F5F0F3` nouveau, à inscrire aux fondations s'il est retenu.
-- **Canevas** : version `1798834455-383f`, point de comparaison du prochain R3. Deux fichiers y attendent : `canvas.json` et `E0-Plan` (page « Après le lancement »).
 - **Nouvelle session** : « Ficolia · design et animations », branche `claude/design-animations` (à sa demande, fil `375548d2`). Elle n'écrit ni sur le canevas ni sur cette branche.
 
 **Mise à jour du 01/01/2027, 20 h 15 UTC : remarque 1 de la relecture, dépôt et canevas** (« allez modifie », fil `c5b5cbf3` du canevas, sur l'encadré sous la liste)
