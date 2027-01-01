@@ -617,7 +617,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Ingrédients · type de produit non précisé (29/10)",
+      "title": "Ingrédients · type de produit inconnu (29/10)",
       "w": 390,
       "x": 2820,
       "y": 964
@@ -724,65 +724,65 @@
     "E3-Produit-Type.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-3a",
+      "page": "apres-lancement",
       "title": "Écran produit · type indiqué par l'utilisatrice",
       "w": 390,
-      "x": 1410,
-      "y": 0
+      "x": 2350,
+      "y": 964
     },
     "E3-Produit-TypeAPreciser.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-3a",
+      "page": "apres-lancement",
       "title": "Écran produit · type à préciser (pas sous la main)",
       "w": 390,
-      "x": 470,
-      "y": 0
+      "x": 1880,
+      "y": 964
     },
     "E3-Produit-TypeAutre.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-3a",
+      "page": "apres-lancement",
       "title": "Écran produit · type « Autre »",
       "w": 390,
-      "x": 1880,
-      "y": 0
+      "x": 2820,
+      "y": 964
     },
     "E3-Question-Recherche.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-3a",
+      "page": "apres-lancement",
       "title": "Question du type · après une recherche (option b)",
       "w": 390,
-      "x": 0,
-      "y": 0
+      "x": 940,
+      "y": 964
     },
     "E3-Question.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-3a",
+      "page": "apres-lancement",
       "title": "Question du type · après un scan (option b)",
       "w": 390,
-      "x": 1410,
-      "y": 2892
+      "x": 0,
+      "y": 964
     },
     "E3-QuestionSuggeree-Recherche.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-3a",
+      "page": "apres-lancement",
       "title": "Question du type · type suggéré, après une recherche (piste a, 22/10)",
       "w": 390,
-      "x": 3290,
-      "y": 0
+      "x": 1410,
+      "y": 964
     },
     "E3-QuestionSuggeree.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-3a",
+      "page": "apres-lancement",
       "title": "Question du type · type suggéré, après un scan (piste a, 22/10)",
       "w": 390,
-      "x": 2820,
-      "y": 0
+      "x": 470,
+      "y": 964
     },
     "E3-SansVerdict-Attente.dc.html": {
       "h": 844,
@@ -1031,10 +1031,10 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Évaluation incomplète · type de produit non précisé",
+      "title": "Évaluation incomplète · type de produit inconnu",
       "w": 390,
-      "x": 2350,
-      "y": 0
+      "x": 1410,
+      "y": 2892
     },
     "E3-Verdict-TypeNonPrisEnCharge.dc.html": {
       "h": 844,
@@ -1471,11 +1471,11 @@
     "E5-Historique-TypeAPreciser.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "etape-3a",
+      "page": "apres-lancement",
       "title": "Historique · un produit dont le type est à préciser",
       "w": 390,
-      "x": 940,
-      "y": 0
+      "x": 3290,
+      "y": 964
     },
     "E5-Historique-Vide.dc.html": {
       "h": 844,

@@ -123,7 +123,7 @@
   "Historique · un produit dont le type est à préciser": "E5-Historique-TypeAPreciser",
   "Écran produit · type indiqué par l'utilisatrice": "E3-Produit-Type",
   "Écran produit · type « Autre »": "E3-Produit-TypeAutre",
-  "Évaluation incomplète · type de produit non précisé": "E3-Verdict-TypeNonPrecise",
+  "Évaluation incomplète · type de produit inconnu": "E3-Verdict-TypeNonPrecise",
   "Question du type · type suggéré, après un scan (piste a, 22/10)": "E3-QuestionSuggeree",
   "Question du type · type suggéré, après une recherche (piste a, 22/10)": "E3-QuestionSuggeree-Recherche",
   "Écran produit · évaluation incomplète (29/10)": "E3-Produit-Incomplet",
@@ -132,7 +132,7 @@
   "Écran produit · verdict non affiché, sans connexion (29/10)": "E3-Produit-ActualiserHorsLigne",
   "Ingrédients · verdict non affiché (29/10)": "E3-Ingredients-Actualiser",
   "Écran produit · rappel de lot (29/10)": "E3-Produit-Rappel",
-  "Ingrédients · type de produit non précisé (29/10)": "E3-Ingredients-TypeNonPrecise",
+  "Ingrédients · type de produit inconnu (29/10)": "E3-Ingredients-TypeNonPrecise",
 
   "Fondations": "E0-Fondations",
   "Police d'interface — comparaison": "E0-Polices",
