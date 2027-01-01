@@ -8,9 +8,18 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**Décidé le 01/01/2027, 20 h 22 UTC : la question du type de produit sort du lancement** (remarque 14, fil `070299be` : « plus tard = au meme moment que la liste collée : fonctionnalité a integrer la premire mise à jour de l'app »)
+- **Huit planches** dans « Après le lancement » : `E3-Question*` (4), `E3-Produit-Type`, `-TypeAutre`, `-TypeAPreciser`, `E5-Historique-TypeAPreciser`. Rien n'est supprimé.
+- **Écrans du lancement** : plus aucun lien vers ces huit planches (scanners, recherche, historique, retours des verdicts ; 38 planches, `propositions/2027-01-01-relecture/question-du-type-hors-lancement.py`). Les résultats de scan simulés « question du type » et « type suggéré » ne sont plus proposés.
+- **Gardés au lancement** : `E3-Verdict-TypeNonPrecise` et `E3-Ingredients-TypeNonPrecise` (titres : « type de produit inconnu »), `E3-Verdict-TypeNonPrisEnCharge` (« Ficolia ne sait pas évaluer ce type de produit. » reste vrai sans la question). Leur retour mène à `E3-Produit-Incomplet`. **À voir** : aucun parcours n'y mène plus, ils s'ouvrent depuis le plan ; proposer un résultat de scan « type inconnu » ?
+- **« Type de produit » au lieu de « type »** : les écrans où l'ancien mot reste sont tous dans « Après le lancement ». À faire quand ils reviendront.
+- **À répercuter** : registre (`D-47`, `D-113` B1, décisions 156 et 184, `TE28-D37`).
+- **Lot 9** (`lot-9.py`, commit `38c0a34`) : lien « Ce que la liste ne dit pas » retiré des 16 autres listes (« j'ai supprimé la ligne elle n'avait rien à faire la bas », porteuse, en conversation dans la session de relecture). Les deux phrases restent dans « À propos et méthode » et les politiques. **À l'avocat** : plus aucun rappel de ces deux limites (CT34-P1, CT34-P2) près des résultats (CT34-D2).
+- **Outil du plan** : huit écrans de fin décembre y manquaient ; aligné, le plan se refait entièrement.
+
 **Mise à jour du 01/01/2027, 20 h 35 UTC : lot 8 de la relecture, dépôt et canevas** (même consigne de la porteuse)
-- **R3** : la porteuse a retiré à la main le lien « Ce que la liste ne dit pas » de `E1-Ingredients`. Gardé. **À lui demander** : le retirer aussi des 16 autres listes d'ingrédients ? Elle avait choisi ce lien (remarque 1, choix B) ; sans lui, les deux limites de l'avocat (CT34-P1, CT34-P2) ne se lisent plus que dans « À propos et méthode » : à dire à l'avocat (CT34-D2).
-- **R3, suite** : elle écrit « type de produit » au lieu de « type » dans `E3-Produit-TypeAPreciser`, `E3-Produit-TypeAutre` et `E3-QuestionSuggeree`. Gardé. **À lui demander** : l'étendre à `E3-Produit-Type`, `E3-QuestionSuggeree-Recherche`, `E3-Question`, `E3-Question-Recherche`, aux trois écrans de la liste collée, et aux états cachés des trois écrans retouchés ?
+- **R3** : la porteuse a retiré à la main le lien « Ce que la liste ne dit pas » de `E1-Ingredients`. Gardé. Étendu aux 16 autres listes (lot 9).
+- **R3, suite** : elle écrit « type de produit » au lieu de « type » dans `E3-Produit-TypeAPreciser`, `E3-Produit-TypeAutre` et `E3-QuestionSuggeree`. Gardé.
 - **Canevas** : version `1798834960-69ab`, identique au dépôt, point de comparaison du prochain R3. La porteuse retouche la page en direct : envoyer par petits groupes, chaque envoi sur la version du moment.
 - **Lot 8** (`lot-8.py`, commit `83e600f`, 39 planches) : caméra refusée (28, dessin validé), « Autoriser la caméra » garde l'ajout en cours ; « Terminer » à 200 % (30) ; voile derrière la bulle « Crevasses » (4).
 - **Propositions à lui faire confirmer** : « Ficolia ne connaît pas le type de ce produit. Sans lui, elle ne peut pas donner de verdict. » (17, 23), « La mise à jour se fait toute seule. » (15), et « pris en compte » étendu aux 14 autres verdicts allaitement (47).

@@ -32,37 +32,35 @@ RUBRIQUES = [
      "E6-Confidentialite-Accueil E3-Scan-InfoAndroid E3-Scan-Demande E3-Scan-Refus E3-Scan-Reglages E1-Aide-Scan E1-Aide-Info "
      "E1-Aide-Echelle E1-Aide-Historique E1-Aide-Menu"),
     ("Lancements suivants", "Le scanner, les alertes à l'ouverture et la mise à jour obligatoire.",
-     "E1-Scan E1-Code E5-Scan-Alerte E5-Scan-Repere E5-Scan-Alertes E5-Scan-Evalue E5-Scan-AlertesArretees "
-     "E3-MiseAJour E3-MiseAJour-Faite"),
+     "E1-Scan E1-Code E3-Code-DeuxProduits E5-Scan-Alerte E5-Scan-Repere E5-Scan-Alertes E5-Scan-Evalue E5-Scan-PhotosAReprendre E5-Scan-AlertesArretees "
+     "E3-MiseAJour E3-MiseAJour-Faite E3-AvisService"),
     ("Parcours principal · lait corps", "Le produit évalué : produit, verdicts, ingrédients.",
      "E1-Produit E1-Verdict E1-Ingredients E1-Allaitement E1-Ingredients-Allaitement"),
     ("Parcours principal · gel douche", "Le nettoyant du parcours principal (D-354).",
      "E1-Produit-Gel E1-Verdict-Gel E1-Ingredients-Gel E1-Allaitement-Gel E1-Ingredients-Allaitement-Gel"),
     ("Après un scan · le produit a un écran", "Plusieurs versions, évaluation incomplète, verdict à actualiser, rappel de lot.",
-     "E3-Produit-AutreVersion E3-Produit-Coffret E3-Produit-Palette E3-Verdict-Palette E3-Verdict-PaletteListe E3-Allaitement-Palette E3-Allaitement-PaletteListe E3-Produit-Kit E3-Verdict-Kit E3-Verdict-KitListe E3-Allaitement-Kit E3-Allaitement-KitListe E3-Produit-Incomplet E3-Verdict-Incomplet E3-Ingredients-Incomplet "
+     "E3-Produit-AutreVersion E3-Produit-Coffret E3-Produit-Palette E3-Verdict-Palette E3-Verdict-PaletteListe E3-Allaitement-Palette E3-Allaitement-PaletteListe E3-Produit-Kit E3-Verdict-Kit E3-Verdict-KitListe E3-Allaitement-Kit E3-Allaitement-KitListe E3-Produit-Suspendu E3-Produit-Incomplet E3-Verdict-Incomplet E3-Ingredients-Incomplet "
      "E3-Produit-Actualiser E3-Verdict-Actualiser E3-Ingredients-Actualiser E3-Produit-ActualiserHorsLigne "
      "E3-Verdict-ActualiserHorsLigne E3-Produit-Rappel E3-Verdict-Rappel"),
-    ("Après un scan · le type de produit", "La question du type, et ce qu'elle change sur le produit et le verdict.",
-     "E3-Question E3-QuestionSuggeree E3-Produit-Type E3-Produit-TypeAPreciser E3-Produit-TypeAutre "
+    ("Après un scan · le type de produit", "Le type est inconnu, ou Ficolia ne sait pas l'évaluer : pas de verdict.",
      "E3-Verdict-TypeNonPrecise E3-Ingredients-TypeNonPrecise E3-Verdict-TypeNonPrisEnCharge"),
     ("Après un scan · sans verdict", "Chaque écran dit sa cause.",
      "E3-SansVerdict-Inconnu E3-SansVerdict-NonEvalue E3-SansVerdict-PasCosmetique E3-SansVerdict-Frontiere "
-     "E3-SansVerdict-ListeAbsente E3-SansVerdict-Service E3-SansVerdict-PauseCatalogue E3-SansVerdict-PauseCatalogueAttente E3-SansVerdict-ReseauCatalogue E3-SansVerdict-ReseauCatalogueAttente E3-SansVerdict-CatalogueEchec E3-SansVerdict-CatalogueEchecAttente E3-SansVerdict-Attente E5-SansVerdict-Recherche "
+     "E3-SansVerdict-ListeAbsente E3-SansVerdict-Service E3-SansVerdict-PauseCatalogue E3-SansVerdict-PauseCatalogueAttente E3-SansVerdict-ReseauCatalogue E3-SansVerdict-ReseauCatalogueAttente E3-SansVerdict-CatalogueEchec E3-SansVerdict-CatalogueEchecAttente E3-SansVerdict-Attente E3-SansVerdict-Catalogue E3-SansVerdict-CatalogueAttente E5-SansVerdict-Recherche "
      "E5-SansVerdict-Faible"),
     ("Huile essentielle pure", "Au plancher (étape 7).",
      "E7-NonEvalue"),
     ("Rechercher", "Par nom, puis le produit trouvé ; les deux produits du parcours principal.",
      "E2-Recherche E2-Recherche-Resultats E2-Recherche-Aucun E2-Recherche-SansCatalogue "
      "E2-Produit E2-Verdict E2-Ingredients E2-Allaitement E2-Ingredients-Allaitement E2-Produit-Gel "
-     "E2-Verdict-Gel E2-Ingredients-Gel E2-Allaitement-Gel E2-Ingredients-Allaitement-Gel "
-     "E3-Question-Recherche E3-QuestionSuggeree-Recherche"),
+     "E2-Verdict-Gel E2-Ingredients-Gel E2-Allaitement-Gel E2-Ingredients-Allaitement-Gel"),
     ("Le verdict à ses quatre niveaux", "Le même verdict grossesse, du niveau 1 au niveau 4.",
      "E2-Verdict-N1 E2-Verdict-N2 E2-Verdict-N3 E2-Verdict-N4"),
     ("Historique", "La liste, ses états, et les produits réévalués.",
      "E5-Historique E5-Historique-Vide E5-Historique-Attente E5-Historique-Reevalue E5-Historique-Reevalues "
-     "E5-Historique-Evalue E5-Historique-TypeAPreciser E5-Historique-PhotosEnvoyees E5-Envois E5-Envois-Confirmer E5-Envois-Retire E5-Produit E5-Verdict E5-Ingredients E5-Allaitement "
+     "E5-Historique-Evalue E5-Historique-PhotosAReprendre E5-Historique-PhotosEnvoyees E5-Envois E5-Envois-Confirmer E5-Envois-Retire E5-Produit E5-Verdict E5-Ingredients E5-Allaitement "
      "E5-Ingredients-Allaitement E5-Produit-Reevalue E5-Allaitement-Reevalue E5-Verdict-Reevalue "
-     "E5-Verdict-Reevalue-N3"),
+     "E5-Verdict-Reevalue-N3 E5-Verdict-Reevalue-N4"),
     ("Signaler une erreur", "Les trois départs, puis les états du formulaire.",
      "E4-Signalement E4-Signalement-Allaitement E4-Signalement-Produit E4-Signalement-Reaction "
      "E4-Signalement-Liste E4-Signalement-Type E4-Signalement-Types E4-Signalement-TypeChoisi "
@@ -86,6 +84,9 @@ RUBRIQUES = [
     ("Après le lancement · liste d'ingrédients collée", "Hors du lancement (décidé le 01/01) ; parmi les premières fonctionnalités à ajouter ensuite.",
      "E2-Recherche-ListeA E2-Recherche-ListeC E2-Liste-Coller E2-Liste-Type E2-Liste-Produit E2-Liste-Verdict "
      "E2-Liste-Allaitement"),
+    ("Après le lancement · question du type de produit", "Hors du lancement (décidé le 01/01), au même moment que la liste collée.",
+     "E3-Question E3-QuestionSuggeree E3-Question-Recherche E3-QuestionSuggeree-Recherche E3-Produit-TypeAPreciser E3-Produit-Type "
+     "E3-Produit-TypeAutre E5-Historique-TypeAPreciser"),
     ("Variantes comparées · hors parcours", "Pistes mises côte à côte pour choisir ; aucun bouton n'y mène.",
      "E1-Ingredients-Idee1-q8l8 E1-Ingredients-Idee2-t2z0 E1-Ingredients-Idee4-k9w6 E1-Ingredients-Idee5-x1k4 E5-Echelle-Cercles "
      "E5-Echelle-Barre-p3e0 E5-Echelle-Paliers-g2x6 E5-Echelle-Curseur-l9g9 E5-Echelle-Jauge-e4u2 E5-Info-Bas-N1-p0y6 E5-Info-Bas-N4-p2h1 "
