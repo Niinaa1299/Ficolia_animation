@@ -8,6 +8,12 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Passation du 02/12 : lire d'abord `prototype/Ficolia_Note_Passation_Prototype_02_12_2026.md`** (ouvrir la nouvelle session, ce qui reste ouvert, qui attend quoi, état du canevas et du dépôt).
 
+**À faire avant tout envoi au canevas (noté le 01/01/2027, 15 h 51 UTC) : rapatrier ses rangements (R3)**
+- Pendant sa relecture, la porteuse range des planches à la main dans une page « Ecrans caducs » du canevas (version lue par la session de relecture : `1798818224-aba3`). Les planches déplacées y sont des copies sous un autre nom de fichier ; les anciens fichiers disparaissent. **Ne rien envoyer avant d'avoir relu et enregistré sa version**, à la fin de sa relecture.
+- À reprendre : `canvas.json`, `noms.json`, les fichiers renommés, les liens de `E0-Plan` (le plan est la seule planche qui mène aux 19 déplacées).
+- `E5-Echelle-Cercles` n'est plus sur le canevas ; la planche est toujours au dépôt. Voulu ou non : question posée dans la session de relecture.
+- **`E7-NonEvalue` n'est pas caduque** (« au plancher », 30/10) : douze planches du scanner y mènent. Seules `E7-Produit`, `E7-Verdict`, `E7-Allaitement` et `E7-Fiche` sont « hors plancher ».
+
 **Mise à jour du 01/01/2027 : `PR-3.14`, dernier lot intégré** (« Valider et intégrer », à un message qui annonçait l'intégration et la mise à jour du canevas ; session de l'architecture, carnet §11 et §12, commit `b216994`)
 - **R3** : canevas en `1798811296-c814`, 272 fichiers identiques au dépôt ; seul son moteur avait changé. Aucun commentaire nouveau.
 - **Canevas à jour** : version `1798812098-f787`, 276 fichiers relus identiques au dépôt (commit `dc9f4c9`). C'est le point de comparaison de la prochaine séance.
