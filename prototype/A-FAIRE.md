@@ -13,8 +13,8 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
 **Mise à jour du 01/01/2027, 22 h 05 UTC : lot 29 de la relecture, « pour la tétée » disparaît** (`lot-29.py`, commit `46bc6b7`, 25 planches : 16 verdicts et 9 listes de l'allaitement)
-- « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué ». Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». PROPOSITION, **toxicologue** : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
-- **À trancher** : pour la phrase sans verdict, elle avait dit « ok » (21 h 26 UTC, fil `34450b6e`) à une version plus exacte, sans « pour la tétée » : « Pour au moins un ingrédient, nous n'avons pas évalué ce qu'un bébé peut avaler en tétant. Ficolia ne peut donc pas donner de verdict. » Signalé à la session de relecture.
+- « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué ». Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». **Toxicologue**, à relire : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
+- **Validé** : les trois phrases (« ok go », 21 h 43 UTC, même fil). Elles remplacent la phrase plus longue acceptée à 21 h 26 (fil `34450b6e`).
 - **R3** : dans `EA-Ingredients-Baume`, la porteuse a renommé les deux voies : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche ». Gardé tel quel. **À voir avec elle** : étendre aux huit autres listes et au lexique de la méthode, qui gardent « Par le lait maternel » et « Par la bouche, pendant la tétée ».
 
 **Mise à jour du 01/01/2027, 22 h 00 UTC : lot 28 de la relecture, les photos dans la politique de confidentialité** (`lot-28.py`, commit `75893a3`, 6 planches `E6-*`)
@@ -58,7 +58,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798839544-db5a`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798839907-7ceb`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
