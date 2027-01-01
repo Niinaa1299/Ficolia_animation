@@ -12,6 +12,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 23 h 35 UTC : nouvelles couleurs de verdict** (remarque 6 ; `couleurs-verdict.py`, branche `claude/libelles-couleurs`, commit `26e6c3f` ; 76 planches)
+- **Choix de la porteuse** (session « libellés et couleurs du verdict ») : vert `#5CC46A`, jaune `#FFE100`, orange `#FF8126` (« on change le orange on n'éclarcit très très legerment », 23 h 27 UTC, puis « Appliquer la nuance 1 », 23 h 28 UTC), rouge `#C4002F` inchangé. Teintes pâles de la jauge : `#C6EACB`, `#FFF4A6`, `#FFD3B3`.
+- **Exception à `VERROU-4`, acceptée par elle** : le vert est maintenant plus foncé que le jaune. Le même message lui disait que l'accord valait pour cette exception. **À tracer au registre** avec son accord, comme le retour sur `D-107` et sur le choix du 28/12 ; `design/tokens.json` (dans le zip du brief) garde les anciennes valeurs.
+- **À tester avant la sortie, avec des personnes daltoniennes** : en deutéranopie et en protanopie simulées, le vert « sans signal identifié » et l'orange « préoccupante » sont les deux couleurs les plus proches. Calcul, pas un test. La couleur ne doit donc jamais s'afficher sans son libellé (`T-219`, `T-220`) : vérifié sur les cartes, les listes, les teintes de palette et le volet du « i ».
+- **Contrôle** : 76 planches, aucune erreur, contraste du texte d'au moins 4,5:1, liens bons. Quelques écrans d'« Après le lancement » et d'« Ecrans caducs » sont dans le lot, pour garder une seule palette ; rien d'autre n'y change. Les essais datés d'« Ecrans caducs » gardent les anciennes couleurs.
+- **Libellés** (remarque 2) : pas encore choisis ; un second script suivra.
+
 **Mise à jour du 01/01/2027, 23 h 30 UTC : lot 39 de la relecture, la fin de phrase d'une teinte de palette** (`lot-39.py`, commit `8ab611b`, 6 planches `E3-Verdict-PaletteListe*` et `E3-Allaitement-PaletteListe*`)
 - « Même fin de phrase » (porteuse, 01/01, 23 h 27 UTC, session de relecture) : « Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. », comme sur l'écran de la palette. La question ne citait que le niveau 3 ; le niveau 2, qui portait la même ancienne fin, est aligné aussi. **Toxicologue** : à relire.
 - **Reste ouvert** : la coloration (`E3-*-Kit`, `-KitListe*`) garde « De plus, ce type de produit en accentue les effets. » Elle se rince : sa raison est à trouver avec la toxicologue.
