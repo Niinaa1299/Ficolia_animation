@@ -125,6 +125,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">{{prodLigne}}</span>
 </div>
 </div>
+<!-- « Numéros d'urgence » est ici, visible avant d'écrire, comme dans « Nous écrire » (porteuse, 01/01 ; T-404). Carte à part : collé au produit, il le ferait croire dangereux. -->
+<div style="flex-shrink: 0; margin: 14px 20px 0 20px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; overflow: hidden">
+<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="min-height: 48px; box-sizing: border-box; width: 100%; padding: 8px 12px 8px 16px; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer"><span>Numéros d'urgence</span><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg></button>
+</div>
 <div style="flex-shrink: 0; margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Que voulez-vous signaler ?</h2>
 <!-- Toute la ligne se touche, comme les autres choix (porteuse, 28/12 : « 5. ok », après les tests). -->
@@ -257,7 +261,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </sc-if>
 </div>
 <div style="flex-shrink: 0; margin-top: auto; padding: 16px 20px 22px 20px; display: flex; flex-direction: column; gap: 10px">
-<!-- Urgence et détresse (T-404 ; LT-K6) : texte décidé par la porteuse le 28/12, juste au-dessus du bouton d'envoi, à la place de l'encadré. Relectures à venir : avocat, sage-femme. Les numéros sont dans un volet, avec le 3919 et le 119 (porteuse, 30/12 et 01/01) ; « Numéros d'urgence » (porteuse, 01/01 : « ok »). -->
 <sc-if value="{{failed}}" hint-placeholder-val="{{ false }}">
 <div role="alert" style="padding: 12px 15px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4">Pas de connexion. Signalement non envoyé.</p>
@@ -266,9 +269,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </sc-if>
 </div>
 </sc-if>
-<div style="display: flex">
-<button type="button" sc-camel-on-click="{{ouvrirAide}}" aria-haspopup="dialog" style="min-height: 48px; padding: 0; border: 0; background: transparent; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.35; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">Numéros d'urgence</button>
-</div>
 <sc-if value="{{avecPhotos}}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0; font-size: 15px; line-height: 1.4; text-align: center; text-wrap: balance">En envoyant vos photos, vous acceptez que Ficolia les utilise.</p>
 </sc-if>
