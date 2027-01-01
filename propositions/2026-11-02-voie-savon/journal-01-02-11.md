@@ -1157,3 +1157,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lot 38** : le 15 et le 112 deviennent des boutons dans « Réaction à un produit » et dans la fiche « J'ai déjà utilisé ce produit ».
 - **01/01/2027, relecture, lot 39** : une teinte de palette reprend la fin de phrase de la palette, aux niveaux 2 et 3.
 - **01/01/2027** : nouvelles couleurs de verdict choisies par la porteuse : vert `#5CC46A`, jaune `#FFE100`, orange `#FF8126`, rouge inchangé. Exception à `VERROU-4` acceptée par elle.
+- **01/01/2027** : style A choisi par la porteuse (relief sur la carte du verdict seulement). Le lot du style suivra les libellés.
