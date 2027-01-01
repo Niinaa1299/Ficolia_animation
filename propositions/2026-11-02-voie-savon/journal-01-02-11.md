@@ -1144,3 +1144,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lot 25** : « Nous écrire » validé ; même construction pour le signalement, numéros d'urgence en haut.
 - **01/01/2027, relecture, lot 26** : « Méthode », dans le volet du « i », devient une ligne avec une flèche.
 - **01/01/2027, relecture, lot 27** : au signalement, « Numéros d'urgence » passe sous « Envoyer » ; la carte du haut coupait le formulaire.
+- **01/01/2027, relecture, lot 28** : la photo d'emballage gardée est dite dans la politique de confidentialité. « Nous écrire » garde ses numéros d'urgence en haut, par choix.
