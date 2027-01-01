@@ -12,29 +12,33 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
-**Mise à jour du 01/01/2027, 23 h 55 UTC : lot 38 de la relecture, le 15 et le 112 en boutons** (`lot-38.py`, commit `591c781`, 20 planches : 19 `E4-Signalement*` et `E6-Fiche-DejaUtilise`)
+**Mise à jour du 01/01/2027, 23 h 30 UTC : lot 39 de la relecture, la fin de phrase d'une teinte de palette** (`lot-39.py`, commit `8ab611b`, 6 planches `E3-Verdict-PaletteListe*` et `E3-Allaitement-PaletteListe*`)
+- « Même fin de phrase » (porteuse, 01/01, 23 h 27 UTC, session de relecture) : « Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. », comme sur l'écran de la palette. La question ne citait que le niveau 3 ; le niveau 2, qui portait la même ancienne fin, est aligné aussi. **Toxicologue** : à relire.
+- **Reste ouvert** : la coloration (`E3-*-Kit`, `-KitListe*`) garde « De plus, ce type de produit en accentue les effets. » Elle se rince : sa raison est à trouver avec la toxicologue.
+
+**Mise à jour du 01/01/2027, 23 h 27 UTC : lot 38 de la relecture, le 15 et le 112 en boutons** (`lot-38.py`, commit `591c781`, 20 planches : 19 `E4-Signalement*` et `E6-Fiche-DejaUtilise`)
 - « Mettre les boutons » (porteuse, 23 h 25 UTC, session de relecture, sur capture) : sous la phrase, deux boutons de 48 px, comme dans « Numéros d'urgence ». Mots inchangés ; au signalement, la phrase sur la réaction importante commence un nouveau paragraphe. **Avocat et sage-femme** : à relire avec tout l'écran (`T-457`).
 
-**Mise à jour du 01/01/2027, 23 h 45 UTC : la porteuse a terminé sa relecture du prototype** (« relecture terminée de mon côté. les écrans après le lancement et caducs ne sont pas à traiter maintenant », 23 h 22 UTC, session de relecture)
+**Mise à jour du 01/01/2027, 23 h 25 UTC : la porteuse a terminé sa relecture du prototype** (« relecture terminée de mon côté. les écrans après le lancement et caducs ne sont pas à traiter maintenant », 23 h 22 UTC, session de relecture)
 - **En ligne** : toutes les corrections, lots 5 à 37 (puis le lot 38, ci-dessus). Le suivi remarque par remarque est sur la branche `claude/relecture-prototype` (commit `d1740af`, `propositions/2027-01-01-relecture/remarques.md`), **non fusionnée** : à faire seulement avec son accord (R6). « Clos sans autre retour » n'est pas un accord mot pour mot.
 - **Pas maintenant** : les pages « Après le lancement » et « Ecrans caducs ». Ne rien y corriger ni proposer. Leurs fils restent ouverts.
 - **Contrôle général après la relecture** (lecture seule, 210 écrans actifs, 390 × 844) : aucune erreur, liens bons, contraste bon. À 200 %, sept écrans coupés : `E3-Code-DeuxProduits`, `E3-Scan-Demande`, `E3-Scan-Reglages`, `E4-Photo-Envoyees`, `EA-Verdict-Baume-Incomplet`, `-Vert`, `-ZoneIncomplete`. Zones à toucher sous 48 px sur 179 écrans : pour le lot du style. Les textes « coupés » relevés sur le scanner, l'ouverture et les résultats sont des libellés réservés aux lecteurs d'écran. Ce n'est pas la seconde passe complète de `PR-3.7` (mots interdits et cohérence des copies non repassés), à faire une fois les libellés et les couleurs choisis.
-- **À trancher par elle, un par un** :
+- **À trancher par elle, un par un** (le 1 dans la session principale ; les 4 à 6 dans la session de relecture, où elle les a commencés) :
   1. le panneau d'ingrédient (remarque 49) : l'étendre aux seize autres listes ? Essai prêt, **pas appliqué** : `propositions/2027-01-02-panneau-ingredient/` (`avant-apres.png`, `grossesse.py`, `allaitement.py`). Écart à tracer s'il est retenu : la source est à un geste (`D-53`) ;
   2. ~~15 et 112 en boutons dans « Réaction à un produit »~~ : **fait** (lot 38, ci-dessus) ;
-  3. la fin de phrase pour une teinte de palette ;
+  3. ~~la fin de phrase pour une teinte de palette~~ : **fait** (lot 39, ci-dessus) ;
   4. l'accroche de l'ouverture ;
   5. « Qui évalue » ;
   6. le style, A ou B, puis le lot du style.
 - **Autres sessions** : « libellés et couleurs du verdict » (`claude/libelles-couleurs`), « design et animations ». **Plus tard** : schémas des fiches.
 - **À faire relire** : avocat, toxicologue, sage-femme, selon les points notés lot par lot ci-dessous.
 
-**Mise à jour du 01/01/2027, 23 h 30 UTC : lot 37 de la relecture, la bulle d'aide de l'échelle est retirée** (`lot-37.py`, commit `d0e5928`, 5 planches)
+**Mise à jour du 01/01/2027, 23 h 22 UTC : lot 37 de la relecture, la bulle d'aide de l'échelle est retirée** (`lot-37.py`, commit `d0e5928`, 5 planches)
 - « Retirer la bulle » (porteuse, 23 h 18 UTC, session de relecture) : le volet du « i » montre déjà les quatre niveaux. Le deuxième verdict mène au verdict ordinaire ; la bulle du « i », au premier verdict, et celles de l'historique et du menu ne changent pas. Limite, dite à la porteuse : sans toucher le « i », plus rien n'explique l'échelle.
 - `E1-Aide-Echelle`, que plus rien n'atteint, est **rangée dans « Ecrans caducs »**, pas supprimée (`canvas.json`, plan). Le rangement n'a pas été demandé par elle ; il lui a été dit. Dans la tâche 3.6d, il ne reste que `E1-Aide-Info`.
 - **Validé par elle** (« ok », 23 h 18 UTC, fil `53f71453`, d'après la session de relecture) : le texte du lot 36.
 
-**Mise à jour du 01/01/2027, 23 h 10 UTC : lots 35 et 36 de la relecture** (`lot-35.py`, `lot-36.py`, commit `18c19a0`, 60 planches)
+**Mise à jour du 01/01/2027, 23 h 01 UTC : lots 35 et 36 de la relecture** (`lot-35.py`, `lot-36.py`, commit `18c19a0`, 60 planches)
 - **Lot 35, le volet du « i »** : « Partez sur l'option 1 » (porteuse, 22 h 52 UTC, fil `5e8cd004`). Il montre les quatre niveaux dans l'ordre, celui du produit sur sa couleur avec « Ce produit », puis « Méthode ». Textes « Les quatre niveaux » et « Ce produit » : PROPOSITION. **À confirmer par elle** sur l'écran (capture envoyée par la session de relecture).
   - Retirés du volet : l'explication « Le niveau dépend des ingrédients, mais aussi du produit » (avec sa retouche de `E3-Verdict-Kit`) et « La liste des ingrédients indique… ». Le lexique de la méthode dit que le type de produit compte, **sans l'exemple** du gel douche et du lait corps. **Toxicologue** : cela suffit-il ?
   - Retirée aussi, dans `E7-Verdict` : la place réservée « [Pour une huile essentielle pure : phrase à écrire] ». La phrase reste à écrire si la toxicologue la veut, à un autre endroit.
@@ -43,49 +47,49 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Lot 36** : « "se bloque" pas français » (porteuse, 22 h 54 UTC, fil `53f71453`) : « Si l'application s'arrête ou ne répond plus, Ficolia reçoit une description du problème. Vos produits n'y figurent pas. » (PROPOSITION).
 - **Confirmés par elle** (« ok parfait », 22 h 53 UTC, fils `46aea06d` et `a69f12a5`, d'après la session de relecture) : les trois liens ajoutés au lot 33 et la phrase du lot 34.
 
-**Mise à jour du 01/01/2027, 23 h 00 UTC : lots 33 et 34 de la relecture** (`lot-33.py`, `lot-34.py`, 19 planches)
+**Mise à jour du 01/01/2027, 22 h 52 UTC : lots 33 et 34 de la relecture** (`lot-33.py`, `lot-34.py`, 19 planches)
 - **Lot 33** : « oui j'aime bien » (porteuse, 22 h 47 UTC, fil `46aea06d`) valide « Méthode » en ligne avec flèche (lot 26) et l'étend à « Voir vos envois » et « J'ai déjà utilisé ce produit ». La session de relecture l'a aussi donnée à « Nous écrire » (Vos envois), « Signaler une réaction » et « Voir l'avis officiel » (rappel de lot), et le lui a dit dans le fil : confirmés depuis (ci-dessus). Textes et destinations inchangés.
 - **Lot 34** : « encore flou, avant quoi ? » (porteuse, 22 h 48 UTC, fil `a69f12a5`) : « Pour retirer un envoi, faites-le avant d'effacer l'historique. » (PROPOSITION), dans « Effacer l'historique ? ».
 - **Au passage** : sur `E5-Allaitement-Reevalue`, l'encadré « Ce produit a été réévalué. » ne grandissait pas avec le texte du téléphone (`T-559`). Corrigé ; à taille normale, l'écran ne change pas.
 
-**Mise à jour du 01/01/2027, 22 h 50 UTC : lot 32 de la relecture, le lien vers la politique dans « Retirer cet envoi ? »** (`lot-32.py`, commit `385948d`, 3 planches `E5-Envois*`)
+**Mise à jour du 01/01/2027, 22 h 48 UTC : lot 32 de la relecture, le lien vers la politique dans « Retirer cet envoi ? »** (`lot-32.py`, commit `385948d`, 3 planches `E5-Envois*`)
 - « Ajouter le lien » (porteuse, 22 h 45 UTC, session de relecture) : « Vos données et vos droits », petit et gris, sous « Garder cet envoi ». Aucun texte nouveau. Lève le troisième écart du lot 30. **Avocat** : place du lien à relire.
 
-**Mise à jour du 01/01/2027, 22 h 25 UTC : les deux voies de l'allaitement portent le même nom partout** (`propositions/2027-01-01-relecture/titres-des-voies.py`, 9 planches : 8 listes et `E6-Methode-Lexique`)
+**Mise à jour du 01/01/2027, 21 h 53 UTC : les deux voies de l'allaitement portent le même nom partout** (`propositions/2027-01-01-relecture/titres-des-voies.py`, 9 planches : 8 listes et `E6-Methode-Lexique`)
 - « Mettre partout » (porteuse, 01/01) : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche », ses titres de `EA-Ingredients-Baume`. Les explications et les « Ecrans caducs » ne changent pas.
 - **R3** : dans `EA-Verdict-Baume-ZoneIncomplete`, la porteuse a complété la case : « Un ingrédient qu'un bébé peut avaler **lors de la tétée** n'est pas évalué ». Même phrase mise dans les 15 autres verdicts d'allaitement, où cet état est caché (`case-lors-de-la-tetee.py`).
 - **Validés par la porteuse** (« ok », 21 h 52 et 21 h 53 UTC, fils `e4039d7c` et `a3c693e2`, remarques 42 et 38) : les textes courts d'« Envoi retiré » ; la ligne « Vos envois » dans les réglages. Déjà en ligne.
 - **Toxicologue et sage-femme** : « Pendant la tétée, par le lait maternel » ne couvre pas le lait tiré, donné au biberon, alors que l'évaluation porte sur le lait lui-même. Convient-il ?
 
-**Mise à jour du 01/01/2027, 22 h 15 UTC : lot 31 de la relecture, la garantie sur les produits revient dans les réglages** (`lot-31.py`, commit `667a3d7`, 4 planches `E5-Reglages*`)
+**Mise à jour du 01/01/2027, 21 h 49 UTC : lot 31 de la relecture, la garantie sur les produits revient dans les réglages** (`lot-31.py`, commit `667a3d7`, 4 planches `E5-Reglages*`)
 - « ne la retire pas mais reformule la avec un ton plus doux mais concis » (porteuse, 21 h 47 UTC, fil `9038bc82`) : « Vos produits n'y figurent pas. » (PROPOSITION) à la fin des deux réglages, chiffres d'utilisation et rapport en cas d'erreur. Remplace le retrait du lot 22 : l'ajout dans la politique n'est plus nécessaire pour cette raison.
 - **À tenir dans le code, et à relire par l'avocat** : la phrase n'est vraie pour le rapport d'erreur que si le code-barres, le nom du produit et le texte d'une recherche en sont retirés avant l'envoi.
 
-**Mise à jour du 01/01/2027, 22 h 10 UTC : lot 30 de la relecture, deux sections de plus dans la politique de confidentialité** (`lot-30.py`, commit `5af2400`, 6 planches `E6-*`)
+**Mise à jour du 01/01/2027, 21 h 48 UTC : lot 30 de la relecture, deux sections de plus dans la politique de confidentialité** (`lot-30.py`, commit `5af2400`, 6 planches `E6-*`)
 - « Quand vous retirez un envoi » et « Quand vous nous écrivez » (titres, PROPOSITION), avec les phrases retirées des écrans, celles du 29/12. Accords de la porteuse : « ok go » (21 h 45 UTC, fil `d17b8b6f`) et « ok » (21 h 45 UTC, fil `e1203e47`). Validés aussi : la version courte de « Retirer cet envoi ? » et la présentation de « Nous écrire ».
 - **Avocat**, trois écarts à lever :
   1. l'écran dit « Seule une photo de l'emballage peut être gardée », la politique ajoute la liste d'ingrédients recopiée et la correction déjà faite ;
   2. dans la politique, « Les photos que vous envoyez » dit la photo d'emballage gardée sans condition, « Quand vous retirez un envoi » seulement « si elle sert déjà de preuve » ;
   3. ~~le volet « Retirer cet envoi ? » n'a pas de lien vers la politique~~ : levé (lot 32, ci-dessus).
 
-**Mise à jour du 01/01/2027, 22 h 05 UTC : lot 29 de la relecture, « pour la tétée » disparaît** (`lot-29.py`, commit `46bc6b7`, 25 planches : 16 verdicts et 9 listes de l'allaitement)
+**Mise à jour du 01/01/2027, 21 h 45 UTC : lot 29 de la relecture, « pour la tétée » disparaît** (`lot-29.py`, commit `46bc6b7`, 25 planches : 16 verdicts et 9 listes de l'allaitement)
 - « "pour la tétée" qui est confus » (porteuse, 21 h 40 UTC, fil `4b7e965b` ; redit à 21 h 42, fil `34450b6e`). Case : « Un ingrédient qu'un bébé peut avaler n'est pas évalué » (complétée ensuite par elle, ci-dessus). Sans verdict : « Un ingrédient qu'un bébé peut avaler en tétant n'est pas évalué. Ficolia ne peut donc pas donner de verdict. » Bandeau des listes : « Évaluation incomplète · ingrédient non évalué ». **Toxicologue**, à relire : l'ingrédient peut être évalué pour le lait et pas pour ce qui est avalé.
 - **Validé** : les trois phrases (« ok go », 21 h 43 UTC, même fil). Elles remplacent la phrase plus longue acceptée à 21 h 26 (fil `34450b6e`).
 - **R3** : dans `EA-Ingredients-Baume`, la porteuse a renommé les deux voies : « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche ». Gardé tel quel. Étendu partout à sa demande (ci-dessus).
 
-**Mise à jour du 01/01/2027, 22 h 00 UTC : lot 28 de la relecture, les photos dans la politique de confidentialité** (`lot-28.py`, commit `75893a3`, 6 planches `E6-*`)
+**Mise à jour du 01/01/2027, 21 h 39 UTC : lot 28 de la relecture, les photos dans la politique de confidentialité** (`lot-28.py`, commit `75893a3`, 6 planches `E6-*`)
 - « non à inscrire en politique de confidentialité » (porteuse, 21 h 36 UTC, fil `d1b05406`) : nouvelle section « Les photos que vous envoyez » (titre, PROPOSITION), avec la phrase validée le 29/12, mot pour mot, et une place pour le but et la durée. **Avocat** : à rédiger ; avant l'envoi, seul le lien « Vos données et vos droits » mène à cette information.
 - **Décidé** : « Nous écrire » garde « Numéros d'urgence » en haut (« non laisse come ca », 21 h 35 UTC, fil `47baa116`) ; les deux écrans diffèrent par choix.
 - **Validé, selon la session de relecture** : « En envoyant vos photos, vous acceptez que Ficolia les utilise. » (« ok », 21 h 37 UTC, fil `4bb9d701`).
 
-**Mise à jour du 01/01/2027, 21 h 55 UTC : lot 27 de la relecture, les numéros d'urgence sous le bouton du signalement** (`lot-27.py`, commit `1bbb19c`, 19 planches)
+**Mise à jour du 01/01/2027, 21 h 36 UTC : lot 27 de la relecture, les numéros d'urgence sous le bouton du signalement** (`lot-27.py`, commit `1bbb19c`, 19 planches)
 - « pour quoi en haut ? j'aime pas ca coupe le remplissage du formulaire » (porteuse, 21 h 33 UTC, sur `E4-Signalement-ProduitJointes`) : la carte du haut (lot 25) part. « Numéros d'urgence », en gras, passe sous « Envoyer », à côté de « Vos données et vos droits ». « Nous écrire » garde sa carte en haut, qu'elle a validée.
 - **Avocat et sage-femme** (`T-404`) : au signalement, les numéros viennent après le bouton. Ils se voient sans défiler sur un téléphone courant (390 × 844), sauf sur « Ce n'est pas le bon produit » ; sur un petit téléphone, il faut défiler partout.
 
-**Mise à jour du 01/01/2027, 21 h 50 UTC : lot 26 de la relecture, « Méthode » dans le volet du « i »** (`lot-26.py`, 56 planches)
+**Mise à jour du 01/01/2027, 21 h 35 UTC : lot 26 de la relecture, « Méthode » dans le volet du « i »** (`lot-26.py`, 56 planches)
 - « comme ça ? souligné de ctte manière ? j'aime pas trop » (porteuse, 21 h 31 UTC, sur `E3-Verdict-Kit`) : le lien devient une ligne avec une flèche, sans soulignement, comme « Numéros d'urgence » et « Source ». Même destination. Confirmé depuis (lot 33).
 
-**Mise à jour du 01/01/2027, 21 h 45 UTC : lot 25 de la relecture, « Signaler une erreur » comme « Nous écrire »** (`lot-25.py`, commit `2718b94`, 19 planches)
+**Mise à jour du 01/01/2027, 21 h 32 UTC : lot 25 de la relecture, « Signaler une erreur » comme « Nous écrire »** (`lot-25.py`, commit `2718b94`, 19 planches)
 - « ok applique ce changement aux écrans concernés » (porteuse, fil `3ec0b5ab`, 21 h 28 UTC) : **valide « Nous écrire »** (lot 23) et l'étend au signalement. « Numéros d'urgence » passe en haut, dans une carte à part du produit ; en bas, « Envoyer » puis « Vos données et vos droits ».
 - Place des numéros au signalement : remplacée le même soir (lot 27, ci-dessus).
 - **R3** : dans le volet du « i » de `E3-Verdict-Kit`, la porteuse a réuni les deux derniers paragraphes. Gardé tel quel. Sans objet depuis le lot 35, qui remplace ce volet.
@@ -114,7 +118,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798845722-1900`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798846210-6b88`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 

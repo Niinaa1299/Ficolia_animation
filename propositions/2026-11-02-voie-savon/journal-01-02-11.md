@@ -1155,3 +1155,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lot 37** : la bulle d'aide de l'échelle, au deuxième verdict, est retirée ; son écran est rangé dans « Ecrans caducs ».
 - **01/01/2027** : la porteuse a terminé sa relecture du prototype (37 lots en ligne). Essai du panneau d'ingrédient sur les seize autres listes, à lui montrer.
 - **01/01/2027, relecture, lot 38** : le 15 et le 112 deviennent des boutons dans « Réaction à un produit » et dans la fiche « J'ai déjà utilisé ce produit ».
+- **01/01/2027, relecture, lot 39** : une teinte de palette reprend la fin de phrase de la palette, aux niveaux 2 et 3.
