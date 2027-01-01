@@ -1160,3 +1160,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027** : style A choisi par la porteuse (relief sur la carte du verdict seulement). Le lot du style suivra les libellés.
 - **02/01/2027** : le panneau d'ingrédient du soin des mamelons (remarque 49) est étendu à toutes les listes, grossesse et allaitement.
 - **02/01/2027** : nouveaux libellés de verdict choisis par la porteuse : à signal faible, modéré, élevé, critique.
+- **02/01/2027** : contrôle de cohérence de tout le prototype, à la demande de la porteuse ; 39 planches corrigées, surtout le lexique.

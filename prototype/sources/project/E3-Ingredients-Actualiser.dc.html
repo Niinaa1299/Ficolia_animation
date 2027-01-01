@@ -315,7 +315,7 @@ class Component extends DCLogic {
       { key: 'sig', inci: '[Ingrédient signalé — exemple]', fonctions: PH.fonctions, courant: PH.courant, type: 'sig' },
       { key: 'karite', inci: 'Butyrospermum Parkii Butter', fonctions: PH.fonctions, courant: 'Beurre de karité', type: 'reel' },
       { key: 'det', inci: '[Ingrédient déterminant — exemple]', fonctions: PH.fonctions, courant: PH.courant, type: 'det' },
-      { key: 'nr', inci: '[Ingrédient non reconnu — exemple]', fonctions: '[Fonctions — inconnues : ingrédient non reconnu]', courant: PH.courant, type: 'nr' },
+      { key: 'nr', inci: '[Ingrédient inconnu — exemple]', fonctions: '[Fonctions — inconnues : ingrédient inconnu]', courant: PH.courant, type: 'nr' },
       { key: 'parfum', inci: 'Parfum', fonctions: PH.fonctions, courant: 'Parfum', type: 'parfum' },
       { key: 'a', inci: '[Ingrédient — exemple A]', fonctions: PH.fonctions, courant: PH.courant, type: 'a' },
       { key: 'b', inci: '[Ingrédient — exemple B]', fonctions: PH.fonctions, courant: PH.courant, type: 'b' },
@@ -364,7 +364,7 @@ class Component extends DCLogic {
       sel.ncColor = it.courant.charAt(0) === '[' ? MUTED : INK;
       var t = it.type;
       if (t === 'nr') {
-        sel.isTexte = true; sel.f3 = 'Ficolia ne connaît pas cet ingrédient. Sans lui, elle ne peut pas donner de verdict.'; sel.source = '[Aucune source : ingrédient non reconnu]';
+        sel.isTexte = true; sel.f3 = 'Ficolia ne connaît pas cet ingrédient. Sans lui, elle ne peut pas donner de verdict.'; sel.source = '[Aucune source : ingrédient inconnu]';
       } else if (ev === 2 && t !== 'parfum') {
         sel.isTexte = true; sel.f3 = "Sans le type de ce produit, Ficolia ne peut pas évaluer cet ingrédient."; sel.source = PH.sourceVide;
       } else if (ev === 3 && t !== 'parfum') {

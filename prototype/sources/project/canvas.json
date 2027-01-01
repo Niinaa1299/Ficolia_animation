@@ -644,7 +644,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Ingrédients · évaluation incomplète, ingrédient non reconnu (29/10)",
+      "title": "Ingrédients · évaluation incomplète, ingrédient inconnu (29/10)",
       "w": 390,
       "x": 470,
       "y": 964
@@ -995,7 +995,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict à actualiser · connexion lente",
+      "title": "Verdict à mettre à jour · connexion lente",
       "w": 390,
       "x": 470,
       "y": 2892
@@ -1004,7 +1004,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict à actualiser · sans connexion",
+      "title": "Verdict à mettre à jour · sans connexion",
       "w": 390,
       "x": 1880,
       "y": 2892
