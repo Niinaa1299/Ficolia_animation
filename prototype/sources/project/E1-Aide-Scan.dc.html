@@ -300,6 +300,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #FFF7
 <span>Menu</span>
 </a>
 </nav>
+<sc-if value="{{aideVoile}}" hint-placeholder-val="{{ true }}">
+<button type="button" tabindex="-1" sc-camel-on-click="{{fermerAide}}" aria-label="Fermer le conseil" style="position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(30,26,30,0.38); cursor: pointer; transform: none"></button>
+</sc-if>
 <sc-if value="{{aideRech}}" hint-placeholder-val="{{ true }}">
 <div role="note" aria-label="Conseil" style="position: absolute; z-index: 5; left: 30px; bottom: 108px; width: 300px; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4; text-wrap: pretty">Pas de code-barres ? Cherchez le produit par son nom ou sa marque.</p>
@@ -522,6 +525,7 @@ class Component extends DCLogic {
     v.aideScan = on && aide === 'Premier lancement : le scanner (22/10)';
     v.aideHisto = on && aide === "Premier retour : l'historique";
     v.aideMenu = on && aide === 'Deuxième retour : le menu (29/10)';
+    v.aideVoile = v.aideRech || v.aideScan || v.aideHisto || v.aideMenu; // remarque 4, 01/01
     v.texteHisto = this.props.texteHisto || "Retrouvez ici les produits que vous avez consultés.";
     v.texteMenu = this.props.texteMenu || "Bonnes pratiques, méthode et réglages : tout est ici.";
     v.aideStatut = this.props.statuts !== false;

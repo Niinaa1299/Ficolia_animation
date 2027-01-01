@@ -346,7 +346,7 @@ class Component extends DCLogic {
       openInfo: function () { self.setState({ info: true, closed: false }); },
       // La phrase du « i » (porteuse, 29/12 : « parfait »). Le niveau 4 garde l'ancienne : un ingrédient noté 4 donne 4 dans tous les produits.
       volet: { intro: i === 3 ? "Ce niveau porte sur la composition, dans ce type de produit." : "Le niveau dépend des ingrédients, mais aussi du produit. Un même ingrédient compte moins dans un gel douche, qu'on rince, que dans un lait corps, qui reste sur la peau.",
-        titre: LIB[i], niveau: NIV[i] || '', couleur: (NIV[i] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: i >= 1 }
+        titre: i === 3 ? "D'où vient ce niveau" : 'Pourquoi ce niveau dépend du produit', niveau: NIV[i] || '', couleur: (NIV[i] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: i >= 1 }
     };
   }
 }

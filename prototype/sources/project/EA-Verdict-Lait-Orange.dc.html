@@ -840,7 +840,7 @@ class Component extends DCLogic {
       openInfo: function () { self.setState({ info: true, closed: false }); },
       // La phrase du « i » (porteuse, 29/12 : « parfait »). Le niveau 4 garde l'ancienne : un ingrédient noté 4 donne 4 dans tous les produits.
       volet: { intro: lvl === 3 ? "Ce niveau porte sur la composition, dans ce type de produit." : "Le niveau dépend des ingrédients, mais aussi du produit. Un même ingrédient compte moins dans un gel douche, qu'on rince, que dans un lait corps, qui reste sur la peau.",
-        titre: incomplet ? '' : LABELS[lvl], niveau: NIV[lvl] || '', couleur: (NIV[lvl] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: lvl >= 1 },
+        titre: incomplet ? '' : (lvl === 3 ? "D'où vient ce niveau" : 'Pourquoi ce niveau dépend du produit'), niveau: NIV[lvl] || '', couleur: (NIV[lvl] || '').charAt(0) === '[' ? '#6E5A6B' : '#321C31', liste: lvl >= 1 },
       srcOpen: !!srcKey,
       src: { about: src.about, nature: src.nature, ref: src.ref, date: src.date, refColor: muted(src.ref), dateColor: muted(src.date) },
       closeSrc: function () { self.setState({ src: null, srcClosed: true }); },
