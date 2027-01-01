@@ -1,6 +1,6 @@
 # Écrans de l'architecture : carnet de passage
 
-Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 30/12/2026 : les §1 à §10 sont intégrés. Reste le §11, quatre retouches venues de l'analyse d'impact, 27 planches : trois points décidés, le quatrième attend la porteuse.** Cette session ne modifie aucune planche existante.
+Tenu par la session « écrans de l'architecture », branche `claude/ecrans-architecture`. À lire par la session principale. **Au 01/01/2027 : les §1 à §10 sont intégrés. Le §11 est REFUSÉ dans ce rendu : ne pas l'intégrer.** Cette session ne modifie aucune planche existante.
 
 ## 1. `TE212-E9` et `TE212-E7` : « Ficolia fait une pause » — prêt à intégrer
 
@@ -124,7 +124,7 @@ Captures refaites par `generer-envois.py`. `envois-4` garde la trace de la compa
 - **Essayé sur une copie** : de la recherche au produit, au verdict, à chaque élément, et retour ; le coffret ne change pas. Capture : `coloration-avant-apres.png`.
 - **Limites** : couleurs d'exemple ; verdict allaitement non dessiné, comme pour la palette ; « ce type de produit en accentue les effets » à vérifier pour un produit rincé.
 
-**Ordre d'intégration** : il ne reste que `aide.py adapter <dossier> --ecrire`.
+**Ordre d'intégration** : rien à passer. `aide.py` est refusé dans ce rendu (§11).
 
 ## 5. La première ouverture sans réseau (`TE212-E2`) — prête à intégrer
 
@@ -213,7 +213,9 @@ Un même lien, à trois endroits, vers la politique de confidentialité (pas enc
 - **Le signalement** (« Faire les deux », 29/12) : le même lien sur le formulaire (19 planches) ; avant les photos d'un signalement, « Ficolia utilise vos photos pour corriger la fiche, puis les efface. » remplace « Vos photos servent à corriger la fiche, puis sont effacées. », qui ne disait pas qui est responsable.
 - **Le formulaire en court** (« Raccourcir ce texte », 29/12) : « Ficolia utilise votre signalement pour corriger la fiche, puis l'efface. », puis « Vous ne recevrez pas de réponse. », inchangé. La durée part dans la politique de confidentialité ; le retrait reste dit à la fin de l'envoi.
 
-## 11. Quatre retouches venues de l'analyse d'impact (30/12) — points 1 à 3 décidés, **point 4 à valider**
+## 11. Quatre retouches venues de l'analyse d'impact (30/12) — **rendu refusé, ne pas intégrer**
+
+**Sa réponse** (01/01/2027), à « Tu valides la phrase de « Message envoyé » ? » : « non c'est trop lourd, je n'aime pas du tout le rendu. » Lu : la phrase du point 4 est écartée, et le rendu est à refaire, plus léger. À préciser avec elle : les points 1 à 3 étaient décidés sur le fond.
 
 Source : JU-7.9, version 10, §26. `aide.py adapter`, 27 planches, aucune refusée. Captures : `aide-1-numeros.png`, `aide-2-textes.png`.
 
