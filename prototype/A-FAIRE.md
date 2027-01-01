@@ -19,7 +19,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **En ligne** : toutes les corrections, lots 5 à 37 (puis le lot 38, ci-dessus). Le suivi remarque par remarque est sur la branche `claude/relecture-prototype` (commit `d1740af`, `propositions/2027-01-01-relecture/remarques.md`), **non fusionnée** : à faire seulement avec son accord (R6). « Clos sans autre retour » n'est pas un accord mot pour mot.
 - **Pas maintenant** : les pages « Après le lancement » et « Ecrans caducs ». Ne rien y corriger ni proposer. Leurs fils restent ouverts.
 - **Contrôle général après la relecture** (lecture seule, 210 écrans actifs, 390 × 844) : aucune erreur, liens bons, contraste bon. À 200 %, sept écrans coupés : `E3-Code-DeuxProduits`, `E3-Scan-Demande`, `E3-Scan-Reglages`, `E4-Photo-Envoyees`, `EA-Verdict-Baume-Incomplet`, `-Vert`, `-ZoneIncomplete`. Zones à toucher sous 48 px sur 179 écrans : pour le lot du style. Les textes « coupés » relevés sur le scanner, l'ouverture et les résultats sont des libellés réservés aux lecteurs d'écran. Ce n'est pas la seconde passe complète de `PR-3.7` (mots interdits et cohérence des copies non repassés), à faire une fois les libellés et les couleurs choisis.
-- **À trancher par elle, un par un** :
+- **À trancher par elle, un par un** (le 1 dans la session principale ; les 3 à 6 dans la session de relecture, où elle les a commencés) :
   1. le panneau d'ingrédient (remarque 49) : l'étendre aux seize autres listes ? Essai prêt, **pas appliqué** : `propositions/2027-01-02-panneau-ingredient/` (`avant-apres.png`, `grossesse.py`, `allaitement.py`). Écart à tracer s'il est retenu : la source est à un geste (`D-53`) ;
   2. ~~15 et 112 en boutons dans « Réaction à un produit »~~ : **fait** (lot 38, ci-dessus) ;
   3. la fin de phrase pour une teinte de palette ;
@@ -114,7 +114,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798845722-1900`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798846058-af98`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
