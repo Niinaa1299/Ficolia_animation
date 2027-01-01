@@ -1152,3 +1152,4 @@ Ta demande : « Ensuite on relit tout, puis tu vérifies que la version teste es
 - **01/01/2027, relecture, lot 32** : « Retirer cet envoi ? » mène à la politique de confidentialité par « Vos données et vos droits ».
 - **01/01/2027, relecture, lots 33 et 34** : la ligne avec une flèche remplace le lien souligné sur cinq autres liens ; « avant d'effacer l'historique » précise quand retirer un envoi.
 - **01/01/2027, relecture, lots 35 et 36** : le « i » du verdict ouvre « Les quatre niveaux », celui du produit mis en avant ; dans les réglages, « s'arrête ou ne répond plus » remplace « se bloque ».
+- **01/01/2027, relecture, lot 37** : la bulle d'aide de l'échelle, au deuxième verdict, est retirée ; son écran est rangé dans « Ecrans caducs ».

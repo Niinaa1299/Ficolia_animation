@@ -12,6 +12,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 01/01/2027, 23 h 30 UTC : lot 37 de la relecture, la bulle d'aide de l'échelle est retirée** (`lot-37.py`, commit `d0e5928`, 5 planches)
+- « Retirer la bulle » (porteuse, 23 h 18 UTC, session de relecture) : le volet du « i » montre déjà les quatre niveaux. Le deuxième verdict mène au verdict ordinaire ; la bulle du « i », au premier verdict, et celles de l'historique et du menu ne changent pas. Limite, dite à la porteuse : sans toucher le « i », plus rien n'explique l'échelle.
+- `E1-Aide-Echelle`, que plus rien n'atteint, est **rangée dans « Ecrans caducs »**, pas supprimée (`canvas.json`, plan). Le rangement n'a pas été demandé par elle : à lui dire. Dans la tâche 3.6d, il ne reste que `E1-Aide-Info`.
+- **Validé par elle** (« ok », 23 h 18 UTC, fil `53f71453`, d'après la session de relecture) : le texte du lot 36.
+
 **Mise à jour du 01/01/2027, 23 h 10 UTC : lots 35 et 36 de la relecture** (`lot-35.py`, `lot-36.py`, commit `18c19a0`, 60 planches)
 - **Lot 35, le volet du « i »** : « Partez sur l'option 1 » (porteuse, 22 h 52 UTC, fil `5e8cd004`). Il montre les quatre niveaux dans l'ordre, celui du produit sur sa couleur avec « Ce produit », puis « Méthode ». Textes « Les quatre niveaux » et « Ce produit » : PROPOSITION. **À confirmer par elle** sur l'écran (capture envoyée par la session de relecture).
   - Retirés du volet : l'explication « Le niveau dépend des ingrédients, mais aussi du produit » (avec sa retouche de `E3-Verdict-Kit`) et « La liste des ingrédients indique… ». Le lexique de la méthode dit que le type de produit compte, **sans l'exemple** du gel douche et du lait corps. **Toxicologue** : cela suffit-il ?
@@ -92,7 +97,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **15** (remarque 31, fil `e639ab3f`) : « Réaction à un produit » sans intertitres, deux paragraphes (PROPOSITION). **Avocat et sage-femme**.
 - **16** (remarque 52, fil `7e256ae1`) : « Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat. » (mots de la porteuse), sous le champ du message et dans « Nous écrire » ; plus dans le volet « Numéros d'urgence ». **Avocat et sage-femme**.
 - **17** (remarques 53 et 16, fils `cebcd38c` et `ca7473f0`) : « Vos données et vos droits » passe sous « Envoyer », petit et gris, à confirmer par elle ; si oui, même chose pour les photos et « Nous écrire ». **Avocat** : l'information est maintenant après le bouton. Phrase du bandeau des ingrédients sur une ligne.
-- **Canevas** : version `1798844495-190e`, identique au dépôt, point de comparaison du prochain R3.
+- **Canevas** : version `1798845722-1900`, identique au dépôt, point de comparaison du prochain R3.
 - **18** (remarque 54, fil `0e84cada`, commit `0677ee7`) : la bulle du « i » passe dessous et le vise ; le « i » garde sa couleur. Aux niveaux 3 et 4, pas de bulle : le volet s'ouvre tout seul. **Lot 19** (`lot-19.py`, commit `ee0989a`) : toucher à côté ferme la bulle, comme sur les autres.
 - **À savoir** : sur « Ce n'est pas le bon produit », formulaire le plus long, il faut défiler pour voir « Envoyer ».
 
