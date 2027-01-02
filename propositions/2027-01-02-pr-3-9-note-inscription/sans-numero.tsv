@@ -1,0 +1,55 @@
+P01	23/12	« Android par défaut »	Android, parcours de référence du prototype	10
+P02	23/12	« Publier le lot 1 »	Saisie du code à 8, 12, 13 ou 14 chiffres ; choisir entre deux produits ; réglages et photos du lot 1	10 33 28
+P03	23/12	« Ajouter le niveau 4 »	Un produit réévalué au niveau 4	22
+P04	23/12	« pour l'instant on laisse tel quel »	La phrase « interdit » n'est pas changée (confirmé le 26/12)	16
+P05	24/12	« vas y »	Trois limites près des résultats (retirées depuis, 29/12 et 01/01)	17 18
+P06	24/12	« on le fait maintenant »	« Photos à reprendre » dessiné ; annulation de l'e-mail (retirée depuis)	28
+P07	24/12	« Mettre le lot 6 »	Changement de téléphone dit dans l'historique (retiré le 01/01) ; renvoi « détresse » (remplacé par les numéros)	33 31
+P08	24/12	« Ajouter l'avis »	Écran d'avis de service	38
+P09	24/12	« j'aime pas du tout »	Liste collée sans signal : brouillon écarté	13
+P10	24/12	« ok pour les 3 autres tu peux publier »	Évaluation suspendue ; durée de 6 mois (retirée avec l'e-mail)	38 28
+P11	24/12	« oui ok »	Rien ne s'affiche quand une correction ne change pas le niveau	29
+P12	24/12	« pour l'instant laisser actif, à modifier sur réponse des avocats »	Chiffres d'utilisation actifs au départ	33
+P13	24/12	« oui vas y »	Reports de CT-3.2 au prototype (décisions déjà au registre)	17 18 19 32
+P14	24/12	« ok »	« peau du bébé » au lieu de « peau de bébé » ; rappel retiré du panneau sur les deux lignes	19 18
+P15	25/12	« avant la relecture totale du prototype : ajouter cette modification »	Bloc « Vos données » (`D-1187`)	33
+P16	25/12	« Passer le brief »	48 px dans le brief	5
+P17	25/12	« Ajouter au canevas »	Attente du premier catalogue (`TE212-E1`, `D-1192`)	23
+P18	26/12	point 1 des neuf choix	48 px avec le lot du style	5
+P19	26/12	point 2	Contenance sous la marque, dans les listes	8
+P20	26/12	points 3 et 8	« Type de produit à préciser » ; titre de la question du type	14
+P21	26/12	« Garder, écart à tracer »	Figue de l'onglet « Menu » près des verdicts	3
+P22	26/12	point 9	Textes déposés en décembre, validés tels quels ; « Continuer » sur Android	10 38 23
+P23	26/12	« version 8.9 choisie. à appliquer à tout les écrans une fois la relecture globale faite »	Claymorphisme (remplacé par le style A)	4
+P24	28/12	« ok »	L'e-mail de la contribution est retiré (`D-1071`)	28
+P25	28/12	« Ok pour le reste. »	Contenance, code-barres, retrait d'un envoi, repère neutre, palette	8 28 32 26
+P26	28/12	« on garde que ca. »	Confirmation de retrait courte (remplacée deux fois)	32
+P27	28/12	« c'est pas important. oublie. »	« La juriste » reste écrite sur les planches	1
+P28	28/12	« Vert éclairci »	Palette de verdict (remplacée le 02/01)	2
+P29	28/12	« 2. ok »	Corrections de PR-2.5 : bulles à leur place, prise en main retirée du menu, ligne entière à toucher, « Ce n'est pas le bon produit », lampe et son nommés	11 8 29 10
+P30	28/12	« a »	Style : version A (rouverte, puis confirmée le 02/01)	4
+P31	28/12	« ok », à la piste B	Écran d'avant les photos (remplacé le 29/12, puis le 01/01)	28
+P32	29/12	« Intégrer les trois »	Écrans de pause (`EA-D1`, `EA-D2`)	23
+P33	29/12	« Intégrer et retirer »	« Vos envois », numéros d'aide, recherche sans catalogue, coloration, sans réseau ; trois planches retirées (`EA-D4` à `EA-D10`)	12 23 26 31 32
+P34	29/12	« Oui »	Quinze textes choisis, copie de l'historique et photos en court (`EA-D11` à `EA-D20`)	16 17 19 20 26 28 29 33
+P35	29/12	« Intégrer ce lot »	Catalogue qui ne s'installe pas ; lien sur les données (`EA-D21` à `EA-D24`)	23 29
+P36	29/12	« Vaut mieux mettre ça, si c'est indispensable, dans une page de politique »	L'essentiel à l'écran, le détail dans la politique (`EA-D17`)	35
+P37	29/12	« On ne dit pas' qu'une ia produit les notes »	`D-83` maintenue	34
+P38	01/01	« Valider et intégrer »	Numéros dans un volet ; allaitement d'une palette et d'une coloration (`EA-D27`, `EA-D28`)	31 26
+P39	01/01	« Liste collée on la sort au lancement »	Liste collée après le lancement	13
+P40	01/01	« plus tard = au meme moment que la liste collée »	Question du type après le lancement (`TE28-D37`)	13 14
+P41	01/01	« à inscrire comme déciosn en attente »	Deux durées à fixer (`T-130`, `T-242`)	23
+P42	01/01	« Mettre partout »	Noms des deux voies de l'allaitement	18
+P43	01/01	« Ajouter le lien »	Lien sur les données au retrait d'un envoi	32
+P44	01/01	« note le »	Schémas dans les fiches, plus tard	20
+P45	01/01	« avance sur le canevas toutes les réponses aux commentaires qui n'attendent aucun choix »	Consigne de travail, sans effet au registre	1
+P46	02/01	« Retirer la bulle »	Bulle de l'échelle retirée	7 11
+P47	02/01	« relecture terminée de mon côté. les écrans après le lancement et caducs ne sont pas à traiter maintenant »	Fin de la relecture du prototype	1
+P48	02/01	« Mettre les boutons »	15 et 112 en boutons	30 21
+P49	02/01	« Même fin de phrase »	Raison du verdict d'une teinte de palette	16
+P50	02/01	« Appliquer la nuance 1 »	Couleurs de verdict, exception à `VERROU-4`	2
+P51	02/01	« Style A »	Style de l'application	4
+P52	02/01	« jeu 2 »	Libellés des quatre niveaux	15
+P53	02/01	« panneau ingrédient est déjà tranché dans la conversation de relecture non ? »	Panneau d'ingrédient sur toutes les listes	18
+P54	02/01	« pas ici, en session dédiée avec le choix du nom "séance des textes" »	Accroche et « Qui évalue » renvoyés à la séance des textes	9 34
+P55	02/01	« vérifie que tout le prototype est cohérent et que tu n'as introduit aucune erreur ou oubli »	Contrôle de cohérence, 39 planches corrigées	1 5 34
