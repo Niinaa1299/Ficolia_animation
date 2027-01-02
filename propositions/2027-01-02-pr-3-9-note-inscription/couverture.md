@@ -4,7 +4,7 @@
 
 **Inscrite** : ce qu'elle décide vaut encore et figure dans le sujet, par l'entrée, par une annotation ou par renvoi. **Remplacée ou révisée** : elle ne vaut plus, ou plus entièrement ; le sujet dit par quoi. **Sans effet au registre** : organisation ou mécanisme du prototype.
 
-Décisions 1 à 340 : 192 inscrite ; 51 sans effet au registre ; 98 remplacée ou révisée (341 au total : la 337 a deux parties, dans deux sujets).
+Décisions 1 à 340 : 193 inscrite ; 51 sans effet au registre ; 97 remplacée ou révisée (341 au total : la 337 a deux parties, dans deux sujets).
 
 ## 1. Décisions numérotées
 
@@ -202,7 +202,7 @@ Décisions 1 à 340 : 192 inscrite ; 51 sans effet au registre ; 98 remplacée o
 | 190 | Écran d'attente allaitement : réponse « a puis c » (fil ac01e1a4 : l'échelle manque sur cet écran) | 19 | remplacée ou révisée | écran d'attente, par 217 |
 | 191 | Ouverture et accueil en deux écrans : voir la colonne de droite | 9 | inscrite | — |
 | 192 | Au 2/2 de l'accueil, une seule limite : « Les verdicts sont établis pour une grossesse physiologique. » ; le reste ailleurs | 9 | inscrite | — |
-| 193 | Prise en main, révise la 187 : au premier verdict, la bulle pointe vers le « i » ; au deuxième verdict, une bulle sur l'échelle. Ordre des moments : … | 11 | remplacée ou révisée | cinq moments, dont l'échelle, retirée le 02/01 |
+| 193 | Prise en main, révise la 187 : au premier verdict, la bulle pointe vers le « i » ; au deuxième verdict, une bulle sur l'échelle. Ordre des moments : … | 11 | inscrite | moments des deux derniers conseils à trancher |
 | 194 | Recherche, « Aucun résultat » : les deux boutons sont retirés ; une phrase invite à scanner le produit pour aider à l'ajouter, au réglage « … | 12 | inscrite | — |
 | 195 | Verdict à actualiser : le bouton « Actualiser » est retiré ; titre « Verdict non affiché pour l'instant » (proposition) ; phrase A | 23 | inscrite | — |
 | 196 | Les états du verdict sont reliés au parcours : scans simulés, écrans produit et listes propres à chaque état ; libellé « Non reconnu » | 23 | remplacée ou révisée | « Non reconnu », par « Inconnu de Ficolia » |
@@ -256,7 +256,7 @@ Décisions 1 à 340 : 192 inscrite ; 51 sans effet au registre ; 98 remplacée o
 | 244 | Les trois planches marquées « À SUPPRIMER » (E3-Scan-Avant, E6-APropos, E6-BonnesPratiques) sont supprimées (par la porteuse, sur la page) | 1 | sans effet au registre | planches supprimées |
 | 245 | Version de test : un fichier HTML hors de claude.ai, avec un menu des chemins critiques visible des testeurs ; commentaires reçus par un formulaire … | 37 | inscrite | par annotation |
 | 246 | Recherche, état « Sans connexion » : la barre de recherche reste, les messages passent en bas (champ grisé et inactif par défaut : proposition de … | 12 | remplacée ou révisée | champ grisé, par 251 |
-| 247 | Conseil de l'échelle : la phrase dit que l'échelle se lit de gauche à droite (« Ce repère se lit de gauche à droite : quatre niveaux, de « sans … | 7 | remplacée ou révisée | phrase de la bulle : la bulle est retirée le 02/01 |
+| 247 | Conseil de l'échelle : la phrase dit que l'échelle se lit de gauche à droite (« Ce repère se lit de gauche à droite : quatre niveaux, de « sans … | 7 | remplacée ou révisée | phrase de la bulle, réécrite avec les libellés du 02/01 |
 | 248 | Ancien canevas : ne plus en tenir compte, même si des fils y restent ouverts | 1 | sans effet au registre | ancien canevas abandonné : `D-352` |
 | 249 | Taille de l'arc : 76 × 40 px, gardée (« laisse comme ça ») | 7 | inscrite | — |
 | 250 | Étapes 5, 6 et 7, et l'échelle : validées (« ok fait ») | 1 | sans effet au registre | étapes validées : `D-223` |
@@ -403,7 +403,7 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P43 | 01/01 | « Ajouter le lien » | Lien sur les données au retrait d'un envoi | 32 |
 | P44 | 01/01 | « note le » | Schémas dans les fiches, plus tard | 20 |
 | P45 | 01/01 | « avance sur le canevas toutes les réponses aux commentaires qui n'attendent aucun choix » | Consigne de travail, sans effet au registre | 1 |
-| P46 | 02/01 | « Retirer la bulle » | Bulle de l'échelle retirée | 7, 11 |
+| P46 | 02/01 | « Retirer la bulle » | Bulle de l'échelle retirée (annulé le 02/01 au matin, P59) | 7, 11 |
 | P47 | 02/01 | « relecture terminée de mon côté. les écrans après le lancement et caducs ne sont pas à traiter maintenant » | Fin de la relecture du prototype | 1 |
 | P48 | 02/01 | « Mettre les boutons » | 15 et 112 en boutons | 30, 21 |
 | P49 | 02/01 | « Même fin de phrase » | Raison du verdict d'une teinte de palette | 16 |
@@ -416,16 +416,19 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P56 | 02/01 | « Valider la phrase » | Fin de la fiche « Crevasses » (session de PR-3.9) | 20 |
 | P57 | 02/01 | « Garder signal faible » | Libellé du niveau 1 gardé en attendant le toxicologue (session de PR-3.9) | 15 |
 | P58 | 02/01 | « le reste est validé » | Neuf corrections de la relecture, fermées sans réponse le 01/01 (session de PR-3.9) | 6, 12, 23, 26, 28, 29, 31, 33 |
+| P59 | 02/01 | « non non on ne retire pas la bulle du tuto de prise en main !! » | La bulle de l'échelle est gardée (session de PR-3.9) | 7, 11 |
+| P60 | 02/01 | « ok on le garde : il servira à mener à méthode avec une phrase explicative courte » | Le « i » gardé, réduit à une phrase et à « Méthode » (session de PR-3.9) | 17 |
+| P61 | 02/01 | « on garde le plus élevé au lieu de défavorable » | Phrase de la palette et de la coloration (session de PR-3.9) | 26 |
 
 ## 3. Les remarques de la relecture (01 et 02/01/2027)
 
-Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/relecture-prototype`). **À trancher** : fermée sans réponse le 01/01, et pas encore validée.
+Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/relecture-prototype`). Les remarques fermées sans réponse ont été reposées à la porteuse le 02/01.
 
 | Remarque | Sujet | Statut |
 | --- | --- | --- |
 | 1 | 18 | choix, accord ou report |
 | 2 | 15 | choix, accord ou report |
-| 3 | 17 | **à trancher** |
+| 3 | 17 | changée le 02/01 dans la session de PR-3.9 |
 | 4 | 11 | choix, accord ou report |
 | 5 | 12, 6 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 6 | 2 | choix, accord ou report |
@@ -473,7 +476,7 @@ Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/r
 | 48 | 19 | choix, accord ou report |
 | 49 | 18 | choix, accord ou report |
 | 50 | 19 | choix, accord ou report |
-| 51 | 26 | **à trancher** |
+| 51 | 26 | changée le 02/01 dans la session de PR-3.9 |
 | 52 | 29, 31 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 53 | 29, 28 | lien validé (« OK »), le reste validé ensuite |
 | 54 | 11 | choix, accord ou report |
@@ -483,7 +486,7 @@ Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/r
 | 58 | 35 | choix, accord ou report |
 | 59 | 29, 31 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 60 | 32 | choix, accord ou report |
-| 61 | 7, 11 | choix, accord ou report |
+| 61 | 7, 11 | changée le 02/01 dans la session de PR-3.9 |
 
 | Choix | Sujet |
 | --- | --- |

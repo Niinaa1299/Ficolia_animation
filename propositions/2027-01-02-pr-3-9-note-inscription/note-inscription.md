@@ -44,7 +44,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 | 14 · La forme de la question du type, gardée pour plus tard | nouvelle entrée | `T-444`, `D-49`, `D-47`, `D-113` |
 | 15 · Les libellés des quatre niveaux | nouvelle entrée | `D-103`, `O-22`, `D-63`, `T-541` |
 | 16 · Les phrases sous le verdict | nouvelle entrée | `D-104`, `D-302`, `T-609`, `T-604`, `O-74`, `D-1053`, `D-306`, `D-904` |
-| 17 · Le « i » du verdict : « Les quatre niveaux » | nouvelle entrée | `D-114`, `D-369`, `D-923`, `D-1022`, `O-73` |
+| 17 · Le « i » du verdict | nouvelle entrée | `D-114`, `D-369`, `D-923`, `D-1022`, `O-73` |
 | 18 · La liste des ingrédients et son panneau | nouvelle entrée | `D-112`, `D-53`, `T-549`, `T-528`, `D-278`, `D-894`, `D-924`, `D-925` |
 | 19 · La ligne allaitement : les cases sous le verdict | nouvelle entrée | `D-256`, `D-257`, `D-258`, `D-259`, `D-260`, `D-261`, `D-275`, `D-265`, `D-270`, `D-165`, `D-214` |
 | 20 · Les fiches « Crevasses » et « Toilette des seins » | nouvelle entrée | `D-214`, `O-65`, `T-593`, `D-339`, `D-354`, `D-274`, `T-605` |
@@ -181,14 +181,16 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **Action** : nouvelle entrée ; annotation d'`O-60`.
 - Inscrites : 136 ; 213 ; 249
-- Remplacées : 3 (paliers, par 213) ; 144 (variante D, par 213) ; 163 (variante E, par 213) ; 247 (phrase de la bulle : la bulle est retirée le 02/01)
+- Remplacées : 3 (paliers, par 213) ; 144 (variante D, par 213) ; 163 (variante E, par 213) ; 247 (phrase de la bulle, réécrite avec les libellés du 02/01)
 
-> **Échelle du verdict : un arc de quatre secteurs, sans aiguille, 76 × 40 px, dans la carte du produit** (porteuse, 02/11 : « laisse comme ça » ; 02/01, 0 h 18 : « Retirer la bulle ») — Hors du cadre coloré, à côté du nom. Le secteur du niveau est plein, plus épais et cerné d'encre : la couleur n'est pas seule à le dire. Revient sur un choix écarté le 28/08, l'échelle hors du cadre. La bulle d'aide de l'échelle est retirée : le volet du « i » montre les quatre niveaux. Limite dite à la porteuse : sans toucher le « i », plus rien n'explique l'échelle. (fichier de PR-3.9, sujet 7 ; repère PR39-D7 ; entrées liées : `O-60`, `T-220`)
+> **Échelle du verdict : un arc de quatre secteurs, sans aiguille, 76 × 40 px, dans la carte du produit** (porteuse, 02/11 : « laisse comme ça » ; 02/01 : « non non on ne retire pas la bulle du tuto de prise en main !! ») — Hors du cadre coloré, à côté du nom. Le secteur du niveau est plein, plus épais et cerné d'encre : la couleur n'est pas seule à le dire. Revient sur un choix écarté le 28/08, l'échelle hors du cadre. La bulle d'aide de la prise en main, au deuxième verdict, l'explique : « Ce repère se lit de gauche à droite : quatre niveaux, de « signal faible » à « signal critique ». » (Proposition). (fichier de PR-3.9, sujet 7 ; repère PR39-D7 ; entrées liées : `O-60`, `T-220`)
 
 **Annotations**
-- `O-60` : — ⚠ **02/01** : précision : forme et taille de l'arc gardées, 76 × 40 px ; sa bulle d'aide est retirée ([PR39-D7]) ; le repère selon la nature du fondement reste ouvert. (fichier de PR-3.9, sujet 7)
+- `O-60` : — ⚠ **02/01** : précision : forme et taille de l'arc gardées, 76 × 40 px ; sa bulle d'aide est gardée ([PR39-D7]) ; le repère selon la nature du fondement reste ouvert. (fichier de PR-3.9, sujet 7)
 
-**À savoir** : le choix écarté est appelé `ECARTEE-40` dans la note de reprise ; ce repère n'est plus au registre.
+**À savoir**
+- **La bulle a été retirée quelques heures, puis reprise.** Le 02/01 à 0 h 18, « Retirer la bulle » ; le 02/01, 7 h 28, « non non on ne retire pas la bulle du tuto de prise en main !! » La seconde réponse l'emporte. L'écran `E1-Aide-Echelle` est à sortir de « Ecrans caducs », et le deuxième verdict à y relier de nouveau : session principale.
+- Le choix écarté est appelé `ECARTEE-40` dans la note de reprise ; ce repère n'est plus au registre.
 
 **Sources** : note de reprise, §3, décisions 3, 136, 144, 163 ; complément du 31/10, 213 ; §2 bis, 247, 249 ; `A-FAIRE.md`, bloc du 01/01, 23 h 22 UTC. Remarque 61.
 
@@ -272,11 +274,11 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 ### Sujet 11 · La prise en main
 
 **Action** : nouvelle entrée ; aucune annotation (le registre n'a pas d'entrée sur la prise en main).
-- Inscrites : 181 ; 338
-- Remplacées : 186 (trois conseils, par 187) ; 187 (quatre conseils, par 193) ; 193 (cinq moments, dont l'échelle, retirée le 02/01)
+- Inscrites : 181 ; 193 (moments des deux derniers conseils à trancher) ; 338
+- Remplacées : 186 (trois conseils, par 187) ; 187 (quatre conseils, par 193)
 - Sans effet au registre : 277 (parcours simulé du prototype) ; 279 (raccourci du prototype, révisé le 28/12)
 
-> **Prise en main : des bulles au moment du geste, une seule fois, sans tutoriel à l'accueil** (porteuse, 17/10 ; 28/12 : « 2. ok 3. ok » ; 02/01, 0 h 18 : « Retirer la bulle ») — Quatre bulles : au scanner, au premier lancement ; au « i », au premier verdict ; à l'historique, puis au menu, à leur première ouverture. Chacune s'affiche sur l'écran dont elle parle, le reste en gris ; « Compris » ou un toucher à côté la ferme. Aux niveaux 3 et 4, pas de bulle : le volet du « i » s'ouvre seul. La bulle de l'échelle et l'entrée « Revoir la prise en main » du menu sont retirées. (fichier de PR-3.9, sujet 11 ; repère PR39-D11 ; entrées liées : aucune)
+> **Prise en main : des bulles au moment du geste, une seule fois, sans tutoriel à l'accueil** (porteuse, 17/10 ; 28/12 : « 2. ok 3. ok » ; 02/01 : « non non on ne retire pas la bulle du tuto de prise en main !! ») — Cinq bulles : au scanner, au premier lancement ; au « i », au premier verdict ; à l'échelle, au deuxième ; à l'historique, puis au menu, à leur première ouverture. Chacune s'affiche sur l'écran dont elle parle, le reste en gris ; « Compris » ou un toucher à côté la ferme. Aux niveaux 3 et 4, pas de bulle : le volet du « i » s'ouvre seul. L'entrée « Revoir la prise en main » du menu est retirée. (fichier de PR-3.9, sujet 11 ; repère PR39-D11 ; entrées liées : aucune)
 
 **À savoir**
 - Validé sur l'écran : la bulle du « i », placée dessous, en couleur (« parfait », 01/01) ; le voile gris des bulles (« ok », 01/01).
@@ -415,25 +417,27 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **Sources** : §2 bis, 290, 295, 297, 307 à 309, 320, 321, 328 ; branche `claude/seance-textes`, textes 1 à 3 ; `propositions/2026-12-29-textes-choisis/LISEZ-MOI.md` ; `propositions/2026-12-02-ct-1-3-parfum/`, `2026-12-08-ct-1-4-ce-que-ca-change/`, `2026-12-09-ct-1-5-phrases-figees/` ; planches `E1-Verdict`, `E3-Verdict-Palette`, `E3-Verdict-Kit`.
 
-### Sujet 17 · Le « i » du verdict : « Les quatre niveaux »
+### Sujet 17 · Le « i » du verdict
 
 **Action** : nouvelle entrée ; annotations de `D-114`, `D-369`, `D-923`, `D-1022` et `O-73`.
 - Inscrites : 176 (le « i », permanent)
 - Remplacées : 284 (volet de première alerte : prototypé, contenu changé) ; 322 (ligne « à rédiger » masquée, supprimée depuis) ; 329 (phrase du niveau 1 supprimée, volet changé)
 
-> **Le « i » du verdict ouvre « Les quatre niveaux »** (porteuse, 17/10 ; 01/01, 23 h 52 : « Partez sur l'option 1 ») — Sur les deux lignes et les quatre niveaux, un « i » à côté du libellé ouvre un volet : les quatre niveaux dans l'ordre, celui du produit sur sa couleur avec « Ce produit », puis un lien vers la méthode. Le volet s'ouvre seul au premier verdict de niveau 3 ou 4. Il ne porte plus ni explication du niveau, ni limite, ni « Ce n'est pas un avis médical. » : tout cela est à la page méthode. Textes en proposition ; écran clos sans autre retour. (fichier de PR-3.9, sujet 17 ; repère PR39-D17 ; entrées liées : `D-114`, `D-369`, `D-923`, `D-1022`)
+> **Le « i » du verdict mène à « Méthode », avec une phrase courte** (porteuse, 17/10 ; 02/01 : « ok on le garde : il servira à mener à méthode avec une phrase explicative courte ») — Sur les deux lignes et les quatre niveaux, un « i » à côté du libellé ouvre un volet : une phrase et le lien « Méthode ». Plus de liste des quatre niveaux, d'explication, de limite ni de « Ce n'est pas un avis médical. » : tout est à la page méthode. Pour une palette ou une coloration, le volet dit aussi d'où vient le niveau. Remplace l'option choisie le 01/01. (fichier de PR-3.9, sujet 17 ; repère PR39-D17 ; entrées liées : `D-114`, `D-369`, `D-923`, `D-1022`)
 
 **Annotations**
-- `D-114` : — ⚠ **01/01** : correction : C6 : le volet de première alerte montre les quatre niveaux et situe le produit ; le texte propre à chaque niveau est abandonné ; le « i » rouvre le volet sur tous les niveaux ([PR39-D17]). (fichier de PR-3.9, sujet 17)
-- `D-369` : — ⚠ **01/01** : précision : le volet de première alerte est prototypé (porteuse, 21/11 : « erreur de ma part ») ; son contenu a changé depuis ([PR39-D17]) : à dire à l'avocat si la question lui est posée. (fichier de PR-3.9, sujet 17)
+- `D-114` : — ⚠ **02/01** : correction : C6 : le volet ne porte plus qu'une phrase et le lien vers la méthode ; le texte propre à chaque niveau est abandonné ; le « i » rouvre le volet sur tous les niveaux ([PR39-D17]). (fichier de PR-3.9, sujet 17)
+- `D-369` : — ⚠ **02/01** : précision : le volet de première alerte est prototypé (porteuse, 21/11 : « erreur de ma part ») ; son contenu a changé depuis ([PR39-D17]) : à dire à l'avocat si la question lui est posée. (fichier de PR-3.9, sujet 17)
 - `D-923` : — ⚠ **29/12** : correction : « Ce n'est pas un avis médical. » quitte aussi le volet « i » (porteuse : « il faut laisser l'écran verdict léger et ne pas l'alourdir. on deplace en methode ») ; il reste à l'accueil et dans la page méthode ([PR39-D17]). (fichier de PR-3.9, sujet 17)
 - `D-1022` : — ⚠ **01/01** : correction : les trois limites ne sont plus près des résultats : celle du volet « i » passe à la méthode le 29/12, celles de l'écran « Ingrédients » le 01/01 ([PR39-D17], [PR39-D18]) ; l'avocat les voulait près des résultats : à lui dire. (fichier de PR-3.9, sujets 17 et 18)
 - `O-73` : — ⚠ **03/12** : précision : (1) l'écran du rappel de lot et le second paragraphe des conditions sont corrigés, « la juriste » et les références internes restent sur les planches par choix ; le panneau de l'écran E3.3 n'est pas identifié ; (2) le volet de première alerte est prototypé ([PR39-D17]). (fichier de PR-3.9, sujet 17)
 
 **À savoir**
 - **Trois titres se sont suivis.** Le titre du lot 5, « Pourquoi ce niveau dépend du produit », est refusé : « non j'aime pas, non seulement ca fait trop ia mais en plus c'est pas la fonction du i ».
-- **En cours** : le « i » est **gardé** (porteuse, 02/01 : « ok on le garde : il servira à mener à méthode avec une phrase explicative courte »). Restent à arrêter cette phrase, et si le volet montre encore les quatre niveaux. **Ne pas inscrire ce sujet avant.**
-- Ton choix porte sur l'option décrite dans le fil. Les mots « Les quatre niveaux » et « Ce produit » n'ont pas eu d'accord propre.
+- **La phrase** : « Ce niveau est l'un des quatre que Ficolia utilise. Découvrez ce qu'ils veulent dire, et leurs limites. » Proposition de Claude ; la porteuse a répondu « ok » au volet réduit à cette phrase et à « Méthode » (02/01, 7 h 28). Lecture de Claude : la phrase est acceptée avec lui, comme texte provisoire.
+- **À trancher** : le volet s'ouvre-t-il encore seul au premier verdict de niveau 3 ou 4 ? (§6)
+- Pas encore sur les écrans, qui montrent toujours les quatre niveaux.
+- Le 01/01 au soir, tu avais choisi un volet qui montre les quatre niveaux (« Partez sur l'option 1 ») : remplacé.
 - Le 29/12, à la précision demandée pour le niveau 4, tu as répondu qu'on n'ajoute rien (d'après la séance des textes). À dire à l'avocat, qui la demandait.
 - Que le type de produit compte aussi dans le niveau n'est plus dit qu'au lexique.
 
@@ -658,7 +662,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **À savoir**
 - Ton « ok » du 01/01 sur les versions portait sur une phrase un peu plus longue ; celle des écrans a le même sens (dit dans le fil).
-- **En cours** : la porteuse écarte le mot « défavorable » (02/01) dans « Ce niveau est celui de la crème colorante, le produit le plus défavorable des trois. » (et dans la phrase de la palette). Autre mot à choisir.
+- **Le mot « défavorable » est remplacé par « le plus élevé »** (porteuse, 02/01, 7 h 28 : « on garde le plus élevé au lieu de défavorable ») : « Ce niveau est celui de la crème colorante, le plus élevé des trois produits. » ; « Ce niveau est celui de la teinte qui a le niveau le plus élevé. » Quatre écrans à changer, grossesse et allaitement.
 - `D-410` est confirmée deux fois : ici le 02/12, et le 28/12 (`TE28-D34`), que la note de TE-2.12 prévoit aussi d'annoter. Une seule annotation suffit.
 
 **Sources** : §2 bis, 267, 285, 287, 288, 295 ; textes choisis, ligne 7 ; `ecarts.md`, §3, point 5 ; note de PR-3.14, `EA-D9`, `EA-D27` ; remarques 18 à 21 et 51.
@@ -949,7 +953,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 | `D-107` | 2 · 02/01 · remplacement |
 | `D-112` | 18 · 02/01 · correction ; 23 · 01/01 · précision |
 | `D-113` | 14 · 01/01 · correction ; 23 · 07/10 · correction ; 24 · 25/11 · correction |
-| `D-114` | 9 · 25/11 · correction ; 17 · 01/01 · correction ; 29 · 01/01 · correction ; 30 · 01/01 · précision ; 32 · 24/12 · correction |
+| `D-114` | 9 · 25/11 · correction ; 17 · 02/01 · correction ; 29 · 01/01 · correction ; 30 · 01/01 · précision ; 32 · 24/12 · correction |
 | `D-115` | 3 · 26/12 · précision ; 6 · 01/01 · précision ; 8 · 16/10 · correction |
 | `D-165` | 19 · 30/10 · correction |
 | `D-214` | 19 · 30/10 · correction ; 20 · 02/11 · précision |
@@ -977,7 +981,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 | `D-356` | 1 · 02/01 · application |
 | `D-367` | 24 · 25/11 · application ; 26 · 01/01 · précision |
 | `D-368` | 12 · 29/12 · application |
-| `D-369` | 17 · 01/01 · précision |
+| `D-369` | 17 · 02/01 · précision |
 | `D-410` | 26 · 02/12 · application |
 | `D-413` | 13 · 01/01 · précision |
 | `D-437` | 13 · 01/01 · précision ; 25 · 02/11 · précision |
@@ -1065,7 +1069,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 
 1. ~~« Crevasses » sans sa phrase obligatoire~~ : **réglé** le 02/01 (« Valider la phrase »), sujet 20.
 2. ~~Le libellé du niveau 1~~ : **réglé** (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue, sujet 15.
-3. **Ce que tu avais fermé sans réponse** : neuf points sur onze **validés** (02/01, 7 h 21 : « le reste est validé »). Restent le « i » du verdict (sujet 17) et le mot « défavorable » (sujet 26).
+3. ~~Ce que tu avais fermé sans réponse~~ : **réglé** le 02/01 : neuf points validés, le « i » et « défavorable » changés (sujets 17 et 26). **Reste une suite** : le volet du « i » s'ouvre-t-il encore seul au premier verdict de niveau 3 ou 4 ?
 4. **Les bulles « Historique » et « Menu »** : le 29/10 tu les voulais au retour dans l'application ; le 09/11 tu as dit « oui première fois », pour le prototype. Dans l'application : à la première ouverture ?
 5. **La phrase sur le changement de téléphone.** Tu l'as retirée de l'historique vide. Elle reste dans la bulle de l'historique : on la garde là ?
 

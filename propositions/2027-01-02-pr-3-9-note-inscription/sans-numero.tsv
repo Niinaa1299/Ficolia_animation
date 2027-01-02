@@ -43,7 +43,7 @@ P42	01/01	« Mettre partout »	Noms des deux voies de l'allaitement	18
 P43	01/01	« Ajouter le lien »	Lien sur les données au retrait d'un envoi	32
 P44	01/01	« note le »	Schémas dans les fiches, plus tard	20
 P45	01/01	« avance sur le canevas toutes les réponses aux commentaires qui n'attendent aucun choix »	Consigne de travail, sans effet au registre	1
-P46	02/01	« Retirer la bulle »	Bulle de l'échelle retirée	7 11
+P46	02/01	« Retirer la bulle »	Bulle de l'échelle retirée (annulé le 02/01 au matin, P59)	7 11
 P47	02/01	« relecture terminée de mon côté. les écrans après le lancement et caducs ne sont pas à traiter maintenant »	Fin de la relecture du prototype	1
 P48	02/01	« Mettre les boutons »	15 et 112 en boutons	30 21
 P49	02/01	« Même fin de phrase »	Raison du verdict d'une teinte de palette	16
@@ -56,3 +56,6 @@ P55	02/01	« vérifie que tout le prototype est cohérent et que tu n'as introdu
 P56	02/01	« Valider la phrase »	Fin de la fiche « Crevasses » (session de PR-3.9)	20
 P57	02/01	« Garder signal faible »	Libellé du niveau 1 gardé en attendant le toxicologue (session de PR-3.9)	15
 P58	02/01	« le reste est validé »	Neuf corrections de la relecture, fermées sans réponse le 01/01 (session de PR-3.9)	6 12 23 26 28 29 31 33
+P59	02/01	« non non on ne retire pas la bulle du tuto de prise en main !! »	La bulle de l'échelle est gardée (session de PR-3.9)	7 11
+P60	02/01	« ok on le garde : il servira à mener à méthode avec une phrase explicative courte »	Le « i » gardé, réduit à une phrase et à « Méthode » (session de PR-3.9)	17
+P61	02/01	« on garde le plus élevé au lieu de défavorable »	Phrase de la palette et de la coloration (session de PR-3.9)	26

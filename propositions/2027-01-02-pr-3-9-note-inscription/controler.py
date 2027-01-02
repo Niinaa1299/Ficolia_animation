@@ -17,7 +17,7 @@ REM = {1:'18',2:'15',3:'17',4:'11',5:'12 6',6:'2',7:'36',8:'13',9:'13',10:'13',1
  39:'33',40:'33',41:'32',42:'32',43:'31',44:'31',45:'27',46:'20',47:'19',48:'19',49:'18',50:'19',51:'26',52:'29 31',53:'29 28',54:'11',55:'20',56:'31',57:'31',
  58:'35',59:'29 31',60:'32',61:'7 11'}
 CHOIX = {'O1':'29','O2':'30 21','O3':'16','O4':'9','O5':'34','O6':'4','O7':'23','O8':'23','O9':'20'}
-CLOS = {3, 51}                                # closes sans réponse, encore à trancher
+CLOS = {3, 51}                                # closes sans réponse, puis changées dans la session de PR-3.9
 VALIDE = {5, 17, 19, 27, 30, 32, 36, 52, 59}  # closes sans réponse, puis validées dans la session de PR-3.9
 SANS_ACCORD = {13}                            # en ligne sans mot propre
 
@@ -86,8 +86,8 @@ def tables():
     o += ['', '## 2. Décidé sans numéro, du 10/12/2026 au 02/01/2027', '', 'Dates à l\'heure de Paris. Les repères P ne servent qu\'ici.', '', '| Repère | Date | Ses mots | Objet | Sujet |', '| --- | --- | --- | --- | --- |']
     for l in lire(os.path.join(ICI, 'sans-numero.tsv')).strip().split('\n'):
         a = l.split('\t'); o.append('| %s | %s | %s | %s | %s |' % (a[0], a[1], a[2], a[3], a[4].replace(' ', ', ')))
-    o += ['', '## 3. Les remarques de la relecture (01 et 02/01/2027)', '', 'Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/relecture-prototype`). **À trancher** : fermée sans réponse le 01/01, et pas encore validée.', '', '| Remarque | Sujet | Statut |', '| --- | --- | --- |']
-    for k, s in REM.items(): o.append('| %d | %s | %s |' % (k, s.replace(' ', ', '), 'lien validé (« OK »), le reste validé ensuite' if k == 53 else '**à trancher**' if k in CLOS else 'validée dans la session de PR-3.9 (« le reste est validé »)' if k in VALIDE else 'en ligne sans mot propre à cette remarque' if k in SANS_ACCORD else 'choix, accord ou report'))
+    o += ['', '## 3. Les remarques de la relecture (01 et 02/01/2027)', '', 'Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/relecture-prototype`). Les remarques fermées sans réponse ont été reposées à la porteuse le 02/01.', '', '| Remarque | Sujet | Statut |', '| --- | --- | --- |']
+    for k, s in REM.items(): o.append('| %d | %s | %s |' % (k, s.replace(' ', ', '), 'lien validé (« OK »), le reste validé ensuite' if k == 53 else 'changée le 02/01 dans la session de PR-3.9' if k in CLOS or k == 61 else 'validée dans la session de PR-3.9 (« le reste est validé »)' if k in VALIDE else 'en ligne sans mot propre à cette remarque' if k in SANS_ACCORD else 'choix, accord ou report'))
     o += ['', '| Choix | Sujet |', '| --- | --- |'] + ['| %s | %s |' % (k, s.replace(' ', ', ')) for k, s in CHOIX.items()]
     open(COUV, 'w', encoding='utf-8').write('\n'.join(o) + '\n'); print('tables faites :', len(su), 'sujets,', nb, 'entrées,', len(an), 'annotations')
 
