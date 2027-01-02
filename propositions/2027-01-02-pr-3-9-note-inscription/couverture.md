@@ -288,7 +288,7 @@ Décisions 1 à 340 : 193 inscrite ; 51 sans effet au registre ; 97 remplacée o
 | 276 | Retour exact de « Ce n'est pas ce produit » (porteuse, 07/11 : « fais le même mécanisme pour ce n'est pas ce produit ») : les 34 écrans produit qui y … | 8 | sans effet au registre | mécanisme du prototype |
 | 277 | La prise en main au premier lancement, reliée (porteuse, 09/11 : « j'ai pas le tuto en première utilisation ») : dans les 12 copies du scanner, « … | 11 | sans effet au registre | parcours simulé du prototype |
 | 278 | « Ce n'est pas ce produit », corrigé (porteuse, 09/11 : « ce n'est pas réglé » ; le retour et le contenu étaient faux depuis un produit de la … | 8 | sans effet au registre | mécanisme du prototype |
-| 279 | Les bulles Historique et Menu à la première fois (porteuse, 09/11 : « oui première fois ») : pendant la première utilisation (tutoriel ouvert par la … | 11 | sans effet au registre | raccourci du prototype, révisé le 28/12 |
+| 279 | Les bulles Historique et Menu à la première fois (porteuse, 09/11 : « oui première fois ») : pendant la première utilisation (tutoriel ouvert par la … | 11 | sans effet au registre | raccourci du prototype ; même règle retenue pour l'application le 02/01 |
 | 280 | D-259 (porteuse, 10/11 : « Dépôt du produit sur la peau de bébé — oui ») : la case du canevas garde « Dépôt du produit sur la peau de bébé » ; le … | 19 | remplacée ou révisée | « peau de bébé », par « peau du bébé » le 24/12 |
 | 281 | « À propos et méthode » complétée (audit du 18/10, action 5 ; porteuse, 10/11 : « ajoute ») : deux intertitres avant « Méthode ». « Qui évalue » : … | 34 | inscrite | — |
 | 282 | Audit du 18/10, action 7 (les impasses de l'étape 3) : faite (porteuse, 10/11 : « oui c'est bon »). / | 1 | sans effet au registre | action d'audit close |
@@ -423,6 +423,7 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P63 | 02/01 | « À la première ouverture » | Bulles « Historique » et « Menu » dans l'application (session de PR-3.9) | 11 |
 | P64 | 02/01 | « on enleve » | Phrase sur le changement de téléphone retirée de la bulle de l'historique (session de PR-3.9) | 11, 33 |
 | P65 | 02/01 | « Oui, dans la politique » | Le changement de téléphone dit dans la politique de confidentialité, texte à écrire (session de PR-3.9) | 33 |
+| P66 | 02/01 | « Appliquer le style A » | Style A appliqué aux écrans du lancement (session principale, cité d'après le suivi) | 4, 3, 5 |
 
 ## 3. Les remarques de la relecture (01 et 02/01/2027)
 

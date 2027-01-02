@@ -6,7 +6,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **À toi** (`PR-3.10`) : valider, corriger ou écarter. L'inscription se fait ensuite dans la discussion de méthodologie, où se tient le registre.
 
-**Trois fichiers** : cette note ; `couverture.md` (où va chaque décision, une par une) ; `relecture-1.md` et `relecture-2.md` (ce que les deux relectures ont trouvé).
+**Trois fichiers** : cette note ; `couverture.md` (où va chaque décision, une par une) ; `relecture-1.md`, `relecture-2.md` et `relecture-3.md` (ce que les relectures ont trouvé ; la troisième porte sur tes réponses du 02/01 au matin).
 
 ## 1. Comment lire
 
@@ -24,7 +24,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 ## 2. Vue d'ensemble
 
 <!--VUE-->
-38 sujets, **34 nouvelles entrées**, **140 annotations** sur 123 entrées existantes, et trois entrées de synthèse (§4).
+38 sujets, **34 nouvelles entrées**, **141 annotations** sur 124 entrées existantes, et trois entrées de synthèse (§4).
 
 | Sujet | Action | Entrées annotées |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 | 30 · « J'ai eu une réaction avec ce produit » | nouvelle entrée | `T-457`, `D-114` |
 | 31 · « Nous écrire » et les numéros d'urgence | nouvelle entrée | `T-109`, `T-404`, `T-115`, `O-96` |
 | 32 · L'historique et « Vos envois » | nouvelle entrée | `D-54`, `D-52`, `D-114`, `D-1075` |
-| 33 · Les réglages et les données | nouvelle entrée | `D-438`, `D-439`, `D-627`, `D-780`, `D-1187` |
+| 33 · Les réglages et les données | nouvelle entrée | `D-438`, `D-439`, `D-627`, `D-780`, `D-1187`, `T-543` |
 | 34 · Le menu, les pages et le lexique | nouvelle entrée | `D-83`, `D-19`, `T-146`, `T-320`, `D-342`, `L-147`, `T-493`, `T-173`, `D-1023` |
 | 35 · Les règles de texte données par la porteuse | nouvelle entrée | `T-533` |
 | 36 · Quand jouent les animations | nouvelle entrée | — |
@@ -119,14 +119,14 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Inscrites : 4 ; 17 ; 79 ; 140 ; 141 ; 143
 - Remplacées : 5 (aubergine jamais près d'un verdict : révisée par 79, et par 140 pour l'aplat) ; 123 (tranchée par 143)
 
-> **Interface : fond blanc, bandeau aubergine des écrans d'onglet, onglet actif aubergine, figue du Menu gardée près des verdicts** (porteuse, 13 et 14/10 : « ça apporte de la cohérence, une sorte de boucle bouclée » ; 26/12 : « Garder, écart à tracer ») — Fond `#FFFFFF`, cadres `#FAF8F4`, bordures `#E7E1DA` ; ivoire rosé hors interface ; texte `#321C31`. Bandeau `#4C2944` et titre blanc sur Rechercher, Historique et Menu ; jamais sur un écran produit ou de verdict. Deux écarts voulus à `D-115` (D2) : l'onglet actif reste aubergine et la figue de l'onglet « Menu » reste visible près d'un verdict. (fichier de PR-3.9, sujet 3 ; repère PR39-D3 ; entrées liées : `D-115`, `T-548`)
+> **Interface : fond crème, cartes blanches, bandeau aubergine des écrans d'onglet, onglet actif aubergine, figue du Menu gardée près des verdicts** (porteuse, 13 et 14/10 : « ça apporte de la cohérence, une sorte de boucle bouclée » ; 26/12 : « Garder, écart à tracer » ; 02/01 : « Appliquer le style A ») — Fond `#FAF8F4`, cartes `#FFFFFF` (inverse de la séance des 27 et 28/09), bordures `#E7E1DA` ; ivoire rosé hors interface ; texte `#321C31`. Bandeau `#4C2944` et titre blanc sur Rechercher, Historique et Menu ; jamais sur un écran produit ou de verdict. Deux écarts voulus à `D-115` (D2) : l'onglet actif reste aubergine et la figue de l'onglet « Menu » reste visible près d'un verdict. (fichier de PR-3.9, sujet 3 ; repère PR39-D3 ; entrées liées : `D-115`, `T-548`)
 
 **Annotations**
 - `D-115` : — ⚠ **26/12** : précision : D2, deux écarts voulus par la porteuse, limités à la barre d'onglets : l'onglet actif aubergine et la figue de l'onglet « Menu » près des verdicts ([PR39-D3]). (fichier de PR-3.9, sujet 3)
 
 **À savoir**
 - Sur la liste des ingrédients, le fond est `#FAFAFA` (décision 221).
-- **Peut changer avec le style A** : l'essai du 02/01 inverse fond et cadres (crème et blanc). Rien n'est décidé (sujet 4).
+- **Fond et cadres sont inversés par le style A**, appliqué le 02/01 (sujet 4) : écart au brief (§5), qui dit encore fond blanc et cadres crème. Les écrans où la figue s'anime gardent un fond blanc.
 
 **Sources** : note de reprise, §3, décisions 4, 5, 17, 79, 123, 140, 141, 143 ; `controle-final.md` du 26/12, §6 du tableau des choix.
 
@@ -135,14 +135,16 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 **Action** : nouvelle entrée ; annotation de `T-373`.
 - Inscrites : aucune (le choix n'a pas de numéro)
 
-> **Style graphique de l'application : la version A** (porteuse, 02/01, 0 h 32 : « Style A ») — Relief sur la carte du verdict seulement ; tout le reste à plat, avec un trait fin ; l'historique et la recherche gardent des lignes. Remplace la « version 8.9 » (claymorphisme) choisie le 26/12 ; referme le choix entre A et B, rouvert le 28/12. Décidé, pas encore appliqué aux écrans : l'application suivra, avec les zones à toucher de 48 points et les écrans coupés en texte agrandi. (fichier de PR-3.9, sujet 4 ; repère PR39-D4 ; entrées liées : `T-373`, `D-115`, `D-1187`)
+> **Style graphique de l'application : la version A** (porteuse, 02/01, 0 h 32 : « Style A » ; 02/01 : « Appliquer le style A ») — Relief sur la carte du verdict seulement ; tout le reste à plat, avec un trait fin ; l'historique et la recherche gardent des lignes. Remplace la « version 8.9 » (claymorphisme) choisie le 26/12 ; referme le choix entre A et B, rouvert le 28/12. Contour des champs et boutons bordés `#9A8C96`. Appliqué le 02/01 à tous les écrans du lancement ; les autres gardent l'ancien style. (fichier de PR-3.9, sujet 4 ; repère PR39-D4 ; entrées liées : `T-373`, `D-115`, `D-1187`)
 
 **Annotations**
-- `T-373` : — ⚠ **02/01** : précision : la séance de design a eu lieu et le style est choisi ([PR39-D4]) ; à clore quand il sera appliqué aux écrans (Proposition de Claude). (fichier de PR-3.9, sujet 4)
+- `T-373` : — ⚠ **02/01** : précision : la séance de design a eu lieu, le style est choisi et appliqué aux écrans du lancement ([PR39-D4]) ; peut être close (Proposition de Claude). (fichier de PR-3.9, sujet 4)
 
 **À savoir**
 - La définition exacte est celle des captures du 28/12 : contour `#9A8C96` des champs et des boutons, carte du produit d'une seule surface, « Évaluation incomplète » à plat.
-- **Non décidé** : l'essai du 02/01 sur les écrans du jour passe le fond en crème et les cadres en blanc. C'est l'inverse du sujet 3. Il attend ton accord dans la session principale.
+- **« Appliquer le style A »** a été dit dans la session principale, sur captures. Je le cite d'après le suivi et `propositions/2027-01-02-style-a/LISEZ-MOI.md` : je n'ai pas retrouvé le message lui-même, ni son heure.
+- 195 écrans et la planche « Fondations » sont passés au style A. « Après le lancement » et « Ecrans caducs » gardent l'ancien (porteuse, 01/01 : « ne sont pas à traiter maintenant »).
+- Pas essayé sur un vrai téléphone ; coût du relief sur un téléphone modeste non mesuré.
 
 **Sources** : `propositions/2026-12-28-style-argile-premier-lot/LISEZ-MOI.md` (« version 8.9 », « a », « fais la version b ») ; `propositions/2027-01-02-style-a/LISEZ-MOI.md` ; `A-FAIRE.md`, bloc du 01/01, 23 h 35 UTC. Choix O6 de la relecture.
 
@@ -152,12 +154,12 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Inscrites : 224 (par annotation) ; 226 (par annotation)
 
 **Annotations**
-- `D-1187` : — ⚠ **02/01** : application : le brief (25/12) et la planche des règles (02/01) disent 48 ; les écrans y passent avec le lot du style ([PR39-D4]) ; au 02/01, 179 écrans ont encore des zones plus petites. (fichier de PR-3.9, sujet 5)
+- `D-1187` : — ⚠ **02/01** : application : le brief (25/12) et la planche des règles (02/01) disent 48 ; les écrans du lancement y sont passés le 02/01, avec le style ([PR39-D4]). (fichier de PR-3.9, sujet 5)
 - `T-388` : — ⚠ **25/12** : précision : tailles de cible : 48 points au moins (`D-1187`) ; un écart d'au moins 24 px avant le bouton de signalement de l'écran produit (porteuse, 01/11 : « go »). (fichier de PR-3.9, sujet 5)
-- `T-559` : — ⚠ **02/11** : précision : au prototype, en texte agrandi, le contenu des écrans produit défile et la barre d'onglets reste en bas (porteuse, 02/11 : « 1et 2 OK »). (fichier de PR-3.9, sujet 5)
+- `T-559` : — ⚠ **02/11** : précision : au prototype, en texte agrandi, le contenu des écrans produit défile et la barre d'onglets reste en bas (porteuse, 02/11 : « 1et 2 OK ») ; le 02/01, à 200 %, la photo du produit laisse la place au texte. (fichier de PR-3.9, sujet 5)
 - `D-1189` : — ⚠ **02/01** : application : consigne du contrôle corrigée le 25/12, planche des règles le 02/01. (fichier de PR-3.9, sujet 5)
 
-**Sources** : complément du 31/10, §2 bis, décisions 224 et 226 ; note du 25/11, §5 ; `A-FAIRE.md`, blocs du 26/12 et du 01/01 ; journal, 25/12 (« Passer le brief »).
+**Sources** : `propositions/2027-01-02-style-a/LISEZ-MOI.md` ; complément du 31/10, §2 bis, décisions 224 et 226 ; note du 25/11, §5 ; `A-FAIRE.md`, blocs du 26/12 et du 01/01 ; journal, 25/12 (« Passer le brief »).
 
 ### Sujet 6 · Police, logo, symbole
 
@@ -189,10 +191,10 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `O-60` : — ⚠ **02/01** : précision : forme et taille de l'arc gardées, 76 × 40 px ; sa bulle d'aide est gardée ([PR39-D7]) ; le repère selon la nature du fondement reste ouvert. (fichier de PR-3.9, sujet 7)
 
 **À savoir**
-- **La bulle a été retirée quelques heures, puis reprise.** Le 02/01 à 0 h 18, « Retirer la bulle » ; le 02/01, 7 h 28, « non non on ne retire pas la bulle du tuto de prise en main !! » La seconde réponse l'emporte. L'écran `E1-Aide-Echelle` est à sortir de « Ecrans caducs », et le deuxième verdict à y relier de nouveau : session principale.
+- **La bulle a été retirée quelques heures, puis reprise.** Le 02/01 à 0 h 18, « Retirer la bulle » ; le 02/01, 7 h 28, « non non on ne retire pas la bulle du tuto de prise en main !! » La seconde réponse l'emporte. Rétablie sur les écrans le même jour. Elle ne s'affiche pas pour une coloration ou une palette : c'était déjà le cas.
 - Le choix écarté est appelé `ECARTEE-40` dans la note de reprise ; ce repère n'est plus au registre.
 
-**Sources** : note de reprise, §3, décisions 3, 136, 144, 163 ; complément du 31/10, 213 ; §2 bis, 247, 249 ; `A-FAIRE.md`, bloc du 01/01, 23 h 22 UTC. Remarque 61.
+**Sources** : note de reprise, §3, décisions 3, 136, 144, 163 ; complément du 31/10, 213 ; §2 bis, 247, 249 ; `A-FAIRE.md`, bloc du 01/01, 23 h 22 UTC. Remarque 61 ; conversation de la session de PR-3.9, 02/01.
 
 ---
 
@@ -276,17 +278,19 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 **Action** : nouvelle entrée ; aucune annotation (le registre n'a pas d'entrée sur la prise en main).
 - Inscrites : 181 ; 193 (cinq moments ; « Historique » et « Menu » passent à la première ouverture) ; 338
 - Remplacées : 186 (trois conseils, par 187) ; 187 (quatre conseils, par 193)
-- Sans effet au registre : 277 (parcours simulé du prototype) ; 279 (raccourci du prototype, révisé le 28/12)
+- Sans effet au registre : 277 (parcours simulé du prototype) ; 279 (raccourci du prototype ; même règle retenue pour l'application le 02/01)
 
-> **Prise en main : des bulles au moment du geste, une seule fois, sans tutoriel à l'accueil** (porteuse, 17/10 ; 28/12 : « 2. ok 3. ok » ; 02/01 : « non non on ne retire pas la bulle du tuto de prise en main !! ») — Cinq bulles : au scanner, au premier lancement ; au « i », au premier verdict ; à l'échelle, au deuxième ; à l'historique, puis au menu, à leur première ouverture. Chacune s'affiche sur l'écran dont elle parle, le reste en gris ; « Compris » ou un toucher à côté la ferme. Aux niveaux 3 et 4, pas de bulle : le volet du « i » s'ouvre seul. L'entrée « Revoir la prise en main » du menu est retirée. (fichier de PR-3.9, sujet 11 ; repère PR39-D11 ; entrées liées : aucune)
+> **Prise en main : des bulles au moment du geste, une seule fois, sans tutoriel à l'accueil** (porteuse, 17/10 ; 28/12 : « 2. ok 3. ok » ; 02/01 : « non non on ne retire pas la bulle du tuto de prise en main !! » ; « À la première ouverture ») — Cinq bulles : au scanner, au premier lancement ; au « i », au premier verdict ; à l'échelle, au deuxième ; à l'historique, puis au menu, à leur première ouverture. Chacune s'affiche sur l'écran dont elle parle, le reste en gris ; « Compris » ou un toucher à côté la ferme. Au premier verdict de niveau 3 ou 4, pas de bulle : le volet du « i » s'ouvre seul. L'entrée « Revoir la prise en main » du menu est retirée. (fichier de PR-3.9, sujet 11 ; repère PR39-D11 ; entrées liées : aucune)
 
 **À savoir**
 - Validé sur l'écran : la bulle du « i », placée dessous, en couleur (« parfait », 01/01) ; le voile gris des bulles (« ok », 01/01).
-- **Les bulles « Historique » et « Menu » paraissent à la première ouverture de leur écran**, dans l'application aussi (porteuse, 02/01, 7 h 33 : « À la première ouverture »). Remplace le retour dans l'application, retenu le 29/10 (193). Limite dite : sans ouvrir l'historique ou le menu, on ne voit jamais leur bulle.
+- **Les bulles « Historique » et « Menu » paraissent à la première ouverture de leur écran**, dans l'application aussi (porteuse, 02/01, 7 h 33 : « À la première ouverture »). Remplace le retour dans l'application, retenu le 29/10 (193) ; même sens que « oui première fois » (09/11), dit alors pour le prototype. Limite dite : sans ouvrir l'historique ou le menu, on ne voit jamais leur bulle.
 - S'y ajoute une bulle sur le renvoi « Crevasses » (sujet 20).
 - La bulle de l'historique ne garde que « Retrouvez ici les produits que vous avez consultés. » : la phrase sur le changement de téléphone est retirée le 02/01 (sujet 33).
+- **À préciser au développement** : si le tout premier verdict est de niveau 3 ou 4, quand vient la bulle du « i » ?
+- La bulle du « i » dit « Touchez « i » pour comprendre ce niveau. » Le volet n'explique plus le niveau lui-même, il mène à « Méthode » : texte à revoir à la séance des textes (§4, O12).
 
-**Sources** : complément du 31/10, 186, 187, 193 ; §2 bis, 277, 279, 338 ; `propositions/2026-12-28-pr-2-5-corrections/LISEZ-MOI.md` ; remarques 4, 54 et 61.
+**Sources** : complément du 31/10, 186, 187, 193 ; §2 bis, 277, 279, 338 ; `propositions/2026-12-28-pr-2-5-corrections/LISEZ-MOI.md` ; remarques 4, 54 et 61 ; conversation de la session de PR-3.9, 02/01.
 
 ---
 
@@ -371,10 +375,10 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-541` : — ⚠ **02/01** : précision : à éprouver avec les libellés de [PR39-D15] ; les tests déjà faits portaient sur les anciens. (fichier de PR-3.9, sujet 15)
 
 **À savoir**
-- **Le point du niveau 1** : « Composition à signal faible » au-dessus de « Les ingrédients de ce produit sont sans effet nocif connu pour la grossesse. » Au même niveau, un produit rincé dit « Au moins un ingrédient de ce produit appelle l'attention. » : là, le nouveau libellé lève une contradiction. Tu le gardes en connaissant ce point (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue.
+- **Le point du niveau 1** : « Composition à signal faible » au-dessus de « Les ingrédients de ce produit sont sans effet nocif connu pour la grossesse. » Au même niveau, un produit rincé dit « Au moins un ingrédient de ce produit appelle l'attention. » : là, le nouveau libellé lève une contradiction. Tu le gardes en connaissant ce point (02/01, 7 h 18 : « Garder signal faible »), en attendant le toxicologue.
 - L'état d'un ingrédient, « Aucun signal identifié » (`T-530`), ne change pas.
 
-**Sources** : note de reprise, §3, décision 25 ; branche `claude/libelles-couleurs`, « Libellés retenus » ; `A-FAIRE.md`, bloc du 01/01, 23 h 41 UTC. Remarque 2.
+**Sources** : note de reprise, §3, décision 25 ; branche `claude/libelles-couleurs`, « Libellés retenus » ; `A-FAIRE.md`, bloc du 01/01, 23 h 41 UTC. Remarque 2 ; conversation de la session de PR-3.9, 02/01.
 
 ### Sujet 16 · Les phrases sous le verdict
 
@@ -424,7 +428,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Inscrites : 176 (le « i », permanent)
 - Remplacées : 284 (volet de première alerte : prototypé, contenu changé) ; 322 (ligne « à rédiger » masquée, supprimée depuis) ; 329 (phrase du niveau 1 supprimée, volet changé)
 
-> **Le « i » du verdict mène à « Méthode », avec une phrase courte** (porteuse, 17/10 ; 02/01 : « ok on le garde : il servira à mener à méthode avec une phrase explicative courte » ; « oui » à l'ouverture automatique) — Sur les deux lignes et les quatre niveaux, un « i » à côté du libellé ouvre un volet : une phrase et le lien « Méthode ». Il s'ouvre seul au premier verdict de niveau 3 ou 4. Le reste (quatre niveaux, limites, « Ce n'est pas un avis médical. ») est à la page méthode. Pour une palette ou une coloration, le volet dit aussi d'où vient le niveau. Remplace l'option choisie le 01/01. (fichier de PR-3.9, sujet 17 ; repère PR39-D17 ; entrées liées : `D-114`, `D-369`, `D-923`, `D-1022`)
+> **Le « i » du verdict mène à « Méthode », avec une phrase courte** (porteuse, 17/10 ; 02/01 : « ok on le garde : il servira à mener à méthode avec une phrase explicative courte » ; « oui » à l'ouverture automatique) — Sur les deux lignes et les quatre niveaux, un « i » à côté du libellé ouvre un volet : une phrase et le lien « Méthode ». Il s'ouvre seul au premier verdict de niveau 3 ou 4. Les limites et « Ce n'est pas un avis médical. » sont à la page méthode ; les quatre niveaux, à son lexique. Pour une palette ou une coloration, le volet dit aussi d'où vient le niveau. Remplace l'option choisie le 01/01. (fichier de PR-3.9, sujet 17 ; repère PR39-D17 ; entrées liées : `D-114`, `D-369`, `D-923`, `D-1022`)
 
 **Annotations**
 - `D-114` : — ⚠ **02/01** : correction : C6 : le volet s'ouvre toujours seul au premier verdict de niveau 3 ou 4, mais ne porte plus qu'une phrase et le lien vers la méthode ; le texte propre à chaque niveau est abandonné ; le « i » rouvre le volet sur tous les niveaux ([PR39-D17]). (fichier de PR-3.9, sujet 17)
@@ -437,12 +441,15 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - **Trois titres se sont suivis.** Le titre du lot 5, « Pourquoi ce niveau dépend du produit », est refusé : « non j'aime pas, non seulement ca fait trop ia mais en plus c'est pas la fonction du i ».
 - **La phrase** : « Ce niveau est l'un des quatre que Ficolia utilise. Découvrez ce qu'ils veulent dire, et leurs limites. » Proposition de Claude ; la porteuse a répondu « ok » au volet réduit à cette phrase et à « Méthode » (02/01, 7 h 28). Lecture de Claude : la phrase est acceptée avec lui, comme texte provisoire.
 - **L'ouverture automatique est gardée** (porteuse, 02/01, 7 h 31 : « oui » à « Aux niveaux 3 et 4, le volet du « i » doit-il encore s'ouvrir tout seul ? »). Claude conseillait l'inverse : le volet couvre le verdict et n'explique plus les niveaux lui-même.
-- Pas encore sur les écrans, qui montrent toujours les quatre niveaux.
+- **Le titre du volet, « À propos de ce niveau », est une Proposition de Claude** : question posée à la porteuse dans la session principale.
+- Sur les écrans depuis le 02/01.
+- Le 02/01 à 7 h 22, tu avais d'abord écrit « Retirer le i », puis interrompu ; à 7 h 24, « ok on le garde […] ». La seconde réponse l'emporte.
+- La phrase qui dit d'où vient le niveau, pour une palette ou une coloration, reste dans ce volet en plus de la phrase courte : lecture de Claude.
 - Le 01/01 au soir, tu avais choisi un volet qui montre les quatre niveaux (« Partez sur l'option 1 ») : remplacé.
 - Le 29/12, à la précision demandée pour le niveau 4, tu as répondu qu'on n'ajoute rien (d'après la séance des textes). À dire à l'avocat, qui la demandait.
 - Que le type de produit compte aussi dans le niveau n'est plus dit qu'au lexique.
 
-**Sources** : note de reprise, §3, 176 ; §2 bis, 284, 322, 329 ; textes choisis, lignes 8 à 11 ; `A-FAIRE.md`, blocs des 29/12 et 01/01 ; remarques 3 et 54, fils `5e8cd004` et `0e84cada`.
+**Sources** : note de reprise, §3, 176 ; §2 bis, 284, 322, 329 ; textes choisis, lignes 8 à 11 ; `A-FAIRE.md`, blocs des 29/12 et 01/01 ; remarques 3 et 54, fils `5e8cd004` et `0e84cada` ; conversation de la session de PR-3.9, 02/01.
 
 ### Sujet 18 · La liste des ingrédients et son panneau
 
@@ -527,16 +534,16 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-593` : — ⚠ **02/11** : correction : cas n° 2 : vert, l'élément ② seul : pas de renvoi ; cas à ajouter (Proposition de Claude) : un baume vert et parfumé, renvoi ([PR39-D20]). (fichier de PR-3.9, sujet 20)
 - `D-339` : — ⚠ **04/11** : application : le renvoi vers « Toilette des seins » est sur les verdicts de nettoyants de niveau 1 ou 2, y compris dans le parcours principal (`D-354`) ; l'adoption attend l'analyse du test (`T-638`) ([PR39-D20]). (fichier de PR-3.9, sujet 20)
 - `D-354` : — ⚠ **04/11** : application : gel douche construit et publié, par le scan et par la recherche ([PR39-D20]). (fichier de PR-3.9, sujet 20)
-- `D-274` : — ⚠ **02/01** : précision : la page range ses fiches par thème, grossesse et allaitement ; la fiche « Crevasses », réécrite le 29/12, finit par : « Quel que soit le verdict d'une crème, une crevasse se soigne. Et tout au long de l'allaitement, dès les premières douleurs ou pour un simple doute, une sage-femme ou un médecin peut écouter, conseiller et aider à rendre les tétées plus confortables. » (porteuse, 02/01 : « Valider la phrase ») ; elle garde ainsi l'idée que cette entrée demande : ne pas renoncer à soigner. Texte à relire par le toxicologue et la sage-femme ([PR39-D20]). (fichier de PR-3.9, sujet 20)
+- `D-274` : — ⚠ **02/01** : précision : la page range ses fiches par thème, grossesse et allaitement ; la fiche « Crevasses », réécrite le 29/12, finit par : « Quel que soit le verdict d'une crème, une crevasse se soigne. Et tout au long de l'allaitement, dès les premières douleurs ou pour un simple doute, une sage-femme ou un médecin peut écouter, conseiller et aider à rendre les tétées plus confortables. » (porteuse, 02/01 : « Valider la phrase ») ; elle garde ainsi l'idée que cette entrée demande : ne pas renoncer à soigner. Texte à relire par le toxicologue, la sage-femme et l'avocat ([PR39-D20]). (fichier de PR-3.9, sujet 20)
 - `T-605` : — ⚠ **29/12** : précision : textes des deux fiches réécrits avec la porteuse ; il manque une source pour la phrase sur le savon ([PR39-D20]). (fichier de PR-3.9, sujet 20)
 
 **À savoir**
-- **La phrase sur le soin, que `D-274` demande, est réécrite.** Tu avais retiré l'ancienne le 29/12 : « c'est comme si on voulait se dédouaner ». La nouvelle, validée le 02/01 à 7 h 18 : « Quel que soit le verdict d'une crème, une crevasse se soigne. Et tout au long de l'allaitement, dès les premières douleurs ou pour un simple doute, une sage-femme ou un médecin peut écouter, conseiller et aider à rendre les tétées plus confortables. » Elle n'est pas encore sur la planche `E6-Fiche-Crevasses` : la session principale l'ajoutera. À vérifier par le toxicologue : « se soigne », à côté de la phrase qui dit qu'aucune crème n'a clairement montré qu'elle soulageait la douleur.
+- **La phrase sur le soin, que `D-274` demande, est réécrite.** Tu avais retiré l'ancienne le 29/12 : « c'est comme si on voulait se dédouaner ». La nouvelle, validée le 02/01 à 7 h 17 : « Quel que soit le verdict d'une crème, une crevasse se soigne. Et tout au long de l'allaitement, dès les premières douleurs ou pour un simple doute, une sage-femme ou un médecin peut écouter, conseiller et aider à rendre les tétées plus confortables. » Elle est sur la planche `E6-Fiche-Crevasses`, dans un second paragraphe, depuis le 02/01. `D-274` n'admet « faites-vous accompagner » que sous réserve de la juriste : l'avocat la relit aussi. À vérifier par le toxicologue : « se soigne », à côté de la phrase qui dit qu'aucune crème n'a clairement montré qu'elle soulageait la douleur.
 - Les deux textes entiers sont dans la séance des textes et sur les planches `E6-Fiche-Crevasses` et `E6-Fiche-ToiletteSeins`.
 - Le panneau « source » du savon a changé aussi : « Selon les recommandations françaises, la douche habituelle suffit. Laver les mamelons avant ou après chaque tétée est inutile, et semble rendre les douleurs plus fréquentes. »
 - **Plus tard** : des schémas dans les fiches (« à décider et travailler en session dédiée avec le contenu des fiches pas maintenant », 01/01) ; les fiches grossesse, que `D-66` garde hors plancher.
 
-**Sources** : note de reprise, §3, 155, 167, 168, 170, 174, 175 ; complément du 31/10, 183, 203, 216 ; §2 bis, 227 à 229, 243, 256, 266, 325 ; textes choisis, lignes 13 à 15 ; note du 25/11, §3 ; remarques 46 et 55.
+**Sources** : note de reprise, §3, 155, 167, 168, 170, 174, 175 ; complément du 31/10, 183, 203, 216 ; §2 bis, 227 à 229, 243, 256, 266, 325 ; textes choisis, lignes 13 à 15 ; note du 25/11, §3 ; remarques 46 et 55 ; conversation de la session de PR-3.9, 02/01.
 
 ### Sujet 21 · « J'ai déjà utilisé ce produit »
 
@@ -654,7 +661,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 **Action** : nouvelle entrée ; annotations de `D-367`, `D-347` et `D-410`. La règle du produit à plusieurs listes est décidée ailleurs (`TE28-D19`, `TE28-D34`, `EA-D9`) : renvoi.
 - Inscrites : 267 ; 285 (trois parties : coffret ici ; compteurs, sujet 33 ; adresse rappelée, sujet 31)
 
-> **Coffret, palette, coloration, plusieurs versions : ce que montrent les écrans** (porteuse, 04/11 : « je préfère sur l'écran produit » ; 28/12 : « Ok pour le reste. » ; 01/01 : « adapte le vocabulaire au type de produit », « à supprimer ») — Coffret : pas de couleur d'ensemble, chaque produit a son verdict. Palette et coloration : le niveau de la liste au niveau le plus élevé, puis une ligne par teinte ou par produit, sur les deux lignes ; le volet du « i » dit d'où vient le niveau. Plusieurs versions : un encadré bleu, sur l'écran produit seulement. Textes à relire par l'avocat. (fichier de PR-3.9, sujet 26 ; repère PR39-D26 ; entrées liées : `D-367`, `D-347`, `D-410`)
+> **Coffret, palette, coloration, plusieurs versions : ce que montrent les écrans** (porteuse, 04/11 : « je préfère sur l'écran produit » ; 28/12 : « Ok pour le reste. » ; 01/01 : « adapte le vocabulaire au type de produit », « à supprimer » ; 02/01 : « on garde le plus élevé au lieu de défavorable ») — Coffret : pas de couleur d'ensemble, chaque produit a son verdict. Palette et coloration : le niveau de la liste au niveau le plus élevé, puis une ligne par teinte ou par produit, sur les deux lignes ; le volet du « i » dit d'où vient le niveau. Plusieurs versions : un encadré bleu, sur l'écran produit seulement. Textes à relire par l'avocat. (fichier de PR-3.9, sujet 26 ; repère PR39-D26 ; entrées liées : `D-367`, `D-347`, `D-410`)
 
 **Annotations**
 - `D-410` : — ⚠ **02/12** : application : option confirmée par la porteuse (« oui ») ; écran du coffret prototypé ; ces produits paraissent dans la recherche par nom ; la frontière avec un kit est `TE28-D34` ([PR39-D26]). (fichier de PR-3.9, sujet 26)
@@ -663,10 +670,10 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **À savoir**
 - Ton « ok » du 01/01 sur les versions portait sur une phrase un peu plus longue ; celle des écrans a le même sens (dit dans le fil).
-- **Le mot « défavorable » est remplacé par « le plus élevé »** (porteuse, 02/01, 7 h 28 : « on garde le plus élevé au lieu de défavorable ») : « Ce niveau est celui de la crème colorante, le plus élevé des trois produits. » ; « Ce niveau est celui de la teinte qui a le niveau le plus élevé. » Quatre écrans à changer, grossesse et allaitement.
+- **Le mot « défavorable » est remplacé par « le plus élevé »** (porteuse, 02/01, 7 h 28 : « on garde le plus élevé au lieu de défavorable ») : « Ce niveau est celui de la crème colorante, le plus élevé des trois produits. » ; « Ce niveau est celui de la teinte qui a le niveau le plus élevé. » Fait le 02/01 sur les quatre écrans, grossesse et allaitement.
 - `D-410` est confirmée deux fois : ici le 02/12, et le 28/12 (`TE28-D34`), que la note de TE-2.12 prévoit aussi d'annoter. Une seule annotation suffit.
 
-**Sources** : §2 bis, 267, 285, 287, 288, 295 ; textes choisis, ligne 7 ; `ecarts.md`, §3, point 5 ; note de PR-3.14, `EA-D9`, `EA-D27` ; remarques 18 à 21 et 51.
+**Sources** : §2 bis, 267, 285, 287, 288, 295 ; textes choisis, ligne 7 ; `ecarts.md`, §3, point 5 ; note de PR-3.14, `EA-D9`, `EA-D27` ; remarques 18 à 21 et 51 ; conversation de la session de PR-3.9, 02/01.
 
 ### Sujet 27 · Les huiles essentielles pures
 
@@ -793,26 +800,29 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 ### Sujet 33 · Les réglages et les données
 
-**Action** : nouvelle entrée ; annotations de `D-438`, `D-439`, `D-627`, `D-780`, `D-1187`. La copie de l'historique est décidée dans la note de PR-3.14 (`EA-D11`, `EA-D12`) : renvoi.
+**Action** : nouvelle entrée ; annotations de `D-438`, `D-439`, `D-627`, `D-780`, `D-1187`, `T-543`. La copie de l'historique est décidée dans la note de PR-3.14 (`EA-D11`, `EA-D12`) : renvoi.
 - Inscrites : 114 ; 208
 - Sans effet au registre : 127 (place des planches)
 
-> **Réglages : une ou deux phrases par réglage, le reste à la politique de confidentialité** (porteuse, 08/10 ; 24/12 : « pour l'instant laisser actif, à modifier sur réponse des avocats » ; 29/12 : « Toute la page en court » ; 01/01 : « Lot 3 et canevas, oui ») — Alertes de l'historique ; copie de l'historique, allumée au départ ; effacer l'historique ; chiffres d'utilisation, actifs au départ ; rapport en cas d'erreur, éteint au départ ; caméra ; « Vos données ». Les chiffres et le rapport disent « Vos produits n'y figurent pas. » : vrai seulement si le code retire le produit du rapport. À relire par l'avocat. (fichier de PR-3.9, sujet 33 ; repère PR39-D33 ; entrées liées : `D-438`, `D-439`, `D-627`, `D-1187`)
+> **Réglages : une ou deux phrases par réglage, le reste à la politique de confidentialité** (porteuse, 08/10 ; 24/12 : « pour l'instant laisser actif, à modifier sur réponse des avocats » ; 29/12 : « Toute la page en court » ; 01/01 : « Lot 3 et canevas, oui ») — Alertes de l'historique ; copie de l'historique, allumée au départ ; effacer l'historique ; chiffres d'utilisation, actifs au départ ; rapport en cas d'erreur, éteint au départ ; caméra ; « Vos données ». Les chiffres et le rapport disent « Vos produits n'y figurent pas. » : vrai seulement si le code retire le produit du rapport. À relire par l'avocat. (fichier de PR-3.9, sujet 33 ; repère PR39-D33 ; entrées liées : `D-438`, `D-439`, `D-627`, `D-780`, `D-1187`, `T-543`)
 
 **Annotations**
 - `D-438` : — ⚠ **01/01** : application : interrupteur « Partager des chiffres d'utilisation », actif au départ jusqu'à la réponse de l'avocat : « Par exemple, le nombre de scans, pour repérer ce qui marche mal. Vos produits n'y figurent pas. » ([PR39-D33]). (fichier de PR-3.9, sujet 33)
 - `D-439` : — ⚠ **01/01** : précision : interrupteur à part, éteint au départ : « Si l'application s'arrête ou ne répond plus, Ficolia reçoit une description du problème. Vos produits n'y figurent pas. » ; exigence pour le code : retirer du rapport le code-barres, le nom du produit et le texte cherché ([PR39-D33]). (fichier de PR-3.9, sujet 33)
 - `D-627` : — ⚠ **01/01** : précision : 8 A : l'interrupteur reste allumé au départ (`EA-D12`) ; les réglages ne disent plus que la copie va sur le compte Google, seulement la politique de confidentialité (porteuse) : à dire à l'avocat ([PR39-D33]). (fichier de PR-3.9, sujet 33)
-- `D-780` : — ⚠ **02/01** : correction : aucun écran ne dit plus que les alertes ne suivent pas toujours un changement de téléphone : la phrase est retirée de l'historique vide le 01/01, puis de la bulle de l'historique le 02/01 (porteuse : « on enleve ») ; le transfert direct reste ouvert, et l'interrupteur ne commande que la copie (`EA-D11`) ; la politique de confidentialité le dira (« Oui, dans la politique ») ; à dire à l'avocat, et à vérifier dans l'analyse d'impact. (fichier de PR-3.9, sujets 32 et 33)
+- `D-780` : — ⚠ **02/01** : correction : l'historique et sa bulle ne disent plus que les alertes ne suivent pas toujours un changement de téléphone : la phrase est retirée de l'historique vide le 01/01, puis de la bulle de l'historique le 02/01 (porteuse : « on enleve ») ; le transfert direct reste ouvert, et l'interrupteur ne commande que la copie (`EA-D11`) ; seule la politique de confidentialité le dira (« Oui, dans la politique ») ([PR39-D33]) ; à dire à l'avocat, et à vérifier dans l'analyse d'impact. (fichier de PR-3.9, sujets 32 et 33)
 - `D-1187` : — ⚠ **01/01** : application : bloc « Vos données » : politique de confidentialité, « Vos envois », exercer ses droits, plainte à la CNIL ([PR39-D33]). (fichier de PR-3.9, sujet 33)
+- `T-543` : — ⚠ **02/01** : précision : la politique doit dire que l'historique et ses alertes ne suivent pas toujours un changement de téléphone : aucun autre écran ne le dit plus (`D-780`) ; texte à écrire avec l'avocat ([PR39-D33]). (fichier de PR-3.9, sujet 33)
 
 **À savoir**
 - **Confirmés par toi** le 01/01 et le 02/01 : « Vos envois », la phrase avant d'effacer l'historique, celle du rapport d'erreur. « Vos produits n'y figurent pas. » dans les chiffres d'utilisation : validé le 02/01.
 - « Annuler » reste dans « Effacer l'historique ? », alors que ta règle veut un bouton qui dit son action (sujet 35).
 - Pas de retrait d'une seule ligne de l'historique au lancement (114).
 - **Écart à `D-780`** (décidée le 10/12 par Claude, sur ta délégation) : elle voulait que l'application le dise. Le 02/01, 7 h 34, tu retires la phrase : « on enleve ». Conséquence dite avant ta réponse : plus aucun écran ne prévient. La politique de confidentialité le dira (porteuse, 02/01, 7 h 35 : « Oui, dans la politique ») ; texte à écrire, à relire par l'avocat.
+- **Une erreur de Claude dans la question** : elle disait « Ta décision du 10/12 », alors que Claude l'avait prise sur ta délégation. Corrigé dans le message suivant, avant « Oui, dans la politique ».
+- Écrans à jour depuis le 02/01 : phrase retirée de la bulle ; une ligne entre crochets, à rédiger, dans la politique.
 
-**Sources** : note de reprise, §3, 114, 127 ; complément du 31/10, 208 ; §2 bis, 285 ; journal, 24/12 ; note de PR-3.14, `EA-D11`, `EA-D12`, `EA-D16` à `EA-D18` ; remarques 34 à 40 ; planche `E5-Reglages`.
+**Sources** : note de reprise, §3, 114, 127 ; complément du 31/10, 208 ; §2 bis, 285 ; journal, 24/12 ; note de PR-3.14, `EA-D11`, `EA-D12`, `EA-D16` à `EA-D18` ; remarques 34 à 40 ; planche `E5-Reglages` ; conversation de la session de PR-3.9, 02/01.
 
 ### Sujet 34 · Le menu, les pages et le lexique
 
@@ -906,15 +916,15 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 ### Les erreurs de Claude (une entrée `C-`)
 
-> **PR-3.9 : erreurs de Claude relevées au prototype, et typologie** (02/01) — K1 textes d'e-mail présentés le 26/12 alors que la porteuse avait retiré l'e-mail le 23/12 (`D-1071`) ; K2 une fausse référence au registre, corrigée (`D-206`), et une mal choisie, encore au suivi (`T-640` pour `CA-6.2`) ; K3 lecture fausse de `D-114` (C8), qui a mis le rappel général dans un volet de verdict ; K4 copies oubliées au moment de reporter un changement, dont deux mots du lexique le 01/01 ; K5 « aucune règle heurtée », dit sans mesure, au choix du style. (fichier de PR-3.9, §4 ; `relecture-1.md` et `relecture-2.md` pour celles de cette note ; repère PR39-C1 ; entrées liées : `D-1071`, `D-114`)
+> **PR-3.9 : erreurs de Claude relevées au prototype, et typologie** (02/01) — K1 textes d'e-mail présentés le 26/12 alors que la porteuse avait retiré l'e-mail le 23/12 (`D-1071`) ; K2 une fausse référence au registre, corrigée (`D-206`), et une mal choisie, encore au suivi (`T-640` pour `CA-6.2`) ; K3 lecture fausse de `D-114` (C8), qui a mis le rappel général dans un volet de verdict ; K4 copies oubliées au moment de reporter un changement, dont deux mots du lexique le 01/01 ; K5 « aucune règle heurtée », dit sans mesure, au choix du style ; K6 une décision de Claude présentée à la porteuse comme la sienne (`D-780`, 02/01), corrigée au message suivant. (fichier de PR-3.9, §4 ; `relecture-1.md`, `relecture-2.md` et `relecture-3.md` pour celles de cette note ; repère PR39-C1 ; entrées liées : `D-1071`, `D-114`, `D-780`)
 
 ### Les limites (une entrée `L-`)
 
-> **PR-3.9 : limites de l'inscription des décisions du prototype** (02/01) — L1 les textes d'écran sont provisoires : ni toxicologue, ni avocat, ni sage-femme ne les ont relus ; L2 neuf remarques closes sans réponse le 01/01 ont été validées en bloc, non une par une ; L3 les décisions 190 à 192 ne sont connues que par un résumé ; L4 une planche porte tous les états d'un écran : un texte peut être dans le code sans s'afficher ; L5 daltonismes calculés, non testés ; L6 style A décidé, pas appliqué ; L7 ni téléphone réel, ni lecteur d'écran ; L8 heures d'avant le 29/12 non données. (fichier de PR-3.9, §7 ; repère PR39-L1)
+> **PR-3.9 : limites de l'inscription des décisions du prototype** (02/01) — L1 les textes d'écran sont provisoires : ni toxicologue, ni avocat, ni sage-femme ne les ont relus ; L2 neuf remarques closes sans réponse le 01/01 ont été validées en bloc, non une par une ; L3 les décisions 190 à 192 ne sont connues que par un résumé ; L4 une planche porte tous les états d'un écran : un texte peut être dans le code sans s'afficher ; L5 daltonismes calculés, non testés ; L6 style A appliqué aux écrans du lancement seulement, jamais vu sur un téléphone ; L7 ni téléphone réel, ni lecteur d'écran ; L8 heures d'avant le 29/12 non données. (fichier de PR-3.9, §7 ; repère PR39-L1)
 
 ### Les points ouverts (une entrée `O-`)
 
-> **PR-3.9 : points ouverts du prototype au 02/01/2027** — O1 libellé du niveau 1 quand aucun ingrédient n'est signalé, gardé par la porteuse en attendant (toxicologue) ; O2 `VERROU-4` : essai des couleurs avec des personnes daltoniennes (porteuse) ; O3 accroche, « Qui évalue », choix du nom : séance des textes (porteuse) ; O4 fond crème et cadres blancs du style A (porteuse) ; O5 raison du verdict d'une coloration, qui se rince (toxicologue) ; O6 phrase quand un autre ingrédient noté 1 accompagne le parfum (porteuse) ; O7 deux durées, `T-130` et `T-242` ; O8 limites éloignées des résultats, information avant l'envoi, place des numéros d'urgence, photo gardée (avocat) ; O9 phrase de fin de « Crevasses », validée par la porteuse, à relire et à poser sur la planche (toxicologue, sage-femme) ; O10 sources à trouver : savon, année et lien pour le parfum (toxicologue) ; O11 politique de confidentialité à écrire (`T-543`) ; O12 moment des bulles de l'historique et du menu (porteuse) ; O13 schémas et fiches grossesse, plus tard (porteuse) ; O14 proposer de reprendre en photo une liste trop ancienne (porteuse, 29/10 : « ok pour la remarque inci »). (fichier de PR-3.9, §6 ; repère PR39-O1 ; entrées liées : `T-130`, `T-242`, `T-543`, `D-274`)
+> **PR-3.9 : points ouverts du prototype au 02/01/2027** — O1 libellé du niveau 1 quand aucun ingrédient n'est signalé, gardé par la porteuse en attendant (toxicologue) ; O2 `VERROU-4` : essai des couleurs avec des personnes daltoniennes (porteuse) ; O3 accroche, « Qui évalue », choix du nom : séance des textes (porteuse) ; O4 brief (§5) à accorder au fond crème et aux cartes blanches du style A (porteuse) ; O5 raison du verdict d'une coloration, qui se rince (toxicologue) ; O6 phrase quand un autre ingrédient noté 1 accompagne le parfum (porteuse) ; O7 deux durées, `T-130` et `T-242` ; O8 limites éloignées des résultats, information avant l'envoi, place des numéros d'urgence, photo gardée (avocat) ; O9 phrase de fin de « Crevasses », validée par la porteuse, à relire (toxicologue, sage-femme, avocat) ; O10 sources à trouver : savon, année et lien pour le parfum (toxicologue) ; O11 politique de confidentialité à écrire, changement de téléphone compris (`T-543`) ; O12 titre du volet du « i » et texte de la bulle qui l'annonce (porteuse) ; O13 schémas et fiches grossesse, plus tard (porteuse) ; O14 proposer de reprendre en photo une liste trop ancienne (porteuse, 29/10 : « ok pour la remarque inci »). (fichier de PR-3.9, §6 ; repère PR39-O1 ; entrées liées : `T-130`, `T-242`, `T-543`, `D-274`)
 
 ## 4 bis. Décisions des notes en attente, changées depuis
 
@@ -924,6 +934,7 @@ La note de PR-3.14 et celle de JU-7.9 datent d'avant la fin de la relecture. **I
 | --- | --- | --- | --- |
 | `EA-D13`, `EA-D15` | « En envoyant vos photos, vous autorisez Ficolia à les utiliser comme indiqué avant de les prendre. » | « En envoyant vos photos, vous acceptez que Ficolia les utilise. » | 28 |
 | `EA-D16` | la ligne sur la copie reste sous l'historique | retirée | 32 |
+| `JU79-K22` (`SV-4`) | l'historique vide garde la phrase sur le changement de téléphone, qui tient `D-780` | retirée le 01/01, et de la bulle le 02/01 ; dite dans la politique de confidentialité | 32, 33 |
 | `EA-D18` | les réglages disent que la copie va sur le compte Google | dit seulement dans la politique de confidentialité | 33 |
 | `EA-D20`, `EA-D23` | texte court d'avant les photos, avec l'effacement et la photo d'emballage | ces deux points passent à la politique ; il reste l'usage | 28 |
 | `EA-D22`, `JU79-D17`, `JU79-D22` | « En savoir plus sur vos données et vos droits » | « Vos données et vos droits », sous le bouton | 29, 31 |
@@ -1042,6 +1053,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 | `T-528` | 18 · 08/12 · précision |
 | `T-533` | 35 · 29/12 · précision |
 | `T-541` | 15 · 02/01 · précision |
+| `T-543` | 33 · 02/01 · précision |
 | `T-548` | 2 · 02/01 · précision |
 | `T-549` | 18 · 01/11 · application |
 | `T-557` | 9 · 25/11 · précision |
@@ -1070,19 +1082,19 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 **Une seule question à la fois.** Je te les pose dans la conversation, dans cet ordre. Aucune n'empêche de valider le reste.
 
 1. ~~« Crevasses » sans sa phrase obligatoire~~ : **réglé** le 02/01 (« Valider la phrase »), sujet 20.
-2. ~~Le libellé du niveau 1~~ : **réglé** (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue, sujet 15.
+2. ~~Le libellé du niveau 1~~ : **réglé** (02/01, 7 h 18 : « Garder signal faible »), en attendant le toxicologue, sujet 15.
 3. ~~Ce que tu avais fermé sans réponse~~ : **réglé** le 02/01 : neuf points validés, le « i » et « défavorable » changés (sujets 17 et 26). Le volet du « i » s'ouvre toujours seul au premier verdict de niveau 3 ou 4 (« oui », 02/01).
 4. ~~Les bulles « Historique » et « Menu »~~ : **réglé** le 02/01, à la première ouverture (sujet 11).
 5. ~~La phrase sur le changement de téléphone~~ : **retirée** le 02/01 de la bulle de l'historique. La politique de confidentialité le dira (sujet 33).
 
-**Hors du registre, avec ton accord** : `design/tokens.json`, dans l'archive du brief, garde les anciennes couleurs de verdict. Le brief (§5) n'en donne aucune : il y renvoie (§4).
+**Hors du registre, avec ton accord** : `design/tokens.json`, dans l'archive du brief, garde les anciennes couleurs de verdict. Le brief (§5) n'en donne aucune : il y renvoie (§4). Le brief (§5) dit aussi « fond blanc, cadres crème » : le style A l'inverse.
 
 ## 7. Limites de cette note
 
 - **L'annexe A du prototype** (177 lignes) n'est pas repassée sur la v7.2. Elle l'a été sur la v7.0 le 25/11 ; ses écarts sont repris ici, mais elle reste à valider (tâches 4.2 et 4.5 du suivi).
 - **Je n'ai pas lu le registre en entier.** Les 370 entrées citées par les sources existent toutes en v7.2 ; celles que j'annote ont été relues, les plus longues en partie. Une entrée qui touche une décision sans employer ses mots a pu m'échapper.
-- **Le canevas n'a pas été relu** : les textes viennent des planches du dépôt, que le suivi dit identiques au canevas. Le style A et toute décision prise après le 02/01/2027, 0 h 50, n'y sont pas.
-- **Les réponses du 02/01 au matin sont venues après les deux relectures.** Je les ai reportées et contrôlées moi-même ; aucun second lecteur ne les a relues (sujets 7, 11, 15, 17, 20, 26 et 33).
+- **Le canevas n'a pas été relu** : les textes viennent des planches du dépôt, que le suivi dit identiques au canevas. Pour le style A et tes réponses du 02/01 au matin, je m'appuie sur le suivi de la session principale et sur le code des planches, sans les avoir affichées.
+- **Tes réponses du 02/01 au matin** (sujets 7, 11, 15, 17, 20, 26 et 33) ont eu leur second lecteur : `relecture-3.md`. Ses 16 constats sont traités. Les corrections qui en découlent, et la mise à jour des sujets 3, 4 et 5 (style A appliqué), n'ont été contrôlées que par moi. Ces réponses viennent de la conversation de la session de PR-3.9, qui n'est pas au dépôt.
 - **Six notes attendent la v7.3.** Si l'une change avant l'inscription, mes renvois sont à revoir.
 - **Textes cités en entier seulement quand ils comptent.** Pour le reste, la planche ou le fichier nommé fait foi.
 - **Décisions 1 à 217** : le détail des choix remplacés n'est pas repris ; il est dans la note de reprise et son complément.
