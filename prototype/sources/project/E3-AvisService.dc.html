@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;background:#FFFFFF;color:#321C31;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;background:#FAF8F4;color:#321C31;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
 a,button{touch-action:manipulation;-webkit-user-select:none;user-select:none;transition:transform 160ms ease-out}
 a:active,button:active{transform:scale(0.97)}
@@ -20,7 +20,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 .fxv-video{display:block}.fxv-fige{display:none}@media (prefers-reduced-motion:reduce){.fxv-video{display:none}.fxv-fige{display:block}}
 </style>
 </helmet>
-<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #FAF8F4; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
 <!-- Avis de service (JU-7.2 suite, recommandation 14, retenue le 03/12 ; LT-O9 ; T-478) : en cas de violation de données, pour les personnes dont Ficolia n'a pas l'adresse, un avis livré avec la vérification de version, signé comme le catalogue, sans lien qui demande quoi que ce soit. Contenu de l'article 34 (nature, contact, conséquences, mesures). Textes : Proposition, 2 à 4 modèles à écrire avec les avocats ; pas de figue (récit de la figue limité aux six états du brief). PR-3.13, 24/12. -->
 <div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 64px 24px 0 24px; display: flex; flex-direction: column; gap: 18px">
@@ -90,7 +90,7 @@ class Component extends DCLogic {
       var fxrCible = function () { var p = fxrLire(); for (var i = p.length - 1; i >= 0; i--) if (p[i] && p[i].vers === fxrNom && p[i].de) return { i: i, e: p[i] }; return null; };
       var fxrNomme = function (b, e) { var s = !!e.sel;
         if (/^E4-Signalement/.test(b)) return 'Retour au signalement'; if (/Ingredients/.test(b)) return 'Retour aux ingrédients';
-        if (/Verdict|^E[0-9A]-Allaitement/.test(b)) return 'Retour au verdict'; if (/Produit/.test(b)) return 'Retour au produit';
+        if (/SansVerdict/.test(b)) return 'Retour'; if (/Verdict|^E[0-9A]-Allaitement/.test(b)) return 'Retour au verdict'; if (/Produit/.test(b)) return 'Retour au produit';
         if (/^E[25]-Recherche/.test(b)) return s ? 'Retour au produit' : 'Retour à la recherche'; if (/^E5-Historique/.test(b)) return s ? 'Retour au produit' : "Retour à l'historique";
         if (/Scan/.test(b)) return 'Retour au scan'; if (/^E6-Menu/.test(b)) return 'Retour au menu'; if (/^E6-BonnesPratiques/.test(b)) return 'Retour aux bonnes pratiques';
         if (/^E6-Methode/.test(b)) return 'Retour à la méthode'; if (/^E2-Liste/.test(b)) return 'Retour à la liste'; return 'Retour'; };

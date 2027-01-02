@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;background:#FFFFFF;color:#321C31;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;background:#FAF8F4;color:#321C31;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
 a,button{touch-action:manipulation;-webkit-user-select:none;user-select:none;transition:transform 160ms cubic-bezier(0.23,1,0.32,1)}
 a:active,button:active{transform:scale(0.97)}
@@ -25,10 +25,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 @media (prefers-reduced-motion:reduce){a,button,.e5-piste,.e5-pouce{transition:none}a:active,button:active{transform:none}.e1-volet{animation:e1-fondu 200ms ease}}
 </style>
 </helmet>
-<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #FAF8F4; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
 <div style="flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
-<a href="E6-Menu.dc.html" aria-label="Retour au menu" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<a href="E6-Menu.dc.html" aria-label="Retour au menu" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </a>
 <h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700; line-height: 1.2">Réglages</h1>
@@ -36,19 +36,19 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </div>
 <div style="flex-shrink: 0; margin: 24px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Historique</h2>
-<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
+<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px">
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span id="e5-alertes-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Alertes de l'historique</span>
 <span id="e5-alertes-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">À l'ouverture, Ficolia signale les produits de votre historique qui ont été réévalués ou qui sont maintenant évalués.</span>
 </div>
-<button type="button" role="switch" aria-checked="{{alertesChecked}}" aria-labelledby="e5-alertes-nom" aria-describedby="e5-alertes-aide" sc-camel-on-click="{{toggleAlertes}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<button type="button" role="switch" aria-checked="{{alertesChecked}}" aria-labelledby="e5-alertes-nom" aria-describedby="e5-alertes-aide" sc-camel-on-click="{{toggleAlertes}}" style="flex-shrink: 0; width: 60px; height: 48px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; margin: -2px 0">
 <span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{swBorder}}; border-radius: 999px; background: {{swBg}}">
 <span class="e5-pouce" style="position: absolute; top: 3px; left: 3px; width: 23px; height: 23px; border-radius: 999px; background: {{swThumb}}; transform: translateX({{swX}})"></span>
 </span>
 </button>
 </div>
 <!-- Historique et sauvegarde (JU-7.2 suite, recommandation 8 A, 03/12, confirmée le 09/12 ; « deux colonnes », décision 9, 10/12) : l'historique n'entre dans la sauvegarde du téléphone que si elle est chiffrée ; cet interrupteur ne commande que cette copie : le transfert direct d'un téléphone à l'autre reste possible (porteuse, 29/12). Allumé au départ (porteuse, 29/12). L'application ne sait pas si la copie est faite : aucun écran ne le dit. « Google » : autre texte à prévoir sur iPhone. Textes de la porteuse (29/12), provisoires. -->
-<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
+<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px">
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span id="e5-copie-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Garder une copie de l'historique</span>
 <div id="e5-copie-aide" style="display: flex; flex-direction: column; gap: 6px">
@@ -58,7 +58,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </sc-if>
 </div>
 </div>
-<button type="button" role="switch" aria-checked="{{copieChecked}}" aria-labelledby="e5-copie-nom" aria-describedby="e5-copie-aide" sc-camel-on-click="{{toggleCopie}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<button type="button" role="switch" aria-checked="{{copieChecked}}" aria-labelledby="e5-copie-nom" aria-describedby="e5-copie-aide" sc-camel-on-click="{{toggleCopie}}" style="flex-shrink: 0; width: 60px; height: 48px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; margin: -2px 0">
 <span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{scBorder}}; border-radius: 999px; background: {{scBg}}">
 <span class="e5-pouce" style="position: absolute; top: 3px; left: 3px; width: 23px; height: 23px; border-radius: 999px; background: {{scThumb}}; transform: translateX({{scX}})"></span>
 </span>
@@ -72,9 +72,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </sc-if>
 </div>
 <div style="flex-shrink: 0; margin: 20px 20px 0 20px; display: flex; flex-direction: column; gap: 12px">
-<button type="button" sc-camel-on-click="{{askErase}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Effacer l'historique</button>
+<button type="button" sc-camel-on-click="{{askErase}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Effacer l'historique</button>
 <sc-if value="{{erased}}" hint-placeholder-val="{{ false }}">
-<div role="status" style="padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
+<div role="status" style="padding: 12px 14px; border: 1.5px solid #2B5C8F; border-radius: 20px; background: #E3EDF8; display: flex; align-items: flex-start; gap: 10px">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#2B5C8F" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6"></path><path d="M12 7.5v.01"></path></svg>
 <p style="margin: 0; padding-top: 1px; font-size: 16px; line-height: 1.45">L'historique est effacé. Pour retirer un envoi, écrivez-nous depuis le menu.</p>
 </div>
@@ -83,12 +83,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <!-- Compteurs du niveau 2 et rapport d'erreur (D-438, D-439 ; porteuse, 21/11 : « à faire ») : troisième ligne des réglages (D-114, C1), qui coupe le comptage et l'envoi ; actif par défaut sous réserve des avocats ; libellé sans « anonymes » tant que l'adresse IP n'est pas tranchée. Textes : Proposition. Ce qui est dit est vrai de la liste fermée : des totaux (scans, niveaux affichés, erreurs), et pour une erreur sa description technique avec la version du système et le modèle du téléphone ; jamais un code, une marque, un texte ni l'historique. -->
 <div style="flex-shrink: 0; margin: 28px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Statistiques et erreurs</h2>
-<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
+<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px">
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span id="e5-stats-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Partager des chiffres d'utilisation</span>
 <span id="e5-stats-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Par exemple, le nombre de scans, pour repérer ce qui marche mal. Vos produits n'y figurent pas.</span>
 </div>
-<button type="button" role="switch" aria-checked="{{statsChecked}}" aria-labelledby="e5-stats-nom" aria-describedby="e5-stats-aide" sc-camel-on-click="{{toggleStats}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<button type="button" role="switch" aria-checked="{{statsChecked}}" aria-labelledby="e5-stats-nom" aria-describedby="e5-stats-aide" sc-camel-on-click="{{toggleStats}}" style="flex-shrink: 0; width: 60px; height: 48px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; margin: -2px 0">
 <span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{ssBorder}}; border-radius: 999px; background: {{ssBg}}">
 <span class="e5-pouce" style="position: absolute; top: 3px; left: 3px; width: 23px; height: 23px; border-radius: 999px; background: {{ssThumb}}; transform: translateX({{ssX}})"></span>
 </span>
@@ -102,12 +102,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Liste des totaux à relire (25 compteurs, 14/12)</span>
 </sc-if>
 <!-- Rapport d'erreur (JU-7.2 suite, décision 7, 09/12 : « sur option, avec son propre interrupteur, distinct de celui des compteurs ») : désactivé tant que l'utilisatrice ne l'active pas. Textes : Proposition (PR-3.13, 23/12). -->
-<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px">
+<div style="padding: 14px 10px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px">
 <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span id="e5-rapport-nom" style="font-size: 17px; font-weight: 700; line-height: 1.3">Envoyer un rapport en cas d'erreur</span>
 <span id="e5-rapport-aide" style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Si l'application s'arrête ou ne répond plus, Ficolia reçoit une description du problème. Vos produits n'y figurent pas.</span>
 </div>
-<button type="button" role="switch" aria-checked="{{rapportChecked}}" aria-labelledby="e5-rapport-nom" aria-describedby="e5-rapport-aide" sc-camel-on-click="{{toggleRapport}}" style="flex-shrink: 0; width: 60px; height: 44px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<button type="button" role="switch" aria-checked="{{rapportChecked}}" aria-labelledby="e5-rapport-nom" aria-describedby="e5-rapport-aide" sc-camel-on-click="{{toggleRapport}}" style="flex-shrink: 0; width: 60px; height: 48px; box-sizing: border-box; padding: 0; border: 0; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; margin: -2px 0">
 <span aria-hidden="true" class="e5-piste" style="position: relative; width: 52px; height: 32px; box-sizing: border-box; border: 1.5px solid {{srBorder}}; border-radius: 999px; background: {{srBg}}">
 <span class="e5-pouce" style="position: absolute; top: 3px; left: 3px; width: 23px; height: 23px; border-radius: 999px; background: {{srThumb}}; transform: translateX({{srX}})"></span>
 </span>
@@ -120,7 +120,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </div>
 <div style="flex-shrink: 0; margin: 28px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Caméra</h2>
-<button type="button" aria-label="Accès à la caméra : {{camTexte}}. Ouvre les réglages du téléphone." style="padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
+<button type="button" aria-label="Accès à la caméra : {{camTexte}}. Ouvre les réglages du téléphone." style="padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
 <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Accès à la caméra : {{camTexte}}</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Il se modifie dans les réglages du téléphone.</span>
@@ -137,27 +137,27 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <!-- Bloc « Vos données » (porteuse, 25/12 : « Je propose un petit bloc « Vos données » dans Réglages : politique de confidentialité, retirer un envoi, demander ses droits, se plaindre à la CNIL » ; « avant la relecture totale du prototype : ajouter cette modification »). Il réunit des droits jusqu'ici répartis entre Réglages, Historique et Menu. « Retirer cet envoi » : selon les avocats (LT-Q4 ; JU-7.2 « deux colonnes », point d ; T-209). Demande de droits : adresse dédiée ; vérification d'identité à écrire à JU-7.3. Plainte : RGPD, article 77. Textes : Proposition. -->
 <div style="flex-shrink: 0; margin: 28px 20px 16px 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Vos données</h2>
-<a href="E6-Confidentialite.dc.html" style="min-height: 44px; box-sizing: border-box; padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left">
+<a href="E6-Confidentialite.dc.html" style="min-height: 48px; box-sizing: border-box; padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left">
 <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Politique de confidentialité</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Ce que Ficolia reçoit, pourquoi et combien de temps.</span>
 </span>
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="1.6" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
 </a>
-<a href="E5-Envois.dc.html" style="min-height: 44px; box-sizing: border-box; padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left">
+<a href="E5-Envois.dc.html" style="min-height: 48px; box-sizing: border-box; padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left">
 <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Vos envois</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Voir ou retirer ce que vous avez envoyé.</span>
 </span>
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="1.6" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
 </a>
-<div style="padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left">
+<div style="padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left">
 <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Exercer vos droits</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Pour obtenir une copie de ce que Ficolia a reçu de vous, le faire corriger ou effacer, écrivez à [adresse dédiée].</span>
 </span>
 </div>
-<button type="button" aria-label="Adresser une plainte à la CNIL. Ouvre le site de la CNIL." style="padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
+<button type="button" aria-label="Adresser une plainte à la CNIL. Ouvre le site de la CNIL." style="padding: 14px 12px 14px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 10px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
 <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Adresser une plainte à la CNIL</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">Si vous estimez que vos droits sur vos données ne sont pas respectés.</span>
@@ -177,7 +177,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </div>
 <div style="flex-shrink: 0; padding-top: 8px">
 <sc-if value="{{notErased}}" hint-placeholder-val="{{ true }}">
-<nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FAF8F4; border: 1px solid #E7E1DA; box-shadow: 0 8px 24px rgba(50,28,49,0.10); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
+<nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FFFFFF; border: 1px solid #E7E1DA; box-shadow: 0 4px 14px rgba(50,28,49,0.06); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
 <a href="E1-Scan.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
 <span>Scanner</span>
@@ -212,7 +212,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </nav>
 </sc-if>
 <sc-if value="{{erased}}" hint-placeholder-val="{{ false }}">
-<nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FAF8F4; border: 1px solid #E7E1DA; box-shadow: 0 8px 24px rgba(50,28,49,0.10); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
+<nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FFFFFF; border: 1px solid #E7E1DA; box-shadow: 0 4px 14px rgba(50,28,49,0.06); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
 <a href="E1-Scan.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
 <span>Scanner</span>
@@ -250,7 +250,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 <sc-if value="{{confirmOn}}" hint-placeholder-val="{{ false }}">
 <div style="position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end">
 <button type="button" class="e1-voile" sc-camel-on-click="{{cancelErase}}" aria-label="Annuler" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(30,26,30,0.38); cursor: pointer; transform: none"></button>
-<div role="dialog" aria-modal="true" aria-labelledby="e5-effacer-titre" aria-describedby="e5-effacer-texte" class="e1-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column; gap: 12px">
+<div role="dialog" aria-modal="true" aria-labelledby="e5-effacer-titre" aria-describedby="e5-effacer-texte" class="e1-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FAF8F4; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column; gap: 12px">
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 id="e5-effacer-titre" style="margin: 8px 0 0 0; font-size: 22px; font-weight: 700; line-height: 1.25">Effacer l'historique ?</h2>
 <p id="e5-effacer-texte" style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Les produits consultés, leurs verdicts, les scans et les envois en attente seront retirés de ce téléphone.</p>
@@ -263,7 +263,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C2944;outline-offset:3p
 </sc-if>
 <div style="margin-top: 8px; display: flex; flex-direction: column; gap: 10px">
 <button type="button" sc-camel-on-click="{{doErase}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 0; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Effacer l'historique</button>
-<button type="button" sc-camel-on-click="{{cancelErase}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Annuler</button>
+<button type="button" sc-camel-on-click="{{cancelErase}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Annuler</button>
 </div>
 </div>
 </div>
@@ -293,7 +293,7 @@ class Component extends DCLogic {
       var fxrCible = function () { var p = fxrLire(); for (var i = p.length - 1; i >= 0; i--) if (p[i] && p[i].vers === fxrNom && p[i].de) return { i: i, e: p[i] }; return null; };
       var fxrNomme = function (b, e) { var s = !!e.sel;
         if (/^E4-Signalement/.test(b)) return 'Retour au signalement'; if (/Ingredients/.test(b)) return 'Retour aux ingrédients';
-        if (/Verdict|^E[0-9A]-Allaitement/.test(b)) return 'Retour au verdict'; if (/Produit/.test(b)) return 'Retour au produit';
+        if (/SansVerdict/.test(b)) return 'Retour'; if (/Verdict|^E[0-9A]-Allaitement/.test(b)) return 'Retour au verdict'; if (/Produit/.test(b)) return 'Retour au produit';
         if (/^E[25]-Recherche/.test(b)) return s ? 'Retour au produit' : 'Retour à la recherche'; if (/^E5-Historique/.test(b)) return s ? 'Retour au produit' : "Retour à l'historique";
         if (/Scan/.test(b)) return 'Retour au scan'; if (/^E6-Menu/.test(b)) return 'Retour au menu'; if (/^E6-BonnesPratiques/.test(b)) return 'Retour aux bonnes pratiques';
         if (/^E6-Methode/.test(b)) return 'Retour à la méthode'; if (/^E2-Liste/.test(b)) return 'Retour à la liste'; return 'Retour'; };

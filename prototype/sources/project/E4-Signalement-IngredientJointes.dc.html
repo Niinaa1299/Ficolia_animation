@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;background:#FFFFFF;color:#321C31;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;background:#FAF8F4;color:#321C31;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
 a,button{touch-action:manipulation;-webkit-user-select:none;user-select:none;transition:transform 160ms ease-out}
 a:active,button:active{transform:scale(0.97)}
@@ -24,17 +24,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 @media (prefers-reduced-motion:reduce){.aide-volet{animation:aide-fondu 200ms ease}}
 </style>
 </helmet>
-<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow-x: hidden; overflow-y: auto">
+<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; background: {{fondEcran}}; color: #321C31; font-family: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column; overflow-x: hidden; overflow-y: auto">
 <sc-if value="{{isMenu}}" hint-placeholder-val="{{ false }}">
 <div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
 <sc-if value="{{fromVerdict}}" hint-placeholder-val="{{ true }}">
-<a href="{{retourVerdict}}" data-retour-verdict="" aria-label="Retour au verdict" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<a href="{{retourVerdict}}" data-retour-verdict="" aria-label="Retour au verdict" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </a>
 </sc-if>
 <sc-if value="{{fromProduit}}" hint-placeholder-val="{{ false }}">
-<a href="{{retourProduit}}" data-retour-produit="" aria-label="Retour au produit" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<a href="{{retourProduit}}" data-retour-produit="" aria-label="Retour au produit" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </a>
 </sc-if>
@@ -43,12 +43,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 <div style="flex-shrink: 0; margin: 14px 20px 0 20px; display: flex; align-items: center; gap: 12px">
 <sc-if value="{{hasPhoto}}" hint-placeholder-val="{{ true }}">
-<span style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<span style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 0; background: #F5F1EB; display: flex; align-items: center; justify-content: center">
 <sc-if value="{{f_pompe}}" hint-placeholder-val="{{ true }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg></sc-if><sc-if value="{{f_flacon}}" hint-placeholder-val="{{ false }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="74" y="16" width="52" height="34" rx="9" fill="#9DA1A4"></rect><rect x="46" y="50" width="108" height="196" rx="24" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="62" y="108" width="76" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="126" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="141" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="172" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg></sc-if><sc-if value="{{f_tube}}" hint-placeholder-val="{{ false }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="52" y="12" width="96" height="12" rx="4" fill="#C9CCCE"></rect><path d="M56 24h88l-12 172H68z" fill="#FFFFFF" stroke-linejoin="round" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></path><rect x="80" y="70" width="40" height="70" rx="9" fill="#E6E8E9"></rect><rect x="88" y="86" width="24" height="6" rx="3" fill="#AEB1B3"></rect><rect x="88" y="100" width="16" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="72" y="196" width="56" height="50" rx="9" fill="#9DA1A4"></rect></svg></sc-if><sc-if value="{{f_pot}}" hint-placeholder-val="{{ false }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="32" y="86" width="136" height="44" rx="11" fill="#9DA1A4"></rect><rect x="40" y="130" width="120" height="104" rx="22" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="154" width="72" height="54" rx="10" fill="#E6E8E9"></rect><rect x="76" y="168" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="183" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect></svg></sc-if><sc-if value="{{f_gouttes}}" hint-placeholder-val="{{ false }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="88" y="10" width="24" height="36" rx="12" fill="#7E8285"></rect><rect x="76" y="44" width="48" height="28" rx="7" fill="#9DA1A4"></rect><rect x="86" y="72" width="28" height="12" fill="#AEB1B3"></rect><rect x="58" y="84" width="84" height="162" rx="24" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="2"></rect><rect x="70" y="130" width="60" height="72" rx="9" fill="#E6E8E9"></rect><rect x="80" y="146" width="40" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="80" y="161" width="28" height="5" rx="2.5" fill="#C9CCCE"></rect></svg></sc-if>
 </span>
 </sc-if>
 <sc-if value="{{noPhoto}}" hint-placeholder-val="{{ false }}">
-<span role="img" aria-label="Pas de photo de ce produit" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<span role="img" aria-label="Pas de photo de ce produit" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 0; background: #F5F1EB; display: flex; align-items: center; justify-content: center">
 <svg width="30" height="31" sc-camel-view-box="0 0 48 50" fill="none" stroke="#6E5A6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4l19 10v22L24 46 5 36V14z" fill="#FFFFFF"></path><path d="M5 14l19 10 19-10"></path><path d="M24 24v22"></path></svg>
 </span>
 </sc-if>
@@ -59,7 +59,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 <div style="margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3">Que voulez-vous signaler ?</h2>
-<div style="border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; flex-direction: column; overflow: hidden">
+<div style="border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; flex-direction: column; overflow: hidden">
 <button type="button" sc-camel-on-click="{{pickProduit}}" style="width: 100%; box-sizing: border-box; min-height: 60px; padding: 0 12px 0 16px; border: 0; background: transparent; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
 <span style="font-size: 17px; font-weight: 500; line-height: 1.3">Ce n'est pas le bon produit</span>
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="1.6" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
@@ -95,12 +95,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
 <sc-if value="{{fromVerdict}}" hint-placeholder-val="{{ true }}">
-<button type="button" sc-camel-on-click="{{toMenu}}" aria-label="Retour au choix" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toMenu}}" aria-label="Retour au choix" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </button>
 </sc-if>
 <sc-if value="{{fromProduit}}" hint-placeholder-val="{{ false }}">
-<a href="{{retourProduit}}" data-retour-produit="" aria-label="Retour au produit" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<a href="{{retourProduit}}" data-retour-produit="" aria-label="Retour au produit" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </a>
 </sc-if>
@@ -111,12 +111,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div style="flex: 0 0 auto; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; margin: 14px 20px 0 20px; display: flex; align-items: center; gap: 12px">
 <sc-if value="{{hasPhoto}}" hint-placeholder-val="{{ true }}">
-<span style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<span style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 0; background: #F5F1EB; display: flex; align-items: center; justify-content: center">
 <sc-if value="{{f_pompe}}" hint-placeholder-val="{{ true }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg></sc-if><sc-if value="{{f_flacon}}" hint-placeholder-val="{{ false }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="74" y="16" width="52" height="34" rx="9" fill="#9DA1A4"></rect><rect x="46" y="50" width="108" height="196" rx="24" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="62" y="108" width="76" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="126" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="141" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="172" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg></sc-if><sc-if value="{{f_tube}}" hint-placeholder-val="{{ false }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="52" y="12" width="96" height="12" rx="4" fill="#C9CCCE"></rect><path d="M56 24h88l-12 172H68z" fill="#FFFFFF" stroke-linejoin="round" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></path><rect x="80" y="70" width="40" height="70" rx="9" fill="#E6E8E9"></rect><rect x="88" y="86" width="24" height="6" rx="3" fill="#AEB1B3"></rect><rect x="88" y="100" width="16" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="72" y="196" width="56" height="50" rx="9" fill="#9DA1A4"></rect></svg></sc-if><sc-if value="{{f_pot}}" hint-placeholder-val="{{ false }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="32" y="86" width="136" height="44" rx="11" fill="#9DA1A4"></rect><rect x="40" y="130" width="120" height="104" rx="22" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="154" width="72" height="54" rx="10" fill="#E6E8E9"></rect><rect x="76" y="168" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="183" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect></svg></sc-if><sc-if value="{{f_gouttes}}" hint-placeholder-val="{{ false }}"><svg role="img" aria-label="Photo du produit (illustration du prototype)" width="37" height="48" sc-camel-view-box="0 0 200 260"><rect x="88" y="10" width="24" height="36" rx="12" fill="#7E8285"></rect><rect x="76" y="44" width="48" height="28" rx="7" fill="#9DA1A4"></rect><rect x="86" y="72" width="28" height="12" fill="#AEB1B3"></rect><rect x="58" y="84" width="84" height="162" rx="24" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="2"></rect><rect x="70" y="130" width="60" height="72" rx="9" fill="#E6E8E9"></rect><rect x="80" y="146" width="40" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="80" y="161" width="28" height="5" rx="2.5" fill="#C9CCCE"></rect></svg></sc-if>
 </span>
 </sc-if>
 <sc-if value="{{noPhoto}}" hint-placeholder-val="{{ false }}">
-<span role="img" aria-label="Pas de photo de ce produit" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<span role="img" aria-label="Pas de photo de ce produit" style="flex-shrink: 0; width: 64px; height: 64px; box-sizing: border-box; border-radius: 14px; border: 0; background: #F5F1EB; display: flex; align-items: center; justify-content: center">
 <svg width="30" height="31" sc-camel-view-box="0 0 48 50" fill="none" stroke="#6E5A6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4l19 10v22L24 46 5 36V14z" fill="#FFFFFF"></path><path d="M5 14l19 10 19-10"></path><path d="M24 24v22"></path></svg>
 </span>
 </sc-if>
@@ -128,7 +128,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div style="flex-shrink: 0; margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Que voulez-vous signaler ?</h2>
 <!-- Toute la ligne se touche, comme les autres choix (porteuse, 28/12 : « 5. ok », après les tests). -->
-<button type="button" sc-camel-on-click="{{toMenu}}" style="width: 100%; min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; text-align: left; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toMenu}}" style="width: 100%; min-height: 60px; box-sizing: border-box; padding: 8px 12px 8px 16px; border: 1px solid #9A8C96; border-radius: 20px; background: #FFFFFF; color: #321C31; font-family: inherit; text-align: left; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer">
 <sc-if value="{{oProduit}}" hint-placeholder-val="{{ false }}">
 <span style="flex: 1 1 0; min-width: min-content; font-size: 17px; font-weight: 700; line-height: 1.3">Ce n'est pas le bon produit</span>
 </sc-if>
@@ -150,7 +150,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{showIngr}}" hint-placeholder-val="{{ true }}">
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Ingrédient concerné</h2>
-<button type="button" sc-camel-on-click="{{toIngr}}" style="width: 100%; box-sizing: border-box; min-height: 56px; padding: 0 12px 0 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toIngr}}" style="width: 100%; box-sizing: border-box; min-height: 56px; padding: 0 12px 0 16px; border: 1px solid #9A8C96; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
 <sc-if value="{{ingrNone}}" hint-placeholder-val="{{ false }}">
 <span style="font-size: 17px; line-height: 1.3; color: #80707D">Choisir dans la liste</span>
 </sc-if>
@@ -163,15 +163,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="1.6" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M9 5l7 7-7 7"></path></svg>
 </button>
 <sc-if value="{{ingrAbsent}}" hint-placeholder-val="{{ true }}">
-<div style="min-height: 60px; box-sizing: border-box; padding: 8px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<span style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; border-radius: 10px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<div style="min-height: 60px; box-sizing: border-box; padding: 8px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<span style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; border-radius: 10px; border: 0; background: #F5F1EB; display: flex; align-items: center; justify-content: center">
 <svg aria-hidden="true" width="26" height="34" sc-camel-view-box="0 0 230 300"><rect x="1" y="1" width="228" height="298" rx="14" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="22" y="30" width="96" height="10" rx="5" fill="#7E8285"></rect><rect x="22" y="70" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="92" width="170" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="114" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="136" width="150" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="158" width="180" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="180" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="202" width="128" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="224" width="176" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="246" width="96" height="7" rx="3.5" fill="#C9CCCE"></rect></svg>
 </span>
 <div style="flex: 1 1 0; min-width: min-content; display: flex; flex-direction: column; gap: 2px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Liste d'ingrédients</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">2 photos jointes</span>
 </div>
-<a href="E4-Photo-SignalementIngredient.dc.html" aria-label="Reprendre les photos" style="flex-shrink: 0; margin-left: auto; min-height: 44px; box-sizing: border-box; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; font-size: 15px; font-weight: 700">Reprendre</a>
+<a href="E4-Photo-SignalementIngredient.dc.html" aria-label="Reprendre les photos" style="flex-shrink: 0; margin-left: auto; min-height: 48px; box-sizing: border-box; padding: 0 16px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; font-size: 15px; font-weight: 700">Reprendre</a>
 </div>
 </sc-if>
 </div>
@@ -179,22 +179,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{oProduit}}" hint-placeholder-val="{{ false }}">
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Le bon produit</h2>
-<input id="e4-pnom" type="text" maxlength="80" autocomplete="off" value="{{pNom}}" sc-camel-on-change="{{onPNom}}" placeholder="Nom du produit" aria-label="Nom du produit" style="box-sizing: border-box; width: 100%; min-height: 56px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px">
-<input id="e4-pmarque" type="text" maxlength="80" autocomplete="off" value="{{pMarque}}" sc-camel-on-change="{{onPMarque}}" placeholder="Marque" aria-label="Marque" style="box-sizing: border-box; width: 100%; min-height: 56px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px">
+<input id="e4-pnom" type="text" maxlength="80" autocomplete="off" value="{{pNom}}" sc-camel-on-change="{{onPNom}}" placeholder="Nom du produit" aria-label="Nom du produit" style="box-sizing: border-box; width: 100%; min-height: 56px; padding: 0 16px; border: 1px solid #9A8C96; border-radius: 20px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px">
+<input id="e4-pmarque" type="text" maxlength="80" autocomplete="off" value="{{pMarque}}" sc-camel-on-change="{{onPMarque}}" placeholder="Marque" aria-label="Marque" style="box-sizing: border-box; width: 100%; min-height: 56px; padding: 0 16px; border: 1px solid #9A8C96; border-radius: 20px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px">
 <p style="margin: 0; font-size: 14px; line-height: 1.4; color: #6E5A6B">Le nom et la marque sont demandés ; les photos sont facultatives.</p>
 <sc-if value="{{jointesOff}}" hint-placeholder-val="{{ true }}">
-<a href="E4-Photo-SignalementProduit.dc.html" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Ajouter des photos</a>
+<a href="E4-Photo-SignalementProduit.dc.html" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Ajouter des photos</a>
 </sc-if>
 <sc-if value="{{jointesOn}}" hint-placeholder-val="{{ false }}">
-<div style="min-height: 60px; box-sizing: border-box; padding: 8px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<span style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; border-radius: 10px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<div style="min-height: 60px; box-sizing: border-box; padding: 8px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<span style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; border-radius: 10px; border: 0; background: #F5F1EB; display: flex; align-items: center; justify-content: center">
 <svg aria-hidden="true" width="25" height="33" sc-camel-view-box="0 0 200 260"><rect x="86" y="14" width="28" height="12" rx="4" fill="#7E8285"></rect><rect x="112" y="17" width="32" height="6" rx="3" fill="#7E8285"></rect><rect x="95" y="26" width="10" height="14" fill="#9DA1A4"></rect><rect x="80" y="40" width="40" height="22" rx="7" fill="#9DA1A4"></rect><rect x="50" y="62" width="100" height="184" rx="30" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="64" y="112" width="72" height="84" rx="10" fill="#E6E8E9"></rect><rect x="76" y="130" width="48" height="7" rx="3.5" fill="#AEB1B3"></rect><rect x="76" y="145" width="34" height="5" rx="2.5" fill="#C9CCCE"></rect><rect x="76" y="176" width="22" height="5" rx="2.5" fill="#C9CCCE"></rect></svg>
 </span>
 <div style="flex: 1 1 0; min-width: min-content; display: flex; flex-direction: column; gap: 2px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Face avant et liste</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">3 photos jointes</span>
 </div>
-<a href="E4-Photo-SignalementProduit.dc.html" aria-label="Reprendre les photos" style="flex-shrink: 0; margin-left: auto; min-height: 44px; box-sizing: border-box; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; font-size: 15px; font-weight: 700">Reprendre</a>
+<a href="E4-Photo-SignalementProduit.dc.html" aria-label="Reprendre les photos" style="flex-shrink: 0; margin-left: auto; min-height: 48px; box-sizing: border-box; padding: 0 16px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; font-size: 15px; font-weight: 700">Reprendre</a>
 </div>
 </sc-if>
 </div>
@@ -203,18 +203,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">La liste de votre emballage</h2>
 <sc-if value="{{jointesOff}}" hint-placeholder-val="{{ true }}">
-<a href="E4-Photo-Signalement.dc.html" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Photographier la liste</a>
+<a href="E4-Photo-Signalement.dc.html" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Photographier la liste</a>
 </sc-if>
 <sc-if value="{{jointesOn}}" hint-placeholder-val="{{ false }}">
-<div style="min-height: 60px; box-sizing: border-box; padding: 8px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<span style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; border-radius: 10px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center">
+<div style="min-height: 60px; box-sizing: border-box; padding: 8px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<span style="flex-shrink: 0; width: 44px; height: 44px; box-sizing: border-box; border-radius: 10px; border: 0; background: #F5F1EB; display: flex; align-items: center; justify-content: center">
 <svg aria-hidden="true" width="26" height="34" sc-camel-view-box="0 0 230 300"><rect x="1" y="1" width="228" height="298" rx="14" fill="#FFFFFF" stroke="#AEB1B3" stroke-width="1.5" vector-effect="non-scaling-stroke"></rect><rect x="22" y="30" width="96" height="10" rx="5" fill="#7E8285"></rect><rect x="22" y="70" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="92" width="170" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="114" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="136" width="150" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="158" width="180" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="180" width="186" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="202" width="128" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="224" width="176" height="7" rx="3.5" fill="#C9CCCE"></rect><rect x="22" y="246" width="96" height="7" rx="3.5" fill="#C9CCCE"></rect></svg>
 </span>
 <div style="flex: 1 1 0; min-width: min-content; display: flex; flex-direction: column; gap: 2px">
 <span style="font-size: 17px; font-weight: 700; line-height: 1.3">Liste d'ingrédients</span>
 <span style="font-size: 15px; line-height: 1.4; color: #6E5A6B">2 photos jointes</span>
 </div>
-<a href="E4-Photo-Signalement.dc.html" aria-label="Reprendre les photos" style="flex-shrink: 0; margin-left: auto; min-height: 44px; box-sizing: border-box; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; font-size: 15px; font-weight: 700">Reprendre</a>
+<a href="E4-Photo-Signalement.dc.html" aria-label="Reprendre les photos" style="flex-shrink: 0; margin-left: auto; min-height: 48px; box-sizing: border-box; padding: 0 16px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; font-size: 15px; font-weight: 700">Reprendre</a>
 </div>
 </sc-if>
 </div>
@@ -222,7 +222,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{oType}}" hint-placeholder-val="{{ false }}">
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Le bon type de produit</h2>
-<button type="button" sc-camel-on-click="{{toTypes}}" style="width: 100%; box-sizing: border-box; min-height: 56px; padding: 0 12px 0 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toTypes}}" style="width: 100%; box-sizing: border-box; min-height: 56px; padding: 0 12px 0 16px; border: 1px solid #9A8C96; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #321C31; font-family: inherit; text-align: left; cursor: pointer">
 <sc-if value="{{typNone}}" hint-placeholder-val="{{ true }}">
 <span style="font-size: 17px; line-height: 1.3; color: #80707D">Choisir dans la liste</span>
 </sc-if>
@@ -237,7 +237,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div style="flex-shrink: 0; margin: 18px 20px 0 20px; display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Ce que vous attendiez</h2>
 <sc-for list="{{sens}}" as="item" hint-placeholder-count="2">
-<button type="button" sc-camel-on-click="{{item.pick}}" aria-pressed="{{item.on}}" style="width: 100%; box-sizing: border-box; min-height: 56px; padding: 0 16px; border: {{item.border}}; border-radius: 16px; background: #FFFFFF; display: flex; align-items: center; gap: 12px; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 500; text-align: left; cursor: pointer">
+<button type="button" sc-camel-on-click="{{item.pick}}" aria-pressed="{{item.on}}" style="width: 100%; box-sizing: border-box; min-height: 56px; padding: 0 16px; border: {{item.border}}; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 12px; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 500; text-align: left; cursor: pointer">
 <span aria-hidden="true" style="flex-shrink: 0; width: 22px; height: 22px; box-sizing: border-box; border-radius: 999px; border: 2px solid #6E5A6B; background: {{item.dot}}; box-shadow: inset 0 0 0 4px #FFFFFF"></span>
 <span>{{item.label}}</span>
 </button>
@@ -251,14 +251,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span style="font-size: 14px; line-height: 1.3; color: #6E5A6B">{{msgCount}}</span>
 </div>
 <p id="e4-msg-aide" style="margin: 0; font-size: 15px; line-height: 1.4">Dites-nous ce qui est faux.</p>
-<textarea id="e4-msg" aria-describedby="e4-msg-aide e4-msg-lecture" rows="2" maxlength="300" value="{{msg}}" sc-camel-on-change="{{onMsg}}" style="box-sizing: border-box; width: 100%; height: 68px; padding: 12px 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.4; resize: none"></textarea>
+<textarea id="e4-msg" aria-describedby="e4-msg-aide e4-msg-lecture" rows="2" maxlength="300" value="{{msg}}" sc-camel-on-change="{{onMsg}}" style="box-sizing: border-box; width: 100%; height: 68px; padding: 12px 16px; border: 1px solid #9A8C96; border-radius: 20px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.4; resize: none"></textarea>
 <p id="e4-msg-lecture" style="margin: 0; font-size: 15px; line-height: 1.4; color: #6E5A6B; text-wrap: pretty">Les messages envoyés à Ficolia ne sont pas lus dans l'immédiat.</p>
 </div>
 </sc-if>
 </div>
 <div style="flex-shrink: 0; margin-top: auto; padding: 16px 20px 22px 20px; display: flex; flex-direction: column; gap: 10px">
 <sc-if value="{{failed}}" hint-placeholder-val="{{ false }}">
-<div role="alert" style="padding: 12px 15px; border: 1.5px solid #2B5C8F; border-radius: 16px; background: #E3EDF8; color: #321C31; display: flex; flex-direction: column; gap: 8px">
+<div role="alert" style="padding: 12px 15px; border: 1.5px solid #2B5C8F; border-radius: 20px; background: #E3EDF8; color: #321C31; display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 16px; line-height: 1.4">Pas de connexion. Signalement non envoyé.</p>
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
@@ -289,14 +289,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{isIngr}}" hint-placeholder-val="{{ false }}">
 <div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
-<button type="button" sc-camel-on-click="{{toDetail}}" aria-label="Retour au signalement" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toDetail}}" aria-label="Retour au signalement" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </button>
 <h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700; font-style: normal; text-decoration-line: none">Ingrédient concerné</h1>
 <span></span>
 </div>
 <p style="flex-shrink: 0; margin: 6px 24px 0 24px; font-size: 15px; line-height: 1.4; color: #6E5A6B; text-align: center">Parcourez la liste des ingrédients de ce produit, dans l'ordre de l'emballage.</p>
-<div style="flex: 0 1 auto; min-height: 0; margin: 18px 20px 34px 20px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; overflow-y: auto; display: flex; flex-direction: column">
+<div style="flex: 0 1 auto; min-height: 0; margin: 18px 20px 34px 20px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; overflow-y: auto; display: flex; flex-direction: column">
 <sc-for list="{{ingredients}}" as="item" hint-placeholder-count="10">
 <button type="button" sc-camel-on-click="{{item.pick}}" style="flex-shrink: 0; width: 100%; box-sizing: border-box; min-height: 52px; padding: 8px 16px; border: 0; border-bottom: 1px solid #E7E1DA; background: transparent; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.3; text-align: left; cursor: pointer">{{item.inci}}</button>
 </sc-for>
@@ -310,7 +310,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{isAbsent}}" hint-placeholder-val="{{ false }}">
 <div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
-<button type="button" sc-camel-on-click="{{toIngr}}" aria-label="Retour à la liste" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toIngr}}" aria-label="Retour à la liste" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </button>
 <h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700">Ingrédient absent</h1>
@@ -319,7 +319,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <p style="flex-shrink: 0; margin: 6px 24px 0 24px; font-size: 15px; line-height: 1.4; color: #6E5A6B; text-align: center">Il est sur votre emballage, mais pas dans notre liste.</p>
 <div style="flex-shrink: 0; margin: 24px 20px 0 20px; display: flex; flex-direction: column; gap: 10px">
 <label for="e4-ingr" style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #6E5A6B">Son nom, tel qu'il est écrit</label>
-<input id="e4-ingr" type="text" maxlength="80" autocomplete="off" autocorrect="off" spellcheck="false" value="{{typed}}" sc-camel-on-change="{{onTyped}}" placeholder="Exemple : Tocopherol" style="box-sizing: border-box; width: 100%; min-height: 56px; padding: 0 16px; border: 1px solid #6E5A6B; border-radius: 16px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 19px">
+<input id="e4-ingr" type="text" maxlength="80" autocomplete="off" autocorrect="off" spellcheck="false" value="{{typed}}" sc-camel-on-change="{{onTyped}}" placeholder="Exemple : Tocopherol" style="box-sizing: border-box; width: 100%; min-height: 56px; padding: 0 16px; border: 1px solid #9A8C96; border-radius: 20px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 19px">
 <sc-if value="{{canValid}}" hint-placeholder-val="{{ false }}">
 <button type="button" sc-camel-on-click="{{validTyped}}" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; border: 0; width: 100%; font-family: inherit; cursor: pointer">Valider</button>
 </sc-if>
@@ -333,7 +333,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <span style="flex: 1 1 auto; height: 1px; background: #E7E1DA"></span>
 </div>
 <div style="flex-shrink: 0; margin: 22px 20px 0 20px; display: flex; flex-direction: column; gap: 10px">
-<a href="E4-Photo-SignalementIngredient.dc.html" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Photographier la liste</a>
+<a href="E4-Photo-SignalementIngredient.dc.html" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Photographier la liste</a>
 
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Textes provisoires</span>
@@ -344,14 +344,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{isTypes}}" hint-placeholder-val="{{ false }}">
 <div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
-<button type="button" sc-camel-on-click="{{toDetail}}" aria-label="Retour au signalement" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toDetail}}" aria-label="Retour au signalement" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </button>
 <h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700">Type de produit</h1>
 <span></span>
 </div>
 <p style="flex-shrink: 0; margin: 6px 24px 0 24px; font-size: 15px; line-height: 1.4; color: #6E5A6B; text-align: center">Choisissez la catégorie qui correspond à votre produit.</p>
-<div style="flex: 0 1 auto; min-height: 0; margin: 18px 20px 0 20px; border: 1px solid #E7E1DA; border-radius: 16px; background: #FAF8F4; overflow-y: auto; display: flex; flex-direction: column">
+<div style="flex: 0 1 auto; min-height: 0; margin: 18px 20px 0 20px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; overflow-y: auto; display: flex; flex-direction: column">
 <sc-for list="{{types}}" as="item" hint-placeholder-count="11">
 <button type="button" sc-camel-on-click="{{item.pick}}" style="flex-shrink: 0; width: 100%; box-sizing: border-box; min-height: 52px; padding: 8px 16px; border: 0; border-bottom: 1px solid #E7E1DA; background: transparent; color: #321C31; font-family: inherit; font-size: 17px; line-height: 1.3; text-align: left; cursor: pointer">{{item.label}}</button>
 </sc-for>
@@ -362,17 +362,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <sc-if value="{{isReaction}}" hint-placeholder-val="{{ false }}">
 <div style="flex-grow: 1; min-height: 0; display: flex; flex-direction: column">
 <div style="flex-shrink: 0; padding: 50px 20px 0 20px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px">
-<button type="button" sc-camel-on-click="{{toMenu}}" aria-label="Retour au choix" style="width: 44px; height: 44px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FAF8F4; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer">
+<button type="button" sc-camel-on-click="{{toMenu}}" aria-label="Retour au choix" style="width: 48px; height: 48px; box-sizing: border-box; border-radius: 999px; border: 1px solid #E7E1DA; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; margin: -2px">
 <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4C2944" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
 </button>
 <h1 style="margin: 0; text-align: center; font-size: 19px; font-weight: 700">Réaction à un produit</h1>
 <span></span>
 </div>
-<section aria-label="Réaction à un produit" style="flex-shrink: 0; margin: 28px 12px 0 12px; padding: 20px 15px 18px 15px; border: 1px solid #6E5A6B; border-radius: 24px; background: #FAF8F4; color: #321C31; display: flex; flex-direction: column; gap: 12px">
+<section aria-label="Réaction à un produit" style="flex-shrink: 0; margin: 28px 12px 0 12px; padding: 20px 15px 18px 15px; border: 1px solid #9A8C96; border-radius: 28px; background: #FFFFFF; color: #321C31; display: flex; flex-direction: column; gap: 12px">
 <!-- Ordre (porteuse, 04/11), en deux temps (porteuse, 01/01 : « Lots 1 et 2 validés ») : l'écoute, la santé, puis le portail. À valider par l'avocat et la sage-femme (T-457). -->
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Nous sommes désolés que cela vous soit arrivé. Parlez-en à un professionnel de santé.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Si la réaction est importante ou ne passe pas, le 15 et le 112 répondent à toute heure.</p>
-<div style="display: flex; gap: 8px; margin: 0 0 8px 0"><a href="tel:15" aria-label="Composer le 15" style="flex: 1 1 0; min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">15</a><a href="tel:112" aria-label="Composer le 112" style="flex: 1 1 0; min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">112</a></div>
+<div style="display: flex; gap: 8px; margin: 0 0 8px 0"><a href="tel:15" aria-label="Composer le 15" style="flex: 1 1 0; min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">15</a><a href="tel:112" aria-label="Composer le 112" style="flex: 1 1 0; min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">112</a></div>
 <p style="margin: 0 0 6px 0; font-size: 17px; line-height: 1.45; text-wrap: pretty">Vous pouvez aussi déclarer cette réaction. Cela se fait auprès du ministère de la Santé, pas de Ficolia.</p>
 <a href="https://signalement.social-sante.gouv.fr/" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; background: #4C2944; color: #FFF7F0; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Ouvrir le portail de signalement</a>
 <p style="margin: 0; font-size: 14px; line-height: 1.3; color: #6E5A6B; text-align: center">signalement.social-sante.gouv.fr</p>
@@ -382,10 +382,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </section>
 <div style="flex-shrink: 0; margin: auto 20px 34px 20px; padding-top: 32px; display: flex; flex-direction: column; gap: 10px">
 <sc-if value="{{fromVerdict}}" hint-placeholder-val="{{ true }}">
-<a href="{{retourVerdict}}" data-retour-verdict="" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Revenir au verdict</a>
+<a href="{{retourVerdict}}" data-retour-verdict="" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Revenir au verdict</a>
 </sc-if>
 <sc-if value="{{fromProduit}}" hint-placeholder-val="{{ false }}">
-<a href="{{retourProduit}}" data-retour-produit="" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Revenir au produit</a>
+<a href="{{retourProduit}}" data-retour-produit="" style="min-height: 56px; box-sizing: border-box; padding: 0 20px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700">Revenir au produit</a>
 </sc-if>
 </div>
 </div>
@@ -419,7 +419,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </sc-if>
 </div>
 <div style="flex-shrink: 0; margin-top: auto; padding-top: 32px">
-<nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FAF8F4; border: 1px solid #E7E1DA; box-shadow: 0 8px 24px rgba(50,28,49,0.10); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
+<nav aria-label="Navigation principale" style="margin: 0 16px 26px 16px; padding: 8px; border-radius: 30px; background: #FFFFFF; border: 1px solid #E7E1DA; box-shadow: 0 4px 14px rgba(50,28,49,0.06); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
 <a href="E1-Scan.dc.html" style="min-height: 56px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #6E5A6B; font-size: 12px">
 <svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E5A6B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7"></path></svg>
 <span>Scanner</span>
@@ -459,22 +459,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <!-- Numéros d'aide dans un volet (porteuse, 30/12 et 01/01 ; JU-7.9, §26). Un appui ouvre le téléphone, numéro déjà écrit ; l'appel ne part pas tout seul. Relectures à venir : avocat, sage-femme. -->
 <div style="position: fixed; top: 0; left: 0; z-index: 5; width: min(100vw, 390px); height: min(100vh, 844px); display: flex; flex-direction: column; justify-content: flex-end">
 <button type="button" class="aide-voile" sc-camel-on-click="{{fermerAide}}" aria-label="Fermer" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(30,26,30,0.38); cursor: pointer; transform: none"></button>
-<div role="dialog" aria-modal="true" aria-labelledby="aide-titre" class="aide-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FFFFFF; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column">
+<div role="dialog" aria-modal="true" aria-labelledby="aide-titre" class="aide-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FAF8F4; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column">
 <span aria-hidden="true" style="align-self: center; flex-shrink: 0; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 id="aide-titre" style="margin: 20px 0 14px 0; font-size: 20px; font-weight: 700; line-height: 1.25">Numéros d'urgence</h2>
 <div style="padding: 12px 0; border-top: 1px solid #E7E1DA; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px">
 <p style="margin: 0; flex: 1 1 130px; font-size: 17px; line-height: 1.35">En cas d'urgence</p>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:15" aria-label="Composer le 15, urgence" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">15</a><span>ou</span><a href="tel:112" aria-label="Composer le 112, urgence" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">112</a></div>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:15" aria-label="Composer le 15, urgence" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">15</a><span>ou</span><a href="tel:112" aria-label="Composer le 112, urgence" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">112</a></div>
 </div>
 <div style="padding: 12px 0; border-top: 1px solid #E7E1DA; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px">
 <p style="margin: 0; flex: 1 1 130px; font-size: 17px; line-height: 1.35">En cas de détresse<span style="display: block; font-size: 15px; line-height: 1.4; color: #6E5A6B">Gratuit, jour et nuit</span></p>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:3114" aria-label="Composer le 3114, détresse" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">3114</a></div>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:3114" aria-label="Composer le 3114, détresse" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">3114</a></div>
 </div>
 <div style="padding: 12px 0; border-top: 1px solid #E7E1DA; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px">
 <p style="margin: 0; flex: 1 1 130px; font-size: 17px; line-height: 1.35">En cas de violences<span style="display: block; font-size: 15px; line-height: 1.4; color: #6E5A6B">119 si vous avez moins de 18 ans</span></p>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:3919" aria-label="Composer le 3919, violences" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">3919</a><span>ou</span><a href="tel:119" aria-label="Composer le 119, violences, moins de 18 ans" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">119</a></div>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px"><a href="tel:3919" aria-label="Composer le 3919, violences" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">3919</a><span>ou</span><a href="tel:119" aria-label="Composer le 119, violences, moins de 18 ans" style="min-width: 64px; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; line-height: 1.2">119</a></div>
 </div>
-<button type="button" sc-camel-on-click="{{fermerAide}}" style="flex-shrink: 0; margin-top: 12px; min-height: 52px; padding: 8px 20px; border: 1px solid #6E5A6B; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Fermer</button>
+<button type="button" sc-camel-on-click="{{fermerAide}}" style="flex-shrink: 0; margin-top: 12px; min-height: 52px; padding: 8px 20px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Fermer</button>
 </div>
 </div>
 </sc-if>
@@ -507,7 +507,7 @@ class Component extends DCLogic {
       var fxrCible = function () { var p = fxrLire(); for (var i = p.length - 1; i >= 0; i--) if (p[i] && p[i].vers === fxrNom && p[i].de) return { i: i, e: p[i] }; return null; };
       var fxrNomme = function (b, e) { var s = !!e.sel;
         if (/^E4-Signalement/.test(b)) return 'Retour au signalement'; if (/Ingredients/.test(b)) return 'Retour aux ingrédients';
-        if (/Verdict|^E[0-9A]-Allaitement/.test(b)) return 'Retour au verdict'; if (/Produit/.test(b)) return 'Retour au produit';
+        if (/SansVerdict/.test(b)) return 'Retour'; if (/Verdict|^E[0-9A]-Allaitement/.test(b)) return 'Retour au verdict'; if (/Produit/.test(b)) return 'Retour au produit';
         if (/^E[25]-Recherche/.test(b)) return s ? 'Retour au produit' : 'Retour à la recherche'; if (/^E5-Historique/.test(b)) return s ? 'Retour au produit' : "Retour à l'historique";
         if (/Scan/.test(b)) return 'Retour au scan'; if (/^E6-Menu/.test(b)) return 'Retour au menu'; if (/^E6-BonnesPratiques/.test(b)) return 'Retour aux bonnes pratiques';
         if (/^E6-Methode/.test(b)) return 'Retour à la méthode'; if (/^E2-Liste/.test(b)) return 'Retour à la liste'; return 'Retour'; };
@@ -675,6 +675,8 @@ class Component extends DCLogic {
       isDetail: view === 'detail',
       isIngr: view === 'ingr',
       isReaction: view === 'reaction',
+      // Style A : fond crème ; blanc quand la figue animée est à l'écran, ses images étant sur du blanc.
+      fondEcran: view === 'sent' ? '#FFFFFF' : '#FAF8F4',
       isSent: view === 'sent',
       isAbsent: view === 'absent',
       isTypes: view === 'types',
@@ -683,7 +685,7 @@ class Component extends DCLogic {
       typSet: typ !== '',
       typName: typ,
       toTypes: function () { go('types'); },
-      sens: SENS.map(function (n) { var on = sensV === n; return { label: n, on: on, border: on ? '2px solid #321C31' : '1px solid #6E5A6B', dot: on ? '#321C31' : '#FFFFFF', pick: function () { self.setState({ sensV: on ? '' : n, touched: true }); } }; }),
+      sens: SENS.map(function (n) { var on = sensV === n; return { label: n, on: on, border: on ? '2px solid #321C31' : '1px solid #9A8C96', dot: on ? '#321C31' : '#FFFFFF', pick: function () { self.setState({ sensV: on ? '' : n, touched: true }); } }; }),
       pNom: pNom,
       pMarque: pMarque,
       onPNom: function (e) { self.setState({ pNom: String(e.target.value).slice(0, 80), touched: true }); },

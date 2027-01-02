@@ -12,10 +12,19 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 02/01/2027 : le style A est appliqué à tous les écrans du lancement** (`propositions/2027-01-02-style-a/LISEZ-MOI.md`)
+- « Appliquer le style A » (porteuse, session principale). 195 écrans actifs et la planche « Fondations ». « Après le lancement » et « Ecrans caducs » gardent l'ancien style (porteuse, 01/01 : pas maintenant).
+- **Faits dans le même lot**, comme décidé le 26/12 : 48 px partout ; texte doublé, plus aucun écran coupé, et la photo laisse la place au texte ; contenance sous la marque dans « Choisir le produit », la dernière liste qui ne l'avait pas ; « Retour » au lieu de « Retour au verdict » après un écran sans verdict.
+- **Trouvé et corrigé** : `E5-Info-Volet-N1`, ancienne copie du verdict (échelle en barres), oubliée par le contrôle de cohérence.
+- **À tracer au registre** : fond crème et cadres blancs, l'inverse du brief (§5) et de la séance des 27-28/09. La note de `PR-3.9` (sujet 4) dit encore que le style n'est pas appliqué.
+- **Limites** : ni vrai téléphone, ni lecteur d'écran ; coût du relief sur un téléphone modeste non mesuré ; à 200 %, les mots de la barre d'onglets ne doivent pas doubler (à régler au développement).
+- **Suite** : la seconde passe de `PR-3.7` (contrôle final), puis sa validation par toi (`PR-3.8`).
+- **Canevas** : version `VERSION_A_METTRE`, identique au dépôt.
+
 **Mise à jour du 01/01/2027, 23 h 50 UTC : contrôle de cohérence de tout le prototype** (`propositions/2027-01-02-controle-coherence/LISEZ-MOI.md`)
 - Demande : « vérifie que tout le prototype est cohérent et que tu n'as introduit aucune erreur ou oubli », puis « fais PR 3.9 en session dédiée avec double relecture avant de livrer » (porteuse, session principale).
 - **Corrigé, 39 planches** : huit mots périmés du lexique, dont deux par oubli de Claude ; la case du mamelon dite de deux façons ; l'ingrédient d'exemple « inconnu » ; 48 px dans les fondations ; trois titres ; `prototype/LISEZ-MOI.md`.
-- **Style A** : commencé (« Commencer le style A »). Captures sur 24 écrans du jour, `propositions/2027-01-02-style-a/`, envoyées à la porteuse. **Rien d'appliqué : j'attends son accord.** Écart à tracer : fond crème et cadres blancs, l'inverse du brief (§5).
+- **Style A : appliqué** (« Appliquer le style A », porteuse, 02/01, sur les captures) : voir le bloc du 02/01 ci-dessus.
 - **`PR-3.9` : note livrée le 02/01 à 00 h 21 UTC, à valider par toi** (`PR-3.10`). Session « Ficolia · PR-3.9, note d'inscription au registre », branche `claude/registre-pr-3-9` (commit `ce83e94`, **non fusionnée**), dossier `propositions/2027-01-02-pr-3-9-note-inscription/`. 38 sujets, 34 nouvelles entrées, 140 annotations, décisions 1 à 340 et celles sans numéro jusqu'au 02/01. **Rien n'est inscrit.**
   - Deux relectures : un relecteur neuf (33 constats, dont 3 bloquants, tous suivis d'après la session), puis le rédacteur lui-même, qui le dit : la seconde n'est pas indépendante.
   - **Registre v7.2** : reconstituée par cette session depuis l'archive, empreinte identique à celle du journal de génération (confirmée par le relecteur). Elle n'est pas déposée : le dépôt est public, et le contrôle de R1 par la porteuse reste dû.
@@ -60,7 +69,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
   3. ~~la fin de phrase pour une teinte de palette~~ : **fait** (lot 39, ci-dessus) ;
   4. l'accroche de l'ouverture : « pas ici, en session dédiée avec le choix du nom "séance des textes" » (porteuse, d'après la session de relecture) ;
   5. « Qui évalue » : même session ;
-  6. ~~le style, A ou B~~ : **A** (ci-dessus) ; reste le lot du style.
+  6. ~~le style, A ou B~~ : **A**, appliqué le 02/01.
 - **Autres sessions** : « libellés et couleurs du verdict » (`claude/libelles-couleurs`), « design et animations ». **Plus tard** : schémas des fiches.
 - **À faire relire** : avocat, toxicologue, sage-femme, selon les points notés lot par lot ci-dessous.
 
@@ -264,12 +273,12 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 **Mise à jour du 29/12, suite : cinq sujets de l'architecture intégrés, trois planches retirées** (« Intégrer et retirer »)
 - « Vos envois », numéros d'aide de « Nous écrire » et du signalement, recherche sans catalogue, coloration en kit, première ouverture sans réseau. 9 planches nouvelles, 3 retirées : **232 planches, 231 écrans au plan**. **Dépôt et canevas** (« Boutons puis canevas » ; version `1798557731-a6e1`, 100 fichiers envoyés, 3 planches retirées, écrans de pause compris ; tout relu identique au dépôt). Détail, écarts et limites : `propositions/2026-12-29-integration-architecture/LISEZ-MOI.md`.
 - **Numéros d'aide en boutons de 48 px, faits** (« Boutons puis canevas »). Reste l'écran « Réaction à un produit » (15 et 112 en petits liens) : à montrer.
-- **Pour le lot du style, en plus** : les écrans encore coupés à 200 % parmi ceux-ci.
+- ~~**Pour le lot du style, en plus** : les écrans encore coupés à 200 % parmi ceux-ci.~~ Fait le 02/01.
 - **À tracer au registre** : `D-52` (dates de « Vos envois ») ; le cap de l'accueil §2 (écrans de pause et sans réseau entre « Accepter » et le scanner).
 
 **Mise à jour du 29/12 : trois écrans de pause intégrés, venus de la session de l'architecture** (« Intégrer les trois »)
 - `E3-SansVerdict-Service` modifié, `E3-SansVerdict-PauseCatalogue` et `E3-SansVerdict-PauseCatalogueAttente` nouveaux ; 226 planches, 225 écrans au plan. **Dépôt, puis canevas le même jour** (version `1798557731-a6e1`). R3 fait le 29/12 : version `1798546057-a57d`, 262 fichiers identiques au dépôt d'avant l'intégration ; seul le moteur du canevas a changé. Révise les décisions 78 et 54 pour cet écran. Détail : `propositions/2026-12-29-ecrans-de-pause/LISEZ-MOI.md`.
-- **À corriger avec le lot du style** : après un écran « sans verdict », le bouton Retour s'annonce « Retour au verdict » aux lecteurs d'écran (code commun à presque toutes les planches).
+- **Corrigé le 02/01, avec le style** : après un écran « sans verdict », le bouton Retour s'annonce « Retour au verdict » aux lecteurs d'écran (code commun à presque toutes les planches).
 - **Choix du style rouvert** : A ou B (28/12, « fais la version b »). **Tranché le 01/01/2027 : A.**
 
 **Mise à jour du 28/12, séance d'ouverture après la passation : R1 et R3, `PR-3.14` relevée, `PR-2.5` commencée** (ta demande : « Commencer PR-3.14 », puis « on fait PR 2.5 en même temps que ma passe et ma relecture sur tout le protoype »)
@@ -299,11 +308,11 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **À toi** : les 9 points du §4 du document (48 px, contenances, « Type », texte agrandi, 15 et 112, figue du Menu, « interdit », titre, textes). Ensuite : je trace et j'applique selon R2. La validation du contrôle (`PR-3.8`, tâche 3.26) et les coches restent à toi.
 - **Rien n'est modifié** dans les planches, et rien n'est mis sur le canevas.
 - **Tes choix sur les 9 points** (26/12, réponses aux questions de la séance) :
-  1. **48 px** : avec le style, dans le même lot. *À faire.*
-  2. **Contenance dans les listes : sous la marque.** Je la range dans le lot du style, qui reprendra toutes les lignes de liste (ma lecture : tu n'as pas fixé le moment). *À faire.*
+  1. **48 px** : avec le style, dans le même lot. *Fait le 02/01.*
+  2. **Contenance dans les listes : sous la marque.** Je la range dans le lot du style, qui reprendra toutes les lignes de liste (ma lecture : tu n'as pas fixé le moment). *Fait : recherche et historique avant, « Choisir le produit » le 02/01.*
   3. **« Type de produit à préciser » partout** : **fait**, 19 occurrences dans 11 planches, lexique compris.
-  4. **Texte agrandi** : les bulles (3.6d), la carte du produit et le défilement des écrans de confirmation, avec le style. *À faire.*
-  5. **« 15 » et « 112 »** : une zone de 48 px, avec le style. *À faire.*
+  4. **Texte agrandi** : les bulles (3.6d), la carte du produit et le défilement des écrans de confirmation, avec le style. *Fait le 02/01.*
+  5. **« 15 » et « 112 »** : une zone de 48 px, avec le style. *Fait.*
   6. **La figue de l'onglet « Menu » près des verdicts : gardée.** C'est un écart à D-115, à inscrire au registre à côté de la décision 79.
   7. **« interdit dans les cosmétiques » : gardé** jusqu'à la réponse des avocats (avec CT32-D13).
   8. **Le titre de la question du type** : **fait**, la largeur forcée est retirée dans `E3-Question-Recherche` et `E2-Liste-Type`, comme dans `E3-Question`.
