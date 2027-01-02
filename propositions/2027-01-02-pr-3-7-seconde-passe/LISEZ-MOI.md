@@ -36,7 +36,7 @@ Trois exceptions aux 48 px, sans effet dans l'application : deux boutons d'annot
 ## Limites
 
 - Une reconstitution du rendu dans un navigateur, à 390 × 844, pas le canevas. Un état par écran ; les autres ont été lus dans le code ou rejoués en partie.
-- 138 écrans n'ont pas de réglage de texte : le 200 % y est simulé en doublant les lettres.
+- 144 écrans n'ont pas de réglage de texte : le 200 % y est simulé en doublant les lettres.
 - Pas essayé sur un vrai téléphone, au clavier, ni avec un lecteur d'écran. Clignotements non mesurés ; aucune animation rapide n'est connue.
 
 Outils : `outils/verification/controle-final.mjs`, `mots.py`, `copies.py`, et ceux de la première passe. Résultats bruts : `resultats-controle.json`, `resultats-accessibilite.json`.
