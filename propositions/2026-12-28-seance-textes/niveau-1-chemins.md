@@ -2,6 +2,8 @@
 
 Vérification demandée par la porteuse le 01/01/2027 (CT32-D24 ; `T-609`), faite dans la séance des textes. Elle ne décide rien. Aucune mention de CT32-D24 n'a été trouvée dans le dépôt avant ce jour. Un contrôle voisin existe (CT-1.1 v2, 05/11), mais il porte sur les phrases candidates d'octobre, pas sur celles des planches.
 
+> **Mise à jour du 02/01/2027.** Le libellé contrôlé ici a changé : la porteuse a choisi « jeu 2 » le 01/01, et le niveau 1 s'appelle « Composition à signal faible » (Proposition, à relire par la toxicologue et la juriste). La dernière colonne du tableau vaut pour l'**ancien** libellé. Avec le nouveau : G1a', G1b, A1a', A1b et A1c ne sont plus contredits ; en revanche, sur **G1a et A1a** (toutes les notes à 0), il annonce un signal que « sans effet nocif connu » dément. La phrase manquante de G1a' et A1a' reste à écrire.
+
 **Libellé contrôlé** : « Composition sans signal identifié » (`D-103`).
 
 **Phrases contrôlées**, celles des planches :
