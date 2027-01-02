@@ -1,4 +1,4 @@
-# Quatre décisions prises dans la session PR-3.9 (02/01/2027)
+# Décisions prises dans la session PR-3.9 (02/01/2027)
 
 Transmises par cette session, puis vérifiées dans sa conversation avant d'être appliquées.
 
@@ -9,6 +9,9 @@ Transmises par cette session, puis vérifiées dans sa conversation avant d'êtr
 | Le volet s'ouvre toujours seul au premier niveau 3 ou 4 | « oui » (06 h 31) | inchangé |
 | « défavorable » devient « le plus élevé » | « on garde le plus élevé au lieu de défavorable » (06 h 28) | coloration et palette, grossesse et allaitement ; titres des planches et plan |
 | La fin de la fiche « Crevasses » | « Valider la phrase » (06 h 17) | dans un second paragraphe de `E6-Fiche-Crevasses` |
+| La phrase sur le changement de téléphone quitte la bulle de l'historique | « on enleve » (06 h 34) | `E1-Aide-Historique`, et sa copie dans `E1-Aide-Scan` |
+| … et la politique de confidentialité le dira | « Oui, dans la politique » (06 h 35) | une ligne entre crochets dans « La copie de l'historique », à rédiger avec l'avocat |
+| Les bulles « Historique » et « Menu » à la première ouverture | « À la première ouverture » (06 h 33) | rien à changer : c'est déjà le cas |
 
 **Proposition de Claude, à valider** : le titre du volet, « À propos de ce niveau ». L'ancien, « Les quatre niveaux », n'allait plus avec le contenu.
 
@@ -17,9 +20,10 @@ Transmises par cette session, puis vérifiées dans sa conversation avant d'êtr
 **À relire** : la fiche « Crevasses » par la toxicologue et la sage-femme (« se soigne », à côté de la phrase qui dit qu'aucune crème n'a clairement montré qu'elle soulageait la douleur).
 
 **À savoir**
+- Aucun écran ne dit plus que l'historique ne suit pas toujours un changement de téléphone : écart à `D-780` (10/12), tracé dans la note de `PR-3.9`, à dire à l'avocat.
 - Les quatre niveaux ne se voient plus d'un coup depuis un verdict : il faut ouvrir « Méthode », puis le lexique. La bulle de l'échelle les annonce une fois, au deuxième verdict.
 - Pour une coloration ou une palette, la bulle de l'échelle ne s'affiche pas : c'était déjà le cas.
 
 **Vérifié** : 58 planches rendues, aucune erreur nouvelle ; les trois premiers verdicts d'une première utilisation, l'ouverture seule au niveau 3, « Méthode » et le retour rejoués. Pas essayé sur un vrai téléphone.
 
-Outil : `appliquer.py`, à la racine du dépôt.
+Outils : `appliquer.py`, puis `suite.py`, à la racine du dépôt.
