@@ -1,5 +1,7 @@
 # Seconde passe du contrôle final (`PR-3.7`), 02/01/2027
 
+**Validée par la porteuse** (`PR-3.8`) : « Valider le contrôle », 02/01/2027, session principale.
+
 Même grille que la première passe (`../2026-12-26-pr-3-7-controle-final/controle-final.md`), sur les **196 écrans du lancement**, après la relecture, les nouvelles couleurs, les nouveaux libellés et le style A. « Après le lancement » et « Ecrans caducs » ne sont pas contrôlés (porteuse, 01/01).
 
 | Critère | 26/12 | 02/01 |
