@@ -4,7 +4,7 @@
 
 **Inscrite** : ce qu'elle décide vaut encore et figure dans le sujet, par l'entrée, par une annotation ou par renvoi. **Remplacée ou révisée** : elle ne vaut plus, ou plus entièrement ; le sujet dit par quoi. **Sans effet au registre** : organisation ou mécanisme du prototype.
 
-Décisions 1 à 340 : 194 inscrite ; 47 sans effet au registre ; 100 remplacée ou révisée.
+Décisions 1 à 340 : 194 inscrite ; 50 sans effet au registre ; 97 remplacée ou révisée (341 au total : la 337 a deux parties, dans deux sujets).
 
 ## 1. Décisions numérotées
 
@@ -23,7 +23,7 @@ Décisions 1 à 340 : 194 inscrite ; 47 sans effet au registre ; 100 remplacée 
 | 11 | Rappel « Verdict grossesse » retiré du cadre coloré | 8 | inscrite | — |
 | 12 | Police d'interface : Atkinson Hyperlegible Next | 6 | inscrite | — |
 | 13 | Ligne allaitement : écran d'attente sans niveau ni couleur, marqué comme tel, jusqu'à la clôture du module | 19 | remplacée ou révisée | écran d'attente, par 217 |
-| 14 | Liste et panneau d'exemple : ingrédient déterminant au nom neutralisé, états en textes de remplacement ; aucun nom réel associé à un état, à une … | 18 | inscrite | règle du prototype |
+| 14 | Liste et panneau d'exemple : ingrédient déterminant au nom neutralisé, états en textes de remplacement ; aucun nom réel associé à un état, à une … | 18 | sans effet au registre | règle de construction du prototype |
 | 15 | Logo : quatre candidates côte à côte (manuscrite, Antic Didone rétablie, Pompiere, Simonetta italique) ; 29LT Riwaya Informal à ajouter à réception … | 6 | remplacée ou révisée | quatre candidates : le tracé manuscrit est employé, la variante reste à choisir |
 | 16 | Barre d'onglets : Scanner, Rechercher, Historique, et une quatrième entrée intitulée « Menu » qui ouvre le menu | 8 | inscrite | — |
 | 17 | Texte #321C31 confirmé comme neutre sur l'écran de verdict, hors du cadre coloré | 3 | inscrite | — |
@@ -330,14 +330,14 @@ Décisions 1 à 340 : 194 inscrite ; 47 sans effet au registre ; 100 remplacée 
 | 318 | (porteuse, 08/12) L'animation de l'ouverture ne se lançait pas sur son iPhone ; à la question de la cause : « Économie d'énergie ». En mode économie … | 37 | sans effet au registre | contrôle d'avant séance |
 | 319 | (porteuse, 09/12) Le verdict à actualiser (fil a5b20715) : sa phrase, « Ce verdict n'a pas été mis à jour par le téléphone depuis trop longtemps pour … | 23 | remplacée ou révisée | phrase de la porteuse, réécrite le 01/01 |
 | 320 | (porteuse, 09/12) CT-1.5, point A2 : « ok ». L'accord des phrases validées le 20/11 : « De plus, ce type de produit en accentue les effets. » (G3a, … | 16 | remplacée ou révisée | en partie : l'accord au niveau 3 tombe avec sa phrase |
-| 321 | (porteuse, 09/12) CT-1.5, point B2 : « ok ». Le spray : « Pour ce type de produit, un ingrédient est signalé par précaution. » (A2c, 22 planches). … | 16 | remplacée ou révisée | phrase du spray : reste |
+| 321 | (porteuse, 09/12) CT-1.5, point B2 : « ok ». Le spray : « Pour ce type de produit, un ingrédient est signalé par précaution. » (A2c, 22 planches). … | 16 | inscrite | phrase du spray |
 | 322 | (porteuse, 09/12) CT-1.5, point C2 : « ok ». La ligne « [Texte propre au niveau 2 (3, 4) — à rédiger avec la toxicologue] » du volet « i » est … | 17 | remplacée ou révisée | ligne « à rédiger » masquée, supprimée depuis |
 | 323 | (porteuse, 09/12) Quand jouent les animations : « ok » à « Ce sont quatre propositions indépendantes : oui ou non pour chacune. », lu comme un oui … | 36 | inscrite | — |
 | 324 | (porteuse, 09/12) Le verdict à actualiser avec connexion : « ok » à l'option 1. Retiré du plan (E0-Plan, 209 écrans) et du simulateur de scan (11 … | 23 | sans effet au registre | planches hors du plan |
 | 325 | (porteuse, 09/12) La phrase du panneau du renvoi : « ok » à « Ce que disent les recommandations sur les crevasses. » et « Ce que disent les … | 20 | inscrite | — |
 | 326 | (porteuse, 09/12) Le guide de séance du test hors cible : « ok » à sa validation (2.11, PR-2.3) ; … | 37 | sans effet au registre | guide validé |
 | 327 | (porteuse, 09/12) « Je propose une session dédiée à tous les contenus textes de l'application. Les phrases sont trop génériques. le chantier me … | 37 | sans effet au registre | séance des textes : date, tenue depuis le 28/12 |
-| 328 | (porteuse, 09/12) « pour la ligne allaitement : ne pas mettre le parfum comme ingrédient déterminant afin de pouvoir tester une autre phrase du … | 16 | remplacée ou révisée | parfum non déterminant sur l'allaitement : choix pour le test |
+| 328 | (porteuse, 09/12) « pour la ligne allaitement : ne pas mettre le parfum comme ingrédient déterminant afin de pouvoir tester une autre phrase du … | 16 | sans effet au registre | le produit d'exemple, pour le test : le parfum ne fixe pas le niveau sur l'allaitement |
 | 329 | (porteuse, 09/12) « supprimer cette phrase elle est trop ambigue » : « Une absence de signal ne prouve pas que les ingrédients sont sans effet. » … | 17 | remplacée ou révisée | phrase du niveau 1 supprimée, volet changé |
 | 330 | (porteuse, 09/12) « adaoter en fonction de la liste inci depuis la grossesse/ depuis l'allaitement pour que tout soit cohérent » : la liste du … | 29 | sans effet au registre | mécanisme du prototype |
 | 331 | (porteuse, 09/12) « ok » : l'écran des ingrédients suit le niveau du verdict d'où l'on arrive, seulement quand on y arrive depuis ce verdict (14 … | 18 | sans effet au registre | mécanisme du prototype |
@@ -350,7 +350,7 @@ Décisions 1 à 340 : 194 inscrite ; 47 sans effet au registre ; 100 remplacée 
 | 337 | (porteuse, 10/12) « montre moi en brouillon avant de publier », puis, devant le brouillon : « ok puis cloture tout et pousse et met a jour le lien ». … | 28 | inscrite | partie b |
 | 338 | (porteuse, 08/12, fil 14547e9e) « mettre l'écran en fond en mode grisé, une fois appuyé sur compris les couleurs reviennent » : sur E1-Aide-Info, … | 11 | inscrite | — |
 | 339 | (porteuse, 09/12, fil e762595a) « oui ok : tout accordé » : sur les 16 planches du verdict allaitement, « Application du produit sur le mamelon » et … | 19 | inscrite | — |
-| 340 | (porteuse, 09/12, fil d12449e8) « 1 » : au niveau 2 du lait corps, le parfum porte « Détermine ce niveau » dans les dix listes grossesse et dans son … | 18 | remplacée ou révisée | parfum déterminant sur la ligne grossesse : vaut pour l'exemple du prototype |
+| 340 | (porteuse, 09/12, fil d12449e8) « 1 » : au niveau 2 du lait corps, le parfum porte « Détermine ce niveau » dans les dix listes grossesse et dans son … | 18 | sans effet au registre | le produit d'exemple : le parfum fixe le niveau sur la grossesse |
 
 ## 2. Décidé sans numéro, du 10/12/2026 au 02/01/2027
 
@@ -364,7 +364,7 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P04 | 23/12 | « pour l'instant on laisse tel quel » | La phrase « interdit » n'est pas changée (confirmé le 26/12) | 16 |
 | P05 | 24/12 | « vas y » | Trois limites près des résultats (retirées depuis, 29/12 et 01/01) | 17, 18 |
 | P06 | 24/12 | « on le fait maintenant » | « Photos à reprendre » dessiné ; annulation de l'e-mail (retirée depuis) | 28 |
-| P07 | 24/12 | « Mettre le lot 6 » | Changement de téléphone dit dans l'historique (retiré le 01/01) ; renvoi « détresse » (remplacé par les numéros) | 33, 31 |
+| P07 | 24/12 | « Mettre le lot 6 » | Changement de téléphone dit dans la bulle de l'historique (y reste) et l'historique vide (retiré le 01/01) ; renvoi « détresse » (remplacé par les numéros) | 33, 31 |
 | P08 | 24/12 | « Ajouter l'avis » | Écran d'avis de service | 38 |
 | P09 | 24/12 | « j'aime pas du tout » | Liste collée sans signal : brouillon écarté | 13 |
 | P10 | 24/12 | « ok pour les 3 autres tu peux publier » | Évaluation suspendue ; durée de 6 mois (retirée avec l'e-mail) | 38, 28 |
@@ -420,67 +420,67 @@ Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/r
 
 | Remarque | Sujet | Statut |
 | --- | --- | --- |
-| 1 | 18 | choix, accord ou report dit dans le sujet |
-| 2 | 15 | choix, accord ou report dit dans le sujet |
+| 1 | 18 | choix, accord ou report |
+| 2 | 15 | choix, accord ou report |
 | 3 | 17 | **clos sans autre retour** |
-| 4 | 11 | choix, accord ou report dit dans le sujet |
+| 4 | 11 | choix, accord ou report |
 | 5 | 12, 6 | **clos sans autre retour** |
-| 6 | 2 | choix, accord ou report dit dans le sujet |
-| 7 | 36 | choix, accord ou report dit dans le sujet |
-| 8 | 13 | choix, accord ou report dit dans le sujet |
-| 9 | 13 | choix, accord ou report dit dans le sujet |
-| 10 | 13 | choix, accord ou report dit dans le sujet |
-| 11 | 13 | choix, accord ou report dit dans le sujet |
-| 12 | 14 | choix, accord ou report dit dans le sujet |
+| 6 | 2 | choix, accord ou report |
+| 7 | 36 | choix, accord ou report |
+| 8 | 13 | choix, accord ou report |
+| 9 | 13 | choix, accord ou report |
+| 10 | 13 | choix, accord ou report |
+| 11 | 13 | choix, accord ou report |
+| 12 | 14 | choix, accord ou report |
 | 13 | 14 | en ligne sans mot propre à cette remarque |
-| 14 | 13 | choix, accord ou report dit dans le sujet |
-| 15 | 23 | choix, accord ou report dit dans le sujet |
-| 16 | 23, 18 | choix, accord ou report dit dans le sujet |
+| 14 | 13 | choix, accord ou report |
+| 15 | 23 | choix, accord ou report |
+| 16 | 23, 18 | choix, accord ou report |
 | 17 | 23, 18 | **clos sans autre retour** |
-| 18 | 26 | choix, accord ou report dit dans le sujet |
+| 18 | 26 | choix, accord ou report |
 | 19 | 26 | **clos sans autre retour** |
-| 20 | 26 | choix, accord ou report dit dans le sujet |
-| 21 | 26 | choix, accord ou report dit dans le sujet |
-| 22 | 10 | choix, accord ou report dit dans le sujet |
-| 23 | 23 | choix, accord ou report dit dans le sujet |
-| 24 | 29 | choix, accord ou report dit dans le sujet |
-| 25 | 28 | choix, accord ou report dit dans le sujet |
-| 26 | 28 | choix, accord ou report dit dans le sujet |
+| 20 | 26 | choix, accord ou report |
+| 21 | 26 | choix, accord ou report |
+| 22 | 10 | choix, accord ou report |
+| 23 | 23 | choix, accord ou report |
+| 24 | 29 | choix, accord ou report |
+| 25 | 28 | choix, accord ou report |
+| 26 | 28 | choix, accord ou report |
 | 27 | 29 | **clos sans autre retour** |
-| 28 | 28 | choix, accord ou report dit dans le sujet |
-| 29 | 28 | choix, accord ou report dit dans le sujet |
+| 28 | 28 | choix, accord ou report |
+| 29 | 28 | choix, accord ou report |
 | 30 | 28 | **clos sans autre retour** |
-| 31 | 30 | choix, accord ou report dit dans le sujet |
+| 31 | 30 | choix, accord ou report |
 | 32 | 31, 29 | **clos sans autre retour** |
-| 33 | 32 | choix, accord ou report dit dans le sujet |
-| 34 | 32 | choix, accord ou report dit dans le sujet |
-| 35 | 33 | choix, accord ou report dit dans le sujet |
+| 33 | 32 | choix, accord ou report |
+| 34 | 32 | choix, accord ou report |
+| 35 | 33 | choix, accord ou report |
 | 36 | 33 | **clos sans autre retour** |
-| 37 | 33 | choix, accord ou report dit dans le sujet |
-| 38 | 33 | choix, accord ou report dit dans le sujet |
-| 39 | 33 | choix, accord ou report dit dans le sujet |
-| 40 | 33 | choix, accord ou report dit dans le sujet |
-| 41 | 32 | choix, accord ou report dit dans le sujet |
-| 42 | 32 | choix, accord ou report dit dans le sujet |
-| 43 | 31 | choix, accord ou report dit dans le sujet |
-| 44 | 31 | choix, accord ou report dit dans le sujet |
-| 45 | 27 | choix, accord ou report dit dans le sujet |
-| 46 | 20 | choix, accord ou report dit dans le sujet |
-| 47 | 19 | choix, accord ou report dit dans le sujet |
-| 48 | 19 | choix, accord ou report dit dans le sujet |
-| 49 | 18 | choix, accord ou report dit dans le sujet |
-| 50 | 19 | choix, accord ou report dit dans le sujet |
+| 37 | 33 | choix, accord ou report |
+| 38 | 33 | choix, accord ou report |
+| 39 | 33 | choix, accord ou report |
+| 40 | 33 | choix, accord ou report |
+| 41 | 32 | choix, accord ou report |
+| 42 | 32 | choix, accord ou report |
+| 43 | 31 | choix, accord ou report |
+| 44 | 31 | choix, accord ou report |
+| 45 | 27 | choix, accord ou report |
+| 46 | 20 | choix, accord ou report |
+| 47 | 19 | choix, accord ou report |
+| 48 | 19 | choix, accord ou report |
+| 49 | 18 | choix, accord ou report |
+| 50 | 19 | choix, accord ou report |
 | 51 | 26 | **clos sans autre retour** |
 | 52 | 29, 31 | **clos sans autre retour** |
-| 53 | 29, 28 | **clos sans autre retour** |
-| 54 | 11 | choix, accord ou report dit dans le sujet |
-| 55 | 20 | choix, accord ou report dit dans le sujet |
-| 56 | 31 | choix, accord ou report dit dans le sujet |
-| 57 | 31 | choix, accord ou report dit dans le sujet |
-| 58 | 35 | choix, accord ou report dit dans le sujet |
+| 53 | 29, 28 | lien validé (« OK »), le reste clos |
+| 54 | 11 | choix, accord ou report |
+| 55 | 20 | choix, accord ou report |
+| 56 | 31 | choix, accord ou report |
+| 57 | 31 | choix, accord ou report |
+| 58 | 35 | choix, accord ou report |
 | 59 | 29, 31 | **clos sans autre retour** |
-| 60 | 32 | choix, accord ou report dit dans le sujet |
-| 61 | 7, 11 | choix, accord ou report dit dans le sujet |
+| 60 | 32 | choix, accord ou report |
+| 61 | 7, 11 | choix, accord ou report |
 
 | Choix | Sujet |
 | --- | --- |

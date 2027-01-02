@@ -78,14 +78,14 @@ def tables():
     cpt = {}
     for k in ou:
         for _, s, _ in ou[k]: cpt[s] = cpt.get(s, 0) + 1
-    o += ['Décisions 1 à 340 : ' + ' ; '.join('%d %s' % (cpt[s], s) for s in cpt) + '.', '', '## 1. Décisions numérotées', '', '| N° | Objet (début du texte de la source) | Sujet | Sort | Précision |', '| --- | --- | --- | --- | --- |']
+    o += ['Décisions 1 à 340 : ' + ' ; '.join('%d %s' % (cpt[s], s) for s in cpt) + ' (341 au total : la 337 a deux parties, dans deux sujets).', '', '## 1. Décisions numérotées', '', '| N° | Objet (début du texte de la source) | Sujet | Sort | Précision |', '| --- | --- | --- | --- | --- |']
     for k in range(1, 341):
         for n, s, p in ou.get(k, [('—', '**MANQUE**', '')]): o.append('| %d | %s | %s | %s | %s |' % (k, court(D.get(k, '?')), n, s, p or '—'))
     o += ['', '## 2. Décidé sans numéro, du 10/12/2026 au 02/01/2027', '', 'Dates à l\'heure de Paris. Les repères P ne servent qu\'ici.', '', '| Repère | Date | Ses mots | Objet | Sujet |', '| --- | --- | --- | --- | --- |']
     for l in lire(os.path.join(ICI, 'sans-numero.tsv')).strip().split('\n'):
         a = l.split('\t'); o.append('| %s | %s | %s | %s | %s |' % (a[0], a[1], a[2], a[3], a[4].replace(' ', ', ')))
     o += ['', '## 3. Les remarques de la relecture (01 et 02/01/2027)', '', 'Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/relecture-prototype`). **Clos sans autre retour** : elle a fermé sans y revenir ; ce n\'est pas un accord mot pour mot.', '', '| Remarque | Sujet | Statut |', '| --- | --- | --- |']
-    for k, s in REM.items(): o.append('| %d | %s | %s |' % (k, s.replace(' ', ', '), '**clos sans autre retour**' if k in CLOS else 'en ligne sans mot propre à cette remarque' if k in SANS_ACCORD else 'choix, accord ou report dit dans le sujet'))
+    for k, s in REM.items(): o.append('| %d | %s | %s |' % (k, s.replace(' ', ', '), 'lien validé (« OK »), le reste clos' if k == 53 else '**clos sans autre retour**' if k in CLOS else 'en ligne sans mot propre à cette remarque' if k in SANS_ACCORD else 'choix, accord ou report'))
     o += ['', '| Choix | Sujet |', '| --- | --- |'] + ['| %s | %s |' % (k, s.replace(' ', ', ')) for k, s in CHOIX.items()]
     open(COUV, 'w', encoding='utf-8').write('\n'.join(o) + '\n'); print('tables faites :', len(su), 'sujets,', nb, 'entrées,', len(an), 'annotations')
 
