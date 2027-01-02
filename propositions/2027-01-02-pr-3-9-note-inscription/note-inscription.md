@@ -1,10 +1,10 @@
 # PR-3.9 : note d'inscription au registre des décisions du prototype
 
-Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien n'est inscrit**
+Ficolia · prototype · document interne · 02/01/2027 · **validée par la porteuse le 02/01/2027, 7 h 45 ; rien n'est encore inscrit**
 
 **Ce que c'est.** Les textes à faire entrer au registre pour toutes les décisions de séance du prototype : les numéros 1 à 340, et ce qui a été décidé depuis le 10/12/2026 sans numéro, jusqu'au 02/01/2027, 0 h 50 (heure de Paris), plus tes réponses du même matin aux questions du §6. Pour chaque sujet : l'action, le texte mot pour mot, la source.
 
-**À toi** (`PR-3.10`) : valider, corriger ou écarter. L'inscription se fait ensuite dans la discussion de méthodologie, où se tient le registre.
+**Validation** (`PR-3.10`) : « Valider la note » (porteuse, 02/01, 7 h 45), en bloc, sans la parcourir sujet par sujet avec Claude. L'inscription se fait ensuite dans la discussion de méthodologie, où se tient le registre. Restent ouverts : les points O1 à O14 du §4, et les relectures du toxicologue, de l'avocat et de la sage-femme.
 
 **Trois fichiers** : cette note ; `couverture.md` (où va chaque décision, une par une) ; `relecture-1.md`, `relecture-2.md` et `relecture-3.md` (ce que les relectures ont trouvé ; la troisième porte sur tes réponses du 02/01 au matin).
 
