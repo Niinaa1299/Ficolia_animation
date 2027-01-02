@@ -44,6 +44,7 @@ def decisions():
             elif m and int(m[1]) >= 182: d[int(m[1])] = m[2].split(' | ')[0].strip()
     return d
 def court(s, n=150):
+    s = re.sub(r' « Huile essentielle de .*?10 ml', ' d\'une huile essentielle pure, produit fictif', s)  # aucun ingrédient nommé
     s = re.sub(r'\*\*|`', '', s).replace('|', '/').replace('\\', '')
     return s if len(s) <= n else s[:n].rsplit(' ', 1)[0] + ' …'
 def annots(su):
@@ -122,6 +123,11 @@ def controle(reg, src):
     for r in refs_prep:
         if int(r) not in su or not entree(su[int(r)][1]): ko('repère sans entrée', r)
     for n, (ti, c) in su.items():
+        act = re.search(r'(?m)^\*\*Action\*\* : (.*)$', c)[1]; an = {r for _, r, _ in annots({n: (ti, c)})}
+        dit = set(re.findall(r'`([TDLOC]-\d+)`', act)); mm = re.findall(r'`D-(\d+)` à `D-(\d+)`', act)
+        for a, b in mm: dit |= {'D-%d' % i for i in range(int(a), int(b) + 1)}
+        if an - dit: print('..  annotées, pas nommées dans « Action »', n, sorted(an - dit))
+        if 'rien' not in act and dit - an: print('..  nommées, pas annotées', n, sorted(dit - an))
         e = entree(c)
         if e:
             m = re.match(r'\*\*(.+?)\*\* \((.*?)\) — (.*?) \((fichier de PR-3\.9.*)\)$', e)

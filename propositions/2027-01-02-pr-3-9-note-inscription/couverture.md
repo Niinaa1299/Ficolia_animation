@@ -4,7 +4,7 @@
 
 **Inscrite** : ce qu'elle décide vaut encore et figure dans le sujet, par l'entrée, par une annotation ou par renvoi. **Remplacée ou révisée** : elle ne vaut plus, ou plus entièrement ; le sujet dit par quoi. **Sans effet au registre** : organisation ou mécanisme du prototype.
 
-Décisions 1 à 340 : 194 inscrite ; 50 sans effet au registre ; 97 remplacée ou révisée (341 au total : la 337 a deux parties, dans deux sujets).
+Décisions 1 à 340 : 192 inscrite ; 51 sans effet au registre ; 98 remplacée ou révisée (341 au total : la 337 a deux parties, dans deux sujets).
 
 ## 1. Décisions numérotées
 
@@ -93,7 +93,7 @@ Décisions 1 à 340 : 194 inscrite ; 50 sans effet au registre ; 97 remplacée o
 | 81 | Même règle sur les autres écrans sans verdict : la barre remplace « Scanner un autre produit », et « Voir l'historique » sur « scan en attente » | 8 | inscrite | — |
 | 82 | Encadré d'avant l'envoi : le titre est retiré ; « Vous ne recevrez pas de réponse. » ne s'affiche qu'avec le champ de message | 29 | remplacée ou révisée | encadré, retiré le 01/01 |
 | 83 | Cet encadré passe en bleu d'information et ne mentionne pas de coordonnées | 29 | remplacée ou révisée | encadré bleu, retiré le 01/01 |
-| 84 | Une planche par état : cinq planches ajoutées au signalement | 29 | inscrite | — |
+| 84 | Une planche par état : cinq planches ajoutées au signalement | 29 | sans effet au registre | une planche par état |
 | 85 | Pas de champ d'ingrédient quand l'objet est « La liste d'ingrédients est fausse » | 29 | inscrite | — |
 | 86 | La contribution par photo est retenue pour le lancement | 28 | inscrite | déjà au registre : `D-334` |
 | 87 | « Il n'est pas dans cette liste » devient une ligne de la liste ; elle mène à « Ingrédient absent », où l'utilisatrice écrit le nom ou photographie … | 29 | inscrite | — |
@@ -128,7 +128,7 @@ Décisions 1 à 340 : 194 inscrite ; 50 sans effet au registre ; 97 remplacée o
 | 116 | État « photos jointes » : au retour du parcours de photo, une ligne avec vignette, nombre de photos et « Reprendre » ; une planche par cas | 28 | inscrite | — |
 | 117 | « Ce que vous attendiez », sans « (facultatif) » | 29 | inscrite | — |
 | 118 | Choix du type : « Choisissez la catégorie qui correspond à votre produit. » | 29 | inscrite | — |
-| 119 | Sous le champ de message, la phrase d'aide est retirée partout | 29 | inscrite | — |
+| 119 | Sous le champ de message, la phrase d'aide est retirée partout | 29 | remplacée ou révisée | phrase d'aide retirée : une autre la remplace le 29/12 |
 | 120 | Historique : étiquette « Pas encore évalué », et non « Non évalué » | 32 | inscrite | — |
 | 121 | « Arrêter les alertes » retire le bandeau à l'ouverture et le repère sur l'onglet ; l'étiquette dans l'historique et le bandeau sur le verdict restent | 22 | inscrite | — |
 | 122 | Menu : sept entrées sans icônes — Réglages, Méthode, À propos, Nous écrire, Conditions d'utilisation, Politique de confidentialité, Mentions légales | 34 | remplacée ou révisée | sept entrées, par 128 puis 142 |
@@ -143,7 +143,7 @@ Décisions 1 à 340 : 194 inscrite ; 50 sans effet au registre ; 97 remplacée o
 | 131 | Ouverture : format réduit à la largeur de l'écran et centré ; accroche en Atkinson Hyperlegible Next au lieu de Nunito ; lecture une fois à vitesse … | 9 | inscrite | — |
 | 132 | Accroche « Continuer à prendre soin de soi, sans vérifier ses flacons dix fois. » ; la palette de la marque prime sur les couleurs du fichier ; … | 9 | inscrite | — |
 | 133 | Recherche sans connexion : « Scanner le code-barres » et « Saisir le code-barres » sont retirés ; la barre d'onglets mène au scanner | 12 | remplacée ou révisée | boutons retirés de l'écran « sans connexion », retiré lui-même |
-| 134 | Le produit d'exemple des écrans sans verdict devient « Crème mains réparatrice, Marque essai, 50 ml », celui qui porte « Pas encore évalué » dans … | 32 | inscrite | — |
+| 134 | Le produit d'exemple des écrans sans verdict devient « Crème mains réparatrice, Marque essai, 50 ml », celui qui porte « Pas encore évalué » dans … | 32 | inscrite | confirme 120 |
 | 135 | Notifications push : T-224 maintenue, pas de push au MVP. Si elle est rouverte : notification locale, sans serveur qui connaisse l'historique ; texte … | 22 | inscrite | déjà au registre : `T-224` |
 | 136 | L'échelle reste hors du cadre du verdict, à côté du nom, dans la carte produit ; trois variantes à cette place, à trancher | 7 | inscrite | — |
 | 137 | Animations de la porteuse sur les écrans d'attente et de fin : lues une fois, sans son, la dernière image reste ; « les cent pas » tourne en boucle … | 36 | inscrite | — |
@@ -157,7 +157,7 @@ Décisions 1 à 340 : 194 inscrite ; 50 sans effet au registre ; 97 remplacée o
 | 145 | « Nous écrire » : la phrase sur les données techniques reste ; la retouche de la porteuse (« aussi » retiré ; « Votre e-mail sert à vous répondre ») … | 31 | remplacée ou révisée | la même phrase, retouchée |
 | 146 | « e-mail » remplace « courriel » dans toute l'application : parcours de photo et « Nous écrire » | 35 | inscrite | — |
 | 147 | Rechercher, « Aucun résultat » : les deux boutons restent ; proposer le code-barres a un sens quand la recherche n'a rien trouvé | 12 | remplacée ou révisée | deux sorties gardées, par 194 |
-| 148 | Étape 7 : flacon d'exemple « Huile essentielle de lavande vraie », Lavandula angustifolia, Marque essai, 10 ml | 27 | remplacée ou révisée | flacon d'exemple, hors du lancement |
+| 148 | Étape 7 : flacon d'exemple d'une huile essentielle pure, produit fictif | 27 | remplacée ou révisée | flacon d'exemple, hors du lancement |
 | 149 | Verdict grossesse d'un flacon pur : le libellé du niveau 4, « Composition incompatible », puis la phrase de précaution | 27 | remplacée ou révisée | niveau 4, par 210 |
 | 150 | Ligne allaitement d'un flacon pur : l'écran d'attente, comme pour tout produit | 27 | remplacée ou révisée | ligne allaitement, par 210 |
 | 151 | Le parcours de l'étape 7 commence sur l'écran produit de sa page ; le scanner ne change pas | 27 | remplacée ou révisée | parcours, par 211 |
@@ -347,7 +347,7 @@ Décisions 1 à 340 : 194 inscrite ; 50 sans effet au registre ; 97 remplacée o
 | 335 | (porteuse, 09/12) Même message : la séance des textes (327) a lieu après la relecture complète faite pour les tests. Date à fixer. / | 37 | sans effet au registre | date de la séance des textes |
 | 336 | (porteuse, 09/12) « ok » aux corrections 1 à 5 de la relecture complète et aux quatre retouches du guide, avec l'option (c) pour les fiches (« [Fiche … | 37 | sans effet au registre | corrections du test |
 | 337 | (porteuse, 10/12) « montre moi en brouillon avant de publier », puis, devant le brouillon : « ok puis cloture tout et pousse et met a jour le lien ». … | 13 | inscrite | partie a : la mention des verdicts sur liste collée |
-| 337 | (porteuse, 10/12) « montre moi en brouillon avant de publier », puis, devant le brouillon : « ok puis cloture tout et pousse et met a jour le lien ». … | 28 | inscrite | partie b |
+| 337 | (porteuse, 10/12) « montre moi en brouillon avant de publier », puis, devant le brouillon : « ok puis cloture tout et pousse et met a jour le lien ». … | 28 | inscrite | partie b, raccourcie le 29/12 |
 | 338 | (porteuse, 08/12, fil 14547e9e) « mettre l'écran en fond en mode grisé, une fois appuyé sur compris les couleurs reviennent » : sur E1-Aide-Info, … | 11 | inscrite | — |
 | 339 | (porteuse, 09/12, fil e762595a) « oui ok : tout accordé » : sur les 16 planches du verdict allaitement, « Application du produit sur le mamelon » et … | 19 | inscrite | — |
 | 340 | (porteuse, 09/12, fil d12449e8) « 1 » : au niveau 2 du lait corps, le parfum porte « Détermine ce niveau » dans les dix listes grossesse et dans son … | 18 | sans effet au registre | le produit d'exemple : le parfum fixe le niveau sur la grossesse |

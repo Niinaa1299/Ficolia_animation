@@ -24,7 +24,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 ## 2. Vue d'ensemble
 
 <!--VUE-->
-38 sujets, **34 nouvelles entrées**, **136 annotations** sur 119 entrées existantes, et trois entrées de synthèse (§4).
+38 sujets, **34 nouvelles entrées**, **140 annotations** sur 123 entrées existantes, et trois entrées de synthèse (§4).
 
 | Sujet | Action | Entrées annotées |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 | 5 · Zones à toucher et espacements | annotations seules | `D-1187`, `T-388`, `T-559`, `D-1189` |
 | 6 · Police, logo, symbole | nouvelle entrée | `D-115`, `T-558` |
 | 7 · L'échelle du verdict | nouvelle entrée | `O-60` |
-| 8 · Barre d'onglets, écran produit, retour | nouvelle entrée | `D-115`, `T-158`, `T-200`, `T-512`, `D-1079` |
+| 8 · Barre d'onglets, écran produit, retour | nouvelle entrée | `D-115`, `T-158`, `T-200`, `T-512`, `D-1079`, `D-1077` |
 | 9 · L'ouverture et l'accueil | nouvelle entrée | `D-114`, `D-273`, `T-605`, `T-557`, `T-394`, `O-53` |
 | 10 · La caméra et la saisie du code | nouvelle entrée | `D-555`, `D-560`, `T-212` |
 | 11 · La prise en main | nouvelle entrée | — |
@@ -45,12 +45,12 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 | 15 · Les libellés des quatre niveaux | nouvelle entrée | `D-103`, `O-22`, `D-63`, `T-541` |
 | 16 · Les phrases sous le verdict | nouvelle entrée | `D-104`, `D-302`, `T-609`, `T-604`, `O-74`, `D-1053`, `D-306`, `D-904` |
 | 17 · Le « i » du verdict : « Les quatre niveaux » | nouvelle entrée | `D-114`, `D-369`, `D-923`, `D-1022`, `O-73` |
-| 18 · La liste des ingrédients et son panneau | nouvelle entrée | `D-112`, `D-53`, `T-549`, `T-528`, `D-278`, `D-894` |
+| 18 · La liste des ingrédients et son panneau | nouvelle entrée | `D-112`, `D-53`, `T-549`, `T-528`, `D-278`, `D-894`, `D-924`, `D-925` |
 | 19 · La ligne allaitement : les cases sous le verdict | nouvelle entrée | `D-256`, `D-257`, `D-258`, `D-259`, `D-260`, `D-261`, `D-275`, `D-265`, `D-270`, `D-165`, `D-214` |
 | 20 · Les fiches « Crevasses » et « Toilette des seins » | nouvelle entrée | `D-214`, `O-65`, `T-593`, `D-339`, `D-354`, `D-274`, `T-605` |
 | 21 · « J'ai déjà utilisé ce produit » | nouvelle entrée | `D-66`, `D-274`, `T-404`, `O-52` |
 | 22 · Un produit réévalué | nouvelle entrée | `D-282` |
-| 23 · Les écrans sans évaluation | nouvelle entrée | `D-112`, `D-113`, `T-512`, `T-511`, `T-130`, `T-242` |
+| 23 · Les écrans sans évaluation | nouvelle entrée | `D-112`, `D-113`, `T-512`, `T-511`, `T-130`, `T-242`, `D-1192` |
 | 24 · Le rappel d'un lot | annotations seules | `D-113`, `D-367` |
 | 25 · La mise à jour obligatoire | nouvelle entrée | `D-437` |
 | 26 · Plusieurs éléments, plusieurs versions | nouvelle entrée | `D-410`, `D-367`, `D-347` |
@@ -109,7 +109,6 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 **À savoir**
 - Teintes pâles de la jauge : `#C6EACB`, `#FFF4A6`, `#FFD3B3`, `#EAA6B6`.
 - **Limite, calculée et non testée** : en deutéranopie et en protanopie simulées, le niveau 1 et le niveau 3 sont les deux couleurs les plus proches (écart ΔE 2000 de 11,0). En deutéranopie, le niveau 1 est même un peu plus foncé que le 3.
-- « Composition sans signal identifié » dans les comptes rendus du choix désigne l'ancien libellé du niveau 1 (sujet 15).
 - La version de test en ligne garde une palette plus ancienne.
 
 **Sources** : note de reprise, §3, décisions 1 et 2 ; `propositions/2026-12-28-palette-verdict-vive/LISEZ-MOI.md` (« Vert éclairci ») ; branche `claude/libelles-couleurs`, « Couleurs retenues » ; `A-FAIRE.md`, bloc du 01/01, 23 h 35 UTC. Remarque 6.
@@ -188,6 +187,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **Annotations**
 - `O-60` : — ⚠ **02/01** : précision : forme et taille de l'arc gardées, 76 × 40 px ; sa bulle d'aide est retirée ([PR39-D7]) ; le repère selon la nature du fondement reste ouvert. (fichier de PR-3.9, sujet 7)
+
 **À savoir** : le choix écarté est appelé `ECARTEE-40` dans la note de reprise ; ce repère n'est plus au registre.
 
 **Sources** : note de reprise, §3, décisions 3, 136, 144, 163 ; complément du 31/10, 213 ; §2 bis, 247, 249 ; `A-FAIRE.md`, bloc du 01/01, 23 h 22 UTC. Remarque 61.
@@ -198,7 +198,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 ### Sujet 8 · Barre d'onglets, écran produit, retour
 
-**Action** : nouvelle entrée ; annotations de `D-115`, `T-158`, `T-512`, `T-200` et `D-1079`.
+**Action** : nouvelle entrée ; annotations de `D-115`, `T-158`, `T-512`, `T-200`, `D-1077` et `D-1079`.
 - Inscrites : 10 ; 11 ; 16 ; 28 ; 29 ; 33 ; 68 ; 71 ; 78 ; 80 ; 81 ; 162 ; 222 ; 288
 - Remplacées : 6 (cœur sur la fiche produit, par 162)
 - Sans effet au registre : 275 (mécanisme du prototype) ; 276 (mécanisme du prototype) ; 278 (mécanisme du prototype)
@@ -211,6 +211,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-200` : — ⚠ **06/10** : précision : au prototype, la liste de résultats est l'écran où l'on choisit ; pas d'écran de plus avant l'écran produit ([PR39-D8]). (fichier de PR-3.9, sujet 8)
 - `T-512` : — ⚠ **25/11** : précision : le bouton « Réessayer » d'un écran d'échec ramène à l'écran d'où l'on vient ([PR39-D8]). (fichier de PR-3.9, sujet 8)
 - `D-1079` : — ⚠ **28/12** : application : contenance sous la marque, sur sa propre ligne, dans l'écran produit, les listes et l'historique ; « Contenance non indiquée » quand elle manque. (fichier de PR-3.9, sujet 8)
+- `D-1077` : — ⚠ **28/12** : application : repère neutre, une boîte dessinée et son libellé « Pas de photo de ce produit », partout où l'image manque ([PR39-D8]). (fichier de PR-3.9, sujet 8)
 
 **À savoir**
 - La décision 78 retirait aussi la barre de l'écran « Ficolia fait une pause » : révisée (sujet 23).
@@ -301,6 +302,8 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `L-35` : — ⚠ **29/12** : précision : hors réseau, la recherche par nom fonctionne pour les produits du catalogue, qui est sur le téléphone (`TE28-D36`, à inscrire par la note de TE-2.12) ; reste vrai pour un produit absent du catalogue. (fichier de PR-3.9, sujet 12)
 - `D-368` : — ⚠ **29/12** : application : au prototype, la recherche par nom sans connexion est le même écran qu'avec connexion, sans message (`EA-D3`). (fichier de PR-3.9, sujet 12)
 
+**À savoir** : la note de TE-2.12 prévoit déjà d'annoter `D-368`, `L-35`, `T-442`, `T-512` et `D-410`, et aussi `D-56` (« Écran `Q` au plancher »). Une seule annotation par entrée et par fait suffit.
+
 **Sources** : note de reprise, §3 ; complément du 31/10, 194, 201 ; §2 bis, 246, 251 à 253, 292, 296, 301 ; note de PR-3.14, §1 ; remarque 5.
 
 ### Sujet 13 · Deux fonctions reportées à la première mise à jour
@@ -377,7 +380,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Remplacées : 295 (phrases posées, réécrites depuis par 307, 308, 320, 321 et les textes du 29/12) ; 307 (en partie : « appelle l'attention » reste) ; 308 (phrase du parfum, par celle du 29/12) ; 320 (en partie : l'accord au niveau 3 tombe avec sa phrase)
 - Sans effet au registre : 328 (le produit d'exemple, pour le test : le parfum ne fixe pas le niveau sur l'allaitement)
 
-> **Phrases sous le verdict : une par chemin, et une raison qui parle du produit** (porteuse, 25/11 : « non on ne supprime pas » ; 03/12 : « voie 3 » ; 29/12 : « parfait », « Oui ok » ; 02/01, 0 h 27 : « Même fin de phrase ») — Chaque phrase correspond à une cause du niveau. Pour un produit qui ne se rince pas, aux niveaux 2 et 3 : « Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. » Le seul parfum a sa phrase : sa composition exacte n'est pas déclarée. Jamais cette fin sur un produit rincé. À relire par le toxicologue. (fichier de PR-3.9, sujet 16, qui porte le tableau des phrases ; repère PR39-D16 ; entrées liées : `D-104`, `D-302`, `T-609`, `T-604`, `O-74`)
+> **Phrases sous le verdict : une par chemin, et une raison qui parle du produit** (porteuse, 25/11 : « non on ne supprime pas » ; 03/12 : « voie 3 » ; 29/12 : « parfait », « Oui ok » ; 02/01, 0 h 27 : « Même fin de phrase ») — Chaque phrase correspond à une cause du niveau. Pour un produit qui ne se rince pas, aux niveaux 2 et 3 : « Et comme ce produit ne se rince pas, la peau reste plus longtemps en contact avec ses ingrédients. » Le seul parfum a sa phrase : sa composition exacte n'est pas déclarée. Cette fin serait fausse pour un produit rincé. À relire par le toxicologue. (fichier de PR-3.9, sujet 16, qui porte le tableau des phrases ; repère PR39-D16 ; entrées liées : `D-104`, `D-302`, `T-609`, `T-604`, `O-74`)
 
 **Les phrases, telles qu'elles sont sur les écrans le 02/01/2027**
 
@@ -437,7 +440,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 ### Sujet 18 · La liste des ingrédients et son panneau
 
-**Action** : nouvelle entrée ; annotations de `D-112`, `D-53`, `T-549`, `T-528`, `D-278` et `D-894`.
+**Action** : nouvelle entrée ; annotations de `D-112`, `D-53`, `T-549`, `T-528`, `D-278`, `D-894`, `D-924` et `D-925`.
 - Inscrites : 19 ; 26 ; 188 ; 189 ; 221 ; 304 ; 313 ; 316
 - Remplacées : 27 (étiquette « Signalé », par 188)
 - Sans effet au registre : 14 (règle de construction du prototype) ; 331 (mécanisme du prototype) ; 340 (le produit d'exemple : le parfum fixe le niveau sur la grossesse)
@@ -451,6 +454,8 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-528` : — ⚠ **08/12** : précision : spécifiée au prototype : « L'incidence de cet ingrédient sur le verdict reste limitée, car ce produit se rince. », sur l'ingrédient signalé d'un produit rincé, les deux lignes ; déclencheur à soumettre au toxicologue ([PR39-D18]). (fichier de PR-3.9, sujet 18)
 - `D-278` : — ⚠ **02/01** : application : un texte par route au panneau de la ligne allaitement, avec l'état de chacune ; les routes s'appellent « Pendant la tétée, par le lait maternel » et « Pendant la tétée, par la bouche » (porteuse, 01/01 : « Mettre partout ») ([PR39-D18]). (fichier de PR-3.9, sujet 18)
 - `D-894` : — ⚠ **02/01** : correction : CT-1.4 a une trace écrite, du 08/12, au dépôt du prototype : sa spécification et les décisions de séance 313 et 316. (fichier de PR-3.9, sujet 18)
+- `D-924` : — ⚠ **24/12** : application : « Contient du parfum » reporté au lexique et aux écrans du prototype. (fichier de PR-3.9, sujet 18)
+- `D-925` : — ⚠ **24/12** : application : les deux corrections sont reportées au prototype. (fichier de PR-3.9, sujet 18)
 
 **À savoir**
 - **L'accord sur le panneau** repose sur deux choses : « met à jour » sous une proposition qui annonçait l'extension à tous les panneaux, et ta question du 02/01 à la session principale. Tu as aussi retouché l'écran d'exemple. Les mots du panneau restent une Proposition ; le toxicologue doit les relire.
@@ -508,7 +513,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Inscrites : 168 ; 170 ; 174 ; 175 (fiches grossesse : candidates) ; 183 ; 203 (le rappel sur chaque fiche : retiré de « Crevasses » le 29/12) ; 216 ; 227 ; 228 ; 229 (déjà au registre : `D-274`, `D-339`) ; 243 (déjà au registre : `T-638`) ; 256 ; 266 (déjà au registre : `D-354`) ; 325
 - Remplacées : 155 (page à sections, par 174) ; 167 (trois formes du renvoi, par 216)
 
-> **Fiches « Crevasses » et « Toilette des seins » : textes réécrits, et ce qui y mène depuis le verdict** (porteuse, 17/10 ; 30/10 ; 29/12 : « oui, note-la » et « Ok. » ; 01/01 : « pas clair c'est quoi fiche ? reformule », puis « ok ») — Le renvoi est un petit rond sur la photo, avec une bulle la première fois et une case : « Lire les recommandations ». « Crevasses » s'ouvre depuis un soin du mamelon, si son verdict n'est pas vert, est incomplet, ou porte une mention, parfum compris. « Toilette des seins » s'ouvre depuis un nettoyant de niveau 1 ou 2. Textes à relire par le toxicologue. (fichier de PR-3.9, sujet 20 ; repère PR39-D20 ; entrées liées : `D-214`, `D-339`, `D-274`, `O-65`, `T-605`)
+> **Fiches « Crevasses » et « Toilette des seins » : textes réécrits, et ce qui y mène depuis le verdict** (porteuse, 17/10 ; 30/10 ; 29/12 : « oui, note-la » et « Ok. » ; 01/01 : « pas clair c'est quoi fiche ? reformule », puis « ok ») — Le renvoi est un petit rond sur la photo, avec une bulle la première fois ; son panneau propose « Lire les recommandations ». « Crevasses » s'ouvre depuis un soin du mamelon, si son verdict n'est pas vert, est incomplet, ou porte une mention, parfum compris. « Toilette des seins » s'ouvre depuis un nettoyant de niveau 1 ou 2. Textes à relire par le toxicologue. (fichier de PR-3.9, sujet 20 ; repère PR39-D20 ; entrées liées : `D-214`, `D-339`, `D-274`, `O-65`, `T-605`)
 
 **Annotations**
 - `D-214` : — ⚠ **02/11** : précision : étape 7 : règle du prototype tranchée par la porteuse le 17/10, appliquée le 02/11 (« ok ») : une condition compte comme une mention ; un soin vert et parfumé reçoit donc le renvoi « Crevasses » ; l'élément ② seul ne le déclenche pas ([PR39-D20]). (fichier de PR-3.9, sujet 20)
@@ -551,7 +556,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 **Action** : nouvelle entrée ; annotation de `D-282`.
 - Inscrites : 108 ; 109 ; 110 ; 111 ; 121 ; 135 (déjà au registre : `T-224`) ; 153 (déjà au registre : `D-282`) ; 154 (déjà au registre : `D-282`) ; 200 ; 240
 
-> **Produit réévalué ou maintenant évalué : une alerte à l'ouverture, une étiquette, un encadré vu une fois** (porteuse, 08 et 14/10 ; 02/11 : « on garde la 1 ») — À l'ouverture, un bandeau neutre qui ne bloque pas le scan, avec « Voir l'historique ». Dans l'historique, l'étiquette « Réévalué » ou « Maintenant évalué » jusqu'à l'ouverture du produit. Sur le verdict de la ligne qui a changé, l'encadré « Ce produit a été réévalué. », à la première ouverture, puis plus jamais. Ni ancien niveau, ni date, ni cause. La comparaison se fait sur le téléphone. (fichier de PR-3.9, sujet 22 ; repère PR39-D22 ; entrées liées : `D-282`, `D-114`, `D-52`, `T-452`)
+> **Produit réévalué ou maintenant évalué : une alerte à l'ouverture, une étiquette, un encadré vu une fois** (porteuse, 08 et 14/10 ; 02/11 : « on garde la 1 ») — À l'ouverture, un bandeau bleu d'information qui ne bloque pas le scan, avec « Voir l'historique ». Dans l'historique, l'étiquette « Réévalué » ou « Maintenant évalué » jusqu'à l'ouverture du produit. Sur le verdict de la ligne qui a changé, l'encadré « Ce produit a été réévalué. », à la première ouverture, puis plus jamais. Ni ancien niveau, ni date, ni cause. La comparaison se fait sur le téléphone. (fichier de PR-3.9, sujet 22 ; repère PR39-D22 ; entrées liées : `D-282`, `D-114`, `D-52`, `T-452`)
 
 **Annotations**
 - `D-282` : — ⚠ **02/11** : précision : l'encadré paraît à la première ouverture du verdict après la réévaluation, puis plus jamais ; aux niveaux 3 et 4, il porte le lien « J'ai déjà utilisé ce produit » ([PR39-D22], [PR39-D21]). (fichier de PR-3.9, sujet 22)
@@ -569,7 +574,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 ### Sujet 23 · Les écrans sans évaluation
 
-**Action** : nouvelle entrée ; annotations de `D-112`, `D-113`, `T-512`, `T-511`, `T-130`, `T-242`. Les écrans de pause, du premier catalogue et de la première ouverture sans réseau sont dans la note de PR-3.14 (`EA-D1`, `EA-D2`, `EA-D10`, `EA-D21`) : renvoi.
+**Action** : nouvelle entrée ; annotations de `D-112`, `D-113`, `T-512`, `T-511`, `T-130`, `T-242`, `D-1192`. Les écrans de pause, du premier catalogue et de la première ouverture sans réseau sont dans la note de PR-3.14 (`EA-D1`, `EA-D2`, `EA-D10`, `EA-D21`) : renvoi.
 - Inscrites : 40 ; 41 ; 42 ; 46 ; 53 ; 60 ; 61 ; 63 ; 67 ; 112 ; 160 ; 195 ; 223 ; 254
 - Remplacées : 43 (phrase du premier scan : jamais écrite) ; 45 (par 60) ; 54 (écran de pause, par `EA-D1`) ; 55 (texte de la pause, par `EA-D1`) ; 57 (source indisponible, sans objet) ; 58 (bouton « Actualiser », par 195) ; 62 (source externe, sans objet) ; 196 (« Non reconnu », par « Inconnu de Ficolia ») ; 319 (phrase de la porteuse, réécrite le 01/01)
 - Sans effet au registre : 324 (planches hors du plan)
@@ -598,6 +603,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-511` : — ⚠ **01/01** : précision : l'affichage dit « Verdict à mettre à jour », et non « verdict à actualiser » ; aucun bouton, la mise à jour se fait seule ([PR39-D23]). (fichier de PR-3.9, sujet 23)
 - `T-130` : — ⚠ **01/01** : précision : décision en attente (porteuse, 21 h 45 : « à inscrire comme déciosn en attente ») : après combien de secondes un scan lent est mis en attente ; à fixer avant le développement ([PR39-D23]). (fichier de PR-3.9, sujet 23)
 - `T-242` : — ⚠ **01/01** : précision : décision en attente, même message : à partir de quel âge un verdict n'est plus affiché ; avec le toxicologue ; si ce seuil disparaît (`D-502`), l'écran « Verdict à mettre à jour » disparaît aussi ([PR39-D23]). (fichier de PR-3.9, sujet 23)
+- `D-1192` : — ⚠ **25/12** : application : l'écran d'attente du premier catalogue est au prototype (porteuse : « Ajouter au canevas »), en deux états ; textes en proposition ([PR39-D23]). (fichier de PR-3.9, sujet 23)
 
 **À savoir**
 - « encore », dans « n'a pas encore évalué », annonce une évaluation à venir : point d'attention connu (`T-81`), ton texte du 07/10, confirmé le 12/10.
@@ -647,7 +653,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 **Annotations**
 - `D-410` : — ⚠ **02/12** : application : option confirmée par la porteuse (« oui ») ; écran du coffret prototypé ; ces produits paraissent dans la recherche par nom ; la frontière avec un kit est `TE28-D34` ([PR39-D26]). (fichier de PR-3.9, sujet 26)
 - `D-367` : — ⚠ **01/01** : précision : texte des versions multiples : « Ce produit existe en plusieurs versions. Nos verdicts portent sur la plus récente que nous connaissons. Si la liste d'ingrédients de votre emballage est différente, ils ne valent pas pour votre produit. » ([PR39-D26]). (fichier de PR-3.9, sujet 26)
-- `D-347` : — ⚠ **25/11** : précision : l'écran dit « que nous connaissons » ; « en France » ne s'ajoute que si c'est vrai dans les faits (porteuse) ([PR39-D26]). (fichier de PR-3.9, sujet 26)
+- `D-347` : — ⚠ **25/11** : précision : l'écran dit « que nous connaissons » ; « en France » ne s'ajoute que si c'est vrai dans les faits (porteuse : « à ajouter si c'est factuellement vrai ») ([PR39-D26]). (fichier de PR-3.9, sujet 26)
 
 **À savoir**
 - Ton « ok » du 01/01 sur les versions portait sur une phrase un peu plus longue ; celle des écrans a le même sens (dit dans le fil).
@@ -673,7 +679,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 ### Sujet 28 · La contribution par photo
 
 **Action** : nouvelle entrée ; annotations de `D-797`, `D-1071`, `D-1073`, `D-1109` et `T-81`.
-- Inscrites : 59 (en partie) ; 65 ; 66 ; 86 (déjà au registre : `D-334`) ; 97 (dix planches, treize depuis) ; 98 ; 102 ; 115 ; 116 ; 337 (partie b)
+- Inscrites : 59 (en partie) ; 65 ; 66 ; 86 (déjà au registre : `D-334`) ; 97 (dix planches, treize depuis) ; 98 ; 102 ; 115 ; 116 ; 337 (partie b, raccourcie le 29/12)
 - Remplacées : 64 (bouton second, par 81) ; 99 (conseil sur la liste, réécrit le 01/01) ; 100 (courriel, retiré : `D-1071`) ; 101 (code-barres non photographié, par `D-1073`) ; 103 (écran du courriel, retiré : `D-1071`) ; 152 (« vérifiée » : phrase réécrite par 337)
 
 > **Contribution par photo : ce que dit chaque écran, sans verdict ni promesse** (porteuse, 07/10 ; 28/12 : « ok », au retrait de l'e-mail ; 01/01 : « Lots 1 et 2 validés », « Mettre Face avant ») — Face avant, liste, et le code-barres s'il ne se voit pas ; prise de vue ou photos du téléphone. Avant : « Ficolia ne donne pas de verdict à partir de ces photos. » Au moment d'envoyer : « En envoyant vos photos, vous acceptez que Ficolia les utilise. » L'usage détaillé et la photo d'emballage gardée passent à la politique de confidentialité. Plus aucun e-mail. À relire par l'avocat. (fichier de PR-3.9, sujet 28 ; repère PR39-D28 ; entrées liées : `D-334`, `D-1071`, `D-1073`, `T-5`, `T-81`)
@@ -683,7 +689,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `D-1071` : — ⚠ **28/12** : application : l'e-mail de la contribution est retiré du prototype ; entre le 24 et le 28/12, des textes d'e-mail avaient été validés par erreur, faute d'avoir vu cette décision ([PR39-D28]). (fichier de PR-3.9, sujet 28)
 - `D-1073` : — ⚠ **28/12** : application : étape « Code-barres » et écran « Ce n'est pas le même code. » au prototype, pour un produit ajouté seulement ([PR39-D28]). (fichier de PR-3.9, sujet 28)
 - `D-1109` : — ⚠ **24/12** : correction : « Photos à reprendre » est dessiné au prototype depuis le 24/12 (porteuse : « on le fait maintenant ») : alerte à l'ouverture, étiquette dans l'historique, « Reprendre les photos » et « Retirer ce rappel » ([PR39-D28]). (fichier de PR-3.9, sujet 28)
-- `T-81` : — ⚠ **01/01** : précision : au prototype, plus rien n'annonce une publication, sauf « Ajouter ce produit » et « n'a pas encore évalué », gardés par la porteuse ([PR39-D28]). (fichier de PR-3.9, sujet 28)
+- `T-81` : — ⚠ **01/01** : précision : au prototype, aucun texte ne promet une publication ; « Ajouter ce produit » et « n'a pas encore évalué » peuvent se lire ainsi, gardés par la porteuse ([PR39-D28]). (fichier de PR-3.9, sujet 28)
 
 **À savoir**
 - Les deux consignes : « Photographiez en entier la face avant du produit. » (tes mots) ; « Photographiez de près toute la liste. Si besoin, prenez plusieurs photos qui se chevauchent. » (début : tes mots ; fin : Proposition, close sans autre retour).
@@ -697,9 +703,9 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 ### Sujet 29 · Signaler une erreur
 
 **Action** : nouvelle entrée ; annotations de `D-55`, `D-114`, `T-510`, `T-101` et `T-100`.
-- Inscrites : 9 ; 69 ; 72 ; 73 ; 76 (en partie) ; 84 ; 85 ; 87 ; 92 (en partie) ; 93 ; 94 ; 95 ; 105 ; 117 ; 118 ; 119 ; 198 ; 205 (mots changés le 01/01) ; 332 (par le sujet)
-- Remplacées : 74 (« liste INCI », par 307) ; 75 (par 82, 83, 89, 91) ; 77 (par 119) ; 82 (encadré, retiré le 01/01) ; 83 (encadré bleu, retiré le 01/01) ; 88 (le « i » de l'encadré, retiré) ; 89 (phrase de l'encadré, retirée) ; 90 (bon produit : nom et marque obligatoires, par 198) ; 104 (facultatifs, par 198)
-- Sans effet au registre : 330 (mécanisme du prototype)
+- Inscrites : 9 ; 69 ; 72 ; 73 ; 76 (en partie) ; 85 ; 87 ; 92 (en partie) ; 93 ; 94 ; 95 ; 105 ; 117 ; 118 ; 198 ; 205 (mots changés le 01/01) ; 332 (par le sujet)
+- Remplacées : 74 (« liste INCI », par 307) ; 75 (par 82, 83, 89, 91) ; 77 (par 119) ; 82 (encadré, retiré le 01/01) ; 83 (encadré bleu, retiré le 01/01) ; 88 (le « i » de l'encadré, retiré) ; 89 (phrase de l'encadré, retirée) ; 90 (bon produit : nom et marque obligatoires, par 198) ; 104 (facultatifs, par 198) ; 119 (phrase d'aide retirée : une autre la remplace le 29/12)
+- Sans effet au registre : 84 (une planche par état) ; 330 (mécanisme du prototype)
 
 > **Signaler une erreur : six objets, un message facultatif, aucune adresse demandée** (porteuse, 07 et 29/10 ; 29/12 : « La première phrase seulement. » ; 01/01 : « Lots 1 et 2 validés », « Après l'envoi ») — Aucune réponse individuelle, et c'est dit après l'envoi, si un message a été écrit. Sous le champ : les messages ne sont pas lus dans l'immédiat. Un écran d'un seul tenant ; sous « Envoyer », « Numéros d'urgence » et « Vos données et vos droits ». Le produit mal reconnu demande son nom et sa marque. L'usage et la durée ne sont plus écrits à l'écran : écart à `D-114` (C4). À relire par l'avocat. (fichier de PR-3.9, sujet 29 ; repère PR39-D29 ; entrées liées : `D-55`, `D-114`, `T-510`)
 
@@ -763,7 +769,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 ### Sujet 32 · L'historique et « Vos envois »
 
 **Action** : nouvelle entrée ; annotations de `D-54`, `D-52`, `D-114`, `D-1075`. « Vos envois » est décidé dans la note de PR-3.14 (`EA-D5`, `EA-D6`) et dans celle de JU-7.9 (`JU79-D8`) : renvoi.
-- Inscrites : 106 ; 107 ; 120 ; 134
+- Inscrites : 106 ; 107 ; 120 ; 134 (confirme 120)
 
 > **Historique : l'identité du produit, son état s'il y en a un, jamais le verdict ; « Vos envois » en tête** (porteuse, 08/10 ; 29/12 : « ok pour a » ; 01/01 : « je préfère b mais l'icone fait cheap / le mesage en bas d'caran est très confus on ne met rien ») — Y entrent les produits ouverts après un scan, une saisie ou une recherche, les scans en attente et les codes inconnus. Étiquettes : « Pas encore évalué », « Réévalué », « Maintenant évalué », « Photos envoyées », « Photos à reprendre ». L'historique ne parle plus de sa copie. Un envoi se retire depuis « Vos envois », avec confirmation et un lien vers la politique. (fichier de PR-3.9, sujet 32 ; repère PR39-D32 ; entrées liées : `D-54`, `D-52`, `D-114`, `D-1075`)
 
@@ -785,7 +791,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Inscrites : 114 ; 208
 - Sans effet au registre : 127 (place des planches)
 
-> **Réglages : une ou deux phrases par réglage, le reste à la politique de confidentialité** (porteuse, 08/10 ; 24/12 : « pour l'instant laisser actif, à modifier sur réponse des avocats » ; 29/12 : « Toute la page en court » ; 01/01 : « Lot 3 et canevas, oui ») — Alertes de l'historique ; copie de l'historique, allumée au départ ; effacer l'historique ; chiffres d'utilisation, actifs au départ ; rapport en cas d'erreur, éteint au départ ; caméra ; « Vos données ». Les deux derniers envois disent « Vos produits n'y figurent pas. » : vrai seulement si le code retire le produit du rapport. À relire par l'avocat. (fichier de PR-3.9, sujet 33 ; repère PR39-D33 ; entrées liées : `D-438`, `D-439`, `D-627`, `D-1187`)
+> **Réglages : une ou deux phrases par réglage, le reste à la politique de confidentialité** (porteuse, 08/10 ; 24/12 : « pour l'instant laisser actif, à modifier sur réponse des avocats » ; 29/12 : « Toute la page en court » ; 01/01 : « Lot 3 et canevas, oui ») — Alertes de l'historique ; copie de l'historique, allumée au départ ; effacer l'historique ; chiffres d'utilisation, actifs au départ ; rapport en cas d'erreur, éteint au départ ; caméra ; « Vos données ». Les chiffres et le rapport disent « Vos produits n'y figurent pas. » : vrai seulement si le code retire le produit du rapport. À relire par l'avocat. (fichier de PR-3.9, sujet 33 ; repère PR39-D33 ; entrées liées : `D-438`, `D-439`, `D-627`, `D-1187`)
 
 **Annotations**
 - `D-438` : — ⚠ **01/01** : application : interrupteur « Partager des chiffres d'utilisation », actif au départ jusqu'à la réponse de l'avocat : « Par exemple, le nombre de scans, pour repérer ce qui marche mal. Vos produits n'y figurent pas. » ([PR39-D33]). (fichier de PR-3.9, sujet 33)
@@ -853,7 +859,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Inscrites : 137 ; 179 ; 323
 - Remplacées : 199 (figue sur « C'est noté » : écran de l'e-mail retiré)
 
-> **Animations : jouées une fois, image fixe ensuite, jamais si le téléphone les réduit** (porteuse, 13 et 17/10 ; 09/12 : « ok », lu comme un oui aux quatre propositions, lecture de Claude) — Lues sans son ; la dernière image reste. Connexion, produit inconnu, service indisponible : la première fois de la séance seulement. Délai de connexion : rien pendant une seconde, un tour, puis l'image fixe. Aux lancements suivants, un écran de démarrage fixe. Image fixe parlante avec « réduire les animations » ou l'économie d'énergie. Aucune figue hors des six états du récit. (fichier de PR-3.9, sujet 36 ; repère PR39-D36 ; entrées liées : `T-388`)
+> **Animations : jouées une fois, image fixe ensuite, jamais si le téléphone les réduit** (porteuse, 13 et 17/10 ; 09/12 : « ok », lu comme un oui aux quatre propositions, lecture de Claude) — Lues sans son ; la dernière image reste. Connexion, produit inconnu, service indisponible : la première fois de la séance seulement. Délai de connexion : rien pendant une seconde, un tour, puis l'image fixe. Aux lancements suivants, un écran de démarrage fixe. Image fixe parlante avec « réduire les animations » ou l'économie d'énergie. Pas d'animation de figue hors des six états du récit. (fichier de PR-3.9, sujet 36 ; repère PR39-D36 ; entrées liées : `T-388`)
 
 **À savoir**
 - **Deux idées en attente** pour la recherche avant l'installation du catalogue : « j'aime bien les deux à traiter en session dédiée de design animation ». L'une serait une septième figue, hors du récit : écart à tracer si elle est retenue.
@@ -868,7 +874,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Sans effet au registre : 306 (calendrier) ; 310 (planning d'une soirée) ; 312 (parcours du test) ; 314 (crochets gardés) ; 317 (plein écran) ; 318 (contrôle d'avant séance) ; 326 (guide validé) ; 327 (séance des textes : date, tenue depuis le 28/12) ; 333 (tâche du guide) ; 334 (application de 313) ; 335 (date de la séance des textes) ; 336 (corrections du test)
 
 **Annotations**
-- `T-638` : — ⚠ **28/12** : précision : le lien vers « Toilette des seins » était dans la version du test hors cible, qui a eu lieu avant le 21/12 ; l'analyse du 28/12 ne tranche pas son adoption : il manque les grilles de séance. (fichier de PR-3.9, sujet 37)
+- `T-638` : — ⚠ **28/12** : précision : le lien vers « Toilette des seins » était dans la version du test hors cible, qui a eu lieu avant le 21/12 ; l'analyse du 28/12 n'en dit rien : il manque les grilles de séance ; l'adoption reste à décider. (fichier de PR-3.9, sujet 37)
 - `D-552` : — ⚠ **08/12** : précision : support du test hors cible : déjà dit à `D-958` ; mots de la porteuse, le 08/12 : « on reste en public, après les test on passe en privé ». (fichier de PR-3.9, sujet 37)
 
 **À savoir** : les suites du test sur les données (dépublication, suppression des réponses) sont déjà au registre et à toi.
@@ -985,16 +991,20 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 | `D-894` | 18 · 02/01 · correction |
 | `D-904` | 16 · 26/12 · précision |
 | `D-923` | 17 · 29/12 · correction |
+| `D-924` | 18 · 24/12 · application |
+| `D-925` | 18 · 24/12 · application |
 | `D-1022` | 17 · 01/01 · correction |
 | `D-1023` | 34 · 01/01 · application |
 | `D-1053` | 16 · 02/01 · correction |
 | `D-1071` | 28 · 28/12 · application |
 | `D-1073` | 28 · 28/12 · application |
 | `D-1075` | 32 · 01/01 · application |
+| `D-1077` | 8 · 28/12 · application |
 | `D-1079` | 8 · 28/12 · application |
 | `D-1109` | 28 · 24/12 · correction |
 | `D-1187` | 5 · 02/01 · application ; 33 · 01/01 · application |
 | `D-1189` | 5 · 02/01 · application |
+| `D-1192` | 23 · 25/12 · application |
 | `T-81` | 28 · 01/01 · précision |
 | `T-100` | 29 · 07/10 · précision |
 | `T-101` | 29 · 07/10 · précision |
