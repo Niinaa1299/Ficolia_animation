@@ -368,7 +368,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-541` : — ⚠ **02/01** : précision : à éprouver avec les libellés de [PR39-D15] ; les tests déjà faits portaient sur les anciens. (fichier de PR-3.9, sujet 15)
 
 **À savoir**
-- **Le point du niveau 1** : « Composition à signal faible » au-dessus de « Les ingrédients de ce produit sont sans effet nocif connu pour la grossesse. » Au même niveau, un produit rincé dit « Au moins un ingrédient de ce produit appelle l'attention. » : là, le nouveau libellé lève une contradiction. À voir avec le toxicologue.
+- **Le point du niveau 1** : « Composition à signal faible » au-dessus de « Les ingrédients de ce produit sont sans effet nocif connu pour la grossesse. » Au même niveau, un produit rincé dit « Au moins un ingrédient de ce produit appelle l'attention. » : là, le nouveau libellé lève une contradiction. Tu le gardes en connaissant ce point (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue.
 - L'état d'un ingrédient, « Aucun signal identifié » (`T-530`), ne change pas.
 
 **Sources** : note de reprise, §3, décision 25 ; branche `claude/libelles-couleurs`, « Libellés retenus » ; `A-FAIRE.md`, bloc du 01/01, 23 h 41 UTC. Remarque 2.
@@ -907,7 +907,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 ### Les points ouverts (une entrée `O-`)
 
-> **PR-3.9 : points ouverts du prototype au 02/01/2027** — O1 libellé du niveau 1 quand aucun ingrédient n'est signalé (toxicologue, porteuse) ; O2 `VERROU-4` : essai des couleurs avec des personnes daltoniennes (porteuse) ; O3 accroche, « Qui évalue », choix du nom : séance des textes (porteuse) ; O4 fond crème et cadres blancs du style A (porteuse) ; O5 raison du verdict d'une coloration, qui se rince (toxicologue) ; O6 phrase quand un autre ingrédient noté 1 accompagne le parfum (porteuse) ; O7 deux durées, `T-130` et `T-242` ; O8 limites éloignées des résultats, information avant l'envoi, place des numéros d'urgence, photo gardée (avocat) ; O9 phrase de fin de « Crevasses », validée par la porteuse, à relire et à poser sur la planche (toxicologue, sage-femme) ; O10 sources à trouver : savon, année et lien pour le parfum (toxicologue) ; O11 politique de confidentialité à écrire (`T-543`) ; O12 moment des bulles de l'historique et du menu (porteuse) ; O13 schémas et fiches grossesse, plus tard (porteuse) ; O14 proposer de reprendre en photo une liste trop ancienne (porteuse, 29/10 : « ok pour la remarque inci »). (fichier de PR-3.9, §6 ; repère PR39-O1 ; entrées liées : `T-130`, `T-242`, `T-543`, `D-274`)
+> **PR-3.9 : points ouverts du prototype au 02/01/2027** — O1 libellé du niveau 1 quand aucun ingrédient n'est signalé, gardé par la porteuse en attendant (toxicologue) ; O2 `VERROU-4` : essai des couleurs avec des personnes daltoniennes (porteuse) ; O3 accroche, « Qui évalue », choix du nom : séance des textes (porteuse) ; O4 fond crème et cadres blancs du style A (porteuse) ; O5 raison du verdict d'une coloration, qui se rince (toxicologue) ; O6 phrase quand un autre ingrédient noté 1 accompagne le parfum (porteuse) ; O7 deux durées, `T-130` et `T-242` ; O8 limites éloignées des résultats, information avant l'envoi, place des numéros d'urgence, photo gardée (avocat) ; O9 phrase de fin de « Crevasses », validée par la porteuse, à relire et à poser sur la planche (toxicologue, sage-femme) ; O10 sources à trouver : savon, année et lien pour le parfum (toxicologue) ; O11 politique de confidentialité à écrire (`T-543`) ; O12 moment des bulles de l'historique et du menu (porteuse) ; O13 schémas et fiches grossesse, plus tard (porteuse) ; O14 proposer de reprendre en photo une liste trop ancienne (porteuse, 29/10 : « ok pour la remarque inci »). (fichier de PR-3.9, §6 ; repère PR39-O1 ; entrées liées : `T-130`, `T-242`, `T-543`, `D-274`)
 
 ## 4 bis. Décisions des notes en attente, changées depuis
 
@@ -1063,7 +1063,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 **Une seule question à la fois.** Je te les pose dans la conversation, dans cet ordre. Aucune n'empêche de valider le reste.
 
 1. ~~« Crevasses » sans sa phrase obligatoire~~ : **réglé** le 02/01 (« Valider la phrase »), sujet 20.
-2. **Le libellé du niveau 1.** « Composition à signal faible » au-dessus de « sans effet nocif connu » : tu le gardes en attendant le toxicologue ?
+2. ~~Le libellé du niveau 1~~ : **réglé** (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue, sujet 15.
 3. **Ce que tu as fermé sans réponse** (liste dans `couverture.md`) : je l'inscris comme décidé, ou comme proposition de Claude mise en ligne ? La note dit aujourd'hui la seconde.
 4. **Les bulles « Historique » et « Menu »** : le 29/10 tu les voulais au retour dans l'application ; le 09/11 tu as dit « oui première fois », pour le prototype. Dans l'application : à la première ouverture ?
 5. **La phrase sur le changement de téléphone.** Tu l'as retirée de l'historique vide. Elle reste dans la bulle de l'historique : on la garde là ?
