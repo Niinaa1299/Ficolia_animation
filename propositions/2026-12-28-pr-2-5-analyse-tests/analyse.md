@@ -1,5 +1,7 @@
 # PR-2.5 : ce que disent les commentaires du test hors cible
 
+**Clos le 02/01/2027, sans les grilles de séance** (porteuse : « non pas les grilles, passe outre »). La limite du §1 reste : ce test ne dit pas si les phrases sont comprises.
+
 28/12/2026 · Claude · à lire pendant ta relecture du prototype. **Rien n'est modifié dans les planches.**
 
 ## 1. Ce que j'ai lu, et ce que cela permet de dire
