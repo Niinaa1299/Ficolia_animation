@@ -423,10 +423,10 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Inscrites : 176 (le « i », permanent)
 - Remplacées : 284 (volet de première alerte : prototypé, contenu changé) ; 322 (ligne « à rédiger » masquée, supprimée depuis) ; 329 (phrase du niveau 1 supprimée, volet changé)
 
-> **Le « i » du verdict mène à « Méthode », avec une phrase courte** (porteuse, 17/10 ; 02/01 : « ok on le garde : il servira à mener à méthode avec une phrase explicative courte ») — Sur les deux lignes et les quatre niveaux, un « i » à côté du libellé ouvre un volet : une phrase et le lien « Méthode ». Plus de liste des quatre niveaux, d'explication, de limite ni de « Ce n'est pas un avis médical. » : tout est à la page méthode. Pour une palette ou une coloration, le volet dit aussi d'où vient le niveau. Remplace l'option choisie le 01/01. (fichier de PR-3.9, sujet 17 ; repère PR39-D17 ; entrées liées : `D-114`, `D-369`, `D-923`, `D-1022`)
+> **Le « i » du verdict mène à « Méthode », avec une phrase courte** (porteuse, 17/10 ; 02/01 : « ok on le garde : il servira à mener à méthode avec une phrase explicative courte » ; « oui » à l'ouverture automatique) — Sur les deux lignes et les quatre niveaux, un « i » à côté du libellé ouvre un volet : une phrase et le lien « Méthode ». Il s'ouvre seul au premier verdict de niveau 3 ou 4. Le reste (quatre niveaux, limites, « Ce n'est pas un avis médical. ») est à la page méthode. Pour une palette ou une coloration, le volet dit aussi d'où vient le niveau. Remplace l'option choisie le 01/01. (fichier de PR-3.9, sujet 17 ; repère PR39-D17 ; entrées liées : `D-114`, `D-369`, `D-923`, `D-1022`)
 
 **Annotations**
-- `D-114` : — ⚠ **02/01** : correction : C6 : le volet ne porte plus qu'une phrase et le lien vers la méthode ; le texte propre à chaque niveau est abandonné ; le « i » rouvre le volet sur tous les niveaux ([PR39-D17]). (fichier de PR-3.9, sujet 17)
+- `D-114` : — ⚠ **02/01** : correction : C6 : le volet s'ouvre toujours seul au premier verdict de niveau 3 ou 4, mais ne porte plus qu'une phrase et le lien vers la méthode ; le texte propre à chaque niveau est abandonné ; le « i » rouvre le volet sur tous les niveaux ([PR39-D17]). (fichier de PR-3.9, sujet 17)
 - `D-369` : — ⚠ **02/01** : précision : le volet de première alerte est prototypé (porteuse, 21/11 : « erreur de ma part ») ; son contenu a changé depuis ([PR39-D17]) : à dire à l'avocat si la question lui est posée. (fichier de PR-3.9, sujet 17)
 - `D-923` : — ⚠ **29/12** : correction : « Ce n'est pas un avis médical. » quitte aussi le volet « i » (porteuse : « il faut laisser l'écran verdict léger et ne pas l'alourdir. on deplace en methode ») ; il reste à l'accueil et dans la page méthode ([PR39-D17]). (fichier de PR-3.9, sujet 17)
 - `D-1022` : — ⚠ **01/01** : correction : les trois limites ne sont plus près des résultats : celle du volet « i » passe à la méthode le 29/12, celles de l'écran « Ingrédients » le 01/01 ([PR39-D17], [PR39-D18]) ; l'avocat les voulait près des résultats : à lui dire. (fichier de PR-3.9, sujets 17 et 18)
@@ -435,7 +435,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 **À savoir**
 - **Trois titres se sont suivis.** Le titre du lot 5, « Pourquoi ce niveau dépend du produit », est refusé : « non j'aime pas, non seulement ca fait trop ia mais en plus c'est pas la fonction du i ».
 - **La phrase** : « Ce niveau est l'un des quatre que Ficolia utilise. Découvrez ce qu'ils veulent dire, et leurs limites. » Proposition de Claude ; la porteuse a répondu « ok » au volet réduit à cette phrase et à « Méthode » (02/01, 7 h 28). Lecture de Claude : la phrase est acceptée avec lui, comme texte provisoire.
-- **À trancher** : le volet s'ouvre-t-il encore seul au premier verdict de niveau 3 ou 4 ? (§6)
+- **L'ouverture automatique est gardée** (porteuse, 02/01, 7 h 31 : « oui » à « Aux niveaux 3 et 4, le volet du « i » doit-il encore s'ouvrir tout seul ? »). Claude conseillait l'inverse : le volet couvre le verdict et n'explique plus les niveaux lui-même.
 - Pas encore sur les écrans, qui montrent toujours les quatre niveaux.
 - Le 01/01 au soir, tu avais choisi un volet qui montre les quatre niveaux (« Partez sur l'option 1 ») : remplacé.
 - Le 29/12, à la précision demandée pour le niveau 4, tu as répondu qu'on n'ajoute rien (d'après la séance des textes). À dire à l'avocat, qui la demandait.
@@ -1069,7 +1069,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 
 1. ~~« Crevasses » sans sa phrase obligatoire~~ : **réglé** le 02/01 (« Valider la phrase »), sujet 20.
 2. ~~Le libellé du niveau 1~~ : **réglé** (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue, sujet 15.
-3. ~~Ce que tu avais fermé sans réponse~~ : **réglé** le 02/01 : neuf points validés, le « i » et « défavorable » changés (sujets 17 et 26). **Reste une suite** : le volet du « i » s'ouvre-t-il encore seul au premier verdict de niveau 3 ou 4 ?
+3. ~~Ce que tu avais fermé sans réponse~~ : **réglé** le 02/01 : neuf points validés, le « i » et « défavorable » changés (sujets 17 et 26). Le volet du « i » s'ouvre toujours seul au premier verdict de niveau 3 ou 4 (« oui », 02/01).
 4. **Les bulles « Historique » et « Menu »** : le 29/10 tu les voulais au retour dans l'application ; le 09/11 tu as dit « oui première fois », pour le prototype. Dans l'application : à la première ouverture ?
 5. **La phrase sur le changement de téléphone.** Tu l'as retirée de l'historique vide. Elle reste dans la bulle de l'historique : on la garde là ?
 

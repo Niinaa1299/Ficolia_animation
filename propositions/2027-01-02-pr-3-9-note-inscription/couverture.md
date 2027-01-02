@@ -419,6 +419,7 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P59 | 02/01 | « non non on ne retire pas la bulle du tuto de prise en main !! » | La bulle de l'échelle est gardée (session de PR-3.9) | 7, 11 |
 | P60 | 02/01 | « ok on le garde : il servira à mener à méthode avec une phrase explicative courte » | Le « i » gardé, réduit à une phrase et à « Méthode » (session de PR-3.9) | 17 |
 | P61 | 02/01 | « on garde le plus élevé au lieu de défavorable » | Phrase de la palette et de la coloration (session de PR-3.9) | 26 |
+| P62 | 02/01 | « oui » | Le volet du « i » s'ouvre toujours seul au premier verdict de niveau 3 ou 4 (session de PR-3.9) | 17 |
 
 ## 3. Les remarques de la relecture (01 et 02/01/2027)
 
