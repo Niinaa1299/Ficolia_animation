@@ -364,7 +364,7 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P04 | 23/12 | « pour l'instant on laisse tel quel » | La phrase « interdit » n'est pas changée (confirmé le 26/12) | 16 |
 | P05 | 24/12 | « vas y » | Trois limites près des résultats (retirées depuis, 29/12 et 01/01) | 17, 18 |
 | P06 | 24/12 | « on le fait maintenant » | « Photos à reprendre » dessiné ; annulation de l'e-mail (retirée depuis) | 28 |
-| P07 | 24/12 | « Mettre le lot 6 » | Changement de téléphone dit dans la bulle de l'historique (y reste) et l'historique vide (retiré le 01/01) ; renvoi « détresse » (remplacé par les numéros) | 33, 31 |
+| P07 | 24/12 | « Mettre le lot 6 » | Changement de téléphone dit dans la bulle de l'historique (retiré le 02/01, P64) et l'historique vide (retiré le 01/01) ; renvoi « détresse » (remplacé par les numéros) | 33, 31 |
 | P08 | 24/12 | « Ajouter l'avis » | Écran d'avis de service | 38 |
 | P09 | 24/12 | « j'aime pas du tout » | Liste collée sans signal : brouillon écarté | 13 |
 | P10 | 24/12 | « ok pour les 3 autres tu peux publier » | Évaluation suspendue ; durée de 6 mois (retirée avec l'e-mail) | 38, 28 |
@@ -421,6 +421,7 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P61 | 02/01 | « on garde le plus élevé au lieu de défavorable » | Phrase de la palette et de la coloration (session de PR-3.9) | 26 |
 | P62 | 02/01 | « oui » | Le volet du « i » s'ouvre toujours seul au premier verdict de niveau 3 ou 4 (session de PR-3.9) | 17 |
 | P63 | 02/01 | « À la première ouverture » | Bulles « Historique » et « Menu » dans l'application (session de PR-3.9) | 11 |
+| P64 | 02/01 | « on enleve » | Phrase sur le changement de téléphone retirée de la bulle de l'historique (session de PR-3.9) | 11, 33 |
 
 ## 3. Les remarques de la relecture (01 et 02/01/2027)
 

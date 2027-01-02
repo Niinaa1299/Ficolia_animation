@@ -284,6 +284,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Validé sur l'écran : la bulle du « i », placée dessous, en couleur (« parfait », 01/01) ; le voile gris des bulles (« ok », 01/01).
 - **Les bulles « Historique » et « Menu » paraissent à la première ouverture de leur écran**, dans l'application aussi (porteuse, 02/01, 7 h 33 : « À la première ouverture »). Remplace le retour dans l'application, retenu le 29/10 (193). Limite dite : sans ouvrir l'historique ou le menu, on ne voit jamais leur bulle.
 - S'y ajoute une bulle sur le renvoi « Crevasses » (sujet 20).
+- La bulle de l'historique ne garde que « Retrouvez ici les produits que vous avez consultés. » : la phrase sur le changement de téléphone est retirée le 02/01 (sujet 33).
 
 **Sources** : complément du 31/10, 186, 187, 193 ; §2 bis, 277, 279, 338 ; `propositions/2026-12-28-pr-2-5-corrections/LISEZ-MOI.md` ; remarques 4, 54 et 61.
 
@@ -802,13 +803,14 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `D-438` : — ⚠ **01/01** : application : interrupteur « Partager des chiffres d'utilisation », actif au départ jusqu'à la réponse de l'avocat : « Par exemple, le nombre de scans, pour repérer ce qui marche mal. Vos produits n'y figurent pas. » ([PR39-D33]). (fichier de PR-3.9, sujet 33)
 - `D-439` : — ⚠ **01/01** : précision : interrupteur à part, éteint au départ : « Si l'application s'arrête ou ne répond plus, Ficolia reçoit une description du problème. Vos produits n'y figurent pas. » ; exigence pour le code : retirer du rapport le code-barres, le nom du produit et le texte cherché ([PR39-D33]). (fichier de PR-3.9, sujet 33)
 - `D-627` : — ⚠ **01/01** : précision : 8 A : l'interrupteur reste allumé au départ (`EA-D12`) ; les réglages ne disent plus que la copie va sur le compte Google, seulement la politique de confidentialité (porteuse) : à dire à l'avocat ([PR39-D33]). (fichier de PR-3.9, sujet 33)
-- `D-780` : — ⚠ **01/01** : précision : « L'historique et ses alertes ne suivent pas toujours un changement de téléphone. » ne se lit plus que dans la bulle de prise en main de l'historique, vue une fois ; la porteuse l'a fait retirer de l'historique vide ([PR39-D32]) ; l'interrupteur ne commande que la copie (`EA-D11`). (fichier de PR-3.9, sujets 32 et 33)
+- `D-780` : — ⚠ **02/01** : correction : aucun écran ne dit plus que les alertes ne suivent pas toujours un changement de téléphone : la phrase est retirée de l'historique vide le 01/01, puis de la bulle de l'historique le 02/01 (porteuse : « on enleve ») ; le transfert direct reste ouvert, et l'interrupteur ne commande que la copie (`EA-D11`) ; à dire à l'avocat, et à vérifier dans l'analyse d'impact. (fichier de PR-3.9, sujets 11, 32 et 33)
 - `D-1187` : — ⚠ **01/01** : application : bloc « Vos données » : politique de confidentialité, « Vos envois », exercer ses droits, plainte à la CNIL ([PR39-D33]). (fichier de PR-3.9, sujet 33)
 
 **À savoir**
 - **Confirmés par toi** le 01/01 et le 02/01 : « Vos envois », la phrase avant d'effacer l'historique, celle du rapport d'erreur. « Vos produits n'y figurent pas. » dans les chiffres d'utilisation : validé le 02/01.
 - « Annuler » reste dans « Effacer l'historique ? », alors que ta règle veut un bouton qui dit son action (sujet 35).
 - Pas de retrait d'une seule ligne de l'historique au lancement (114).
+- **Écart à `D-780`** (décidée le 10/12 par Claude, sur ta délégation) : elle voulait que l'application le dise. Le 02/01, 7 h 34, tu retires la phrase : « on enleve ». Conséquence dite avant ta réponse : plus aucun écran ne prévient. **À trancher** : le dire dans la politique de confidentialité ? (§6)
 
 **Sources** : note de reprise, §3, 114, 127 ; complément du 31/10, 208 ; §2 bis, 285 ; journal, 24/12 ; note de PR-3.14, `EA-D11`, `EA-D12`, `EA-D16` à `EA-D18` ; remarques 34 à 40 ; planche `E5-Reglages`.
 
@@ -991,7 +993,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 | `D-555` | 10 · 01/01 · précision |
 | `D-560` | 10 · 26/12 · correction |
 | `D-627` | 33 · 01/01 · précision |
-| `D-780` | 33 · 01/01 · précision |
+| `D-780` | 33 · 02/01 · correction |
 | `D-797` | 28 · 28/12 · précision |
 | `D-894` | 18 · 02/01 · correction |
 | `D-904` | 16 · 26/12 · précision |
@@ -1071,7 +1073,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 2. ~~Le libellé du niveau 1~~ : **réglé** (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue, sujet 15.
 3. ~~Ce que tu avais fermé sans réponse~~ : **réglé** le 02/01 : neuf points validés, le « i » et « défavorable » changés (sujets 17 et 26). Le volet du « i » s'ouvre toujours seul au premier verdict de niveau 3 ou 4 (« oui », 02/01).
 4. ~~Les bulles « Historique » et « Menu »~~ : **réglé** le 02/01, à la première ouverture (sujet 11).
-5. **La phrase sur le changement de téléphone.** Tu l'as retirée de l'historique vide. Elle reste dans la bulle de l'historique : on la garde là ?
+5. ~~La phrase sur le changement de téléphone~~ : **retirée** le 02/01 de la bulle de l'historique. **Reste une suite** : la dire dans la politique de confidentialité (sujet 33) ?
 
 **Hors du registre, avec ton accord** : `design/tokens.json` et le brief (§5) gardent les anciennes couleurs de verdict.
 
