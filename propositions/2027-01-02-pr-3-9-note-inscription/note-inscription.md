@@ -432,7 +432,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **À savoir**
 - **Trois titres se sont suivis.** Le titre du lot 5, « Pourquoi ce niveau dépend du produit », est refusé : « non j'aime pas, non seulement ca fait trop ia mais en plus c'est pas la fonction du i ».
-- **En cours** : le 02/01, la porteuse demande si le « i » est encore d'actualité. Il est sur les écrans ; à trancher avant d'inscrire ce sujet.
+- **En cours** : le « i » est **gardé** (porteuse, 02/01 : « ok on le garde : il servira à mener à méthode avec une phrase explicative courte »). Restent à arrêter cette phrase, et si le volet montre encore les quatre niveaux. **Ne pas inscrire ce sujet avant.**
 - Ton choix porte sur l'option décrite dans le fil. Les mots « Les quatre niveaux » et « Ce produit » n'ont pas eu d'accord propre.
 - Le 29/12, à la précision demandée pour le niveau 4, tu as répondu qu'on n'ajoute rien (d'après la séance des textes). À dire à l'avocat, qui la demandait.
 - Que le type de produit compte aussi dans le niveau n'est plus dit qu'au lexique.
