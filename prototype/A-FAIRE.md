@@ -17,6 +17,12 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Corrigé pendant la passe** (54 écrans) : les bulles d'aide grandissent avec le texte ; « Photographier la liste d'ingrédients » sur toutes les copies ; deux libellés de lecteur d'écran.
 - **Reste** : « interdit dans les cosmétiques » (avocats) ; la bulle du « i », « pour comprendre ce niveau » (séance des textes) ; trois points pour le développement.
 - **Canevas** : version `1798872449-352d` (06 h 47 UTC), identique au dépôt.
+- **Ce qui reste pour clore le prototype, au 02/01** :
+  1. finir l'analyse du test hors cible (`PR-2.5`, `PR-2.6`) : il manque les cinq grilles de séance ;
+  2. la séance des textes : l'accroche (avec le choix du nom), « Qui évalue », la bulle du « i » ;
+  3. inscrire la note de `PR-3.9` au registre, dans la discussion de méthodologie ;
+  4. les relectures : avocat, toxicologue, sage-femme ;
+  5. tes coches dans la page « Planning Ficolia » : `PR-3.7`, `PR-3.8`, `PR-3.9`, `PR-3.10`.
 
 **Mise à jour du 02/01/2027, 06 h 38 UTC : décisions prises dans la session `PR-3.9`, appliquées** (`propositions/2027-01-02-decisions-pr-3-9/LISEZ-MOI.md`)
 - **La bulle de l'échelle revient** dans la prise en main (« non non on ne retire pas la bulle du tuto de prise en main !! ») : annule le lot 37 de la relecture. 196 écrans actifs.
