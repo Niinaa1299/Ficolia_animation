@@ -2,7 +2,7 @@
 
 Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien n'est inscrit**
 
-**Ce que c'est.** Les textes à faire entrer au registre pour toutes les décisions de séance du prototype : les numéros 1 à 340, et ce qui a été décidé depuis le 10/12/2026 sans numéro, jusqu'au 02/01/2027, 0 h 50 (heure de Paris). Pour chaque sujet : l'action, le texte mot pour mot, la source.
+**Ce que c'est.** Les textes à faire entrer au registre pour toutes les décisions de séance du prototype : les numéros 1 à 340, et ce qui a été décidé depuis le 10/12/2026 sans numéro, jusqu'au 02/01/2027, 0 h 50 (heure de Paris), plus tes réponses du même matin aux questions du §6. Pour chaque sujet : l'action, le texte mot pour mot, la source.
 
 **À toi** (`PR-3.10`) : valider, corriger ou écarter. L'inscription se fait ensuite dans la discussion de méthodologie, où se tient le registre.
 
@@ -654,7 +654,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 **Action** : nouvelle entrée ; annotations de `D-367`, `D-347` et `D-410`. La règle du produit à plusieurs listes est décidée ailleurs (`TE28-D19`, `TE28-D34`, `EA-D9`) : renvoi.
 - Inscrites : 267 ; 285 (trois parties : coffret ici ; compteurs, sujet 33 ; adresse rappelée, sujet 31)
 
-> **Coffret, palette, coloration, plusieurs versions : ce que montrent les écrans** (porteuse, 04/11 : « je préfère sur l'écran produit » ; 28/12 : « Ok pour le reste. » ; 01/01 : « adapte le vocabulaire au type de produit », « à supprimer ») — Coffret : pas de couleur d'ensemble, chaque produit a son verdict. Palette et coloration : le niveau de la liste la plus défavorable, puis une ligne par teinte ou par produit, sur les deux lignes ; le volet du « i » dit d'où vient le niveau. Plusieurs versions : un encadré bleu, sur l'écran produit seulement. Textes à relire par l'avocat. (fichier de PR-3.9, sujet 26 ; repère PR39-D26 ; entrées liées : `D-367`, `D-347`, `D-410`)
+> **Coffret, palette, coloration, plusieurs versions : ce que montrent les écrans** (porteuse, 04/11 : « je préfère sur l'écran produit » ; 28/12 : « Ok pour le reste. » ; 01/01 : « adapte le vocabulaire au type de produit », « à supprimer ») — Coffret : pas de couleur d'ensemble, chaque produit a son verdict. Palette et coloration : le niveau de la liste au niveau le plus élevé, puis une ligne par teinte ou par produit, sur les deux lignes ; le volet du « i » dit d'où vient le niveau. Plusieurs versions : un encadré bleu, sur l'écran produit seulement. Textes à relire par l'avocat. (fichier de PR-3.9, sujet 26 ; repère PR39-D26 ; entrées liées : `D-367`, `D-347`, `D-410`)
 
 **Annotations**
 - `D-410` : — ⚠ **02/12** : application : option confirmée par la porteuse (« oui ») ; écran du coffret prototypé ; ces produits paraissent dans la recherche par nom ; la frontière avec un kit est `TE28-D34` ([PR39-D26]). (fichier de PR-3.9, sujet 26)
@@ -1075,13 +1075,14 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 4. ~~Les bulles « Historique » et « Menu »~~ : **réglé** le 02/01, à la première ouverture (sujet 11).
 5. ~~La phrase sur le changement de téléphone~~ : **retirée** le 02/01 de la bulle de l'historique. La politique de confidentialité le dira (sujet 33).
 
-**Hors du registre, avec ton accord** : `design/tokens.json` et le brief (§5) gardent les anciennes couleurs de verdict.
+**Hors du registre, avec ton accord** : `design/tokens.json`, dans l'archive du brief, garde les anciennes couleurs de verdict. Le brief (§5) n'en donne aucune : il y renvoie (§4).
 
 ## 7. Limites de cette note
 
 - **L'annexe A du prototype** (177 lignes) n'est pas repassée sur la v7.2. Elle l'a été sur la v7.0 le 25/11 ; ses écarts sont repris ici, mais elle reste à valider (tâches 4.2 et 4.5 du suivi).
 - **Je n'ai pas lu le registre en entier.** Les 370 entrées citées par les sources existent toutes en v7.2 ; celles que j'annote ont été relues, les plus longues en partie. Une entrée qui touche une décision sans employer ses mots a pu m'échapper.
 - **Le canevas n'a pas été relu** : les textes viennent des planches du dépôt, que le suivi dit identiques au canevas. Le style A et toute décision prise après le 02/01/2027, 0 h 50, n'y sont pas.
+- **Les réponses du 02/01 au matin sont venues après les deux relectures.** Je les ai reportées et contrôlées moi-même ; aucun second lecteur ne les a relues (sujets 7, 11, 15, 17, 20, 26 et 33).
 - **Six notes attendent la v7.3.** Si l'une change avant l'inscription, mes renvois sont à revoir.
 - **Textes cités en entier seulement quand ils comptent.** Pour le reste, la planche ou le fichier nommé fait foi.
 - **Décisions 1 à 217** : le détail des choix remplacés n'est pas repris ; il est dans la note de reprise et son complément.
