@@ -115,3 +115,12 @@ Plus l'orange est clair, plus il se rapproche du vert en daltonisme. Après le c
 - **Laissé** : « Aucun signal identifié », l'état d'un ingrédient ; les définitions du lexique.
 - **Limites à faire relire** : au niveau 1, quand aucun ingrédient n'est signalé, le libellé annonce un signal « faible » et la phrase dit « sans effet nocif connu » ; au niveau 3, « élevé » côtoie « signalé par précaution » ; aucun test avec des personnes (`T-541`).
 - **À tracer, avec l'accord de la porteuse** : `D-103`, `O-22` (la question à la juriste portait sur « incompatible »). Non modifiés.
+
+### Le niveau 1, chemin par chemin (02/01, vérification de la séance des textes)
+
+Source : `propositions/2026-12-28-seance-textes/niveau-1-chemins.md`, branche `claude/seance-textes`. Elle porte sur l'ancien libellé. Avec « Composition à signal faible », d'après cette même lecture :
+- dès qu'un ingrédient est signalé (G1a', G1b, A1a', A1b, parfois A1c), le libellé ne contredit plus la situation ;
+- quand toutes les notes sont à 0 (G1a, A1a), c'est l'inverse : le libellé annonce un signal que la phrase « sans effet nocif connu » dément ;
+- inchangé par le libellé : sur G1a' et A1a' (ex. crème visage parfumée), la phrase affichée par défaut, « sans effet nocif connu », n'est pas vraie. Il manque une phrase : du ressort de la séance des textes et de la toxicologue.
+
+Limites : lecture d'après CT-1.1 v2, moteur non recalculé, chemins provisoires.
