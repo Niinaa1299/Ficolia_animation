@@ -415,18 +415,19 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P55 | 02/01 | « vérifie que tout le prototype est cohérent et que tu n'as introduit aucune erreur ou oubli » | Contrôle de cohérence, 39 planches corrigées | 1, 5, 34 |
 | P56 | 02/01 | « Valider la phrase » | Fin de la fiche « Crevasses » (session de PR-3.9) | 20 |
 | P57 | 02/01 | « Garder signal faible » | Libellé du niveau 1 gardé en attendant le toxicologue (session de PR-3.9) | 15 |
+| P58 | 02/01 | « le reste est validé » | Neuf corrections de la relecture, fermées sans réponse le 01/01 (session de PR-3.9) | 6, 12, 23, 26, 28, 29, 31, 33 |
 
 ## 3. Les remarques de la relecture (01 et 02/01/2027)
 
-Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/relecture-prototype`). **Clos sans autre retour** : elle a fermé sans y revenir ; ce n'est pas un accord mot pour mot.
+Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/relecture-prototype`). **À trancher** : fermée sans réponse le 01/01, et pas encore validée.
 
 | Remarque | Sujet | Statut |
 | --- | --- | --- |
 | 1 | 18 | choix, accord ou report |
 | 2 | 15 | choix, accord ou report |
-| 3 | 17 | **clos sans autre retour** |
+| 3 | 17 | **à trancher** |
 | 4 | 11 | choix, accord ou report |
-| 5 | 12, 6 | **clos sans autre retour** |
+| 5 | 12, 6 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 6 | 2 | choix, accord ou report |
 | 7 | 36 | choix, accord ou report |
 | 8 | 13 | choix, accord ou report |
@@ -438,9 +439,9 @@ Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/r
 | 14 | 13 | choix, accord ou report |
 | 15 | 23 | choix, accord ou report |
 | 16 | 23, 18 | choix, accord ou report |
-| 17 | 23, 18 | **clos sans autre retour** |
+| 17 | 23, 18 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 18 | 26 | choix, accord ou report |
-| 19 | 26 | **clos sans autre retour** |
+| 19 | 26 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 20 | 26 | choix, accord ou report |
 | 21 | 26 | choix, accord ou report |
 | 22 | 10 | choix, accord ou report |
@@ -448,16 +449,16 @@ Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/r
 | 24 | 29 | choix, accord ou report |
 | 25 | 28 | choix, accord ou report |
 | 26 | 28 | choix, accord ou report |
-| 27 | 29 | **clos sans autre retour** |
+| 27 | 29 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 28 | 28 | choix, accord ou report |
 | 29 | 28 | choix, accord ou report |
-| 30 | 28 | **clos sans autre retour** |
+| 30 | 28 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 31 | 30 | choix, accord ou report |
-| 32 | 31, 29 | **clos sans autre retour** |
+| 32 | 31, 29 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 33 | 32 | choix, accord ou report |
 | 34 | 32 | choix, accord ou report |
 | 35 | 33 | choix, accord ou report |
-| 36 | 33 | **clos sans autre retour** |
+| 36 | 33 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 37 | 33 | choix, accord ou report |
 | 38 | 33 | choix, accord ou report |
 | 39 | 33 | choix, accord ou report |
@@ -472,15 +473,15 @@ Le texte de chaque remarque est dans le suivi de la relecture (branche `claude/r
 | 48 | 19 | choix, accord ou report |
 | 49 | 18 | choix, accord ou report |
 | 50 | 19 | choix, accord ou report |
-| 51 | 26 | **clos sans autre retour** |
-| 52 | 29, 31 | **clos sans autre retour** |
-| 53 | 29, 28 | lien validé (« OK »), le reste clos |
+| 51 | 26 | **à trancher** |
+| 52 | 29, 31 | validée dans la session de PR-3.9 (« le reste est validé ») |
+| 53 | 29, 28 | lien validé (« OK »), le reste validé ensuite |
 | 54 | 11 | choix, accord ou report |
 | 55 | 20 | choix, accord ou report |
 | 56 | 31 | choix, accord ou report |
 | 57 | 31 | choix, accord ou report |
 | 58 | 35 | choix, accord ou report |
-| 59 | 29, 31 | **clos sans autre retour** |
+| 59 | 29, 31 | validée dans la session de PR-3.9 (« le reste est validé ») |
 | 60 | 32 | choix, accord ou report |
 | 61 | 7, 11 | choix, accord ou report |
 

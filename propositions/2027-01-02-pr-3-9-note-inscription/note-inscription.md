@@ -17,7 +17,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - **Annotation** : à ajouter à la fin de l'entrée nommée. Sa date est celle de la décision la plus récente qu'elle porte (Proposition).
 - **Heures** : le suivi du prototype compte en UTC depuis le 29/12 ; je donne l'heure de Paris, une heure de plus. « jeu 2 », 23 h 34 UTC le 01/01, devient le 02/01 à 0 h 34. Avant le 29/12, je n'en donne pas.
 - **Tes mots** sont entre guillemets, fautes comprises. Ce que je déduis est marqué « lecture de Claude », ce que je propose « Proposition ».
-- **« Clos sans autre retour »** : dans ta relecture du 01/01, tu as fermé la remarque sans y revenir. **Ce n'est pas un accord mot pour mot** : je le dis chaque fois.
+- **« Clos sans autre retour »** : dans ta relecture du 01/01, tu as fermé la remarque sans y revenir. **Ce n'était pas un accord mot pour mot** : je te les ai reposées le 02/01, et tu en as validé neuf sur onze.
 - **« Le toxicologue », « l'avocat »** : les mots du registre. Aucun texte d'écran ci-dessous n'est définitif tant que ces relectures sont dues.
 - **Rien n'est inscrit deux fois.** Au moins six notes qui touchent le prototype attendent déjà la v7.3 : PR-3.14 (`EA-D1` à `EA-D28`), TE-2.12 suite et fin, TE-2.13, JU-7.9, JU-11.8, PI-11.6. Quand une décision y est, je renvoie à son repère. **Plusieurs ont changé depuis** : voir le §4 bis.
 
@@ -165,7 +165,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Inscrites : 8 ; 12 ; 38 ; 237 (déjà au registre : `T-636`, `T-558`)
 - Remplacées : 15 (quatre candidates : le tracé manuscrit est employé, la variante reste à choisir) ; 239 (la figue de « aucun résultat » est retirée le 01/01)
 
-> **Police d'interface Atkinson Hyperlegible Next ; le symbole seul hors de l'ouverture** (porteuse, 28/09 et 01/10 ; 01/01 : « c'est mieux mais ne force pas a jouter le logo coute que coute. fais un design joli et moderne ») — Une seule police pour l'interface. Règle du 28/09 : le logotype complet à l'accueil, le symbole seul ailleurs ; en pratique, le logotype ne paraît plus qu'à l'ouverture. Le symbole reste en filigrane sur la recherche vide. Il quitte « aucun résultat » : dessin sans figue, mis en ligne pour qu'elle juge, clos sans autre retour. (fichier de PR-3.9, sujet 6 ; repère PR39-D6 ; entrées liées : `T-558`, `D-115`, `T-636`)
+> **Police d'interface Atkinson Hyperlegible Next ; le symbole seul hors de l'ouverture** (porteuse, 28/09 et 01/10 ; 01/01 : « c'est mieux mais ne force pas a jouter le logo coute que coute. fais un design joli et moderne ») — Une seule police pour l'interface. Règle du 28/09 : le logotype complet à l'accueil, le symbole seul ailleurs ; en pratique, le logotype ne paraît plus qu'à l'ouverture. Le symbole reste en filigrane sur la recherche vide. Il quitte « aucun résultat » : dessin sans figue, validé le 02/01 (« le reste est validé »). (fichier de PR-3.9, sujet 6 ; repère PR39-D6 ; entrées liées : `T-558`, `D-115`, `T-636`)
 
 **Annotations**
 - `D-115` : — ⚠ **01/01** : précision : logo : logotype complet à l'ouverture seulement, symbole seul ailleurs, jamais près d'un verdict, sauf la figue de l'onglet « Menu » ([PR39-D6], [PR39-D3]). (fichier de PR-3.9, sujet 6)
@@ -296,7 +296,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - Remplacées : 30 (index de recherche : `D-368` et `TE28-D36`) ; 32 (deux sorties, par 194) ; 34 (réglage sans photo, sans suite) ; 35 (report aux étapes 3 et 5, clos par 113) ; 113 (un message sans connexion, par `EA-D3`) ; 133 (boutons retirés de l'écran « sans connexion », retiré lui-même) ; 147 (deux sorties gardées, par 194) ; 201 (phrase sans connexion, par `EA-D3`) ; 246 (champ grisé, par 251) ; 251 (message sans connexion, par `EA-D3`) ; 252 (planche dédiée, par `EA-D8`) ; 253 (figue grise, par `EA-D8`) ; 292 (encadré bleu, par `EA-D8`) ; 296 (recherche dans le catalogue, par `EA-D3`)
 - Sans effet au registre : 301 (publication)
 
-> **Recherche par nom : un champ, des résultats dès deux lettres, une invitation à scanner quand rien ne correspond** (porteuse, 06 et 29/10 ; 01/01 : « c'est mieux mais ne force pas a jouter le logo coute que coute. fais un design joli et moderne ») — Ni suggestions, ni recherches récentes ; champ à intitulé visible. « Aucun produit ne correspond à cette recherche » n'a pas de bouton : une phrase invite à scanner pour aider à ajouter le produit. Sans connexion, la recherche donne les mêmes résultats, depuis le catalogue du téléphone (`TE28-D36`, `EA-D3`). Nouveau dessin sans figue, animé une fois : clos sans autre retour. (fichier de PR-3.9, sujet 12 ; repère PR39-D12 ; entrées liées : `D-368`, `L-35`)
+> **Recherche par nom : un champ, des résultats dès deux lettres, une invitation à scanner quand rien ne correspond** (porteuse, 06 et 29/10 ; 01/01 : « c'est mieux mais ne force pas a jouter le logo coute que coute. fais un design joli et moderne ») — Ni suggestions, ni recherches récentes ; champ à intitulé visible. « Aucun produit ne correspond à cette recherche » n'a pas de bouton : une phrase invite à scanner pour aider à ajouter le produit. Sans connexion, la recherche donne les mêmes résultats, depuis le catalogue du téléphone (`TE28-D36`, `EA-D3`). Nouveau dessin sans figue, animé une fois, validé le 02/01. (fichier de PR-3.9, sujet 12 ; repère PR39-D12 ; entrées liées : `D-368`, `L-35`)
 
 **Annotations**
 - `L-35` : — ⚠ **29/12** : précision : hors réseau, la recherche par nom fonctionne pour les produits du catalogue, qui est sur le téléphone (`TE28-D36`, à inscrire par la note de TE-2.12) ; reste vrai pour un produit absent du catalogue. (fichier de PR-3.9, sujet 12)
@@ -432,6 +432,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **À savoir**
 - **Trois titres se sont suivis.** Le titre du lot 5, « Pourquoi ce niveau dépend du produit », est refusé : « non j'aime pas, non seulement ca fait trop ia mais en plus c'est pas la fonction du i ».
+- **En cours** : le 02/01, la porteuse demande si le « i » est encore d'actualité. Il est sur les écrans ; à trancher avant d'inscrire ce sujet.
 - Ton choix porte sur l'option décrite dans le fil. Les mots « Les quatre niveaux » et « Ce produit » n'ont pas eu d'accord propre.
 - Le 29/12, à la précision demandée pour le niveau 4, tu as répondu qu'on n'ajoute rien (d'après la séance des textes). À dire à l'avocat, qui la demandait.
 - Que le type de produit compte aussi dans le niveau n'est plus dit qu'au lexique.
@@ -607,7 +608,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **À savoir**
 - « encore », dans « n'a pas encore évalué », annonce une évaluation à venir : point d'attention connu (`T-81`), ton texte du 07/10, confirmé le 12/10.
-- « Les ingrédients ci-dessous ne sont pas évalués. » est validé pour le verdict trop ancien (« ok »), clos sans autre retour pour le type inconnu. Limite : pour un verdict trop ancien, ils l'ont été.
+- « Les ingrédients ci-dessous ne sont pas évalués. » est validé pour le verdict trop ancien (« ok »), validé par la porteuse le 02/01 (« le reste est validé ») pour le type inconnu. Limite : pour un verdict trop ancien, ils l'ont été.
 - « Ficolia fait une pause » et « Réseau trop faible » n'ont pas de texte pour un verdict trop ancien.
 - Plus aucun parcours ne mène aux écrans « type inconnu » depuis que la question du type est reportée.
 - La décision 46 est la réponse du prototype à `L-47`, en attendant l'avocat (295, point 11 : « oui »).
@@ -657,7 +658,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **À savoir**
 - Ton « ok » du 01/01 sur les versions portait sur une phrase un peu plus longue ; celle des écrans a le même sens (dit dans le fil).
-- « Ce niveau est celui de la crème colorante, le produit le plus défavorable des trois. » : clos sans autre retour.
+- **En cours** : la porteuse écarte le mot « défavorable » (02/01) dans « Ce niveau est celui de la crème colorante, le produit le plus défavorable des trois. » (et dans la phrase de la palette). Autre mot à choisir.
 - `D-410` est confirmée deux fois : ici le 02/12, et le 28/12 (`TE28-D34`), que la note de TE-2.12 prévoit aussi d'annoter. Une seule annotation suffit.
 
 **Sources** : §2 bis, 267, 285, 287, 288, 295 ; textes choisis, ligne 7 ; `ecarts.md`, §3, point 5 ; note de PR-3.14, `EA-D9`, `EA-D27` ; remarques 18 à 21 et 51.
@@ -692,7 +693,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-81` : — ⚠ **01/01** : précision : au prototype, aucun texte ne promet une publication ; « Ajouter ce produit » et « n'a pas encore évalué » peuvent se lire ainsi, gardés par la porteuse ([PR39-D28]). (fichier de PR-3.9, sujet 28)
 
 **À savoir**
-- Les deux consignes : « Photographiez en entier la face avant du produit. » (tes mots) ; « Photographiez de près toute la liste. Si besoin, prenez plusieurs photos qui se chevauchent. » (début : tes mots ; fin : Proposition, close sans autre retour).
+- Les deux consignes : « Photographiez en entier la face avant du produit. » (tes mots) ; « Photographiez de près toute la liste. Si besoin, prenez plusieurs photos qui se chevauchent. » (début : tes mots ; fin : Proposition, validée le 02/01).
 - **À dire à l'avocat** : avant l'envoi, un seul lien, « Vos données et vos droits », mène à l'information sur les photos.
 - La consigne de cadrage ne nomme pas les personnes (98) : à confirmer par l'avocat.
 - La forme de « Photos à reprendre » : tu voulais trancher sur le dessin. Aucune remarque dans ta relecture ; aucun accord exprès trouvé.
@@ -717,7 +718,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-100` : — ⚠ **07/10** : précision : réponse du prototype : « Il n'est pas dans cette liste », puis écrire le nom ou photographier la liste ([PR39-D29]). (fichier de PR-3.9, sujet 29)
 
 **À savoir**
-- **Clos sans autre retour** : la mise en page d'un seul tenant, la phrase sur les messages non lus (ce sont tes mots), la place des numéros sous le bouton. La place du lien sur les données, elle, est validée (« OK », 01/01, 22 h 16).
+- **Validés le 02/01** (« le reste est validé ») : la mise en page d'un seul tenant, la phrase sur les messages non lus (ce sont tes mots), la place des numéros sous le bouton. La place du lien sur les données, elle, est validée (« OK », 01/01, 22 h 16).
 - « Signaler une erreur » reste discret, sous la composition (9). « Ce que vous attendiez » propose un verdict plus sévère ou moins sévère (105).
 - Limite de la 198 : qui ne peut lire ni le nom ni la marque ne peut plus signaler cette erreur.
 - « Type de produit », puis « Choisissez la catégorie » : deux mots pour une chose, non harmonisés.
@@ -801,7 +802,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `D-1187` : — ⚠ **01/01** : application : bloc « Vos données » : politique de confidentialité, « Vos envois », exercer ses droits, plainte à la CNIL ([PR39-D33]). (fichier de PR-3.9, sujet 33)
 
 **À savoir**
-- **Confirmés par toi** le 01/01 et le 02/01 : « Vos envois », la phrase avant d'effacer l'historique, celle du rapport d'erreur. « Vos produits n'y figurent pas. » dans les chiffres d'utilisation : clos sans autre retour.
+- **Confirmés par toi** le 01/01 et le 02/01 : « Vos envois », la phrase avant d'effacer l'historique, celle du rapport d'erreur. « Vos produits n'y figurent pas. » dans les chiffres d'utilisation : validé le 02/01.
 - « Annuler » reste dans « Effacer l'historique ? », alors que ta règle veut un bouton qui dit son action (sujet 35).
 - Pas de retrait d'une seule ligne de l'historique au lancement (114).
 
@@ -903,7 +904,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 ### Les limites (une entrée `L-`)
 
-> **PR-3.9 : limites de l'inscription des décisions du prototype** (02/01) — L1 les textes d'écran sont provisoires : ni toxicologue, ni avocat, ni sage-femme ne les ont relus ; L2 « clos sans autre retour » n'est pas un accord mot pour mot ; L3 les décisions 190 à 192 ne sont connues que par un résumé ; L4 une planche porte tous les états d'un écran : un texte peut être dans le code sans s'afficher ; L5 daltonismes calculés, non testés ; L6 style A décidé, pas appliqué ; L7 ni téléphone réel, ni lecteur d'écran ; L8 heures d'avant le 29/12 non données. (fichier de PR-3.9, §7 ; repère PR39-L1)
+> **PR-3.9 : limites de l'inscription des décisions du prototype** (02/01) — L1 les textes d'écran sont provisoires : ni toxicologue, ni avocat, ni sage-femme ne les ont relus ; L2 neuf remarques closes sans réponse le 01/01 ont été validées en bloc, non une par une ; L3 les décisions 190 à 192 ne sont connues que par un résumé ; L4 une planche porte tous les états d'un écran : un texte peut être dans le code sans s'afficher ; L5 daltonismes calculés, non testés ; L6 style A décidé, pas appliqué ; L7 ni téléphone réel, ni lecteur d'écran ; L8 heures d'avant le 29/12 non données. (fichier de PR-3.9, §7 ; repère PR39-L1)
 
 ### Les points ouverts (une entrée `O-`)
 
@@ -1064,7 +1065,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 
 1. ~~« Crevasses » sans sa phrase obligatoire~~ : **réglé** le 02/01 (« Valider la phrase »), sujet 20.
 2. ~~Le libellé du niveau 1~~ : **réglé** (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue, sujet 15.
-3. **Ce que tu as fermé sans réponse** (liste dans `couverture.md`) : je l'inscris comme décidé, ou comme proposition de Claude mise en ligne ? La note dit aujourd'hui la seconde.
+3. **Ce que tu avais fermé sans réponse** : neuf points sur onze **validés** (02/01, 7 h 21 : « le reste est validé »). Restent le « i » du verdict (sujet 17) et le mot « défavorable » (sujet 26).
 4. **Les bulles « Historique » et « Menu »** : le 29/10 tu les voulais au retour dans l'application ; le 09/11 tu as dit « oui première fois », pour le prototype. Dans l'application : à la première ouverture ?
 5. **La phrase sur le changement de téléphone.** Tu l'as retirée de l'historique vide. Elle reste dans la bulle de l'historique : on la garde là ?
 
