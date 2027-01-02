@@ -12,14 +12,14 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
-**Mise à jour du 02/01/2027, 07 h UTC : décisions prises dans la session `PR-3.9`, appliquées** (`propositions/2027-01-02-decisions-pr-3-9/LISEZ-MOI.md`)
+**Mise à jour du 02/01/2027, 06 h 38 UTC : décisions prises dans la session `PR-3.9`, appliquées** (`propositions/2027-01-02-decisions-pr-3-9/LISEZ-MOI.md`)
 - **La bulle de l'échelle revient** dans la prise en main (« non non on ne retire pas la bulle du tuto de prise en main !! ») : annule le lot 37 de la relecture. 196 écrans actifs.
 - **Le volet du « i »** : une phrase, puis « Méthode » ; plus de liste des quatre niveaux. Il s'ouvre toujours seul au premier niveau 3 ou 4 (« oui »). **Titre à valider par toi** : « À propos de ce niveau » (Proposition).
 - **« le plus élevé »** au lieu de « défavorable » : coloration et palette.
 - **Changement de téléphone** : la phrase quitte la bulle de l'historique (« on enleve ») ; **la politique de confidentialité devra le dire** (« Oui, dans la politique »), texte à écrire, à relire par l'avocat. Écart à `D-780`, à dire à l'avocat et à vérifier dans l'analyse d'impact.
 - **Bulles « Historique » et « Menu »** : « À la première ouverture », dans l'application aussi. C'est déjà le cas ici.
 - **Fiche « Crevasses »** : fin validée (« Valider la phrase »). À relire par la toxicologue et la sage-femme.
-- **Canevas** : version `VERSION_A_METTRE`, identique au dépôt.
+- **Canevas** : version `1798871912-c089` (06 h 38 UTC), identique au dépôt.
 
 **Mise à jour du 02/01/2027 : le style A est appliqué à tous les écrans du lancement** (`propositions/2027-01-02-style-a/LISEZ-MOI.md`)
 - « Appliquer le style A » (porteuse, session principale). 195 écrans actifs et la planche « Fondations ». « Après le lancement » et « Ecrans caducs » gardent l'ancien style (porteuse, 01/01 : pas maintenant).
