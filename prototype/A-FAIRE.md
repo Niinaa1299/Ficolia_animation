@@ -19,7 +19,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **À tracer au registre** : fond crème et cadres blancs, l'inverse du brief (§5) et de la séance des 27-28/09. La note de `PR-3.9` (sujet 4) dit encore que le style n'est pas appliqué.
 - **Limites** : ni vrai téléphone, ni lecteur d'écran ; coût du relief sur un téléphone modeste non mesuré ; à 200 %, les mots de la barre d'onglets ne doivent pas doubler (à régler au développement).
 - **Suite** : la seconde passe de `PR-3.7` (contrôle final), puis sa validation par toi (`PR-3.8`).
-- **Canevas** : version `VERSION_A_METTRE`, identique au dépôt.
+- **Canevas** : version `1798871539-e0db` (06 h 32 UTC), identique au dépôt.
 
 **Mise à jour du 01/01/2027, 23 h 50 UTC : contrôle de cohérence de tout le prototype** (`propositions/2027-01-02-controle-coherence/LISEZ-MOI.md`)
 - Demande : « vérifie que tout le prototype est cohérent et que tu n'as introduit aucune erreur ou oubli », puis « fais PR 3.9 en session dédiée avec double relecture avant de livrer » (porteuse, session principale).
