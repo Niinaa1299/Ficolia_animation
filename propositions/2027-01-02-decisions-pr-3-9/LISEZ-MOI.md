@@ -13,7 +13,7 @@ Transmises par cette session, puis vérifiées dans sa conversation avant d'êtr
 | … et la politique de confidentialité le dira | « Oui, dans la politique » (06 h 35) | une ligne entre crochets dans « La copie de l'historique », à rédiger avec l'avocat |
 | Les bulles « Historique » et « Menu » à la première ouverture | « À la première ouverture » (06 h 33) | rien à changer : c'est déjà le cas |
 
-**Proposition de Claude, à valider** : le titre du volet, « À propos de ce niveau ». L'ancien, « Les quatre niveaux », n'allait plus avec le contenu.
+**Le titre du volet**, « À propos de ce niveau » : proposé par Claude, gardé par la porteuse (« Garder ce titre », 02/01, session principale). L'ancien, « Les quatre niveaux », n'allait plus avec le contenu.
 
 **En plus** : la bulle de l'échelle suit maintenant l'échelle quand le texte grandit.
 

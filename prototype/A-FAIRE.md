@@ -14,7 +14,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 
 **Mise à jour du 02/01/2027, 06 h 38 UTC : décisions prises dans la session `PR-3.9`, appliquées** (`propositions/2027-01-02-decisions-pr-3-9/LISEZ-MOI.md`)
 - **La bulle de l'échelle revient** dans la prise en main (« non non on ne retire pas la bulle du tuto de prise en main !! ») : annule le lot 37 de la relecture. 196 écrans actifs.
-- **Le volet du « i »** : une phrase, puis « Méthode » ; plus de liste des quatre niveaux. Il s'ouvre toujours seul au premier niveau 3 ou 4 (« oui »). **Titre à valider par toi** : « À propos de ce niveau » (Proposition).
+- **Le volet du « i »** : une phrase, puis « Méthode » ; plus de liste des quatre niveaux. Il s'ouvre toujours seul au premier niveau 3 ou 4 (« oui »). Titre : « À propos de ce niveau » (« Garder ce titre », porteuse, 02/01, session principale).
 - **« le plus élevé »** au lieu de « défavorable » : coloration et palette.
 - **Changement de téléphone** : la phrase quitte la bulle de l'historique (« on enleve ») ; **la politique de confidentialité devra le dire** (« Oui, dans la politique »), texte à écrire, à relire par l'avocat. Écart à `D-780`, à dire à l'avocat et à vérifier dans l'analyse d'impact.
 - **Bulles « Historique » et « Menu »** : « À la première ouverture », dans l'application aussi. C'est déjà le cas ici.
