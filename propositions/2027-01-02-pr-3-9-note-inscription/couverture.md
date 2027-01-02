@@ -423,7 +423,8 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P63 | 02/01 | « À la première ouverture » | Bulles « Historique » et « Menu » dans l'application (session de PR-3.9) | 11 |
 | P64 | 02/01 | « on enleve » | Phrase sur le changement de téléphone retirée de la bulle de l'historique (session de PR-3.9) | 11, 33 |
 | P65 | 02/01 | « Oui, dans la politique » | Le changement de téléphone dit dans la politique de confidentialité, texte à écrire (session de PR-3.9) | 33 |
-| P66 | 02/01 | « Appliquer le style A » | Style A appliqué aux écrans du lancement (session principale, cité d'après le suivi) | 4, 3, 5 |
+| P66 | 02/01 | « Appliquer le style A » | Style A appliqué aux écrans du lancement (session principale) | 4, 3, 5 |
+| P67 | 02/01 | « Garder ce titre » | Titre du volet du « i » : « À propos de ce niveau » (session principale) | 17 |
 
 ## 3. Les remarques de la relecture (01 et 02/01/2027)
 
