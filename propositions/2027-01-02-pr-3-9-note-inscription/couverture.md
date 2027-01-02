@@ -202,7 +202,7 @@ Décisions 1 à 340 : 193 inscrite ; 51 sans effet au registre ; 97 remplacée o
 | 190 | Écran d'attente allaitement : réponse « a puis c » (fil ac01e1a4 : l'échelle manque sur cet écran) | 19 | remplacée ou révisée | écran d'attente, par 217 |
 | 191 | Ouverture et accueil en deux écrans : voir la colonne de droite | 9 | inscrite | — |
 | 192 | Au 2/2 de l'accueil, une seule limite : « Les verdicts sont établis pour une grossesse physiologique. » ; le reste ailleurs | 9 | inscrite | — |
-| 193 | Prise en main, révise la 187 : au premier verdict, la bulle pointe vers le « i » ; au deuxième verdict, une bulle sur l'échelle. Ordre des moments : … | 11 | inscrite | moments des deux derniers conseils à trancher |
+| 193 | Prise en main, révise la 187 : au premier verdict, la bulle pointe vers le « i » ; au deuxième verdict, une bulle sur l'échelle. Ordre des moments : … | 11 | inscrite | cinq moments ; « Historique » et « Menu » passent à la première ouverture |
 | 194 | Recherche, « Aucun résultat » : les deux boutons sont retirés ; une phrase invite à scanner le produit pour aider à l'ajouter, au réglage « … | 12 | inscrite | — |
 | 195 | Verdict à actualiser : le bouton « Actualiser » est retiré ; titre « Verdict non affiché pour l'instant » (proposition) ; phrase A | 23 | inscrite | — |
 | 196 | Les états du verdict sont reliés au parcours : scans simulés, écrans produit et listes propres à chaque état ; libellé « Non reconnu » | 23 | remplacée ou révisée | « Non reconnu », par « Inconnu de Ficolia » |
@@ -420,6 +420,7 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P60 | 02/01 | « ok on le garde : il servira à mener à méthode avec une phrase explicative courte » | Le « i » gardé, réduit à une phrase et à « Méthode » (session de PR-3.9) | 17 |
 | P61 | 02/01 | « on garde le plus élevé au lieu de défavorable » | Phrase de la palette et de la coloration (session de PR-3.9) | 26 |
 | P62 | 02/01 | « oui » | Le volet du « i » s'ouvre toujours seul au premier verdict de niveau 3 ou 4 (session de PR-3.9) | 17 |
+| P63 | 02/01 | « À la première ouverture » | Bulles « Historique » et « Menu » dans l'application (session de PR-3.9) | 11 |
 
 ## 3. Les remarques de la relecture (01 et 02/01/2027)
 

@@ -274,7 +274,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 ### Sujet 11 · La prise en main
 
 **Action** : nouvelle entrée ; aucune annotation (le registre n'a pas d'entrée sur la prise en main).
-- Inscrites : 181 ; 193 (moments des deux derniers conseils à trancher) ; 338
+- Inscrites : 181 ; 193 (cinq moments ; « Historique » et « Menu » passent à la première ouverture) ; 338
 - Remplacées : 186 (trois conseils, par 187) ; 187 (quatre conseils, par 193)
 - Sans effet au registre : 277 (parcours simulé du prototype) ; 279 (raccourci du prototype, révisé le 28/12)
 
@@ -282,7 +282,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 **À savoir**
 - Validé sur l'écran : la bulle du « i », placée dessous, en couleur (« parfait », 01/01) ; le voile gris des bulles (« ok », 01/01).
-- **À trancher au développement** : le moment des bulles « Historique » et « Menu ». Le 29/10, au retour dans l'application (193). Le 09/11, « oui première fois », mais la décision 279 dit ce raccourci limité au prototype. Le 28/12, « 2. ok » : la bulle paraît sur l'écran demandé. Le texte ci-dessus retient la première ouverture (lecture de Claude).
+- **Les bulles « Historique » et « Menu » paraissent à la première ouverture de leur écran**, dans l'application aussi (porteuse, 02/01, 7 h 33 : « À la première ouverture »). Remplace le retour dans l'application, retenu le 29/10 (193). Limite dite : sans ouvrir l'historique ou le menu, on ne voit jamais leur bulle.
 - S'y ajoute une bulle sur le renvoi « Crevasses » (sujet 20).
 
 **Sources** : complément du 31/10, 186, 187, 193 ; §2 bis, 277, 279, 338 ; `propositions/2026-12-28-pr-2-5-corrections/LISEZ-MOI.md` ; remarques 4, 54 et 61.
@@ -1070,7 +1070,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 1. ~~« Crevasses » sans sa phrase obligatoire~~ : **réglé** le 02/01 (« Valider la phrase »), sujet 20.
 2. ~~Le libellé du niveau 1~~ : **réglé** (02/01, 7 h 19 : « Garder signal faible »), en attendant le toxicologue, sujet 15.
 3. ~~Ce que tu avais fermé sans réponse~~ : **réglé** le 02/01 : neuf points validés, le « i » et « défavorable » changés (sujets 17 et 26). Le volet du « i » s'ouvre toujours seul au premier verdict de niveau 3 ou 4 (« oui », 02/01).
-4. **Les bulles « Historique » et « Menu »** : le 29/10 tu les voulais au retour dans l'application ; le 09/11 tu as dit « oui première fois », pour le prototype. Dans l'application : à la première ouverture ?
+4. ~~Les bulles « Historique » et « Menu »~~ : **réglé** le 02/01, à la première ouverture (sujet 11).
 5. **La phrase sur le changement de téléphone.** Tu l'as retirée de l'historique vide. Elle reste dans la bulle de l'historique : on la garde là ?
 
 **Hors du registre, avec ton accord** : `design/tokens.json` et le brief (§5) gardent les anciennes couleurs de verdict.
