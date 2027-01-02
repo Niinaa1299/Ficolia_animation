@@ -195,11 +195,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <div role="dialog" aria-modal="true" aria-label="Information sur ce niveau" class="e1-volet" style="position: relative; box-sizing: border-box; max-height: 82%; overflow-y: auto; padding: 10px 24px 28px 24px; border-radius: 28px 28px 0 0; background: #FAF8F4; color: #321C31; box-shadow: 0 -8px 24px rgba(0,0,0,0.18); display: flex; flex-direction: column; gap: 12px">
 <span aria-hidden="true" style="align-self: center; width: 40px; height: 4px; border-radius: 999px; background: #D6CEC6"></span>
 <h2 style="margin: 8px 0 0 0; font-size: {{fs.label}}; font-weight: 700; line-height: 1.25">{{volet.titre}}</h2>
-<ol style="list-style: none; margin: 4px 0; padding: 0; display: flex; flex-direction: column; gap: 4px">
-<sc-for list="{{volet.niveaux}}" as="n" hint-placeholder-count="4">
-<li aria-current="{{n.actuel}}" style="min-height: 44px; box-sizing: border-box; padding: 8px 12px; border-radius: 14px; background: {{n.fond}}; color: {{n.encre}}; display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex-shrink: 0; width: 20px; height: 20px; box-sizing: border-box; border-radius: 999px; background: {{n.couleur}}; border: {{n.bord}}"></span><span style="min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: {{fs.row}}; font-weight: {{n.graisse}}; line-height: 1.3">{{n.libelle}}</span><sc-if value="{{n.ici}}" hint-placeholder-val="{{ false }}"><span style="font-size: {{fs.small}}; line-height: 1.3">Ce produit</span></sc-if></span></li>
-</sc-for>
-</ol>
+<p style="margin: 0; font-size: {{fs.row}}; line-height: 1.45; text-wrap: pretty">Ce niveau est l'un des quatre que Ficolia utilise. Découvrez ce qu'ils veulent dire, et leurs limites.</p>
 <!-- « Ce que ce verdict ne dit pas » et « Ce n'est pas un avis médical. » : passés dans « À propos et méthode » (porteuse, 29/12). Révise CT34-D2/P3 et CT32-D32 : à relire par la juriste et l'avocat. -->
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="align-self: flex-start; padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
@@ -364,10 +360,9 @@ class Component extends DCLogic {
       infoBas: infoOn && place === 0, infoLibelle: infoOn && place === 1, infoEntete: infoOn && place === 2,
       rangeeBas: this.props.statuts !== false || (infoOn && place === 0),
       openInfo: function () { self.setState({ info: true, closed: false }); },
-      // Le « i » situe le verdict : les quatre niveaux, celui du produit mis en avant (porteuse, 01/01 : « Partez sur l'option 1 »).
-      volet: { titre: 'Les quatre niveaux',
-        niveaux: LIB.map(function (libelle, k) { var l = pal[k], ici = k === i; return { libelle: libelle, ici: ici, actuel: ici ? 'true' : 'false', couleur: ici ? l.fg : l.bg,
-          fond: ici ? l.bg : 'transparent', encre: ici ? l.fg : '#321C31', graisse: ici ? 700 : 400, bord: ici ? '0' : '1px solid rgba(0,0,0,0.3)' }; }) }
+      // Le « i » mène à « Méthode », avec une phrase courte (porteuse, 02/01 : « ok on le garde : il servira à mener à méthode avec une
+      // phrase explicative courte »). Remplace la liste des quatre niveaux (01/01). Il s'ouvre toujours seul au premier niveau 3 ou 4 (« oui »).
+      volet: { titre: 'À propos de ce niveau' }
     };
   }
 }

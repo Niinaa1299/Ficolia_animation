@@ -112,11 +112,11 @@
     "E1-Aide-Echelle.dc.html": {
       "h": 844,
       "is_interactive": true,
-      "page": "page-n250lu",
+      "page": "etape-1",
       "title": "Prise en main · deuxième verdict : l'échelle (29/10)",
       "w": 390,
-      "x": 3352,
-      "y": 1006
+      "x": 470,
+      "y": 964
     },
     "E1-Aide-Historique.dc.html": {
       "h": 844,
@@ -545,7 +545,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict allaitement · coloration : le produit le plus défavorable, puis le détail",
+      "title": "Verdict allaitement · coloration : le produit au niveau le plus élevé, puis le détail",
       "w": 390,
       "x": 8930,
       "y": 964
@@ -581,7 +581,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict allaitement · palette : la liste la plus défavorable, puis le détail par liste",
+      "title": "Verdict allaitement · palette : la liste au niveau le plus élevé, puis le détail par liste",
       "w": 390,
       "x": 7990,
       "y": 964
@@ -1022,7 +1022,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict grossesse · coloration : le produit le plus défavorable, puis le détail",
+      "title": "Verdict grossesse · coloration : le produit au niveau le plus élevé, puis le détail",
       "w": 390,
       "x": 7050,
       "y": 964
@@ -1058,7 +1058,7 @@
       "h": 844,
       "is_interactive": true,
       "page": "etape-3a",
-      "title": "Verdict grossesse · palette : la liste la plus défavorable, puis le détail par liste",
+      "title": "Verdict grossesse · palette : la liste au niveau le plus élevé, puis le détail par liste",
       "w": 390,
       "x": 5640,
       "y": 964

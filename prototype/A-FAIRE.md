@@ -12,6 +12,13 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **Connexion lente** : délai avant la mise en attente du scan (`T-130`, `TE212-O3`).
 - **Âge maximum d'un verdict affiché** (`T-242`), avec la toxicologue. Ce seuil pourrait disparaître, et l'écran « Verdict à mettre à jour » avec lui.
 
+**Mise à jour du 02/01/2027, 07 h UTC : quatre décisions prises dans la session `PR-3.9`, appliquées** (`propositions/2027-01-02-decisions-pr-3-9/LISEZ-MOI.md`)
+- **La bulle de l'échelle revient** dans la prise en main (« non non on ne retire pas la bulle du tuto de prise en main !! ») : annule le lot 37 de la relecture. 196 écrans actifs.
+- **Le volet du « i »** : une phrase, puis « Méthode » ; plus de liste des quatre niveaux. Il s'ouvre toujours seul au premier niveau 3 ou 4 (« oui »). **Titre à valider par toi** : « À propos de ce niveau » (Proposition).
+- **« le plus élevé »** au lieu de « défavorable » : coloration et palette.
+- **Fiche « Crevasses »** : fin validée (« Valider la phrase »). À relire par la toxicologue et la sage-femme.
+- **Canevas** : version `VERSION_A_METTRE`, identique au dépôt.
+
 **Mise à jour du 02/01/2027 : le style A est appliqué à tous les écrans du lancement** (`propositions/2027-01-02-style-a/LISEZ-MOI.md`)
 - « Appliquer le style A » (porteuse, session principale). 195 écrans actifs et la planche « Fondations ». « Après le lancement » et « Ecrans caducs » gardent l'ancien style (porteuse, 01/01 : pas maintenant).
 - **Faits dans le même lot**, comme décidé le 26/12 : 48 px partout ; texte doublé, plus aucun écran coupé, et la photo laisse la place au texte ; contenance sous la marque dans « Choisir le produit », la dernière liste qui ne l'avait pas ; « Retour » au lieu de « Retour au verdict » après un écran sans verdict.
@@ -19,7 +26,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **À tracer au registre** : fond crème et cadres blancs, l'inverse du brief (§5) et de la séance des 27-28/09. La note de `PR-3.9` (sujet 4) dit encore que le style n'est pas appliqué.
 - **Limites** : ni vrai téléphone, ni lecteur d'écran ; coût du relief sur un téléphone modeste non mesuré ; à 200 %, les mots de la barre d'onglets ne doivent pas doubler (à régler au développement).
 - **Suite** : la seconde passe de `PR-3.7` (contrôle final), puis sa validation par toi (`PR-3.8`).
-- **Canevas** : version `1798871539-e0db` (06 h 32 UTC), identique au dépôt.
+- **Canevas** : version `1798871539-e0db` (06 h 32 UTC).
 
 **Mise à jour du 01/01/2027, 23 h 50 UTC : contrôle de cohérence de tout le prototype** (`propositions/2027-01-02-controle-coherence/LISEZ-MOI.md`)
 - Demande : « vérifie que tout le prototype est cohérent et que tu n'as introduit aucune erreur ou oubli », puis « fais PR 3.9 en session dédiée avec double relecture avant de livrer » (porteuse, session principale).

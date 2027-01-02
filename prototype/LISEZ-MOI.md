@@ -4,7 +4,7 @@ Note du 31/10/2026. Ce dossier reconstitue, dans le dépôt, les sources des éc
 
 ## État au 02/01/2027 (à lire d'abord)
 
-- **246 planches**, les mêmes dans `sources/project/` et sur le canevas. 195 écrans sont actifs ; 15 attendent dans « Après le lancement », les autres sont dans « Ecrans caducs » ou à l'étape 0.
+- **246 planches**, les mêmes dans `sources/project/` et sur le canevas. 196 écrans sont actifs, au style A ; 15 attendent dans « Après le lancement », les autres sont dans « Ecrans caducs » ou à l'étape 0.
 - **Les outils du canevas** sont aujourd'hui ceux du serveur `claude-artifacts` : `get_artifact` (version), `list_files` (empreintes sha256 : le contrôle R3 compare donc les contenus, plus seulement les tailles), `read_file`, `publish_files` (mode `patch`, avec la version de départ). Un envoi refusé pour conflit nomme les fichiers modifiés sur la page : les lire d'abord.
 - **Une planche retouchée par la porteuse est au format de l'éditeur** (`viewBox`, `onClick`) : partir de son fichier tel quel, sinon l'envoi est refusé.
 - **Contrôles** : `../outils/verification/controle-final.mjs` (erreurs, contraste, zones à toucher, texte à 200 %) et `../outils/verifier-liens.py`. Dernier contrôle de tout le prototype : `../propositions/2027-01-02-controle-coherence/`.

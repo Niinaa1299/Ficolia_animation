@@ -30,7 +30,7 @@ RUBRIQUES = [
     ("Premier lancement", "Ouverture, accueil, caméra, puis les aides de prise en main au moment du geste.",
      "E1-Ouverture-Arbre E1-Ouverture-Arbre-Reduit E1-Accueil-Bienvenue E1-Accueil-Conditions E6-CGU-Accueil "
      "E6-Confidentialite-Accueil E3-Scan-InfoAndroid E3-Scan-Demande E3-Scan-Refus E3-Scan-Reglages E1-Aide-Scan E1-Aide-Info "
-     "E1-Aide-Historique E1-Aide-Menu"),
+     "E1-Aide-Echelle E1-Aide-Historique E1-Aide-Menu"),
     ("Lancements suivants", "Le scanner, les alertes à l'ouverture et la mise à jour obligatoire.",
      "E1-Scan E1-Code E3-Code-DeuxProduits E5-Scan-Alerte E5-Scan-Repere E5-Scan-Alertes E5-Scan-Evalue E5-Scan-PhotosAReprendre E5-Scan-AlertesArretees "
      "E3-MiseAJour E3-MiseAJour-Faite E3-AvisService"),
@@ -93,7 +93,7 @@ RUBRIQUES = [
      "E5-Info-Libelle-N1-s1v8 E5-Info-Entete-N3-g9g1 E5-Info-Volet-N1"),
     ("Traces datées · « CADUC »", "Gardées pour mémoire, dans la page « Ecrans caducs ».",
      "EA-Verdict-Lait-Drapeau-z8f9 EA-Verdict-Gel-Icones-d7b2 EA-Verdict-Baume-RenvoiLien-i7c3 EA-Verdict-Renvoi-Panneau-b4x8 "
-     "EA-Verdict-Renvoi-Rond-r6z4 EA-Verdict-Renvoi-Photo-l9n9 EA-Ingredients-Spray-Mention-e2y5 E7-Produit E7-Verdict E7-Allaitement E7-Fiche E1-Aide-Echelle"),
+     "EA-Verdict-Renvoi-Rond-r6z4 EA-Verdict-Renvoi-Photo-l9n9 EA-Ingredients-Spray-Mention-e2y5 E7-Produit E7-Verdict E7-Allaitement E7-Fiche"),
     ("Fondations et traçabilité", "Étape 0.",
      "E0-Fondations E0-Polices E0-Trace-1 E0-Trace-2 E0-Trace-3 E0-Trace-4 E0-Trace-5 E0-Trace-6 E0-Trace-7 "
      "E0-Trace-8"),
