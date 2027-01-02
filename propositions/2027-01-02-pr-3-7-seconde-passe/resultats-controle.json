@@ -1,0 +1,3992 @@
+[
+{
+"planche": "E1-Accueil-Bienvenue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 1,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "mouvement = Réduit",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Accueil-Conditions",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 4,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "mouvement = Réduit",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Aide-Echelle",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Aide-Historique",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 11,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Aide-Info",
+"contraste": [],
+"nonMesure": [],
+"cibles": [
+{
+"libelle": "BUTTON",
+"l": 36,
+"h": 36,
+"dansTexte": false,
+"desactive": false,
+"balise": "button"
+}
+],
+"nbCibles": 11,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Aide-Menu",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 13,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Aide-Scan",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Allaitement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Allaitement-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Code",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Ingredients",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Ingredients-Allaitement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 13,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Ingredients-Allaitement-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Ingredients-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Ouverture-Arbre",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 0,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Ficolia",
+"de": 54
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [
+{
+"nom": "fxo-descend",
+"props": "transform",
+"bouge": true
+},
+{
+"nom": "fxo-part",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-monte",
+"props": "transform,visibility,opacity",
+"bouge": true
+},
+{
+"nom": "fxo-monte",
+"props": "transform,visibility,opacity",
+"bouge": true
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-monte",
+"props": "transform,visibility,opacity",
+"bouge": true
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+}
+],
+"videos": [
+"c75203b214e2.mp4"
+],
+"ecranChange": true
+},
+"mouvementReglage": {
+"reglage": "mouvement = Réduit",
+"anim": [
+{
+"nom": "fxo-part",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-part",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+}
+],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Ouverture-Arbre-Reduit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 0,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Ficolia",
+"de": 54
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [
+{
+"nom": "fxo-part",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-part",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+}
+],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "mouvement = Réduit",
+"anim": [
+{
+"nom": "fxo-part",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-part",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+},
+{
+"nom": "fxo-parait",
+"props": "visibility,opacity",
+"bouge": false
+}
+],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Produit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Produit-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Scan",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Verdict",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E1-Verdict-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Allaitement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Allaitement-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Ingredients",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Ingredients-Allaitement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 13,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Ingredients-Allaitement-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Ingredients-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Produit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Produit-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Recherche",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Recherche-Aucun",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Recherche-Resultats",
+"contraste": [
+{
+"texte": "4 produits",
+"fg": "#321C31",
+"bg": "#4C2944",
+"ratio": 1.27,
+"px": 16,
+"poids": 400,
+"grand": false,
+"desactive": false
+}
+],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "4 produits",
+"de": 57
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Recherche-SansCatalogue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [
+{
+"libelle": "[Prototype : le catalogue est installé]",
+"l": 342,
+"h": 47,
+"dansTexte": false,
+"balise": "a"
+}
+],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Verdict",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Verdict-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Verdict-N1",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Verdict-N2",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Verdict-N3",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E2-Verdict-N4",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Allaitement-Kit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Allaitement-KitListe",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Allaitement-KitListe1",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Allaitement-KitListe3",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Allaitement-Palette",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Allaitement-PaletteListe",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Allaitement-PaletteListe1",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Allaitement-PaletteListe3",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-AvisService",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 1,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Code-DeuxProduits",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 4,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Ingredients-Actualiser",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Ingredients-Incomplet",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 16,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Ingredients-TypeNonPrecise",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-MiseAJour",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 1,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-MiseAJour-Faite",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 1,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-Actualiser",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-ActualiserHorsLigne",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-AutreVersion",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-Coffret",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-Incomplet",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-Kit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-Palette",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-Rappel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Produit-Suspendu",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-Attente",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-Catalogue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-CatalogueAttente",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-CatalogueEchec",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-CatalogueEchecAttente",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-Frontiere",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-Inconnu",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-ListeAbsente",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-NonEvalue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-PasCosmetique",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-PauseCatalogue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-PauseCatalogueAttente",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-ReseauCatalogue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-ReseauCatalogueAttente",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-SansVerdict-Service",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Scan-Demande",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Scan-InfoAndroid",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Scan-Refus",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Scan-Reglages",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-Actualiser",
+"contraste": [],
+"nonMesure": [],
+"cibles": [
+{
+"libelle": "[Prototype : les données sont mises à jour]",
+"l": 334,
+"h": 47,
+"dansTexte": false,
+"desactive": false,
+"balise": "button"
+}
+],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-ActualiserHorsLigne",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-Incomplet",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-Kit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-KitListe",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-KitListe1",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-KitListe3",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-Palette",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-PaletteListe",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-PaletteListe1",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-PaletteListe3",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-Rappel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-TypeNonPrecise",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E3-Verdict-TypeNonPrisEnCharge",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-CameraRefusee",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-CodeBarres",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-CodeDifferent",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-Echec",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-Envoyees",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-Face",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-Ingredients",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 4,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-Liste",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-Relecture",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-Signalement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-SignalementIngredient",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Photo-SignalementProduit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 3,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Allaitement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Echec",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Envoye",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Ingredient",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 11,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-IngredientAbsent",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 4,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-IngredientChoisi",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-IngredientEcrit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-IngredientJointes",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Liste",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-ListeJointes",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Message",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Produit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": true
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": true
+}
+},
+{
+"planche": "E4-Signalement-ProduitJointes",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": true
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": true
+}
+},
+{
+"planche": "E4-Signalement-Reaction",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Type",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-TypeChoisi",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Types",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 13,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E4-Signalement-Verdict",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Allaitement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Allaitement-Reevalue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Envois",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 11,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Envois-Confirmer",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Envois-Retire",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 12,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Historique",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Historique-Attente",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Historique-Evalue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Historique-PhotosAReprendre",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Historique-PhotosEnvoyees",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Historique-Reevalue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Historique-Reevalues",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Historique-Vide",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 4,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Info-Volet-N1",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 11,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Ingredients",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Ingredients-Allaitement",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 13,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Produit",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Produit-Reevalue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Reglages",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Reglages-Arret",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Reglages-Confirmer",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 19,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Reglages-Efface",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 15,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-SansVerdict-Faible",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-SansVerdict-Recherche",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 7,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Scan-Alerte",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+},
+{
+"type": "coupé en hauteur",
+"texte": ", un changement à voir",
+"de": 79
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Scan-Alertes",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+},
+{
+"type": "coupé en hauteur",
+"texte": ", un changement à voir",
+"de": 79
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Scan-AlertesArretees",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Scan-Evalue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+},
+{
+"type": "coupé en hauteur",
+"texte": ", un changement à voir",
+"de": 79
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Scan-PhotosAReprendre",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+},
+{
+"type": "coupé en hauteur",
+"texte": ", un changement à voir",
+"de": 79
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Scan-Repere",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [
+{
+"type": "coupé en hauteur",
+"texte": "Scanner un produit",
+"de": 122
+},
+{
+"type": "coupé en hauteur",
+"texte": ", un changement à voir",
+"de": 79
+}
+],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Verdict",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Verdict-Reevalue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Verdict-Reevalue-N3",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E5-Verdict-Reevalue-N4",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-BonnesPratiques-Themes",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-CGU",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-CGU-Accueil",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 1,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Confidentialite",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Confidentialite-Accueil",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 1,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Ecrire",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Ecrire-Echec",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": true
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": true
+}
+},
+{
+"planche": "E6-Ecrire-Envoye",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Ecrire-Limite",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+},
+"mouvementReglage": {
+"reglage": "animation = Image fixe (réduire les animations)",
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Fiche-Crevasses",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Fiche-DejaUtilise",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Fiche-ToiletteSeins",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-MentionsLegales",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Menu",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 11,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Methode",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E6-Methode-Lexique",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 5,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "E7-NonEvalue",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 6,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Ingredients-Baume",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 12,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Ingredients-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Ingredients-Lait",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 13,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Ingredients-Spray",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Produit-Baume",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Produit-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Produit-Lait",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Produit-Spray",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "simulation (polices doublées)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Baume-Incomplet",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 8,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Baume-Jaune",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 12,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Baume-Vert",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Baume-ZoneIncomplete",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Gel",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Gel-Source",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 12,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Lait-Orange",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 9,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Lait-Sous",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 10,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+},
+{
+"planche": "EA-Verdict-Spray",
+"contraste": [],
+"nonMesure": [],
+"cibles": [],
+"nbCibles": 11,
+"coupeA": [],
+"erreurs": [],
+"grandMode": "réglage de la planche (200 %)",
+"coupeB": [],
+"erreursB": [],
+"mouvementReduit": {
+"anim": [],
+"videos": [],
+"ecranChange": false
+}
+}
+]

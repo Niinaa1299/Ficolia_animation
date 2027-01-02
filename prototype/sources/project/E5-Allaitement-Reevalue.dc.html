@@ -63,13 +63,13 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #321C
 <button type="button" sc-camel-on-click="{{openRenvoi}}" aria-haspopup="dialog" aria-label="{{ficheNom}} : ce que disent les recommandations" style="position: absolute; top: 10px; right: 10px; z-index: 1; width: 48px; height: 48px; box-sizing: border-box; padding: 0; border: 1px solid #E7E1DA; border-radius: 999px; background: #FFFFFF; box-shadow: 0 2px 8px rgba(50,28,49,0.12); display: flex; align-items: center; justify-content: center; cursor: pointer; margin: -2px"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#321C31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg></button>
 </sc-if>
 <sc-if value="{{conseilRond}}" hint-placeholder-val="{{ false }}">
-<div role="note" aria-label="Conseil" style="position: absolute; z-index: 2; top: 64px; right: 8px; width: 260px; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-size: 16px; line-height: 1.4; text-wrap: pretty">Touchez ici pour lire ce que disent les recommandations sur {{ficheSujet}}.</p>
+<div role="note" aria-label="Conseil" style="position: absolute; z-index: 2; top: 64px; right: 8px; width: {{conseilLarge}}; box-sizing: border-box; padding: 14px 14px 12px 16px; border: 1px solid #E7E1DA; border-radius: 20px; background: #FFFFFF; box-shadow: 0 8px 24px rgba(30,26,30,0.22); color: #321C31; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: {{fs.body}}; line-height: 1.4; text-wrap: pretty">Touchez ici pour lire ce que disent les recommandations sur {{ficheSujet}}.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px">
 <sc-if value="{{showStatus}}" hint-placeholder-val="{{ true }}">
 <span style="padding: 3px 10px; border: 1px dashed #6E5A6B; border-radius: 999px; font-size: 13px; line-height: 1.3; color: #6E5A6B">Texte provisoire</span>
 </sc-if>
-<button type="button" sc-camel-on-click="{{fermerConseil}}" style="margin-left: auto; min-height: 48px; padding: 0 18px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Compris</button>
+<button type="button" sc-camel-on-click="{{fermerConseil}}" style="margin-left: auto; min-height: 48px; padding: 0 18px; border: 1px solid #9A8C96; border-radius: 999px; background: #FFFFFF; color: #321C31; font-family: inherit; font-size: {{conseilBouton}}; font-weight: 700; cursor: pointer">Compris</button>
 </div>
 <span aria-hidden="true" style="position: absolute; right: 17px; top: -8px; width: 14px; height: 14px; box-sizing: border-box; background: #FFFFFF; border-left: 1px solid #E7E1DA; border-top: 1px solid #E7E1DA; transform: rotate(45deg)"></span>
 </div>
@@ -840,6 +840,7 @@ class Component extends DCLogic {
       // Conseil du petit rond sur la photo : à la première utilisation ; « Compris » ou le rond le ferment (porteuse, 30/10).
       carteOverflow: (renvoi && rForme === RFORMES[1] && photo && !!this.props.conseilRond && !st.conseilVu && !renvoiOpen && st.puce == null) ? 'visible' : 'hidden', carteZ: (renvoi && rForme === RFORMES[1] && photo && !!this.props.conseilRond && !st.conseilVu && !renvoiOpen && st.puce == null) ? 3 : 'auto',
       conseilRond: renvoi && rForme === RFORMES[1] && photo && !!this.props.conseilRond && !st.conseilVu && !renvoiOpen && st.puce == null,
+      conseilLarge: t[0] >= 2 ? '332px' : t[0] > 1 ? '300px' : '260px', conseilBouton: 15 * t[0] + 'px', // la bulle grandit avec le texte
       fermerConseil: function () { self.setState({ conseilVu: true }); },
       openRenvoi: function () { self.setState({ renvoi: true, puce: null, conseilVu: true }); },
       closeRenvoi: function () { self.setState({ renvoi: false }); },
