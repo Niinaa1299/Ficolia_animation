@@ -17,7 +17,7 @@ Transmises par cette session, puis vérifiées dans sa conversation avant d'êtr
 
 **En plus** : la bulle de l'échelle suit maintenant l'échelle quand le texte grandit.
 
-**À relire** : la fiche « Crevasses » par la toxicologue et la sage-femme (« se soigne », à côté de la phrase qui dit qu'aucune crème n'a clairement montré qu'elle soulageait la douleur).
+**À relire** : la fiche « Crevasses » par la toxicologue, la sage-femme et l'avocat, car elle invite à consulter (« se soigne », à côté de la phrase qui dit qu'aucune crème n'a clairement montré qu'elle soulageait la douleur).
 
 **À savoir**
 - Aucun écran ne dit plus que l'historique ne suit pas toujours un changement de téléphone : écart à `D-780` (10/12), tracé dans la note de `PR-3.9`, à dire à l'avocat.

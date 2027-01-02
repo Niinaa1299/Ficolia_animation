@@ -24,7 +24,7 @@ Liste de suivi, tenue tâche par tâche. Écrite le 05/11/2026 ; tableaux des §
 - **« le plus élevé »** au lieu de « défavorable » : coloration et palette.
 - **Changement de téléphone** : la phrase quitte la bulle de l'historique (« on enleve ») ; **la politique de confidentialité devra le dire** (« Oui, dans la politique »), texte à écrire, à relire par l'avocat. Écart à `D-780`, à dire à l'avocat et à vérifier dans l'analyse d'impact.
 - **Bulles « Historique » et « Menu »** : « À la première ouverture », dans l'application aussi. C'est déjà le cas ici.
-- **Fiche « Crevasses »** : fin validée (« Valider la phrase »). À relire par la toxicologue et la sage-femme.
+- **Fiche « Crevasses »** : fin validée (« Valider la phrase »). À relire par la toxicologue, la sage-femme et l'avocat (elle invite à consulter : `D-274`).
 - **Canevas** : version `1798871912-c089` (06 h 38 UTC).
 
 **Mise à jour du 02/01/2027 : le style A est appliqué à tous les écrans du lancement** (`propositions/2027-01-02-style-a/LISEZ-MOI.md`)
