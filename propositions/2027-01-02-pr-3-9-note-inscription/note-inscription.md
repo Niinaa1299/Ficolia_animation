@@ -521,11 +521,11 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 - `T-593` : — ⚠ **02/11** : correction : cas n° 2 : vert, l'élément ② seul : pas de renvoi ; cas à ajouter (Proposition de Claude) : un baume vert et parfumé, renvoi ([PR39-D20]). (fichier de PR-3.9, sujet 20)
 - `D-339` : — ⚠ **04/11** : application : le renvoi vers « Toilette des seins » est sur les verdicts de nettoyants de niveau 1 ou 2, y compris dans le parcours principal (`D-354`) ; l'adoption attend l'analyse du test (`T-638`) ([PR39-D20]). (fichier de PR-3.9, sujet 20)
 - `D-354` : — ⚠ **04/11** : application : gel douche construit et publié, par le scan et par la recherche ([PR39-D20]). (fichier de PR-3.9, sujet 20)
-- `D-274` : — ⚠ **29/12** : précision : la page range ses fiches par thème, grossesse et allaitement ; la fiche « Crevasses » réécrite ne dit plus qu'un verdict défavorable n'invite pas à renoncer à soigner, ni le rappel général : à signaler au toxicologue et à l'avocat ([PR39-D20]). (fichier de PR-3.9, sujet 20)
+- `D-274` : — ⚠ **02/01** : précision : la page range ses fiches par thème, grossesse et allaitement ; la fiche « Crevasses », réécrite le 29/12, finit par : « Quel que soit le verdict d'une crème, une crevasse se soigne. Et tout au long de l'allaitement, dès les premières douleurs ou pour un simple doute, une sage-femme ou un médecin peut écouter, conseiller et aider à rendre les tétées plus confortables. » (porteuse, 02/01 : « Valider la phrase ») ; elle garde ainsi l'idée que cette entrée demande : ne pas renoncer à soigner. Texte à relire par le toxicologue et la sage-femme ([PR39-D20]). (fichier de PR-3.9, sujet 20)
 - `T-605` : — ⚠ **29/12** : précision : textes des deux fiches réécrits avec la porteuse ; il manque une source pour la phrase sur le savon ([PR39-D20]). (fichier de PR-3.9, sujet 20)
 
 **À savoir**
-- **« Crevasses » a perdu une phrase que `D-274` rend obligatoire** : ne pas renoncer à soigner. Tu l'as retirée le 29/12 : « c'est comme si on voulait se dédouaner ». C'est l'écart le plus important de ce sujet.
+- **La phrase sur le soin, que `D-274` demande, est réécrite.** Tu avais retiré l'ancienne le 29/12 : « c'est comme si on voulait se dédouaner ». La nouvelle, validée le 02/01 à 7 h 18 : « Quel que soit le verdict d'une crème, une crevasse se soigne. Et tout au long de l'allaitement, dès les premières douleurs ou pour un simple doute, une sage-femme ou un médecin peut écouter, conseiller et aider à rendre les tétées plus confortables. » Elle n'est pas encore sur la planche `E6-Fiche-Crevasses` : la session principale l'ajoutera. À vérifier par le toxicologue : « se soigne », à côté de la phrase qui dit qu'aucune crème n'a clairement montré qu'elle soulageait la douleur.
 - Les deux textes entiers sont dans la séance des textes et sur les planches `E6-Fiche-Crevasses` et `E6-Fiche-ToiletteSeins`.
 - Le panneau « source » du savon a changé aussi : « Selon les recommandations françaises, la douche habituelle suffit. Laver les mamelons avant ou après chaque tétée est inutile, et semble rendre les douleurs plus fréquentes. »
 - **Plus tard** : des schémas dans les fiches (« à décider et travailler en session dédiée avec le contenu des fiches pas maintenant », 01/01) ; les fiches grossesse, que `D-66` garde hors plancher.
@@ -907,7 +907,7 @@ Ficolia · prototype · document interne · 02/01/2027 · **préparation : rien 
 
 ### Les points ouverts (une entrée `O-`)
 
-> **PR-3.9 : points ouverts du prototype au 02/01/2027** — O1 libellé du niveau 1 quand aucun ingrédient n'est signalé (toxicologue, porteuse) ; O2 `VERROU-4` : essai des couleurs avec des personnes daltoniennes (porteuse) ; O3 accroche, « Qui évalue », choix du nom : séance des textes (porteuse) ; O4 fond crème et cadres blancs du style A (porteuse) ; O5 raison du verdict d'une coloration, qui se rince (toxicologue) ; O6 phrase quand un autre ingrédient noté 1 accompagne le parfum (porteuse) ; O7 deux durées, `T-130` et `T-242` ; O8 limites éloignées des résultats, information avant l'envoi, place des numéros d'urgence, photo gardée (avocat) ; O9 « Crevasses » sans la phrase sur le soin, que `D-274` demande (porteuse, toxicologue) ; O10 sources à trouver : savon, année et lien pour le parfum (toxicologue) ; O11 politique de confidentialité à écrire (`T-543`) ; O12 moment des bulles de l'historique et du menu (porteuse) ; O13 schémas et fiches grossesse, plus tard (porteuse) ; O14 proposer de reprendre en photo une liste trop ancienne (porteuse, 29/10 : « ok pour la remarque inci »). (fichier de PR-3.9, §6 ; repère PR39-O1 ; entrées liées : `T-130`, `T-242`, `T-543`, `D-274`)
+> **PR-3.9 : points ouverts du prototype au 02/01/2027** — O1 libellé du niveau 1 quand aucun ingrédient n'est signalé (toxicologue, porteuse) ; O2 `VERROU-4` : essai des couleurs avec des personnes daltoniennes (porteuse) ; O3 accroche, « Qui évalue », choix du nom : séance des textes (porteuse) ; O4 fond crème et cadres blancs du style A (porteuse) ; O5 raison du verdict d'une coloration, qui se rince (toxicologue) ; O6 phrase quand un autre ingrédient noté 1 accompagne le parfum (porteuse) ; O7 deux durées, `T-130` et `T-242` ; O8 limites éloignées des résultats, information avant l'envoi, place des numéros d'urgence, photo gardée (avocat) ; O9 phrase de fin de « Crevasses », validée par la porteuse, à relire et à poser sur la planche (toxicologue, sage-femme) ; O10 sources à trouver : savon, année et lien pour le parfum (toxicologue) ; O11 politique de confidentialité à écrire (`T-543`) ; O12 moment des bulles de l'historique et du menu (porteuse) ; O13 schémas et fiches grossesse, plus tard (porteuse) ; O14 proposer de reprendre en photo une liste trop ancienne (porteuse, 29/10 : « ok pour la remarque inci »). (fichier de PR-3.9, §6 ; repère PR39-O1 ; entrées liées : `T-130`, `T-242`, `T-543`, `D-274`)
 
 ## 4 bis. Décisions des notes en attente, changées depuis
 
@@ -962,7 +962,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 | `D-265` | 19 · 30/10 · correction |
 | `D-270` | 19 · 01/01 · correction |
 | `D-273` | 9 · 25/11 · correction |
-| `D-274` | 20 · 29/12 · précision ; 21 · 25/11 · précision |
+| `D-274` | 20 · 02/01 · précision ; 21 · 25/11 · précision |
 | `D-275` | 19 · 01/01 · correction |
 | `D-278` | 18 · 02/01 · application |
 | `D-282` | 22 · 02/11 · précision |
@@ -1062,7 +1062,7 @@ Table faite par script depuis le §3. Une entrée citée plusieurs fois reçoit 
 
 **Une seule question à la fois.** Je te les pose dans la conversation, dans cet ordre. Aucune n'empêche de valider le reste.
 
-1. **« Crevasses » sans sa phrase obligatoire.** `D-274` demande que la fiche dise de ne pas renoncer à soigner. Tu as retiré cette phrase le 29/12. On révise `D-274`, ou on remet la phrase autrement ?
+1. ~~« Crevasses » sans sa phrase obligatoire~~ : **réglé** le 02/01 (« Valider la phrase »), sujet 20.
 2. **Le libellé du niveau 1.** « Composition à signal faible » au-dessus de « sans effet nocif connu » : tu le gardes en attendant le toxicologue ?
 3. **Ce que tu as fermé sans réponse** (liste dans `couverture.md`) : je l'inscris comme décidé, ou comme proposition de Claude mise en ligne ? La note dit aujourd'hui la seconde.
 4. **Les bulles « Historique » et « Menu »** : le 29/10 tu les voulais au retour dans l'application ; le 09/11 tu as dit « oui première fois », pour le prototype. Dans l'application : à la première ouverture ?

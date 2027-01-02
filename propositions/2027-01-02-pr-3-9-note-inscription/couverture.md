@@ -413,6 +413,7 @@ Dates à l'heure de Paris. Les repères P ne servent qu'ici.
 | P53 | 02/01 | « panneau ingrédient est déjà tranché dans la conversation de relecture non ? » | Panneau d'ingrédient sur toutes les listes | 18 |
 | P54 | 02/01 | « pas ici, en session dédiée avec le choix du nom "séance des textes" » | Accroche et « Qui évalue » renvoyés à la séance des textes | 9, 34 |
 | P55 | 02/01 | « vérifie que tout le prototype est cohérent et que tu n'as introduit aucune erreur ou oubli » | Contrôle de cohérence, 39 planches corrigées | 1, 5, 34 |
+| P56 | 02/01 | « Valider la phrase » | Fin de la fiche « Crevasses » (session de PR-3.9) | 20 |
 
 ## 3. Les remarques de la relecture (01 et 02/01/2027)
 
